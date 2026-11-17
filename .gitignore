@@ -4,3 +4,6 @@ dist
 .env.*
 .sanity
 .DS_Store
+backups/
+*.tar.gz
+tsconfig.tsbuildinfo

@@ -1,8 +1,7 @@
 import {useState, useCallback, useMemo, useEffect, useRef} from 'react'
-import {useClient} from 'sanity'
+import {useClient, type Tool} from 'sanity'
 import {Card, Stack, Text, Button, Select, Box, Flex, Heading, Grid, Label, Badge, Checkbox} from '@sanity/ui'
 import Papa from 'papaparse'
-import {schemaTypes} from '../schemaTypes'
 
 type Row = Record<string, string>
 type DedupeAction = 'skip' | 'update' | 'create'
@@ -13,8 +12,12 @@ type RefFormat = 'coded' | 'plain' | 'sku'
 type EnumItem = {title?: string; value?: string} | string
 type FieldInfo = {type: string; to?: string; ofType?: string; ofTo?: string; list?: EnumItem[]}
 
-function getSchema(typeName: string): any {
-  return (schemaTypes as any[]).find((t) => t?.name === typeName)
+// The raw schema type definitions for the workspace this tool is mounted in, passed via the
+// tool's options so each workspace (production, v2) imports against its own schema.
+type SchemaDefs = any[]
+
+function getSchema(types: SchemaDefs, typeName: string): any {
+  return types.find((t) => t?.name === typeName)
 }
 
 /* ===========================================================================
@@ -154,9 +157,9 @@ function autoMapColumns(csvHeaders: string[], fieldNames: string[]): Record<stri
 
 // Candidate fields on a target type that we can match a reference against.
 // '_id' means "the CSV value is already the document _id" (old behavior).
-function refMatchOptions(targetType?: string): string[] {
+function refMatchOptions(types: SchemaDefs, targetType?: string): string[] {
   const opts = ['_id']
-  const s = getSchema(targetType || '')
+  const s = getSchema(types, targetType || '')
   if (s?.fields) {
     for (const f of s.fields) {
       if (['string', 'slug', 'number'].includes(f.type)) opts.push(f.name)
@@ -165,32 +168,33 @@ function refMatchOptions(targetType?: string): string[] {
   return opts
 }
 
-function defaultRefMatch(targetType?: string): string {
-  const opts = refMatchOptions(targetType)
+function defaultRefMatch(types: SchemaDefs, targetType?: string): string {
+  const opts = refMatchOptions(types, targetType)
   if (opts.includes('id')) return 'id'
   if (opts.includes('slug')) return 'slug'
   if (opts.includes('title')) return 'title'
   return '_id'
 }
 
-function targetFieldType(targetType: string, fieldName: string): string {
+function targetFieldType(types: SchemaDefs, targetType: string, fieldName: string): string {
   if (fieldName === '_id') return 'string'
-  const s = getSchema(targetType)
+  const s = getSchema(types, targetType)
   const f = s?.fields?.find((x: any) => x.name === fieldName)
   return f?.type || 'string'
 }
 
 type Pending = {_id: string; _type: string; field: string; fieldType: string; value: string}
 
-export function BulkImportTool() {
+export function BulkImportTool({tool}: {tool: Tool<{schemaTypes: SchemaDefs}>}) {
+  const types = tool.options?.schemaTypes ?? []
   const client = useClient({apiVersion: '2024-01-01'})
 
   const importableTypes = useMemo(() => {
-    return (schemaTypes as any[])
+    return types
       .filter((t) => t && t.type === 'document')
       .map((t) => ({value: t.name, label: t.title || t.name}))
       .sort((a, b) => a.label.localeCompare(b.label))
-  }, [])
+  }, [types])
 
   const [docType, setDocType] = useState(importableTypes[0]?.value || '')
   const [rows, setRows] = useState<Row[]>([])
@@ -216,7 +220,7 @@ export function BulkImportTool() {
   const provisional = useRef<Set<string>>(new Set())
 
   const fieldMap = useMemo(() => {
-    const schema = getSchema(docType)
+    const schema = getSchema(types, docType)
     const map: Record<string, FieldInfo> = {}
     if (schema?.fields) {
       for (const f of schema.fields) {
@@ -235,7 +239,7 @@ export function BulkImportTool() {
       }
     }
     return map
-  }, [docType])
+  }, [docType, types])
 
   const schemaFieldNames = useMemo(() => Object.keys(fieldMap), [fieldMap])
 
@@ -252,7 +256,7 @@ export function BulkImportTool() {
     const fmt: Record<string, RefFormat> = {}
     for (const name of referenceFields) {
       const target = fieldMap[name].to || fieldMap[name].ofTo
-      match[name] = defaultRefMatch(target)
+      match[name] = defaultRefMatch(types, target)
       fmt[name] = 'coded'
     }
     setRefMatch(match)
@@ -346,7 +350,7 @@ export function BulkImportTool() {
         // Value is already the document id — use the dot-safe form.
         resolved = id
       } else {
-        const ft = targetFieldType(targetType, mf)
+        const ft = targetFieldType(types, targetType, mf)
         const lookupVal = ft === 'slug' ? slugify(code) : code
         const path = ft === 'slug' ? `${mf}.current` : mf
         const query = `*[_type == $t && ${path} == $v][0]._id`
@@ -374,7 +378,7 @@ export function BulkImportTool() {
       refCache.current.set(cacheKey, resolved || null)
       return resolved || null
     },
-    [client, stripPrefix, createStubs],
+    [client, stripPrefix, createStubs, types],
   )
 
   const buildDoc = useCallback(
@@ -803,7 +807,7 @@ export function BulkImportTool() {
                           value={refMatch[field] || '_id'}
                           onChange={(e) => updateRefMatch(field, e.currentTarget.value)}
                         >
-                          {refMatchOptions(target).map((opt) => (
+                          {refMatchOptions(types, target).map((opt) => (
                             <option key={opt} value={opt}>
                               {opt === '_id' ? '_id (value is already the ID)' : `match on ${opt}`}
                             </option>
