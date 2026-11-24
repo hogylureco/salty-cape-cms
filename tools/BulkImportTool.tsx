@@ -8,9 +8,16 @@ type DedupeAction = 'skip' | 'update' | 'create'
 // How the raw cell of a reference / reference-array column is shaped.
 type RefFormat = 'coded' | 'plain' | 'sku'
 
-// type | reference target | array inner type | array-of-reference target | enum list
+// type | reference targets | array inner type | array-of-reference targets | enum list
+// Reference fields can allow several target types (e.g. v2 approach.hostPost -> structure |
+// systemArticle), so targets are kept as a list and every one is searched when resolving.
 type EnumItem = {title?: string; value?: string} | string
-type FieldInfo = {type: string; to?: string; ofType?: string; ofTo?: string; list?: EnumItem[]}
+type FieldInfo = {type: string; to?: string[]; ofType?: string; ofTo?: string[]; list?: EnumItem[]}
+
+function refTargets(entry: any): string[] | undefined {
+  const ts = (entry?.to ?? []).map((t: any) => t?.type).filter(Boolean)
+  return ts.length ? ts : undefined
+}
 
 // The raw schema type definitions for the workspace this tool is mounted in, passed via the
 // tool's options so each workspace (production, v2) imports against its own schema.
@@ -155,21 +162,29 @@ function autoMapColumns(csvHeaders: string[], fieldNames: string[]): Record<stri
   return mapping
 }
 
-// Candidate fields on a target type that we can match a reference against.
+// Candidate fields on the target type(s) that we can match a reference against.
+// With several targets, only fields present on every target are offered.
 // '_id' means "the CSV value is already the document _id" (old behavior).
-function refMatchOptions(types: SchemaDefs, targetType?: string): string[] {
+function refMatchOptions(types: SchemaDefs, targets?: string[]): string[] {
   const opts = ['_id']
-  const s = getSchema(types, targetType || '')
-  if (s?.fields) {
-    for (const f of s.fields) {
-      if (['string', 'slug', 'number'].includes(f.type)) opts.push(f.name)
+  const lists = (targets ?? []).map((t) =>
+    (getSchema(types, t)?.fields ?? [])
+      .filter((f: any) => ['string', 'slug', 'number'].includes(f.type))
+      .map((f: any) => f.name as string),
+  )
+  if (lists.length) {
+    for (const name of lists[0]) {
+      if (lists.every((l: string[]) => l.includes(name))) opts.push(name)
     }
   }
   return opts
 }
 
-function defaultRefMatch(types: SchemaDefs, targetType?: string): string {
-  const opts = refMatchOptions(types, targetType)
+function defaultRefMatch(types: SchemaDefs, targets?: string[]): string {
+  const opts = refMatchOptions(types, targets)
+  // v2 types carry `code` (the bare join key, e.g. "S200") alongside `id` (the full
+  // "S200 - Name" string). CSV cells hold bare codes, so `code` is the right match.
+  if (opts.includes('code')) return 'code'
   if (opts.includes('id')) return 'id'
   if (opts.includes('slug')) return 'slug'
   if (opts.includes('title')) return 'title'
@@ -181,6 +196,19 @@ function targetFieldType(types: SchemaDefs, targetType: string, fieldName: strin
   const s = getSchema(types, targetType)
   const f = s?.fields?.find((x: any) => x.name === fieldName)
   return f?.type || 'string'
+}
+
+// Detect the value-format of every CSV column mapped to a reference-array field.
+function detectFormats(
+  map: Record<string, string>,
+  data: Row[],
+  fieldMap: Record<string, FieldInfo>,
+): Record<string, RefFormat> {
+  const out: Record<string, RefFormat> = {}
+  for (const [col, sf] of Object.entries(map)) {
+    if (sf && fieldMap[sf]?.ofTo) out[sf] = sniffFormat(data.map((r) => r[col] || ''))
+  }
+  return out
 }
 
 type Pending = {_id: string; _type: string; field: string; fieldType: string; value: string}
@@ -226,12 +254,12 @@ export function BulkImportTool({tool}: {tool: Tool<{schemaTypes: SchemaDefs}>}) 
       for (const f of schema.fields) {
         const entry: FieldInfo = {type: f.type}
         if (f.type === 'reference') {
-          entry.to = f.to?.[0]?.type
+          entry.to = refTargets(f)
         }
         if (f.type === 'array') {
           const inner = f.of?.[0]
           entry.ofType = inner?.type
-          if (inner?.type === 'reference') entry.ofTo = inner?.to?.[0]?.type
+          if (inner?.type === 'reference') entry.ofTo = refTargets(inner)
         }
         // String enums (spotType, postType) and string-array enums (platform).
         if (f.options?.list) entry.list = f.options.list
@@ -249,27 +277,27 @@ export function BulkImportTool({tool}: {tool: Tool<{schemaTypes: SchemaDefs}>}) 
     [schemaFieldNames, fieldMap],
   )
 
-  // Default the match field + value format for each reference field when the
-  // doc type changes.
+  // When the doc type changes: default the match field + value format for each
+  // reference field, and if a CSV is already loaded, re-map its columns and
+  // re-detect each reference column's format from the data. (Previously the
+  // format was only sniffed on upload, so switching type afterwards reset bare
+  // "S200; S103" cells to 'coded' and they imported as one broken token.)
   useEffect(() => {
     const match: Record<string, string> = {}
-    const fmt: Record<string, RefFormat> = {}
+    let fmt: Record<string, RefFormat> = {}
     for (const name of referenceFields) {
-      const target = fieldMap[name].to || fieldMap[name].ofTo
-      match[name] = defaultRefMatch(types, target)
+      const targets = fieldMap[name].to || fieldMap[name].ofTo
+      match[name] = defaultRefMatch(types, targets)
       fmt[name] = 'coded'
+    }
+    if (csvHeaders.length > 0) {
+      const map = autoMapColumns(csvHeaders, schemaFieldNames)
+      setMapping(map)
+      setDedupeField('')
+      fmt = {...fmt, ...detectFormats(map, rows, fieldMap)}
     }
     setRefMatch(match)
     setRefFormat(fmt)
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [docType])
-
-  // Re-map columns when docType changes if a CSV is already loaded.
-  useEffect(() => {
-    if (csvHeaders.length > 0) {
-      setMapping(autoMapColumns(csvHeaders, schemaFieldNames))
-      setDedupeField('')
-    }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [docType])
 
@@ -291,15 +319,7 @@ export function BulkImportTool({tool}: {tool: Tool<{schemaTypes: SchemaDefs}>}) 
           setMapping(map)
           // Auto-detect the value-format of each reference-array column from
           // its data: bracketed [SKU] -> sku, "CODE - Label" -> coded, else plain.
-          setRefFormat((prev) => {
-            const next = {...prev}
-            for (const [col, sf] of Object.entries(map)) {
-              if (sf && fieldMap[sf]?.ofTo) {
-                next[sf] = sniffFormat(data.map((r) => r[col] || ''))
-              }
-            }
-            return next
-          })
+          setRefFormat((prev) => ({...prev, ...detectFormats(map, data, fieldMap)}))
           setStatus(`Parsed ${data.length} rows. Map columns and import.`)
         },
         error: (err) => setStatus(`Parse error: ${err.message}`),
@@ -308,9 +328,19 @@ export function BulkImportTool({tool}: {tool: Tool<{schemaTypes: SchemaDefs}>}) 
     [schemaFieldNames, fieldMap],
   )
 
-  const updateMapping = useCallback((csvCol: string, schemaField: string) => {
-    setMapping((prev) => ({...prev, [csvCol]: schemaField}))
-  }, [])
+  const updateMapping = useCallback(
+    (csvCol: string, schemaField: string) => {
+      setMapping((prev) => ({...prev, [csvCol]: schemaField}))
+      // A column hand-mapped to a reference array gets its format sniffed too.
+      if (schemaField && fieldMap[schemaField]?.ofTo) {
+        setRefFormat((prev) => ({
+          ...prev,
+          [schemaField]: sniffFormat(rows.map((r) => r[csvCol] || '')),
+        }))
+      }
+    },
+    [fieldMap, rows],
+  )
 
   const updateRefMatch = useCallback((field: string, matchField: string) => {
     setRefMatch((prev) => ({...prev, [field]: matchField}))
@@ -323,26 +353,30 @@ export function BulkImportTool({tool}: {tool: Tool<{schemaTypes: SchemaDefs}>}) 
   // Resolve a raw CSV token to a real document _id.
   //  1. Strip the "CODE - Label" suffix to a bare code.
   //  2. Mint a dot-safe id from it. If that id belongs to a row in THIS
-  //     import, use it directly (handles cross-references regardless of order).
-  //  3. Otherwise look the code up in the Content Lake by the chosen field.
+  //     import (and this doc type is a valid target), use it directly
+  //     (handles cross-references regardless of order).
+  //  3. Otherwise look the code up in the Content Lake by the chosen field,
+  //     across every allowed target type.
   //  4. If unresolved and "create stubs" is on, register a placeholder and
   //     return its id so the reference still points somewhere real.
   const resolveRef = useCallback(
     async (
       rawValue: string,
-      targetType: string | undefined,
+      targets: string[] | undefined,
       matchField: string | undefined,
       importIds: Set<string>,
     ): Promise<string | null> => {
       const code = stripCode(rawValue, stripPrefix) // human code, e.g. "BB.WE.fs"
-      if (!code || !targetType) return null
+      if (!code || !targets?.length) return null
       const id = toDocId(code) // dot-safe minted id, e.g. "BB-WE-fs"
 
-      // Cross-reference to another row in this import.
-      if (importIds.has(id)) return id
+      // Cross-reference to another row in this import. Only when this import's
+      // type is an allowed target, so e.g. a region code "BB" in a spot sheet
+      // never resolves to a spot row that happens to mint the same id.
+      if (targets.includes(docType) && importIds.has(id)) return id
 
       const mf = matchField || '_id'
-      const cacheKey = `${targetType}|${mf}|${code}`
+      const cacheKey = `${targets.join('|')}|${mf}|${code}`
       if (refCache.current.has(cacheKey)) return refCache.current.get(cacheKey) || null
 
       let resolved: string | null = null
@@ -350,22 +384,30 @@ export function BulkImportTool({tool}: {tool: Tool<{schemaTypes: SchemaDefs}>}) 
         // Value is already the document id — use the dot-safe form.
         resolved = id
       } else {
-        const ft = targetFieldType(types, targetType, mf)
+        // The match field exists on every target (refMatchOptions), so the
+        // first target's definition gives its type.
+        const ft = targetFieldType(types, targets[0], mf)
         const lookupVal = ft === 'slug' ? slugify(code) : code
         const path = ft === 'slug' ? `${mf}.current` : mf
-        const query = `*[_type == $t && ${path} == $v][0]._id`
-        resolved = await client.fetch(query, {t: targetType, v: lookupVal})
+        const query = `*[_type in $ts && ${path} == $v && !(_id in path("versions.**"))][0]._id`
+        const found: string | null = await client.fetch(query, {ts: targets, v: lookupVal})
+        // A doc that exists only as a draft comes back as "drafts.X". References
+        // must point at the published id, never at the draft.
+        resolved = found ? found.replace(/^drafts\./, '') : null
 
         // Not found in the dataset. Do NOT drop the reference — write a weak
         // ref to the minted id so the field still imports. It resolves the
         // moment a doc with this id exists (importing the taxonomy later, or
         // the placeholder below). Weak refs to non-existent docs are legal.
         if (!resolved) {
-          provisional.current.add(`${targetType}:${id}`)
-          if (createStubs) {
+          provisional.current.add(`${targets.join('|')}:${id}`)
+          // Only stub single-target fields: with several targets we can't know
+          // which type the doc should be, and a stub of the wrong type would
+          // clash when the real doc is imported under the same id.
+          if (createStubs && targets.length === 1) {
             pendingStubs.current.set(id, {
               _id: id,
-              _type: targetType,
+              _type: targets[0],
               field: mf,
               fieldType: ft,
               value: ft === 'slug' ? slugify(code) : code,
@@ -378,7 +420,7 @@ export function BulkImportTool({tool}: {tool: Tool<{schemaTypes: SchemaDefs}>}) 
       refCache.current.set(cacheKey, resolved || null)
       return resolved || null
     },
-    [client, stripPrefix, createStubs, types],
+    [client, stripPrefix, createStubs, types, docType],
   )
 
   const buildDoc = useCallback(
@@ -572,10 +614,16 @@ export function BulkImportTool({tool}: {tool: Tool<{schemaTypes: SchemaDefs}>}) 
     let strengthened = 0
     if (strengthen && builtDocs.length) {
       const refArrayFields = schemaFieldNames.filter((n) => fieldMap[n].ofTo)
+      // Single references (postType, parentCode, parentSpot, hostPost, ...).
+      const singleRefFields = schemaFieldNames.filter((n) => fieldMap[n].type === 'reference')
       const allRefIds = new Set<string>()
       for (const d of builtDocs) {
         for (const f of refArrayFields) {
           for (const r of (d[f] as any[]) || []) if (r?._ref) allRefIds.add(r._ref)
+        }
+        for (const f of singleRefFields) {
+          const r = d[f] as any
+          if (r?._ref) allRefIds.add(r._ref)
         }
       }
       // Which of those exist as PUBLISHED docs (ids without a drafts. prefix)?
@@ -598,6 +646,13 @@ export function BulkImportTool({tool}: {tool: Tool<{schemaTypes: SchemaDefs}>}) 
             return r
           })
           if (touched) patch[f] = next
+        }
+        for (const f of singleRefFields) {
+          const r = d[f] as any
+          if (r?._weak && r._ref && published.has(r._ref)) {
+            const {_weak, ...rest} = r
+            patch[f] = rest
+          }
         }
         if (Object.keys(patch).length) {
           try {
@@ -710,7 +765,13 @@ export function BulkImportTool({tool}: {tool: Tool<{schemaTypes: SchemaDefs}>}) 
                       <option value="">— Skip —</option>
                       {schemaFieldNames.map((f) => (
                         <option key={f} value={f}>
-                          {f} ({fieldMap[f].ofTo ? `array<ref→${fieldMap[f].ofTo}>` : fieldMap[f].type})
+                          {f} (
+                          {fieldMap[f].ofTo
+                            ? `array<ref→${fieldMap[f].ofTo!.join(' | ')}>`
+                            : fieldMap[f].to
+                              ? `ref→${fieldMap[f].to!.join(' | ')}`
+                              : fieldMap[f].type}
+                          )
                         </option>
                       ))}
                     </Select>
@@ -800,7 +861,7 @@ export function BulkImportTool({tool}: {tool: Tool<{schemaTypes: SchemaDefs}>}) 
                           {isArray && <Badge tone="primary" fontSize={0}>array</Badge>}
                           {!mapped && <Badge tone="caution" fontSize={0}>not mapped</Badge>}
                         </Flex>
-                        <Text size={0} muted>→ {target}</Text>
+                        <Text size={0} muted>→ {target?.join(' | ')}</Text>
                       </Box>
                       <Stack gap={2}>
                         <Select
