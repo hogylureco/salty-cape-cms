@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rip Line</title>
+<meta name="sc-id" content="S100 - Rip Line">
+<meta name="sc-version" content="v3">
+<meta name="sc-source" content="4_SYSTEM_SaltyCape_InshoreBoat_Part4_Structure_Approach_v1_12.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body><figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/Boat/S100.S.Rip.Line.Birds.Eye.View.jpg" alt="Illustration: Rip Line. Structure diagram, bird&#x27;s-eye view. Labeled: primary rip line (turbulent center); front edge (uptide side); down-current soft water; shoal crest (bottom feature); nearby valleys or depressions; early tide: rogue bigger fish."></figure>
+<h2 id="overview">Overview</h2>
+<table>
+<thead><tr><th>S100 │ Rips Structure</th><th>Boats</th></tr></thead>
+<tbody>
+<tr><td><strong>Structure Type</strong></td><td>Flow (primary): created by underlying Hard structure</td></tr>
+<tr><td><strong>Forms Over</strong></td><td>Shoals • Reefs • Boulder fields • Points • Channel constrictions • Sandbars</td></tr>
+<tr><td><strong>Why It Matters</strong></td><td>The hard feature underneath determines tactical zones, fish positioning, and snag risk. A rip over sand behaves differently than a rip over boulders.</td></tr>
+<tr><td><strong>Compound Features</strong></td><td>Hard (the obstruction that creates the rip) • Open Water (bait carries through seam into open water down-current) • Skinny Water (if shoal top is shallow enough for sight feeds at slack)</td></tr>
+<tr><td><strong>Current Engine</strong></td><td>Tide: velocity phase is the primary driver. Peak, working, and slack each produce different zones and behavior.</td></tr>
+<tr><td><strong>Target Species</strong></td><td>Striped bass, bluefish, false albacore (Sept), black sea bass, fluke (soft pockets)</td></tr>
+<tr><td><strong>Casting</strong></td><td>B1100 │ Stem the Tide. Swing cast and cast-back-and-pop</td></tr>
+<tr><td><strong>Jigging</strong></td><td>B2300 │ Stem Jigging • B2301 │ Drift Jigging</td></tr>
+<tr><td><strong>Trolling</strong></td><td>B2900a Swinging the Rip • B2900b Canvas Area • B2900c Pacing Behind Seam</td></tr>
+<tr><td><strong>Key Regions</strong></td><td>Vineyard Sound, Nantucket Shoals, Monomoy, Block Island, Elizabeth Islands</td></tr>
+</tbody></table><figure data-kind="action"><img src="https://ik.imagekit.io/hogylures/24_d5KwifrJU.jpg" alt="Striped Bass, jigging, boat"></figure>
+<h2 id="physical">Physical Characteristics</h2>
+<p>Typical rip systems include a shoal crest, a steep drop into deeper water, and a primary turbulent seam visible at the surface. Depth ranges vary: shoal tops can be as shallow as 5–20 feet, with surrounding channels dropping much deeper.</p>
+<p>Rips form when tidal flow collides with a shoal, bar, or other underwater obstruction, creating a visible line of turbulence on the surface and powerful subsurface currents. These seams funnel bait into predictable lanes, providing ideal ambush conditions for predatory species.</p>
+<p>The combination of current compression, upwelling, and bait disorientation explains their productivity. Water forced up and over the shoal dislodges bottom-dwelling bait, pushes mid-column forage to the surface, and concentrates schools in the turbulence. This creates multiple strike zones: uptide ambush points, the turbulent core, and down-</p>
+<p>In New England, rips are among the most reliable inshore feeding structures, producing consistent bites across multiple tide cycles and hosting some of the season’s most spectacular topwater action. Nowhere is rip fishing more celebrated than on Cape Cod, where rips are woven into the fabric of the fishery. Some of the most dramatic surface feeds you’ll ever see happen here with sizable stripers chasing fleeing squid, spraying and skipping across the surface like flying darts. It’s a topwater angler’s dream, and the footage doesn’t lie. Some of Salty Cape TV’s most popular episodes have come straight from these rip lines, capturing the raw energy this structure delivers.</p>
+<h2 id="seasonal">Seasonal Patterns in Rips (New England)</h2>
+<p>Rips are found throughout New England, with strong concentrations in <em>Vineyard Sound</em>, <em>Nantucket Shoals</em>, <em>Monomoy</em>, <em>Block Island</em>, and the <em>Elizabeth Islands</em>. They form when tidal flow collides with shoals, bars, or other underwater obstructions, creating turbulent seams that funnel bait into predictable lanes. These structures produce consistent fishing opportunities across multiple tide cycles and are especially valued for their ability to hold both pelagic target species and bottom species in defined strike zones.</p>
+<h3 id="seasonal-1">Early Spring (March–April)</h3>
+<p><strong>Forage:</strong> Early in the season, rips near estuaries see small schools of herring moving toward spawning rivers. In southern waters, sand eels begin emerging in late April on sandy shoals with developing current lines. Farther north, bait concentrations are sparse until late in the month, and turbulence may be more wind-driven than tide-driven.</p>
+<p><strong>Target Species:</strong> Migratory striped bass begin arriving in southern New England late April, staging on the uptide edge of weaker rips to pick off herring as they peel out of estuaries. Fish are often scattered in northern rips until mid-May. Softbaits or swimming plugs worked slowly just below the surface along the leading edge are effective in cooler water.</p>
+<p><strong>Groundfish:</strong> Flounder and early-season black sea bass are rare in most rips this time of year but may be found in softer pockets adjacent to southern rips. Target them with slow-drift bucktails or bait rigs in lee areas with reduced current.</p>
+<h3 id="seasonal-2">Spring (May–June)</h3>
+<p><strong>Forage:</strong> Squid become the dominant bait in deeper rips such as <em>Block Island Rips</em>, <em>Middle Ground</em>, <em>Nantucket Shoals</em>, and <em>Vineyard Sound</em>, especially in May and early June. They are often forced near the surface or mid-column by strong tidal flow, flashing and pulsing erratically. Sand eels also increase in abundance in most rips by early June.</p>
+<p><strong>Target Species:</strong> Large striped bass position just below and behind the main seam to ambush squid as they tumble through the chop. Bluefish begin showing in southern rips by late May, moving northward into June. Cast unweighted softbaits or slow-swinging topwaters across the uptide edge for big bass, and work fast-moving plugs or metals through the seam for bluefish.</p>
+<p><strong>Groundfish:</strong> Black sea bass and fluke start feeding heavily in softer pockets and down-current depressions, especially in southern rips. Bounce bucktails tipped with soft plastics along the bottom in eddies for best results.</p>
+<h3 id="seasonal-3">Summer (July–August)</h3>
+<p><strong>Forage:</strong> Sand eels dominate nearly all Northeast rips during summer, flushing from sandy bottoms during strong tides and rising unnaturally in turbulence. In southern waters, silversides may also be present in calmer pockets behind the main seam. Squid numbers drop but can still be found in deeper rips on moon tides.</p>
+<p><strong>Target Species:</strong> Striped bass and bluefish hold tight to eddies and swing zones, feeding on sand eels lifted by the flow. Bluefish often patrol higher in the column, while bass stay deeper during daylight and move up in low light. Cast paddles or OG Swimmers across the seam during current peaks, and drift large unweighted softbaits slowly across the uptide face after dark.</p>
+<p><strong>Groundfish:</strong> Fluke and black sea bass are consistent summer residents in down-current soft water and along the shoal crest. Drift soft plastics or bucktails through these zones, keeping contact with the bottom.</p>
+<h3 id="seasonal-4">Early Fall (September)</h3>
+<p><strong>Forage:</strong> Sand eels remain the primary bait, joined by peanut bunker and occasional anchovies in southern rips. Bait schools condense in stronger currents, especially in wind-against-tide conditions.</p>
+<p><strong>Target Species:</strong> False albacore arrive first in southern rips like <em>Hedge Fence</em> and <em>Monomoy</em>, moving northward as September progresses. Bass and blues continue to work both the seam and down-current zones, keying on sand eels and bunker. For albies, cast small Epoxy Jigs® or metals ahead of breaking fish and retrieve quickly; for bass, swing paddles or softbaits tight to the contour.</p>
+<p><strong>Groundfish:</strong> Fluke and sea bass feeding slows slightly but remains strong in warmer southern waters. Target deeper depressions and lee areas adjacent to active seams.</p>
+<h3 id="seasonal-5">Late Fall (October–November)</h3>
+<p><strong>Forage:</strong> Peanut bunker and silversides dominate, with sand eels still present in many rips until water temperatures drop significantly. In southern New England, bait may linger into November; in northern areas, it thins rapidly after mid-October.</p>
+<p><strong>Target Species:</strong> Albies are mostly gone by early October in the north but may linger in southern rips into mid-month. Striped bass shift toward deeper seams or move down-current, feeding opportunistically during strong tides. Use larger profile softbaits or metals to reach deeper fish, and swing presentations through secondary seams.</p>
+<p><strong>Groundfish:</strong> Black sea bass and fluke activity winds down quickly with cooling water, but late-season pockets persist in southern rips. Use slow-drift bucktails along the base of shoals to tempt remaining fish.</p>
+<h3 id="seasonal-6">Seasonal Summary: Quick Reference</h3>
+<table>
+<thead><tr><th>Season</th><th>Dominant Forage</th><th>Active Species</th><th>Primary Method</th><th>Key Zone</th></tr></thead>
+<tbody>
+<tr><td>Early Spring (Mar–Apr)</td><td>Herring, early sand eels</td><td>Striped bass (arriving)</td><td>Slow softbaits, swimming plugs</td><td>Uptide face near estuaries</td></tr>
+<tr><td>Spring (May–Jun)</td><td>Squid primary, sand eels</td><td>Large bass, bluefish arriving</td><td>Topwater swing, unweighted softbaits</td><td>Deep rips: Block Is, V-Sound, Nantucket</td></tr>
+<tr><td>Summer (Jul–Aug)</td><td>Sand eels dominant</td><td>Bass, bluefish (higher column)</td><td>Paddles/OG Swimmers (day), softbaits (dark)</td><td>Eddies and swing zones</td></tr>
+<tr><td>Early Fall (Sep)</td><td>Sand eels + peanut bunker</td><td>False albacore, bass, blues</td><td>Small epoxy jigs (albies), paddles (bass)</td><td>Southern rips first, then north</td></tr>
+<tr><td>Late Fall (Oct–Nov)</td><td>Peanut bunker, silversides</td><td>Bass deeper, albies tapering</td><td>Larger softbaits/metals</td><td>Secondary seams, deeper zones</td></tr>
+</tbody></table>
+<h2 id="zones">Tactical Fishing Zones</h2>
+<p>Rips offer a unique mix of predictability and high-energy action. Because they concentrate forage so effectively, they can produce day after day, tide after tide. For anglers, they provide multiple tactical options for casting, jigging, trolling, and drifting for bottom species, each suited to specific tide stages and bait conditions. On Cape Cod, rip fishing is iconic, and some of the most memorable surface feeds of the year happen along these lines.</p>
+<p><strong>Primary Rip Line (Turbulent Center):</strong></p>
+<ul><li>Often stacked with fish during peak current, though sometimes smaller or more aggressive class fish dominate.</li>
+<li><strong>Front Edge (Uptide Side)</strong></li>
+<li>Bigger bass often hang here to avoid the chaos.</li></ul>
+<p><strong>Down-current Soft Water</strong></p>
+<ul><li>Ideal for finishing a drift or cleaning up after a missed strike.</li>
+<li>Slower retrieves or dead-drift softbaits work well.</li></ul>
+<p><strong>Shoal Crest (Bottom Feature)</strong></p>
+<ul><li>Stripers hug this edge on early tide or slack.</li>
+<li>Vertical jigging is deadly here.</li></ul>
+<p><strong>Nearby valleys or depressions</strong></p>
+<ul><li>These often hold better fish that have dropped back but are still feeding off the system.</li></ul>
+<table>
+<thead><tr><th>Zone</th><th>Where</th><th>When It Produces</th><th>Best Method</th><th>Target Species Behavior</th></tr></thead>
+<tbody>
+<tr><td>Primary Rip Line</td><td>Visible seam: fast meets slow</td><td>Peak current</td><td>Swing cast (B1100), trolling swing (B2900a)</td><td>Smaller/aggressive fish dominate center</td></tr>
+<tr><td>Front Edge (Uptide)</td><td>20–50 ft uptide of seam</td><td>Working to peak current</td><td>Stem &amp; cast (B1100), stem jigging (B2300)</td><td>Bigger bass intercept first wave of bait</td></tr>
+<tr><td>Down-Current Soft Water</td><td>Behind seam, turbulence settling</td><td>Mid current to early slack</td><td>Drift jigging (B2301), dead-drift softbaits</td><td>Fish that missed slide back here</td></tr>
+<tr><td>Shoal Crest</td><td>Top of bar/reef creating the rip</td><td>Early tide and slack</td><td>Vertical jigging (B2300), slow trolling (B2900c)</td><td>Stripers hug edge; sea bass stack on bottom</td></tr>
+<tr><td>Nearby Valleys</td><td>Deeper pockets adjacent to main rip</td><td>All tide stages</td><td>Drift jigging (B2301), deep trolling</td><td>Better-class fish, still feeding off system</td></tr>
+</tbody></table>
+<h2 id="tide">Tide Dynamics in Rips</h2>
+<ul><li><strong>Peak Current in Rips:</strong> This is when the rip is at full strength and the bite gets tactical. Bigger stripers often stage out front, sometimes 20 feet or more uptide of the visible seam, ready to intercept the first wave of disoriented bait swept over the shoal. Medium and smaller fish hold inside the rip line, taking advantage of the turbulence without fighting the strongest water. Target the leading edge with softbaits or slow swinging topwaters to pull the heaviest fish from the pack.</li>
+<li><strong>Mid Current:</strong> As the tide eases, bass and blues slide back into the seam. The bite gets steadier and less frantic. Fish spread between secondary eddies and soft pockets in the turbulence. This is when deeper jigs shine, or swinging retrieves that work across the middle of the water column.</li>
+<li><strong>Slack Current:</strong> When the flow dies, fish slide onto the shallow tops of the shoal or scatter loosely behind the structure. You may find sight casting opportunities in slick water just behind the seam. Go light with soft plastics, slow topwaters, and subtle retrieves. At this stage, you are hunting, not hammering.</li></ul>
+<table>
+<thead><tr><th>Tide Phase</th><th>Rip Character</th><th>Target Species Behavior</th><th>Best Approach</th><th>Presentation</th></tr></thead>
+<tbody>
+<tr><td>Peak Current</td><td>Full strength, steep seam, max turbulence</td><td>Big bass 20+ ft uptide. Medium fish inside. Blues higher.</td><td>B1100 Stem &amp; Swing B2900a Trolling Swing</td><td>Topwater swing, slow softbaits on leading edge</td></tr>
+<tr><td>Working Current</td><td>Seam defined but manageable. Eddies forming.</td><td>Bass/blues spread between seam and eddies. Steadier bite.</td><td>B1100 (both arcs) B2300 Stem Jigging</td><td>Deeper jigs, swinging retrieves across mid-column</td></tr>
+<tr><td>Slack Current</td><td>Rip flattens. No seam. Structure takes over.</td><td>Fish on shoal tops or scattered behind. Sight-cast possible.</td><td>B2301 Drift Jigging B2900b Canvas Light casting</td><td>Go light. Soft plastics, slow topwaters. Hunting, not hammering.</td></tr>
+</tbody></table>
+<h2 id="wind">Wind Dynamics in Rips</h2>
+<ul><li><strong>Wind Against the Tide:</strong> When the wind runs opposite the tidal current, the rip grows taller, steeper, and more defined. The surface chop increases, and bait is forced higher in the water column where it becomes more vulnerable. This can create explosive surface feeds, especially when squid or sand eels are present. Boat handling becomes more challenging, so keep drifts short and controlled to stay in the strike zone.</li>
+<li><strong>Wind With the Tide:</strong> When the wind runs in the same direction as the current, the rip flattens and becomes less obvious at the surface. Bait is more evenly dispersed through the column, and target species may hold deeper. Presentations should be adjusted to reach fish that are sitting lower, often with jigs or weighted soft plastics.</li>
+<li><strong>Crosswind:</strong> A strong wind across the rip pushes bait and target species sideways off the main seam into secondary edges and soft water pockets. These zones can be less obvious but hold concentrated fish. Cast across the current to swing lures through the drift lanes that form downwind of the primary seam.</li></ul>
+<h3 id="wind-1">Wind × Tide Interaction: Fast-Decision Matrix</h3>
+<p>Check wind and tide when you arrive. This matrix routes you to approach before your first cast.</p>
+<table>
+<thead><tr><th>Wind Tide →</th><th>Peak Current</th><th>Working Current</th><th>Slack</th></tr></thead>
+<tbody>
+<tr><td>Against Tide</td><td><strong>Explosive surface.</strong> Topwater swing B1100. Short passes, tight boat control.</td><td><strong>Strong seam.</strong> Classic stem &amp; cast. B1100 primary, B2300 if deeper.</td><td><strong>Residual chop.</strong> Light casting over shoal top. Fish structure, not rip.</td></tr>
+<tr><td>With Tide</td><td><strong>Flat fast rip.</strong> Fish deeper. Stem jigging B2300 or deep trolling B2900a.</td><td><strong>Subtle seam.</strong> Subsurface swing. Paddles and OG Swimmers mid-column.</td><td><strong>Dead flat.</strong> Sight-cast or drift jig B2301. Canvas troll B2900b.</td></tr>
+<tr><td>Crosswind</td><td><strong>Offset seam.</strong> Work downwind shoulder. Cast across for secondary drift lanes.</td><td><strong>Split feed.</strong> Fish primary seam AND downwind edges. Two zones.</td><td><strong>Wind-driven carry.</strong> Current gone, wind moves bait. Drift with wind, cast ahead.</td></tr>
+<tr><td>Calm</td><td><strong>Pure rip.</strong> Clean seam. Textbook stem &amp; cast. All methods viable.</td><td><strong>Standard setup.</strong> B1100 primary. Jig transition as current eases.</td><td><strong>Glass.</strong> Spooky fish. Ultra-light. Dead-drift softbaits. Or move.</td></tr>
+</tbody></table>
+<h2 id="base">Observation Factors – Tells to Expect (B.A.S.E.)</h2>
+<h3 id="base-1">B: Birds</h3>
+<ul><li>When <em>terns</em> are darting and dipping in the seam, think small bait such as <em>sand eels</em> and <em>silversides</em> getting pushed up.</li>
+<li>When <em>gulls</em> are squabbling and dropping hard into the rip, that usually means bigger bait like <em>squid</em> or <em>herring</em> is getting rolled.</li></ul>
+<h3 id="base-2">A: Activity</h3>
+<ul><li>One of the best sights in fishing is a bass or blue crashing right in the <strong>first wave</strong> of the rip. That first hit zone is where disoriented bait gets swept over the shoal.</li>
+<li>The feed will move, sometimes uptide and sometimes deeper in the seam, but it stays connected to the rip line.</li>
+<li>On most rips, fish behavior on the flood and ebb is more alike than different. What changes is where in the structure they set up (see Tactical Zones).</li></ul>
+<h3 id="base-3">S: Structure</h3>
+<ul><li>Strikes repeat along key edges such as the <strong>leading contour</strong>, the <strong>shoal crest</strong>, or the <strong>down-current pocket</strong>.</li>
+<li>Once you find the lane that is producing, lock in your drift and stay on that track until the tide forces a change.</li></ul>
+<h3 id="base-4">E: Echoes</h3>
+<ul><li>Most marks show on the <strong>deep side</strong> of the seam.</li>
+<li><em>Sea bass</em> stack close to the bottom in tight clusters or small arcs.</li>
+<li><em>Stripers</em> mark as bigger, cleaner arcs and will often rise off bottom into the bait when they commit.</li></ul>
+<h3 id="base-5">B.A.S.E. Triggers: Rips</h3>
+<p>Observation-to-execution routing. When you see it, here’s what it means and what to do.</p>
+<table>
+<thead><tr><th>B.A.S.E.</th><th>What You See</th><th>What It Means</th><th>Route To</th></tr></thead>
+<tbody>
+<tr><td><strong>B │ Birds</strong></td><td>Terns darting/dipping in seam</td><td>Small bait (sand eels, silversides) pushed up</td><td>Epoxy jigs, small casting jigs. Swing across seam (B1100).</td></tr>
+<tr><td><strong>B │ Birds</strong></td><td>Gulls squabbling, dropping hard</td><td>Bigger bait (squid, herring) getting rolled</td><td>Topwater plugs, large softbaits. Swing or dead-drift (B1100).</td></tr>
+<tr><td><strong>B │ Birds</strong></td><td>Birds hovering, not committing</td><td>Bait present, fish not pushing to surface yet</td><td>Subsurface. Count down. B2300 stem jigging. Be patient.</td></tr>
+<tr><td><strong>A │ Activity</strong></td><td>Bass crashing in first wave of rip</td><td>Disoriented bait swept over shoal</td><td>Cast to leading edge. Swing topwater through first break.</td></tr>
+<tr><td><strong>A │ Activity</strong></td><td>Feed moving uptide or deeper</td><td>Fish repositioning with tide phase</td><td>Adjust positioning. Follow the feed. Shorten/lengthen stem.</td></tr>
+<tr><td><strong>A │ Activity</strong></td><td>Boils in down-current soft water</td><td>Fish cleaning up behind main seam</td><td>Dead-drift softbaits or slow-roll paddles (B2301).</td></tr>
+<tr><td><strong>S │ Structure</strong></td><td>Strikes repeating along specific edge</td><td>You found the lane. Fish keyed on that track.</td><td>Lock in drift line. Repeat exact pass. Do not wander.</td></tr>
+<tr><td><strong>S │ Structure</strong></td><td>Hits only on shoal crest, nothing in seam</td><td>Fish tight to bottom, early tide or slack</td><td>Vertical jigging (B2300). Tight lifts. Stay over crest.</td></tr>
+<tr><td><strong>E │ Echoes</strong></td><td>Marks on deep side of seam</td><td>Fish staging in depth transition</td><td>Stem jigging (B2300) or deep swing. Target base of drop.</td></tr>
+<tr><td><strong>E │ Echoes</strong></td><td>Tight bottom clusters (small arcs)</td><td>Sea bass stacked. Groundfish opportunity.</td><td>Bucktails or soft plastics tight to bottom in soft pockets.</td></tr>
+<tr><td><strong>E │ Echoes</strong></td><td>Bigger arcs rising off bottom into bait</td><td>Stripers committing. About to feed.</td><td>Full commitment. Stay on whatever method you are running.</td></tr>
+</tbody></table>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R111, R200, R230, R400, R401, R420, R500, R800, R900, R1400, R1500, R1600, R1602, R1603, R1606, R6200, R2502, R2900, R2901</p>
+<h2 id="approaches">Approaches</h2>
+<h3 id="b1100-rips-stem-the-tide">B1100 - Rips - Stem the Tide</h3>
+<p><strong>How to Fish a Rip Line: Stem the Tide</strong></p>
+<p><strong>Method:</strong> Casting</p>
+<p><strong>Structure:</strong> Rips</p>
+<p><strong>Skill Level:</strong> Advanced</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/S100.A.Cast.B1100.Stem.The.Tide.jpg" alt="Illustration: Rips - Stem the Tide on Rip Line. Casting approach, top view."><figcaption>B1100 - Rips - Stem the Tide</figcaption></figure>
+<h4 id="b1100-1">Overview</h4>
+<p>“Stemming the tide” means using your boat’s engine to hold position against the current so you remain stationary relative to moving water. This is the foundation of tactical boat positioning in rips. It allows you to fish precisely, working lures in current-driven lanes without drifting off target. From this position, two casting arcs are most effective. Swing Cast for natural drifts and Cast-Back &amp; Pop for soaking high-value pockets.</p>
+<h4 id="b1100-2">Capt. Mike’s Take</h4>
+<p>When the rip is alive and the current is doing the heavy lifting, I like to hold the boat in place and let the water work my lure. Stemming the tide keeps me locked in on the strike zone so every cast counts. The swing cast gives me that perfect, natural drift through the seam, while the cast-back lets me park a bait right in front of fish and soak it. Both give me control over how long I can keep a lure in play, and that’s the game in rips, making the most of every second in the feeding lane.</p>
+<h4 id="b1100-3">When</h4>
+<ul><li>Moderate to strong tidal current over a defined rip line.</li>
+<li>Bait being swept across a shoal, bar, or reef edge.</li>
+<li>Presence of visible current seams or standing waves.</li>
+<li>Active bird activity or surface boils indicating feeding fish.</li>
+<li>Productive in spring through fall when sand eels, squid, or small baitfish are present.</li>
+<li>Calm to moderate sea state that allows precise boat positioning.</li></ul>
+<h4 id="b1100-4">Where</h4>
+<ul><li>Uptide of the main seam or just above the rip’s “bowl” area.</li>
+<li>Edges of the seam where fast water meets slower pockets.</li>
+<li>Down-current pockets behind shoal crests or bar edges.</li>
+<li>Along the contour drop-off leading into deeper water.</li>
+<li>Small, high-value pockets inside the rip where target species stage.</li></ul>
+<h4 id="b1100-5">Why</h4>
+<ul><li>Holds the boat in prime feeding lanes without drifting off target.</li>
+<li>Uses the current to create a natural lure swing that mimics disoriented bait.</li>
+<li>Allows precision placement in small strike zones where fish are concentrated.</li>
+<li>Extends lure time in the strike zone compared to drifting or free casting.</li>
+<li>Gives flexibility to switch between swing-style presentations and static “soak” casts without repositioning.</li></ul>
+<h4 id="b1100-6">Execution</h4>
+<p><strong><em>One positioning tactic, two presentations.</em></strong> Hold the boat stemmed uptide of the rip, then either swing the seam with a cast uptide or drop directly back for a stationary or slow-drop soak.</p>
+<h4 id="b1100-v1">B1100 # 1 - Swing Cast</h4>
+<p><strong>When:</strong> Best all-around method for casting in rips. Works across all tide stages and delivers a natural, consistent presentation.</p>
+<p><strong>Swing Cast Execution:</strong></p>
+<ol><li>Position uptide of the bowl or seam edge.</li>
+<li>Use idle power to hold against the current just above where the rip begins.</li>
+<li>Cast 20°–30° uptide.</li>
+<li>Gain contact and let the lure swing.</li>
+<li><strong>Option A:</strong> Work the lure as it swings in, the most common method, specially with topwater.</li>
+<li><strong>Option B:</strong> Implement the “dead drift” often associated with softbaits but not always! When you let the current move the lure allowing it to look like a stunned or recently dead baitfish getting swept with the tide. Sometimes it’s the only way to get them!</li>
+<li>Retrieve best means as per lure type</li></ol>
+<p><strong>Rod Position:</strong></p>
+<ul><li>Start with tip high to manage line.</li>
+<li>Lower through the arc to stay tight.</li></ul>
+<p><strong>Why It Works:</strong> The swing mimics bait swept by current. It brings lures through the seam at natural angles, often resulting in hard hits from ambushing fish.</p>
+<h4 id="b1100-v2">B1100 # 2 – Cast-Back and Pop Execution</h4>
+<p><strong>When:</strong> Use when tight positioning is needed: limited casting room, rough seas, or holding in small, high-value pockets. Great for newer casters or precision work in the seam.</p>
+<p><strong>Execution:</strong></p>
+<ol><li>Stem the current just uptide of rip.</li>
+<li>Cast directly behind the boat.</li>
+<li>Pop or twitch in place.</li>
+<li>Drop back or reel up to explore the column.</li>
+<li>Retrieve best means as per lure type</li></ol>
+<p><strong>Rod Position:</strong></p>
+<ul><li>High for plugs, low for jigs or softbaits.</li></ul>
+<p><strong>Why It Works:</strong> Keeps lure in the strike zone longer. Less natural but highly effective in soaking key spots where fish stage.</p>
+<h4 id="b1100-9">Boat Handling</h4>
+<ul><li><strong>General Positioning</strong>: Set the boat just uptide of the rip’s leading edge, bow into the current, where you can reach the seam without drifting over it. Keep the hull outside the primary feeding lane to avoid spooking fish.</li>
+<li><strong>Tide-Based Setup</strong>: In moving water, exact direction of flow matters less than holding position relative to the seam. Always set uptide of the rip’s “bowl” or seam entry. Adjust boat placement to account for where bait is being swept, sometimes slightly to the side of the main rip line to intercept fish staging on the edges.</li>
+<li><strong>Holding Position</strong>: Use idle throttle, spot-lock, or a trolling motor to hold steady without slipping back into the seam. For swing casts, aim 20–30° uptide. For cast-back and pop, align so the lure drops directly into the seam.</li>
+<li><strong>Wind Integration</strong>: With wind-with-tide, holding position is easier and the seam remains defined. In crosswind, adjust bow angle to maintain lure trajectory. In wind-against-tide, hold closer to the seam to reduce lure drift off target.</li>
+<li><strong>Reset &amp;</strong> Repeat: If the bite slows, shift 10–20 yards laterally along the rip to target a fresh stretch of seam. Avoid running directly over feeding zones when resetting, circle wide to reposition.</li>
+<li><strong>Stealth Priority</strong>: Maintain a steady engine note when stemming to avoid sudden noise changes. Keep hull slap down by approaching slowly and using controlled throttle inputs. Make casts deliberate and accurate to avoid repeated “splash” disturbances in the prime lane</li></ul>
+<h4 id="b1100-10">Capt. Mike’s Cheat Sheet</h4>
+<p data-kind="code-line">B1100 · Rips Approach · Stem the Tide · Casting · Boat</p>
+<p>Hands down my favorite topwater fishing for stripers happens in a rip each year. In my neck of the woods it’s the squid runn that has stripers all fired up. The visuals of bass simply eating squid thy are chasing is worth the price of admission. Squid sizes change over the season, these are my go to lures. Usually in ink, amber and bone</p>
+<p><strong>Tide progression</strong></p>
+<p><strong>Early, before peak:</strong> the big fish sit out front of the rip, not the edge. Topwater first: the XL Dog Walker on big bait, the Surface Eraser for sippers.</p>
+<p><strong>Peak:</strong> the seam and the edge.</p>
+<p><strong>Winding down:</strong> go deep.</p>
+<p><strong>Near slack:</strong> the fish scatter. “Good time to take a break or blind cast near edge.”</p>
+<p><strong>Albies:</strong> they need moving water. At slack, move, take a break, or troll a Swim Plug, “hoping to get lucky.”</p>
+<p><strong>Back-eddy:</strong> the Originals, all sizes, in any back-eddy situation. At peak, match the hatch: the 7” or the 10”. Near slack, go bigger, the 10” or the 14”, to call in scattered bigger fish.</p>
+<p><strong>Night:</strong> the Swim Eel first, the Needle second.</p>
+<p><strong>Casting Jigs</strong></p>
+<p><strong>Casting Jig #1</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/products/epo115OL_d014eb1e-903e-4dd8-8955-53e5eae05bd6.jpg?v=1772202500" alt="Hogy Epoxy Jig, Olive"><figcaption>Hogy Epoxy Jig, Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Epoxy Jig Lure, 2oz, Olive or Bone Glow</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 40lb fluoro leader with loop knot for extra flutter</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Count down to desired depth before rip seam grabs lure</td></tr>
+<tr><td><strong>Presentation</strong></td><td>Cast 20–30° uptide, let sink, swing naturally over the crest, occasional lift to flutter</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Bright skies, clear water, herring or sand eels present, moderate to strong current</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ MH Inshore Spinning (30–40 lb braid, 20-30 lb fluoro leader)</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>The Hogy Epoxy Jig is ideal for imitating herring tumbling over the bar into a seam.. The Hogy “Epo” is the perfect herring imitation in a rip. Tumble it over the bar. The 2oz version is the ideal size in most rips.</em></td></tr>
+</tbody></table>
+<p><strong>Casting Jig #2</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/CGSPLBNE-4.jpg?v=1686143313" alt="Hogy Charter Grade Surface Eraser, Bone"><figcaption>Hogy Charter Grade Surface Eraser, Bone (size shown may differ)</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Surface Eraser, 4” Amber, Bone, Pink, Olive</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 40lb fluoro leader, loop knot for maximum surface action</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Stays on top: adjust speed for more or less surface disturbance</td></tr>
+<tr><td><strong>Presentation</strong></td><td>Skip fast on surface or dead-stick as current sweeps into seam</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Calm surface or light chop, visible squid or sand eels getting chased</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning (20-30 lb braid, 20-30 lb fluoro leader)</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>The Surface Eraser shines when bass and blues are high in the water column cashing squid and only small baitfish getting swept in the tide. Play around with retrieves as this magic little number swings into the rip. This lure fishes the full spectrum from Skippy Retrieve to dead sticking….I like to mix in dead-stick pauses, sometimes they can’t resist the “easy pick.”</em></td></tr>
+</tbody></table>
+<p><strong>Softbaits</strong></p>
+<p><strong>Softbait #1</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/ST4GP-BNE.jpg?v=1728233501" alt="Hogy Slow Tail, Bone"><figcaption>Hogy Slow Tail, Bone</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Slow Tail, 4.5”, Bone</td></tr>
+<tr><td><strong>Rigging</strong></td><td>5/0 Barbarian swimbait hook, loop knot to 40lb fluoro</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Weightless, fishes top 3 feet of the column</td></tr>
+<tr><td><strong>Presentation</strong></td><td>Dead drift uptide, minimal rod movement, micro-twitch only if needed</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Calm to light chop, squid present, finicky bite conditions</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning (20-30 lb braid, 20-30 lb fluoro leader)</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>The ultimate dead drift bait in my arsenal. The Hogy slowtail mimics struggling squid drifting through the rip The lure is fully alive with it’s two thin tails just rippling in the tide. Be quick on the draw because the takes are subtle. This is a go to when they are getting very finicky.</em></td></tr>
+</tbody></table>
+<p><strong>Softbait #2</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/H10A.png?v=1749650347" alt="Hogy Original, Amber"><figcaption>Hogy Original, Amber</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Original, 10”, Amber or Pink</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Weighted Barbarian swimbait hook, weedless rigging for heavy grass</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Adjust hook weight for mid- to upper-column presentation</td></tr>
+<tr><td><strong>Presentation</strong></td><td>Twitch-pause retrieve down-current, letting current swing bait naturally</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Weed present in rip, squid run in full swing</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning (20-30 lb braid, 20-30 lb fluoro leader)</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>It’s hard to beat the action of soft stick baits, especially hand pours like the Hogy Original getting swept down-tide, with lot’s of “twitches and pauses. You can rig “weedless” which is a big deal in ACK Sound as rips can get weedy. Weedless rigging keeps lure fishing clean when others foul out</em></td></tr>
+</tbody></table>
+<p><strong>Softbait #3</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/PT6P-OL_f2822bf6-45dd-4a64-9dd0-40beb2f7579a.jpg?v=1712349635" alt="Hogy Protail Paddle, Olive"><figcaption>Hogy Protail Paddle, Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Protail Paddle, 3oz, Olive</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Pre-rigged jighead with internal weight, direct to 50lb leader</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Heavy enough to sink deep before rip; thumb control on drop</td></tr>
+<tr><td><strong>Presentation</strong></td><td>Cast far uptide, sink, engage just before seam, steady kick through pocket</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Strong current, deeper rips, bass holding near bottom</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ MH Inshore Spinning (30–40 lb braid, 20-30 lb fluoro leader)</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>A heavy Protail paddle is perfect candidate to “Ker plunk” while stemming a rip. Cast way upside, let bait sink - then as it near rip, engage to kick in the swing. A deeper presentation.</em></td></tr>
+</tbody></table>
+<p><strong>Plugs</strong></p>
+<p><strong>Plug #1</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/CGCHUG6A_9d2ad673-2737-4137-ba36-c55003637436.jpg?v=1761140168" alt="Hogy Charter Grade Chug Popper, Amber"><figcaption>Hogy Charter Grade Chug Popper, Amber</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Classic Popper, 5.5”, or the Macro Chug Popper, 6”, Amber, Bone, Pink</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 50lb fluoro leader, split ring on nose</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Surface lure: controlled by retrieve pace</td></tr>
+<tr><td><strong>Presentation</strong></td><td>Pop with long pauses uptide, accelerate as lure nears seam</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Calm to moderate surface, squid visibly spraying from rip</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning (20-30 lb braid, 20-30 lb fluoro leader)</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>A classic popper is a time tested lure for fishing the swing in rips with multiple option on how you fish it. Pop with long pauses “up tide” in calm water. This move draws fish up from depth before they commit in the seam Speed up your retrieve as you get closer to rip. If squid are around, the Hogy Classic Popper in Amber is THE GO TO.</em></td></tr>
+</tbody></table>
+<p><strong>Plug #2</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/CGSPLA-4.jpg?v=1686143314" alt="Hogy Charter Grade Surface Eraser, Amber"><figcaption>Hogy Charter Grade Surface Eraser, Amber (size shown may differ)</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Surface Eraser, 4”, Amber, Bone, Pink</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 40lb fluoro leader, loop knot for maximum surface action</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Stays on top: adjust speed for more or less surface disturbance</td></tr>
+<tr><td><strong>Presentation</strong></td><td>Skip fast on surface or dead-stick as current sweeps into seam</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Calm surface or light chop, visible squid or sand eels getting chased</td></tr>
+<tr><td><strong>Structure Tie-In</strong></td><td>Works when target species are striking high in the water column before the seam</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>I like to mix in dead-stick pauses, often they cannot resist the “easy pick.”</em></td></tr>
+</tbody></table>
+<p><strong>Plug #3</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/CGDWA-FLAG.jpg?v=1749843742" alt="Hogy Charter Grade Dog Walker, Amber"><figcaption>Hogy Charter Grade Dog Walker, Amber (size shown may differ)</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Walker, 6” or XL Dog Walker, Amber, Pink, Bone</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 50lb fluoro leader with loop knot</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Surface walker: rod action sets cadence</td></tr>
+<tr><td><strong>Presentation</strong></td><td>Standard: slow walk-the-dog in calm water ahead of rip. XL: time swing so lure enters seam horizontally.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Smooth surface, low-light, squid present</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ MH Inshore Spinning (30–40 lb braid, 20-30 lb fluoro leader)</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>This is the ultimate plug to fish out front of the rip in smooth water on light tackle. You can walk the dog with rod tip action with very slow retrieve offering the highest lure action to hang time of all the plugs. Time your cast to the Dog Walker upside so that it is positioned “horizontally” to the rip as it best swept in, just aa large squid would be struggling to avoid the rip.</em></td></tr>
+</tbody></table>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R111, R200, R230, R400, R401, R420, R500, R600, R620, R800, R900, R1000, R1400, R1500, R1600, R1601, R1602, R1603, R1606, R1607, R6200, R2501, R2502, R2704, R2900, R2901</p>
+<iframe src="https://www.youtube.com/embed/ea7sLq9KXoA" title="Chug Poppers for Stripers on the Handkerchief Squid Run"></iframe><h3 id="b2300-rips-stem-jigging">B2300 - Rips: Stem Jigging</h3>
+<p><strong>How to Fish a Rip Line: Stem Jigging</strong></p>
+<p><strong>Method:</strong> Jigging</p>
+<p><strong>Structure:</strong> Rips</p>
+<p><strong>Skill Level:</strong> Advanced</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/S100.A.Jig.B2301.Stem.Jigging.Rip.jpg" alt="Illustration: Rips, Drift Jigging on Rip Line. Jigging approach, top view."><figcaption>B2300 - Rips: Stem Jigging</figcaption></figure>
+<h4 id="b2300-1">Overview</h4>
+<p>Stem jigging means holding the boat in place uptide of the rip using engine power so you stay stationary relative to moving water. This lets you fish a jig vertically into a precise strike zone without drifting past it. It is best when fish are locked on a small section of bottom or structure, or when conditions are too rough for a comfortable drift. Because stemming disrupts the natural flow of other boats, use it sparingly when the area is crowded.</p>
+<h4 id="b2300-2">Capt. Mike’s Take</h4>
+<p>When the fish are glued to one little pocket in a rip, drifting right over them means you only get a few seconds in the strike zone. Stemming lets me keep that jig in their face until they eat. It’s surgical, not a search pattern. But I don’t abuse it, if other guys are drifting, I’ll get my bites and move so I’m not a roadblock in the lane.</p>
+<h4 id="b2300-3">When</h4>
+<ul><li>Strong to moderate current with fish holding tight to a small strike zone (hole, ledge edge, or boulder pocket).</li>
+<li>Deeper rips where bait is compressed into a narrow lane.</li>
+<li>Rough seas where positional control is critical for safety.</li>
+<li>Sonar marks showing bait and target species tight to bottom or mid-column.</li>
+<li>Late spring through fall when sand eels, herring, or silversides dominate.</li></ul>
+<h4 id="b2300-4">Where</h4>
+<ul><li>Uptide of the rip’s crest, directly above the holding structure.</li>
+<li>Small bowls or depressions immediately before the turbulence line.</li>
+<li>Tight along ledge or boulder edges where bait is being pinned.</li>
+<li>Behind wrecks or large bottom obstructions.</li></ul>
+<h4 id="b2300-5">Why It Works</h4>
+<ul><li>Keeps jig vertical in fast water, preventing unnatural sweep.</li>
+<li>Maximizes time in the exact feeding lane.</li>
+<li>Reduces wasted drifts when fish are in one small zone.</li>
+<li>Allows precise bottom contact and lure control in heavy current.</li></ul>
+<h4 id="b2300-6">Execution</h4>
+<ol><li>Approach from downcurrent, circle wide, and come up slowly to a stop uptide of the target zone.</li>
+<li>Keep bow into the current, holding with idle throttle or trolling motor without slipping into the seam.</li>
+<li>Drop fast-sinking jig slightly uptide so it reaches bottom before the seam pulls it.</li>
+<li>Work jig with short hops, pulses, or slow lifts, keeping contact with the bottom.</li>
+<li>Limit drop-backs to 2–3 to maintain lure control, then retrieve and reset.</li></ol>
+<h4 id="b2300-7">Boat Handling</h4>
+<ul><li><strong>General Positioning:</strong> Bow into the current, just uptide of the prime strike zone.</li>
+<li><strong>Tide-Based Setup:</strong> Exact tide direction matters less. Key is staying in the correct relation to the seam and structure.</li>
+<li><strong>Holding Position:</strong> Maintain steady engine RPM to avoid surging; small throttle bumps to correct position.</li>
+<li><strong>Wind Integration:</strong> In crosswind, use slight bow angle to hold vertical line angle; in wind-with-current, reduce throttle to avoid over-running jig.</li>
+<li><strong>Reset &amp;</strong> Repeat: Pull off after a few passes to avoid blocking other drifts.</li>
+<li><strong>Stealth Priority:</strong> Avoid sudden throttle changes that spook fish.</li></ul>
+<h4 id="b2300-8">Capt. Mike’s Cheat Sheet</h4>
+<p data-kind="code-line">B2300 · Rips Approach · Stem Jigging · Jigging · Boat</p>
+<p><strong>Jig #1</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/SE4OL-TAS_c3d4f0c8-b234-4bf2-816a-81aa9f65b767_1080x.webp.webp" alt="Hogy Sand Eel Jig, Olive"><figcaption>Hogy Sand Eel Jig, Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Sand Eel Jig, 3–4oz, Olive or Pink</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 50lb fluoro leader, solid ring connection</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Drop straight down; thumb spool to control speed</td></tr>
+<tr><td><strong>Presentation</strong></td><td>Slow lift-drop or twitch-pause right in the pocket</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Strong current, 40–80’ depth, sand eels on sonar</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ MH Inshore Spinning (30–40 lb braid, 20-30 lb fluoro leader)</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>The Sand eel jig or other knife style jigs get down fast and comes in all the weights you need. If stripers are holding at a set depth, twitch it there for a reaction strike. Cuts through current to stay in tight holding zones.</em></td></tr>
+</tbody></table>
+<p><strong>Jig #2</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/PT6P-OL_f2822bf6-45dd-4a64-9dd0-40beb2f7579a.jpg?v=1712349635" alt="Hogy Protail Paddle, Olive"><figcaption>Hogy Protail Paddle, Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Protail Paddle, 3oz, Olive or Bone Glow</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Pre-rigged with internal jig head</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Drop to bottom, reel up 5–10 cranks</td></tr>
+<tr><td><strong>Presentation</strong></td><td>Steady kick in place while stemming the seam</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>When fish are tight to bottom in heavy current</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ MH Inshore Spinning (30–40 lb braid, 20-30 lb fluoro leader)</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>Drop to the bottom and reel halfway up, then repea. This drop and retrieve technique is a simple but deadly retrieve for when they don’t want to rise.</em></td></tr>
+</tbody></table>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R110, R111, R200, R230, R400, R401, R420, R500, R900, R1400, R1500, R1600, R1603, R1606, R6200, R1802, R2502, R2900, R2901, R6400</p>
+<iframe src="https://www.youtube.com/embed/v5Jh0gXLlU4" title="Jigging Protail Paddles for Stripers at Race Point"></iframe><h3 id="b2301-rips-drift-jigging">B2301 - Rips: Drift Jigging</h3>
+<p><strong>How to Fish a Rip Line: Drift Jigging</strong></p>
+<p><strong>Method:</strong> Jigging</p>
+<p><strong>Structure:</strong> Rips</p>
+<p><strong>Skill Level:</strong> Intermediate</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/S100.A.Jig.B2300.Drift.Jigging.Rip.jpeg" alt="Illustration: Rips, Stem Jigging on Rip Line. Jigging approach, top view."><figcaption>B2301 - Rips: Drift Jigging</figcaption></figure>
+<h4 id="b2301-1">Overview</h4>
+<p>Drift jigging in rips means letting the boat move naturally with the current over structure, presenting your jig vertically as you pass through multiple feeding lanes. It’s the go-to when fish and bait are spread across a wide area, or when you need to cover water to find the depth and holding pattern. A good drift lets the current and boat speed work together, keeping your jig in the strike zone with minimal correction.</p>
+<h4 id="b2301-2">Capt. Mike’s Take</h4>
+<p>When I’m not locked in on one tiny pocket, I want to cover water. Drift jigging gives me the lay of the land. I can feel every bump of the bottom, note where the hits come, and dial in passes that cross the fish at the exact angle they want. The best part is once you find that lane, it’s like running a conveyor belt of bites, pass after pass.</p>
+<h4 id="b2301-3">When</h4>
+<ul><li>Moderate to strong current across large shoals, boulder fields, or channel edges.</li>
+<li>Scattered sonar marks at varying depths.</li>
+<li>Bait spread across multiple layers of the column (sand eels, silversides, herring).</li>
+<li>Calm to moderate seas where a clean drift line is possible.</li>
+<li>Situations where precision anchoring/stemming is not required or possible.</li></ul>
+<h4 id="b2301-4">Where</h4>
+<ul><li>Shoal tops tapering into deeper bowls.</li>
+<li>Wide rips where current seams run across multiple features.</li>
+<li>Boulder fields and ledge complexes where bait moves between high and low spots.</li>
+<li>Drop-offs and channel shoulders that intersect with the rip line.</li></ul>
+<h4 id="b2301-5">Why It Works</h4>
+<ul><li>Covers more strike zones per pass.</li>
+<li>Lets you sample different depths and current speeds in one drift.</li>
+<li>Can be quickly repeated once fish location is patterned.</li>
+<li><strong>Less intrusive than stemming:</strong> won’t block other boat traffic in the lane.</li></ul>
+<h4 id="b2301-6">Execution</h4>
+<ol><li>Approach well uptide of the target area so the jig reaches depth before entering turbulence.</li>
+<li>Drop straight down or slightly uptide to maintain a vertical line angle.</li>
+<li>Use small throttle bumps, back-trolling, or sea anchor to slow drift if needed.</li>
+<li>Work the jig tight to bottom or at the exact depth of suspended marks.</li>
+<li>Once fish are located, shorten the drift to pass directly over the productive stretch.</li></ol>
+<h4 id="b2301-7">Boat Handling</h4>
+<ul><li><strong>General Positioning:</strong> Align the boat so the drift line crosses the structure at an angle that keeps the jig vertical.</li>
+<li><strong>Tide-Based Setup:</strong> Start uptide of the highest structure and drift into deeper water. Adjust starting point to match bait positioning.</li>
+<li><strong>Holding Position:</strong> No holding: maintain controlled drift speed with engine adjustments or drift sock.</li>
+<li><strong>Wind Integration:</strong> In crosswind, compensate with engine angle to keep jig under the boat. Wind-with-current gives smoothest drift.</li>
+<li><strong>Reset &amp;</strong> Repeat: Circle wide to avoid driving over the drift lane, then re-enter uptide of your mark.</li>
+<li><strong>Stealth Priority:</strong> Keep throttle adjustments smooth and minimal. Avoid heavy prop wash over the drift path.</li></ul>
+<h4 id="b2301-8">Capt. Mike’s Cheat Sheet</h4>
+<p data-kind="code-line">B2301 · Rips Approach · Drift Jigging · Jigging · Boat</p>
+<p><strong>Past 3 knots:</strong> the Sand Eel Jig goes ahead of the paddle. The paddle drags like a kite.</p>
+<p><strong>Jig #1</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/PT6P-OL_f2822bf6-45dd-4a64-9dd0-40beb2f7579a.jpg?v=1712349635" alt="Hogy Protail Paddle, Olive"><figcaption>Hogy Protail Paddle, Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Protail Paddle, 3oz, Olive or Bone Glow</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Pre-rigged jighead with internal weight</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Drop to bottom, reel halfway up, repeat pattern</td></tr>
+<tr><td><strong>Presentation</strong></td><td>Steady kick up through the zone, then drop back</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>40–80’ depths, herring or bunker present</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ MH Inshore Spinning (30–40 lb braid, 20-30 lb fluoro leader)</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>Works well across broad shoal tops where target species feed upward</em></td></tr>
+</tbody></table>
+<ul><li>Drop it to the bottom and reel halfway up, then repeat. This is the perfect herring imitation.</li></ul>
+<p><strong>Jig #2</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/PT7HD-OL.png?v=1713283858" alt="Hogy Protail Eel (PT-7HD), Olive"><figcaption>Hogy Protail Eel (PT-7HD), Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>PT-7HD Protail Eel, Olive or Bone</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Pre-rigged with heavy-duty jig head</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Count down to target depth or drop to bottom and lift into mid-column</td></tr>
+<tr><td><strong>Presentation</strong></td><td>Slow, subtle swim to match sand eel behavior</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>When fish are mid-column and current is heavy</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ MH Inshore Spinning (30–40 lb braid, 20-30 lb fluoro leader)</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>Deadly sand eel imitation with a soft fall that works even on the toughest bites.</em></td></tr>
+</tbody></table>
+<p><strong>Jig #3</strong></p>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Slappy Swim Eel, 8”, on a Thumper head, Olive or Green</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Thumper head, direct to 50lb leader</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Drops quickly into deeper strike zones</td></tr>
+<tr><td><strong>Presentation</strong></td><td>Lift-drop with pauses to keep bait in front of fish</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Heavy current, big bait profile needed</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ MH Inshore Spinning (30–40 lb braid, 20-30 lb fluoro leader)</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>Ideal for deep boulder pockets or channel edges where larger bait is trapped This is my big-profile sand eel for the roughest rips, keeps fishing clean even when current is ripping.</em></td></tr>
+</tbody></table>
+<p><strong>Jig #4</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/SE4OL-TAS_c3d4f0c8-b234-4bf2-816a-81aa9f65b767_1080x.webp.webp" alt="Hogy Sand Eel Jig, Olive"><figcaption>Hogy Sand Eel Jig, Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Sand Eel Jig, 3–5oz, Olive or Pink</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 50lb fluoro leader, solid ring</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Free-fall to bottom, adjust drop count for suspended fish</td></tr>
+<tr><td><strong>Presentation</strong></td><td>Twitch-pause for reaction strikes, steady lift-drop for feeding fish</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>60’+ depths, sand eel presence confirmed on sonar</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ MH Inshore Spinning (30–40 lb braid, 20-30 lb fluoro leader)</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>Punches through current to get into deep lanes fast My “get down now” jig if bass and blues are holding deep, this is the hammer.</em></td></tr>
+</tbody></table>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R200, R400, R401, R420, R900, R1400, R1500, R1600, R1606, R2501, R2704, R2900, R2901</p>
+<iframe src="https://www.youtube.com/embed/0-lzCcaZN80" title="Combo Trip: Sea Bass Jigging at Eldridge Shoal, Topwater Stripers at Wasque"></iframe><h3 id="b2900-rips-trolling">B2900 - Rips: Trolling</h3>
+<p><strong>How to Fish a Rip Line: Trolling</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/S100.A.Troll.B2900.Trolling.Swing.Rip.v2.jpg" alt="Illustration: Rips, Trolling on Rip Line. Trolling approach, top view."><figcaption>B2900 - Rips: Trolling</figcaption></figure>
+<h4 id="b2900-1">Overview</h4>
+<p>Trolling rips allows you to cover water efficiently while presenting lures in a way that matches how bait naturally moves through heavy current. The rip’s shape, tide stage, bait position, and fish behavior dictate which trolling variation is most effective. This approach includes three tactical patterns, Swinging a Rip, Canvas Area, and Pacing the Deep Water Behind the Seam, that can be rotated during a single tide cycle.</p>
+<p><strong>Be mindful of the fleet:</strong> In a crowded rip, jiggers and casters should take priority. Trolling in tight quarters can disrupt productive drifts. Choose this method when the rip is open enough to run clean, deliberate passes.</p>
+<h4 id="b2900-2">Capt. Mike’s Take</h4>
+<p>When I troll a rip, I’m not just making circles. I’m matching my boat path to how the bait is flowing and where the fish are staging. Usually that means swinging an s-pattern in front of the rip to target staging bass and blues staging in the rip line, other times it’s running a big grid to find scattered fish, and on slack water it might be looping behind the rip where the bait is drifting back. The beauty of trolling here is that you can switch between these patterns mid-session to stay in the bite window.</p>
+<h4 id="b2900a">B2900a - Rips Trolling: Swinging the Rip</h4>
+<p><strong>Method:</strong> Trolling</p>
+<p><strong>Structure:</strong> Rips</p>
+<p><strong>Skill Level:</strong> Advanced</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/S100.A.Troll.B2900a.Swinging.the.Rip.jpg" alt="Illustration: Rips Trolling, Swinging the Rip on Rip Line. Trolling approach, top view."><figcaption>B2900a - Rips Trolling: Swinging the Rip</figcaption></figure>
+<p><strong>When to Use:</strong></p>
+<ul><li>Strong current pushing bait directly into the rip seam.</li>
+<li>Bass staging in or just outside the primary lane.</li>
+<li>Tide stages where the seam is tight and well-defined.</li></ul>
+<p><strong>Where:</strong></p>
+<ul><li>Along the main seam or just outside the rip’s “bowl” area.</li>
+<li>10–20 feet in front of or directly in the seam.</li>
+<li>Edges of turbulence where fast water meets calmer pockets.</li>
+<li>Down-current lanes adjacent to the rip crest.</li></ul>
+<p><strong>Why It Works:</strong></p>
+<ul><li>Tracks lures naturally across target species staging lanes.</li>
+<li>Swing path maximizes strike exposure time without overfishing the center.</li>
+<li>Mimics disoriented bait being swept sideways into feeding fish.</li>
+<li>Allows repeated “walk-backs” over a narrow, productive zone.</li></ul>
+<p><strong>Execution:</strong></p>
+<ol><li>Approach the rip head-on, beginning a wide turn 150–200 feet before the seam.</li>
+<li>Align parallel to the rip so lures track 10–20 feet in front of or directly through the seam.</li>
+<li>Begin a gentle rolling S-pattern, often called “crab walking”, so lures sweep into the seam, then back out into calmer water.</li>
+<li>Maintain steady trolling speed through each swing; the change in lure angle and tension often triggers strikes.</li>
+<li>Complete the loop and repeat, adjusting swing width to keep lures in the prime feeding lane without running directly over it. Early in the tide, run the first passes wider: the big fish sit out front of the rip before peak.</li></ol>
+<h4 id="b2900b">B2900b - Rips Trolling: Canvas Area</h4>
+<p><strong>Method:</strong> Trolling</p>
+<p><strong>Structure:</strong> Rips</p>
+<p><strong>Skill Level:</strong> Intermediate</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/S100.A.Troll.B2900b.Canvas.Area.jpeg" alt="Illustration: Rips Trolling, Canvas Area on Rip Line. Trolling approach, top view."><figcaption>B2900b - Rips Trolling: Canvas Area</figcaption></figure>
+<p><strong>When to Use:</strong></p>
+<ul><li>Fish and bait scattered over a broad area.</li>
+<li>Flats or mixed-structure zones surrounding the rip.</li>
+<li>When you need to locate a new concentration of fish.</li></ul>
+<p><strong>Where:</strong></p>
+<ul><li>Broad perimeter surrounding the primary rip seam.</li>
+<li>Secondary seams, flats, and sandy pockets near structure.</li>
+<li>Outlying bait concentrations found via sonar or bird life.</li>
+<li>Transition zones between rip edges and open water.</li></ul>
+<p><strong>Why It Works:</strong></p>
+<ul><li>Covers ground quickly when fish location is uncertain.</li>
+<li>Reaches target species staging away from the main rip.</li></ul>
+<p><strong>Execution:</strong></p>
+<ol><li>Run wide loops or a grid pattern around the rip edges, avoiding the primary seam.</li>
+<li>Match trolling speed to lure style (paddle tails, plugs, spoons).</li>
+<li>Use larger-profile, visible lures to draw fish from distance.</li>
+<li>Mix in S-turns and small throttle changes to alter lure action.</li>
+<li>Focus on secondary seams, flats, and eddies where target species stage.</li></ol>
+<h4 id="b2900c">B2900c - Rips Trolling: Pacing Behind Seam</h4>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/S100.A.Troll.B2900c.Pacing.Behind.Seam.jpg" alt="Illustration: Rips Trolling, Pacing Behind Seam on Rip Line. Trolling approach, top view."><figcaption>B2900c - Rips Trolling: Pacing Behind Seam</figcaption></figure>
+<p><strong>When to Use:</strong></p>
+<ul><li>Slack or soft tide when bait drifts back into calmer water.</li>
+<li>Fish trailing bait balls 100–200 feet behind the rip.</li>
+<li>Late summer and fall transition for bonito, albies, and blues.</li></ul>
+<p><strong>Where:</strong></p>
+<ul><li>100–200 feet down-current of the rip seam in calm water.</li>
+<li>Deeper channels or troughs behind the crest.</li>
+<li>Near bait schools holding mid-column or bottom behind the rip.</li>
+<li>Oval trolling loops in open lanes behind turbulence.</li></ul>
+<p><strong>Why It Works:</strong></p>
+<ul><li>Targets fish feeding in low-energy, high-bait-density zones.</li></ul>
+<p><strong>Execution:</strong></p>
+<ol><li>Set up in calm water 100–200 feet behind the seam.</li>
+<li>Troll slow oval loops 200–300 feet long, following the bait drift.</li>
+<li>Use sonar to track schools and pinpoint target species marks.</li>
+<li>Run deep swimming plugs or spoons to match depth of the bait.</li>
+<li>Build sweeping turns into your loop, many strikes come on the change of angle.</li></ol>
+<p><strong>Primary Lure Setup #1</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/H10A.png?v=1749650347" alt="Hogy Original, Amber"><figcaption>Hogy Original, Amber</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Original 10”, Amber or Pink</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Weighted Barbarian swimbait hook, rigged weedless for grass-heavy rips, tied direct to 50lb fluorocarbon leader</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Adjust hook weight for mid- to upper-column presentation; shorter line for higher in the seam, longer line to let lure sink into the lane before swing</td></tr>
+<tr><td><strong>Trolling/Presentation Pattern</strong></td><td>“Chatham Fly-In-The-Rips” style: let current sweep lure over the rip head while maintaining slow forward motion, occasional twitch-pause to mimic squid pulses</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Active squid run, calm to moderate surface, strong tide pushing bait into rip seam</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ MH Inshore Spinning (30–40 lb braid, 20-30 lb fluoro leader)</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>When squid are popping at the surface, the Hogy Original 10” is my favorite way to fish. It’s weedless, every effective in both attraction and ability to pull from smaller fish and highly interactive, requiring me to make the lure come alive. I’ll time my pass so the Original sweeps into the lane right as I cross the rip’s crest. That first three seconds in the seam is when most hits happen. Perfect for working high in the seam where squid are visible being chased, while weedless rigging keeps presentation clean in floating grass zones. Make sure to “jig” the softbait to make it come alive.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #2</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/CGSPLA-4.jpg?v=1686143314" alt="Hogy Charter Grade Surface Eraser, Amber"><figcaption>Hogy Charter Grade Surface Eraser, Amber (size shown may differ)</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Surface Eraser 5”, Amber, Bone, or Pink</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 50lb fluorocarbon leader with loop knot for maximum surface action</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Surface lure; controlled entirely by retrieve pace and trolling speed</td></tr>
+<tr><td><strong>Trolling/Presentation Pattern</strong></td><td>Skip fast on surface just ahead of the seam, or dead-stick in current lanes when fish are tracking bait but not committing to chase</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Light chop to calm water, visual surface feeds, squid or sand eels in the area</td></tr>
+<tr><td><strong>Structure Tie-In</strong></td><td>Ideal for intercepting fish slashing just in front of the seam or tracking high in the water column along the rip edge</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ MH Inshore Spinning (30–40 lb braid, 20-30 lb fluoro leader)</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>This one’s about reading the surface. If I see fish chasing but not eating, I’ll drop this in on a pass and dead-stick it right into their path. Nine times out of ten, that “easy pick” gets crushed.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #3</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/CGSWOL7-IL.jpg?v=1720460581" alt="Hogy Charter Grade Swim Plug, Olive"><figcaption>Hogy Charter Grade Swim Plug, Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Deep Diving Swimming Plug, 7”, Olive or Bone Glow</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 50lb fluorocarbon leader with split ring on nose</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Adjust running depth by trolling speed and line length, 150’ back for max depth in deeper rips</td></tr>
+<tr><td><strong>Trolling/Presentation Pattern</strong></td><td>Slow, steady pull through deep water behind the seam, sweeping turns to keep lure tracking naturally along contour drops</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Soft or slack tide when bait and target species drop behind the rip; deeper rips with shallowest point &gt;35’</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 5’6” Hybrid Conventional (60-80 lb braid, 30-60 lb fluoro leader)</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>When the topwater bite dies, this is my switch hitter. I’ve pulled some of my heaviest fish running this deep plug behind the rip when everyone else had already moved on. Reaches bass holding in holes or drop-offs behind rip head where surface presentations won’t get seen</em></td></tr>
+</tbody></table>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R500, R800, R900, R1602, R6200</p>
+<iframe src="https://www.youtube.com/embed/Q2d45-PgHD4" title="Trolling Weedless Originals for Stripers in the Middle Ground Cuts"></iframe></body>
+</html>

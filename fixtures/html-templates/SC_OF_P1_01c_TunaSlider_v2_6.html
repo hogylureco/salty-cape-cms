@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Subsurface Sliders for Locating Tuna</title>
+<meta name="sc-id" content="SC_OF_P1_01c - Subsurface Sliders for Locating Tuna">
+<meta name="sc-version" content="v2_6">
+<meta name="sc-source" content="SC_OF_Lure_Posts_MEGA_v1_14.xlsx Content rows (SC_OF_P1_01c); render SC_OF_P1_01c_TunaSlider_v2_4.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body>
+<figure data-kind="hero-lure"><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/CS100TO.jpg?v=1716997038" alt="Hogy Charter Grade Slider: 4oz - 7inch 7&quot; in Olive"><figcaption>Olive (CS100OL-O)</figcaption></figure>
+<p>The long-casting slider that finds tuna between showings. Offshore only, by rule.</p>
+<h2 id="intro">Tuna Sliders Offshore</h2>
+<p>Here's a spot most guys don't have a plan for: the fish were just up, the surface went quiet, and you know they didn't leave. You could sit and wait, and most boats do. Or you could go find them. The slider is my answer.</p>
+<figure data-kind="fish"><img src="https://ik.imagekit.io/hogylures/bft.Casting.dogwalker.ob.x.x.x.x.tuna-slider-025_4IORAIxO2.jpg" alt="Bluefin Tuna caught on a Hogy Tuna Slider"></figure>
+<h2 id="when">When You Would Use It</h2>
+<p><strong>The locator.</strong> My search bait when the show dies and the read says they're still here. Long cast, straight swim, and it covers subsurface water faster than a troll pass without announcing the boat. When something touches it, the fish just told you they're home, and the next cast is the one that counts.</p>
+<ul><li><strong>When it is the call:</strong> Fish are near the top and won't stay up. Four reads point here:<ul><li><strong>The show just died.</strong> Fish the lane on faith, between showings and ahead of them.</li>
+<li><strong>Fish popping and sounding.</strong> Singles and doubles gone before you can reach the show. The subsurface swim catches them on the way down.</li>
+<li><strong>The popper raised fish that won't commit.</strong> Clean the leader and send the slider through the same lane.</li>
+<li><strong>Birds thick on the feed.</strong> The 6 oz sinks under the flock.</li></ul></li>
+<li><strong>When it is not the call:</strong> Fish below 20 feet. The slider lives in the top few feet of the column, so once the marks drop, go to the paddle or the jigging rod.</li>
+<li><strong>When it is the wrong lure:</strong> Slim bait. When fish are on sand eels or halfbeaks and refuse it, the bait is too slim for this profile. That is the Tuna Epoxy Jig.</li>
+<li><strong>Offshore only:</strong> This is an offshore lure on my boat and in this system. It does not fish inshore.</li></ul>
+<p data-kind="code-line">→ METHOD: Casting  →  STRUCTURE: OS800 - Open Water Bait Ball  →  APPROACH: OA600 - Tactical Drift  →  LURE: CS.P - Tuna Slider. The trigger: the show just died, or there is nothing to cast at yet and you need to cover water.</p>
+<h2 id="s1">Slider Design</h2>
+<p>A 7" hard subsurface plug at 4 and 6 oz, through-wired with tuna-grade hooks and weighted to swim two to three feet down with a wide, self-generating kick. It is weight-forward, so it casts long and accurate into a headwind.</p>
+<ul><li><strong>It sinks:</strong> That one fact is what makes it. A floating plug leaves the zone when you stop it. A slider settles deeper into it, so you can pause mid-retrieve and keep presence in the column.</li>
+<li><strong>Profile:</strong> Streamlined and fat. Slim enough to cast into wind, deep-bodied enough to read as a pogy or a herring.</li>
+<li><strong>No rod work:</strong> The action is self-generating at any steady speed. Extra rod movement kills the wobble, and a guest can fish it right on the first cast.</li>
+<li><strong>Two weights:</strong> The 6 oz is my default, six ounces to get under the birds. It casts long into wind and chop and counts down to fish under a dead surface. The 4 oz is the lighter option: calm water, the top of the column and school fish on the lighter rod. Picking one is a depth decision.</li></ul>
+<h2 id="s2">Counting It Down</h2>
+<p>The slider sinks, so you pick the depth before you turn the handle. Let it kerplunk and count: one second is roughly one foot, depending on current. Every retrieve below can start with a count, and offshore most of them should.</p>
+<ul><li><strong>Marks at twenty feet:</strong> Count twenty, then start. You are fishing the layer the life is in.</li>
+<li><strong>The minute sink:</strong> Let the 6 oz sink for up to a minute. It reaches deep fish and reads as a wounded bait chased toward the surface, which draws a reaction strike from fish that ignored everything on top.</li>
+<li><strong>The Under-Bird:</strong> The same long count drops the 6 oz beneath shearwaters and gannets that grab anything on top. You fish under the flock. Most guys never try it, and it is my answer to a bird-fouled feed.</li></ul>
+<h2 id="types">What Makes a Good Slider</h2>
+<ul><li><strong>Weighting and balance:</strong> A consistent swim depth just below the surface and a stable, even descent. If the descent tumbles, the count means nothing.</li>
+<li><strong>Durable construction:</strong> A heavy-duty body, corrosion-resistant tuna-grade hooks, through-wire and a tough finish.</li>
+<li><strong>Real imitation:</strong> A side-to-side action and look that match pogies, mackerel and herring.</li>
+<li><strong>Easy to fish:</strong> Long, smooth casts and a simple retrieve across slow, medium and fast speeds.</li></ul>
+<h2 id="imitates">What It Imitates</h2>
+<table>
+<thead><tr><th>Bait</th><th>Why the Slider Works</th><th>Color</th><th>Window</th></tr></thead>
+<tbody>
+<tr><td>Adult pogies</td><td>Deep-bodied and large. The fat profile and rolling kick read as an adult pogy moving without urgency</td><td>Bone, Olive</td><td>OS.EF720 - Pogy Window Open (May-October)</td></tr>
+<tr><td>Atlantic herring</td><td>The standard match. Long casts to scattered fish on a big, silvery bait</td><td>Blue, Bone</td><td>Spring through fall</td></tr>
+<tr><td>Mackerel</td><td>Striped and fast. Mackerel are usually why fish hunt the upper column and skip the surface</td><td>Bone, Albie Crack</td><td>Summer</td></tr>
+<tr><td>Halfbeaks</td><td>Slim and skipping, so the slider is an attractor here. The wide kick pulls fish the real bait is not holding</td><td>Pink</td><td>OS.EF710 - Halfbeak Window Open (Mid-July to September)</td></tr>
+<tr><td>Squid</td><td>A slow count and a steady swim read right</td><td>Pink, Bone</td><td>Summer nights and early season</td></tr>
+</tbody></table>
+<h2 id="crate">A Look in Capt. Mike's Mesh Crate</h2>
+<aside data-kind="capt-mike"><p>The Slider is my locator when fish are up but won't eat on top. I cover water with it, let that wide kick call them in, and when the birds are thick I let the heavy one sink right under them, a trick most guys overlook.</p><p>It is the bridge between a topwater refusal and a jig drop.</p></aside>
+<h3 id="cs160">Charter Grade Slider: 6oz - 7inch · 7" / 6 oz</h3>
+<p><em>My default. Six ounces to get under the birds, and the first one out of the box when the show dies.</em></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/CS80-OL.jpg?v=1718742667" alt="Hogy Charter Grade Slider: 6oz - 7inch 7&quot; in Olive"><figcaption>Olive (store: T-Olive) (CS160OL-O), size shown may differ</figcaption></figure>
+<p><strong>Where It Fits:</strong> Most offshore days. Shearwaters and gannets thick on the feed, because it sinks right under them. Wide water and rough water, where the bigger profile casts long and stays seen. Post-feed fish holding mid-column, the minute sink under a dead surface, and fish on the edge of a pogy or herring pod.</p>
+<p><strong>Colors:</strong> Olive, Bone</p>
+<p><strong>Rod and Setup:</strong> HTC7MHM - Hogy 7' Tuna Casting Spinning Rod. The 6 oz needs the tuna casting rod to load properly. 14000–20000 reel, 80 lb braid, 80 lb fluorocarbon on a 12 ft wind-on, 100 lb casting to bigger fish.</p>
+<h3 id="cs100">Charter Grade Slider: 4oz - 7inch · 7" / 4 oz</h3>
+<p><em>The lighter option. Calm water, a soft entry and school fish on the lighter rod.</em></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/CS100BG.jpg?v=1716231535" alt="Hogy Charter Grade Slider: 4oz - 7inch 7&quot; in Pink"><figcaption>Pink (store: Pink Silver) (CS100BG-O)</figcaption></figure>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/CS100BLU.jpg?v=1716231534" alt="Hogy Charter Grade Slider: 4oz - 7inch 7&quot; in Blue"><figcaption>Blue (store: Herring) (CS100BL-O)</figcaption></figure>
+<p><strong>Where It Fits:</strong> Lighter conditions and school fish under 120 lb. Fish up and refusing topwater on a calm day. Fish popping and sounding before you can reach the show. Empty water, trolled on the spinning rod so the casting outfit fishes while you look.</p>
+<p><strong>Colors:</strong> Olive, Bone, Albie Crack, Pink, Blue</p>
+<p><strong>Rod and Setup:</strong> HTC7MHM - Hogy 7' Tuna Casting Spinning Rod (3–8 oz, sweet spot 3–6 oz). 14000–20000 reel, 80 lb braid, 80 lb fluorocarbon on a 12 ft wind-on.</p>
+<p><strong>On school fish under 120 lb:</strong> the HCR7MHM - Hogy System 7' Heavy Hybrid Spinning Rod (sweet spot 3–4 oz for tuna). 8000–14000 reel, 50–80 lb braid, 60–80 lb fluorocarbon tied direct. School tuna fight like sport on it.</p>
+<p><strong>Rigging:</strong> Through-wire, tuna-grade hooks, heavy-duty split rings.</p>
+<h2 id="color">Color Strategy</h2>
+<p>On a locator, visibility comes first. Start with Bone, and go to Olive when fish follow the swim without eating it.</p>
+<table>
+<thead><tr><th>Color</th><th>Role</th><th>Bait Match</th><th>When to Use</th></tr></thead>
+<tbody>
+<tr><td>Bone</td><td>Natural</td><td>Pogies, herring, squid</td><td>Works in almost every condition, so start here. Low light and the deep count. Both weights</td></tr>
+<tr><td>Olive</td><td>Natural</td><td>Pogies, herring, butterfish</td><td>Calm, clear water and selective fish. Both weights</td></tr>
+<tr><td>Blue</td><td>Natural</td><td>Herring, butterfish</td><td>The blue-backed natural on herring and butterfish days. 4 oz only</td></tr>
+<tr><td>Albie Crack</td><td>Attractor</td><td>Mackerel, some days</td><td>Bright sun and aggressive fish. The flash trigger when the locator needs to be seen. 4 oz only</td></tr>
+<tr><td>Pink</td><td>Attractor</td><td>Squid, halfbeaks</td><td>Boat pressure, off-color water, or the follow-up cast after the popper. 4 oz only</td></tr>
+</tbody></table>
+<h2 id="rotate">Rotate With</h2>
+<p>Where to go when the slider is not the answer, and which direction you are moving.</p>
+<table>
+<thead><tr><th>Rotate To</th><th>When and Why</th></tr></thead>
+<tbody>
+<tr><td>TCHUG.P - Tuna Chug Popper</td><td>Rotate UP when the slider finds them and they will come to the surface. The slider located them; the popper cashes it</td></tr>
+<tr><td>PT.P - Protail Paddle</td><td>Rotate DOWN when the slider gets followed and refused. Softer profile, quieter entry, same water</td></tr>
+<tr><td>EPOTS.P - Tuna Epoxy Jig</td><td>Rotate DOWN when the bait is small and the slider reads as too much lure</td></tr>
+<tr><td>HARN.P - Harness Jig</td><td>Rotate ACROSS to the jigging rod when the count keeps coming back empty and the marks sit below the top of the column</td></tr>
+</tbody></table>
+<h2 id="sa">Structure and Approach</h2>
+<p>Offshore there is little to cast at, so the slider's structure is mostly the water itself: the bait, the layers and the edges. It is rarely the lure you open with and almost always the lure that answers.</p>
+<h3 id="os800">OS800 - Open Water Bait Ball</h3>
+<p>Bait pushed into a feedable ball by current, predators or whales. The geometry follows the bait: a tight sphere of pogies, a corridor of sand eels, a skim school of halfbeaks. <strong>The tell:</strong> a hard-edged ball on the sonar, birds over it, and boils on the edges.</p>
+<ul><li><strong>The approach, OA600 - Tactical Drift:</strong> A manageable drift, fish marked at a known depth, a lane found on an earlier pass. Set a controlled drift across the lane and blind-cast as the boat tracks.</li>
+<li><strong>Slider note:</strong> The bread-and-butter approach, and where the count does the real work. Same drift, same lane, a different count each pass. Start shallow, then add ten seconds per pass until something touches it.</li>
+<li><strong>The approach, OA300 - Long Tactical Drift Blind Casting:</strong> The long drift with blind casts, varying depth and speed to find active fish.</li>
+<li><strong>Slider note:</strong> Fan-cast the 4 oz from the drift and let scattered fish come through. Steady swim, steady drift.</li>
+<li><strong>The approach, OA100 - Classic Approach Breaking Fish:</strong> Kill the engine 50 to 75 yards out, idle into range from the downwind side, and lead the feed.</li>
+<li><strong>Slider note:</strong> The second cast on a school. When the popper raises fish that won't commit, or the school goes down mid-approach, the slider covers the same water one layer lower. With birds thick enough to foul a topwater, it is the first cast.</li>
+<li><strong>A single cruiser, OA400 - Sight Casting:</strong> Read direction first, lead by fifty feet, and let it intercept. It lands softer than a popper. No rod work until the fish tracks it.</li></ul>
+<h3 id="os1000">OS1000 - Thermocline Bait Layer</h3>
+<p>A density boundary that stacks bait in the 10 to 20 feet just above it. Bluefin feed up into the stack from below. <strong>The tell:</strong> a soft horizontal line on the sonar, bait suspended above it, and tuna marks just under the bait.</p>
+<ul><li><strong>The approach, OA700 - Troll Scan Stop and Drop:</strong> Troll the casting lure along a lane at search speed while the sonar looks for marks. Stop and work any zone where marks stack up.</li>
+<li><strong>Slider note:</strong> Paired with R1802 - Troll Scan. The approach owns the pass and the retrieve owns the lift. The spinning rod is one crank from a cast, so when the scan finds something you are already holding the right tool.</li></ul>
+<h3 id="os100">OS100 - Temperature Edge / Color Change</h3>
+<p>The line where blue, Gulf Stream water meets green shelf water. <strong>The tell:</strong> a visible color line, an SST swing of 3 to 8°F across it, weed and bait on the cool side, and predators working the warm side.</p>
+<ul><li><strong>The approach, OA800c - Tactical Passes:</strong> Troll passes parallel to the edge with the spread at the warm-side lip.</li>
+<li><strong>Slider note:</strong> When the pass raises fish that won't commit, the slider is the cast. Keep it just on the green side of the line.</li></ul>
+<h3 id="os600">OS600 - Weed Lines / Surface Seams</h3>
+<p>Sargasso lines and current seams that collect weed, debris and bait. <strong>The tell:</strong> a line running straight for a mile or more, bait flickering under it, and the peak where it crosses a color change.</p>
+<ul><li><strong>The approach, OA800e - High Flyer and Flotsam:</strong> Approach quietly from down-current, kill the engine 50 yards out, and idle into range.</li>
+<li><strong>Slider note:</strong> Swing it along the lane, the length of the line. The paddle drifts it next.</li></ul>
+<p data-kind="code-line">→ METHOD: Casting  →  STRUCTURE: OS800 - Open Water Bait Ball  →  APPROACH: OA600 - Tactical Drift  →  LURE: CS.P - Tuna Slider.</p>
+<h2 id="retrieves">Retrieves</h2>
+<p>Six retrieves, and they run as a depth ladder: the question is always which layer the fish are in and how long you want the lure to stay there.</p>
+<h3 id="r1602">R1602 - Shallow Swimming</h3>
+<ul><li><strong>Situation:</strong> The native retrieve and the default. Fish up but under the film, or a quiet surface you are covering on faith.</li>
+<li><strong>Rod Angle:</strong> Slightly up, nearly horizontal. A higher rod runs shallower, so adjust as you go.</li>
+<li><strong>Retrieve Motion:</strong> Smooth and continuous. No rod work at all; the kick is self-generating.</li>
+<li><strong>Reel Speed:</strong> Slow to moderate, steady. Faster runs shallower and slower runs deeper. Find the depth of the strike zone and hold it.</li>
+<li><strong>Tactic:</strong> The covering retrieve. Little or no count when you want it shallow. The big kick throws flash and displacement that draws fish from range. Fish it between showings and down a lane that should hold fish.</li></ul>
+<h3 id="r200">R200 - Slow and Low / Chug</h3>
+<ul><li><strong>Situation:</strong> Use the Slow and Low half of this code. Sluggish fish, cold water, or a flat surface with nothing showing.</li>
+<li><strong>Rod Angle:</strong> Tip low, parallel to the surface, almost pointing at the lure.</li>
+<li><strong>Retrieve Motion:</strong> Steady and deliberate, just fast enough to get it wobbling.</li>
+<li><strong>Reel Speed:</strong> A slow, controlled crank.</li>
+<li><strong>Tactic:</strong> A big bait cruising without urgency. Count it down first to set the depth. It is the answer for cold, pressured fish that a faster presentation pushes away. The chug half of this code belongs to the popper.</li></ul>
+<h3 id="r800">R800 - Reel-Reel-Reel-Pause</h3>
+<ul><li><strong>Situation:</strong> Fish tracking and hesitating, or you are working an edge, a temperature break or a tight bait school.</li>
+<li><strong>Rod Angle:</strong> Neutral to low, pointed down the line. The tip never points up.</li>
+<li><strong>Retrieve Motion:</strong> Three medium cranks, then a one to three second pause. It sinks and flutters on the pause, and that is when the strike comes.</li>
+<li><strong>Reel Speed:</strong> Moderate on the cranks, a full stop on the pause.</li>
+<li><strong>Tactic:</strong> The pause is the trigger and the restart is the second one. If the pause draws looks and no weight, give it three or four fast cranks and go straight back to the steady swim.</li></ul>
+<h3 id="r1606">R1606 - Kerplunk</h3>
+<ul><li><strong>Situation:</strong> The post-feed answer and the 6 oz specialty. A blitz just shut off, birds are sitting, and the fish dropped into the column.</li>
+<li><strong>Rod Angle:</strong> Horizontal, and low between lifts.</li>
+<li><strong>Retrieve Motion:</strong> A hard cast, let it sink, then a lift with a fast crank, and let it fall back. The fall is the tempting part.</li>
+<li><strong>Reel Speed:</strong> Fast on the lift, stopped on the fall.</li>
+<li><strong>Tactic:</strong> The minute sink. Let the 6 oz go for up to a full minute before the first lift. It reaches fish under a dead surface and drops beneath working birds. Shorten the drop when fish hold at one depth.</li></ul>
+<h3 id="r500">R500 - Dead Drift / Wreck</h3>
+<ul><li><strong>Situation:</strong> Open water with an edge: a temperature break, a weed line, a slick, a soft seam. Fish sitting on the edge waiting for the drift.</li>
+<li><strong>Rod Angle:</strong> High to neutral. Keep contact without dragging the line.</li>
+<li><strong>Retrieve Motion:</strong> Cast quartering up-current across the break and let the water carry it. A light twitch every 8 to 12 seconds is the only accent.</li>
+<li><strong>Reel Speed:</strong> Pick up slack only. Speed equals current speed.</li>
+<li><strong>Tactic:</strong> The slow sink holds it in the column with no reel input, which a floating plug can't do. You are fishing the seam itself.</li></ul>
+<h3 id="r1802">R1802 - Troll Scan</h3>
+<ul><li><strong>Situation:</strong> Nothing showing, nothing marked, and you want the casting rod working while you look.</li>
+<li><strong>Rod Angle:</strong> In hand or in a holder within reach, tip out to the side to clear the wake.</li>
+<li><strong>Retrieve Motion:</strong> Troll and watch the screen. When a mark shows, slip out of gear and let it sink, then re-engage and let it rise. The strike comes on the lift.</li>
+<li><strong>Reel Speed:</strong> 2 to 3 knots during the search, then in and out of gear.</li>
+<li><strong>Tactic:</strong> A conventional spread can't make the cast in time, and this rod is one crank from it. Without marks this is plain trolling, so keep moving. One rod covers a lane.</li></ul>
+<iframe src="https://www.youtube.com/embed/C56FQyg0okU" title="Casting Harness Jigs and Sliders for Bluefin East of Chatham"></iframe><h2 id="edits">Retrieve Edits</h2>
+<p>Same lure, same read, different day. The adjustments that keep it working when the fish tell you something mid-session.</p>
+<table>
+<thead><tr><th>Adjustment Scenario</th><th>The Edit</th></tr></thead>
+<tbody>
+<tr><td>Fish tracking and not committing</td><td>Add a longer pause between cranks. It suspends and flutters like a hesitant bait</td></tr>
+<tr><td>Fish following, then turning off</td><td>Lengthen the pause and let it glide or drop. Slow down before you speed up</td></tr>
+<tr><td>Temperature breaks, weed lines, slicks</td><td>Cast quartering up-current across the edge and let it glide with the flow</td></tr>
+<tr><td>Pogy schools with spooky fish</td><td>A steady, slow retrieve and nothing else. Let the body swing</td></tr>
+<tr><td>Feeding fish, scattered bait</td><td>R800 - Reel-Reel-Reel-Pause to stand out from the real bait. The start-stop reads as a straggler</td></tr>
+<tr><td>Post-feed, fish holding deeper</td><td>Kerplunk and let it sink longer</td></tr>
+<tr><td>Wind, or fish just out of reach</td><td>Use the weight. Cast into it with confidence</td></tr>
+<tr><td>Missed or short strikes</td><td>Follow at once with a pause and a short burst. It converts follows more often than a fresh cast</td></tr>
+<tr><td>Clear water and high sun</td><td>A slow, steady reel. The action is self-generating, and rod work loses fish</td></tr>
+<tr><td>Birds working the surface</td><td>Switch to the 6 oz and count it down under the flock</td></tr>
+</tbody></table>
+<h2 id="ef">Environmental Factors</h2>
+<p>Read the day, then pick the weight and the retrieve.</p>
+<table>
+<thead><tr><th>Condition</th><th>Weight</th><th>Retrieve</th><th>Note</th></tr></thead>
+<tbody>
+<tr><td>OS.EF130 - Calm &lt;5kt, Surface Reading Window</td><td>4 oz</td><td>R1602 - Shallow Swimming</td><td>Surface reading is the entire game and stealth is mandatory. The swim keeps the action without disturbing the top</td></tr>
+<tr><td>OS.EF100 - SW Wind 10-15kt, Bait Accumulation Driver</td><td>6 oz</td><td>R1602 - Shallow Swimming</td><td>The bait-accumulation wind. Run the diagnostic, then cover the lane with the default weight</td></tr>
+<tr><td>OS.EF120 - Heavy Wind 20+kt, Sea State Cancel</td><td>n/a</td><td>n/a</td><td>Stand down. Safety override, and the fish will be there tomorrow</td></tr>
+<tr><td>OS.EF301 - Bright Midday Offshore</td><td>6 oz</td><td>R1606 - Kerplunk</td><td>Don't grind topwater. The show is off and fish slid down, so count it to them</td></tr>
+<tr><td>OS.EF320 - Overcast, Extended Surface Window</td><td>4 oz</td><td>R1602 - Shallow Swimming</td><td>An extended window. Cloud keeps fish high, so cover water</td></tr>
+<tr><td>OS.EF500 - Cold-Water BFT Range (60-67°F)</td><td>4 or 6 oz</td><td>R200 - Slow and Low / Chug</td><td>Slow, efficient and leader-sensitive. One chance</td></tr>
+<tr><td>OS.EF510 - Warm-Water YFT Range (68-78°F)</td><td>4 oz</td><td>R800 - Reel-Reel-Reel-Pause</td><td>Fast, reactive and noise-friendly. The start-stop provokes the commit</td></tr>
+<tr><td>OS.EF720 - Pogy Window Open (May-October)</td><td>4 or 6 oz</td><td>R1602 - Shallow Swimming</td><td>Flank only when found. Large forage, large profile: the slider's water</td></tr>
+<tr><td>OS.EF710 - Halfbeak Window Open (Mid-July to September)</td><td>4 oz</td><td>R1602 - Shallow Swimming</td><td>When you see the skip, pull the spread and run it at max speed along the skip line</td></tr>
+</tbody></table>
+<h2 id="of">Observational Factors</h2>
+<p>What the water is telling you right now.</p>
+<table>
+<thead><tr><th>Read</th><th>Weight</th><th>Retrieve</th><th>Note</th></tr></thead>
+<tbody>
+<tr><td>OS.OF330 - No Surface Activity, Sonar Will Tell</td><td>4 oz</td><td>R1802 - Troll Scan</td><td>Trust the sonar. Troll the casting rod and let the screen pick the moment</td></tr>
+<tr><td>OS.OF320 - Boil / Single Surface Push (Vertical Compression)</td><td>4 oz</td><td>R1602 - Shallow Swimming</td><td>A pre-blitz signal. Put it through the ring and keep it moving</td></tr>
+<tr><td>OS.OF310 - Backs / Fins / Wakes Visible (Cruisers)</td><td>4 oz</td><td>R1602 - Shallow Swimming</td><td>One shot, total stealth. Lead by fifty feet</td></tr>
+<tr><td>OS.OF160 - Sitting Birds, Post-Feed Indicator</td><td>6 oz</td><td>R1606 - Kerplunk</td><td>The post-feed hold. Sink it and wait</td></tr>
+<tr><td>OS.OF100 - Gannets Diving Deep, Tight Vertical Formation</td><td>6 oz</td><td>R1606 - Kerplunk</td><td>Bait pushed up from depth with tuna below. The Under-Bird</td></tr>
+<tr><td>OS.OF110 - Shearwaters Working Tight</td><td>6 oz</td><td>R1606 - Kerplunk</td><td>A subsurface signal, so mute the topwater and fish under them</td></tr>
+<tr><td>OS.OF400 - Color Change Visible</td><td>4 oz</td><td>R500 - Dead Drift / Wreck</td><td>Edge over center. Swim it on the green side of the line</td></tr>
+<tr><td>OS.OF510 - Classic Arches</td><td>6 oz</td><td>R1606 - Kerplunk</td><td>Match the arch depth. Count to it</td></tr>
+<tr><td>OS.OF700 - Bait Concentrator, Bubble Feeding Humpback</td><td>4 oz</td><td>R1602 - Shallow Swimming</td><td>Tuna hit the edges of the net. Cast just outside the disturbed water and stay clear of the whale</td></tr>
+</tbody></table>
+<h2 id="season">The Season</h2>
+<p>The offshore micro seasons where the slider earns a slot in the crate, in calendar order.</p>
+<table>
+<thead><tr><th>Micro Season</th><th>Window</th><th>The Slider's Role</th></tr></thead>
+<tbody>
+<tr><td>718 - First Bluefin Tuna</td><td>Jun 1 – Jul 31</td><td>Primary. First fish, exploratory and cruising. Rigged and waiting for the first show</td></tr>
+<tr><td>744 - Summer Mode: Bluefin (South of MV)</td><td>Jul 10 – Oct 31</td><td>Primary. Cold surface fish at Suffolk Wreck, cast and slow-rolled</td></tr>
+<tr><td>745 - Summer Mode: Bluefin (East of Chatham)</td><td>Jul 10 – Sep 15</td><td>Secondary. The first-light topwater window off the ledge step, then the jig</td></tr>
+<tr><td>724 - Summer Yellowfin</td><td>Jul 15 – Oct 10</td><td>Secondary to primary. Popper or slider into the yellowfin, and they want noise</td></tr>
+<tr><td>746 - Summer Mode: Bluefin (Cape Cod Bay)</td><td>Jul 15 – Sep 30</td><td>Primary. The bay's casting lure: Stellwagen, the Golf Balls bust, Peaked Hill Bar</td></tr>
+<tr><td>751 - Summer Mode: Yellowfin (South of MV)</td><td>Aug 1 – Sep 30</td><td>Primary. Warm-water yellowfin will chase it</td></tr>
+<tr><td>748 - Fall Mode: Bluefin (East of Chatham)</td><td>Sep 1 – Oct 15</td><td>Primary. Scattered fall fish on the inner ledges; sink the heavy one under the birds</td></tr>
+<tr><td>749 - Fall Mode: Bluefin (Cape Cod Bay)</td><td>Sep 8 – Oct 7</td><td>Primary. Halfbeaks or herring on top: lead by 10 to 15 yards with the heavy slider</td></tr>
+<tr><td>750 - Late Fall Mode: Bluefin on Butterfish (Cape Cod Bay)</td><td>Oct 20 – Nov 30</td><td>Secondary. November fish on butterfish, and the big sliders come out</td></tr>
+</tbody></table>
+<h2 id="modes">Modes</h2>
+<p>The feeding modes where the slider is one of the picks in the tuna selection guide. It leads more of them than any other lure.</p>
+<table>
+<thead><tr><th>Mode</th><th>Pick</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>PM-RAM-BFT-MAC - Ram/Bucket (Bluefin / Mackerel)</td><td>First pick</td><td>The locator, and it swims the layer the mackerel are using</td></tr>
+<tr><td>PM-RAM-BFT-HBK - Ram/Bucket (Bluefin / Halfbeak schools)</td><td>First pick, on R1602 - Shallow Swimming</td><td>Covers the skim school on long casts</td></tr>
+<tr><td>PM-RAM-BFT-SE - Ram/Bucket (Bluefin / Sand Eels - surface pods)</td><td>First pick</td><td>Reaches them and covers the top of the column</td></tr>
+<tr><td>PM-SIP-BFT-BTR - Sip Feed (Bluefin / Butterfish &amp; Halfbeak)</td><td>First pick</td><td>Lands softer than a popper and holds the layer</td></tr>
+<tr><td>PM-SIP-BFT-HBK - Sip Feed (Bluefin / Single Skipper Halfbeak)</td><td>First pick</td><td>The 4 oz, a quiet entry and no rod work</td></tr>
+<tr><td>PM-CRU-BFT-MIX - Cruisers (Bluefin / Mixed Forage) - slow-cruising subsurface, sight cast</td><td>First pick</td><td>Lead by fifty feet and let it intercept</td></tr>
+<tr><td>PM-SST-BFT-HER - Subsurface Stage (Bluefin / Adult Herring)</td><td>First pick</td><td>Counted to the stage depth</td></tr>
+<tr><td>PM-IPF-BFT-MIX - Intermittent Pelagic (Bluefin / Mixed Surface Bait)</td><td>First pick</td><td>Covers water and is one crank from a cast when it pops</td></tr>
+<tr><td>PM-WLN-BFT-MIX - Wind Line (Bluefin / Drift-Aggregated Bait)</td><td>First pick</td><td>Swung along the lane</td></tr>
+<tr><td>PM-SMD-BFT-SE - Scattered Multi-Depth (Bluefin / Sand Eel)</td><td>Second pick, on R1802 - Troll Scan</td><td>Trolled while you search</td></tr>
+<tr><td>PM-WBF-BFT-SE - Whale Bubble-Feed · Bluefin / Sand Eel</td><td>First pick</td><td>Cast just outside the disturbed water</td></tr>
+<tr><td>PM-PSH-BFT-POG - Pogy School Hold (Bluefin / Pogies, subsurface)</td><td>First pick</td><td>Counted down to the pod. The selector card is the Subsurface Stage pogy card, which folds this mode</td></tr>
+<tr><td>PM-FAR-BFT-EARLY - First Arrival (Bluefin / Early-Season Bait)</td><td>Third pick</td><td>Rigged and waiting for the first show while the bars search</td></tr>
+</tbody></table>
+<h2 id="spots">Spot Notes</h2>
+<p>Where the offshore playbooks put the slider in hand. Each one is a playbook in the spot library.</p>
+<table>
+<thead><tr><th>Spot</th><th>Playbook</th><th>The Slider There</th></tr></thead>
+<tbody>
+<tr><td>Stellwagen Bank, Cape Cod Bay</td><td>718, 746, 749 and 750</td><td>The light-tackle cast. Intercept on the Middle Bank, June to November</td></tr>
+<tr><td>Golf Balls, Cape Cod Bay</td><td>746, 749 and 750 topwater</td><td>Cast the bust on the pinned contour, July to October on bait</td></tr>
+<tr><td>Shipping Lanes, Cape Cod Bay</td><td>746 and 749 herring and halfbeak</td><td>Cast the warm side and lead by 30 feet</td></tr>
+<tr><td>Peaked Hill Bar, Cape Cod Bay</td><td>746 and 749</td><td>Cast the convergence edge</td></tr>
+<tr><td>Suffolk Wreck, South of the Vineyard</td><td>718 and 744 surface (cold)</td><td>Cast and slow-roll, led by 50 feet</td></tr>
+<tr><td>The Fingers, South of the Vineyard</td><td>744 surface (cool)</td><td>A slow-roll cast on a flat, cool surface</td></tr>
+<tr><td>The Claw, South of the Vineyard</td><td>724 halfbeak override</td><td>Pull the bars and run the slider at max speed on the warm-side line</td></tr>
+<tr><td>Coxes Ledge, South of the Vineyard</td><td>744 and 724</td><td>Cruisers and halfbeaks</td></tr>
+</tbody></table>
+<p>The bay calls are worth carrying: halfbeaks breaking means lead by 10 to 15 yards with the heavy slider; gannets diving means the slider or the jig under the dive; whales holding with bait under them means a slider on a calm morning.</p>
+<h2 id="mistakes">Common Mistakes</h2>
+<ul><li><strong>Working it with the rod:</strong> The slider swims itself. Extra rod movement kills the wobble.</li>
+<li><strong>Fishing it below 20 feet:</strong> It lives near the top. Once the marks drop, go to the paddle or the jigging rod.</li>
+<li><strong>Skipping the count:</strong> It sinks. Pick the depth before you turn the handle.</li>
+<li><strong>Fighting the birds:</strong> When gannets and shearwaters grab everything on top, sink the 6 oz under them.</li>
+<li><strong>Dragging it with no marks:</strong> A troll scan without marks is plain trolling. Keep moving.</li>
+<li><strong>Speeding up after a refusal:</strong> Lengthen the pause, or give it one short burst and go back to steady.</li></ul>
+<h2 id="fasttrack">Fast-Track: "I'm Seeing ___, Grab the ___"</h2>
+<ul><li><strong>The show just died:</strong> 6 oz on R1602 - Shallow Swimming, the default. Fish the lane on faith.</li>
+<li><strong>Fish popping and sounding before you can cast:</strong> 4 oz. The subsurface swim catches them on the way down.</li>
+<li><strong>Followed the popper and wouldn't commit:</strong> 4 oz on R800 - Reel-Reel-Reel-Pause. The pause is the close.</li>
+<li><strong>Slick calm, fish visible and inspecting:</strong> 4 oz, slow, no rod work at all.</li>
+<li><strong>Marks at depth, surface dead:</strong> 6 oz on R1606 - Kerplunk. Count it down to them.</li>
+<li><strong>A blitz just shut off, birds sitting:</strong> 6 oz, the minute sink, then lift. Fish are still there, one layer down.</li>
+<li><strong>Gannets and shearwaters everywhere:</strong> 6 oz, the Under-Bird. Cast and sink beneath the flock.</li>
+<li><strong>Empty water, nothing to cast at:</strong> 4 oz on R1802 - Troll Scan. Troll it on the spinning rod and stay one crank from a cast.</li>
+<li><strong>Sitting on a temperature break or weed line:</strong> 4 oz on R500 - Dead Drift / Wreck, quartering up-current across the edge.</li>
+<li><strong>Bait is slim and they refuse it:</strong> Wrong lure. The Tuna Epoxy Jig.</li></ul>
+<h2 id="next">Where to Go Next</h2>
+<ul><li><strong>Up to the method hub:</strong> The Offshore Casting System carries what the casting lures share: rigging, storage, the season calendar and the condition keys.</li>
+<li><strong>Up to the system:</strong> The Offshore Tuna Lure System places casting against jigging and trolling and routes the method decision.</li>
+<li><strong>Sideways in the casting lineup:</strong> When the slider finds them, the Tuna Chug Popper takes the surface show and Paddle Tail Softbaits for Casting to Tuna take the quiet cast. The Tuna Epoxy Jig takes the small-bait day.</li>
+<li><strong>Down the column:</strong> When the count finds nothing and the screen is full, the Offshore Jigging System takes the marks.</li>
+<li><strong>Across to the outfit:</strong> The tuna rods hub covers the 7' Tuna Casting and the 7' Heavy Hybrid, with reel, line and leader for each.</li></ul>
+</body>
+</html>

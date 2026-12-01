@@ -1,0 +1,107 @@
+id,code,name,slug,zone,macroRegion,microSeason,level,state,status,code_status,type,sort
+OS-CAN - Canyons,OS-CAN,Canyons,canyons,OB,MA-CAPE; RI,,region,,In system now,Locked (v2.1),offshore,20
+OS-EOC - East of Chatham,OS-EOC,East of Chatham,east-of-chatham,OB,MA-CAPE,,region,MA,In system now,Locked (v2.1),offshore,18
+OS-CCB - Cape Cod Bay (Offshore),OS-CCB,Cape Cod Bay (Offshore),cape-cod-bay-offshore,OB,MA-CAPE,,region,MA,In system now,Locked (v2.1),offshore,19
+ACK - Nantucket (Island and Shoals),ACK,Nantucket (Island and Shoals),nantucket-island,IB; SH,MA-CAPE,,region,MA,In system now,Locked (v2.1),"inshore, folded",21
+OS-SMV - South of Martha's Vineyard,OS-SMV,South of Martha's Vineyard,south-of-mv,OB,MA-CAPE,,region,MA,In system now,Locked (v2.1),offshore,17
+MO - Monomoy,MO,Monomoy,monomoy,IB; SH; KY,MA-CAPE,,region,MA,In system now,Locked (v2.1),inshore,13
+CC - Cape Cod Canal,CC,Cape Cod Canal,cape-cod-canal,SH,MA-CAPE,,region,MA,In system now,Locked (v2.1),inshore,15
+E - Elizabeth Islands,E,Elizabeth Islands,elizabeth-islands,IB; KY,MA-CAPE,,region,MA,In system now,Locked (v2.1),inshore,12
+OC - Outer Cape,OC,Outer Cape,outer-cape,SH; IB,MA-CAPE,,region,MA,In system now,Locked (v2.1),inshore,14
+CCB - Cape Cod Bay,CCB,Cape Cod Bay,cape-cod-bay,IB; SH; KY,MA-CAPE,,region,MA,In system now,Locked (v2.1),inshore,16
+BB - Buzzards Bay,BB,Buzzards Bay,buzzards-bay,IB; SH; KY,MA-CAPE; MA-SOCO,,region,MA,In system now,Locked (v2.1),inshore,9
+NS - Nantucket Sound,NS,Nantucket Sound,nantucket-sound,IB; SH; KY,MA-CAPE,,region,MA,In system now,Locked (v2.1),inshore,11
+VS - Vineyard Sound,VS,Vineyard Sound,vineyard-sound,IB; SH; KY,MA-CAPE,,region,MA,In system now,Locked (v2.1),inshore,10
+MTK - Montauk to Westerly (Block Island Sound),MTK,Montauk to Westerly (Block Island Sound),montauk-to-westerly-block-island-sound,IB; SH,NY-LI; RI,,region,NY; RI,In system now,Locked (v2.1),"cohort, outside the Cape axis",31
+ALL - All Inshore Regions,ALL,All Inshore Regions,all-inshore-regions,,MA-CAPE,,region,MA,In system now,Locked (v2.1),hub value,22
+MB-N - North Shore and Cape Ann,MB-N,North Shore and Cape Ann,north-shore-and-cape-ann,IB; SH; KY,MA-NOSH,,region,MA,Future Build,Locked (v2.1 Future Build),inshore,6
+MB-BH - Boston Harbor,MB-BH,Boston Harbor,boston-harbor,IB; SH; KY,MA-BOS,,region,MA,Future Build,Locked (v2.1 Future Build),inshore,7
+MB-S - South Shore,MB-S,South Shore,south-shore,IB; SH; KY,MA-SOSH,,region,MA,Future Build,Locked (v2.1 Future Build),inshore,8
+NB - Narragansett Bay,NB,Narragansett Bay,narragansett-bay,IB; SH; KY,RI; MA-SOCO,,region,RI; MA,Future Build,Locked (v2.1 Future Build),inshore,23
+RIS - Rhode Island Sound,RIS,Rhode Island Sound,rhode-island-sound,IB; SH,RI,,region,RI,Future Build,Locked (v2.1 Future Build),inshore,24
+RI-SS - Rhode Island South Shore,RI-SS,Rhode Island South Shore,rhode-island-south-shore,SH; IB; KY,RI,,region,RI,Future Build,Locked (v2.1 Future Build),inshore,25
+BIS - Block Island Sound and Block Island,BIS,Block Island Sound and Block Island,block-island-sound-and-block-island,IB; SH,RI; NY-LI,,region,RI; NY,Future Build,"Folded into MTK (v3.0, R3); code kept as an alias","inshore, folded",26
+ELIS - Eastern Long Island Sound,ELIS,Eastern Long Island Sound,eastern-long-island-sound,IB; SH; KY,CT; NY-LIS,,region,CT; NY,Future Build,Locked (v2.1 Future Build),inshore,28
+CLIS - Central Long Island Sound,CLIS,Central Long Island Sound,central-long-island-sound,IB; SH; KY,CT; NY-LIS,,region,CT; NY,Future Build,Locked (v2.1 Future Build),inshore,29
+WLIS - Western Long Island Sound,WLIS,Western Long Island Sound,western-long-island-sound,IB; SH; KY,CT; NY-LIS,,region,CT; NY,Future Build,Locked (v2.1 Future Build),inshore,30
+PEC - Peconic and Gardiners Bays,PEC,Peconic and Gardiners Bays,peconic-and-gardiners-bays,IB; SH; KY,NY-LI,,region,NY,Future Build,Locked (v2.1 Future Build),inshore,32
+MTK-S - Montauk and the South Fork ocean,MTK-S,Montauk and the South Fork ocean,montauk-and-the-south-fork-ocean,IB; SH,NY-LI,,region,NY,Future Build,Locked (v2.1 Future Build),inshore,33
+LISS - Long Island South Shore and Bays,LISS,Long Island South Shore and Bays,long-island-south-shore-and-bays,IB; SH; KY,NY-LI,,region,NY,Future Build,Locked (v2.1 Future Build),inshore,34
+NYH - New York Harbor and Lower Bay,NYH,New York Harbor and Lower Bay,new-york-harbor-and-lower-bay,IB; SH,NY-NYC; NJ,,region,NY; NJ,Future Build,Locked (v2.1 Future Build),inshore,37
+NJ-RB - Raritan Bay and Sandy Hook,NJ-RB,Raritan Bay and Sandy Hook,raritan-bay-and-sandy-hook,IB; SH; KY,NJ,,region,NJ,Future Build,Locked (v2.1 Future Build),inshore,38
+NJ-N - North Jersey Shore,NJ-N,North Jersey Shore,north-jersey-shore,IB; SH,NJ,,region,NJ,Future Build,Locked (v2.1 Future Build),inshore,39
+NJ-C - Central Jersey Shore and Barnegat Bay,NJ-C,Central Jersey Shore and Barnegat Bay,central-jersey-shore-and-barnegat-bay,IB; SH; KY,NJ,,region,NJ,Future Build,Locked (v2.1 Future Build),inshore,40
+NJ-S - South Jersey Shore,NJ-S,South Jersey Shore,south-jersey-shore,IB; SH; KY,NJ,,region,NJ,Future Build,Locked (v2.1 Future Build),inshore,41
+NJ-DB - Delaware Bay (NJ side),NJ-DB,Delaware Bay (NJ side),delaware-bay-nj-side,IB; SH,NJ,,region,NJ,Future Build,Locked (v2.1 Future Build),inshore,42
+OS-RI - Offshore Rhode Island,OS-RI,Offshore Rhode Island,offshore-rhode-island,OB,RI,,region,,Future Build,Locked (v2.1 Future Build),offshore,27
+OS-NYB - New York Bight,OS-NYB,New York Bight,new-york-bight,OB,NY-LI; NJ,,region,,Future Build,Locked (v2.1 Future Build),offshore,35
+OS-HUD - Hudson Canyon,OS-HUD,Hudson Canyon,hudson-canyon,OB,NY-LI; NJ,,region,,Future Build,Locked (v2.1 Future Build),offshore,36
+OS-NJ - Offshore New Jersey,OS-NJ,Offshore New Jersey,offshore-new-jersey,OB,NJ,,region,,Future Build,Locked (v2.1 Future Build),offshore,43
+ME-S - Southern Maine,ME-S,Southern Maine,southern-maine,IB; SH; KY,ME,,region,ME,Future Build,"Added v3.0 (approved Q2, NE MEGA)",inshore,1
+ME-CB - Casco Bay,ME-CB,Casco Bay,casco-bay,IB; SH; KY,ME,,region,ME,Future Build,"Added v3.0 (approved Q2, NE MEGA)",inshore,2
+ME-MC - Midcoast Maine,ME-MC,Midcoast Maine,midcoast-maine,IB; SH; KY,ME,,region,ME,Future Build,"Added v3.0 (approved Q2, NE MEGA)",inshore,3
+ME-DE - Downeast Maine,ME-DE,Downeast Maine,downeast-maine,IB; SH,ME,,region,ME,Future Build,"Added v3.0 (approved Q2, NE MEGA)",inshore,4
+NH-SC - New Hampshire Seacoast,NH-SC,New Hampshire Seacoast,new-hampshire-seacoast,IB; SH; KY,NH,,region,NH; ME,Future Build,"Added v3.0 (approved Q2, NE MEGA)",inshore,5
+MD-MCB - Middle Chesapeake Bay,MD-MCB,Middle Chesapeake Bay,middle-chesapeake-bay,IB; SH; KY,MD,,region,MD,Future Build,Confirmed 2026-11-07 (R10; was Proposed v3.2),inshore,43.1
+MD-TS - Tangier Sound and the Lower Eastern Shore,MD-TS,Tangier Sound and the Lower Eastern Shore,tangier-sound,IB; SH; KY,MD; VA,,region,MD; VA,Future Build,Confirmed 2026-11-07 (R10; was Proposed v3.2),inshore,43.2
+DE-DB - Delaware Bay and the Delaware Beaches,DE-DB,Delaware Bay and the Delaware Beaches,delaware-bay-delaware-beaches,IB; SH; KY,DE,,region,DE,Future Build,"Confirmed 2026-11-12 (Capt. Mike: ""these look good""; O32 for O33’s South micro seasons, MAIL 2357)",inshore,43.3
+MD-OCB - Ocean City and the Coastal Bays,MD-OCB,Ocean City and the Coastal Bays,ocean-city-coastal-bays,IB; SH; KY,MD,,region,MD,Future Build,"Confirmed 2026-11-12 (Capt. Mike: ""these look good""; O32 for O33’s South micro seasons, MAIL 2357)",inshore,43.4
+OS-DMV - Offshore Delmarva,OS-DMV,Offshore Delmarva,offshore-delmarva,OB,DE; MD,,region,,Future Build,"Approved 2026-11-18 (master R172.1; Capt. Mike 15:56 in the O33 chat: ""come up with a region than let master and canonicals know""; O33 MAIL 1558)",offshore,43.45
+VA-ES - Eastern Shore Seaside,VA-ES,Eastern Shore Seaside,virginia-eastern-shore-seaside,IB; SH; KY,VA,,region,VA,Future Build,"Confirmed 2026-11-12 (Capt. Mike: ""these look good""; O32 for O33’s South micro seasons, MAIL 2357)",inshore,43.5
+VA-LCB - Lower Chesapeake Bay,VA-LCB,Lower Chesapeake Bay,lower-chesapeake-bay,IB; SH,VA,,region,VA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,44
+OS-VA - Offshore Virginia,OS-VA,Offshore Virginia,offshore-virginia,OB,VA,,region,,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),offshore,45
+NC-OBX - Outer Banks,NC-OBX,Outer Banks,outer-banks,IB; SH; OB,NC,,region,NC,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,46
+NC-PS - Pamlico and Albemarle Sounds,NC-PS,Pamlico and Albemarle Sounds,pamlico-albemarle-sounds,IB; SH; KY,NC,,region,NC,Future Build,"Confirmed 2026-11-12 (Capt. Mike: ""these look good""; O32 for O33’s South micro seasons, MAIL 2357)",inshore,46.5
+NC-CL - Cape Lookout and the Crystal Coast,NC-CL,Cape Lookout and the Crystal Coast,cape-lookout,IB; SH,NC,,region,NC,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,47
+NC-CF - Cape Fear and Wilmington,NC-CF,Cape Fear and Wilmington,cape-fear-wilmington,IB; SH; KY,NC,,region,NC,Future Build,"Confirmed 2026-11-12 (Capt. Mike: ""these look good""; O32 for O33’s South micro seasons, MAIL 2357)",inshore,47.5
+OS-NC - Offshore North Carolina,OS-NC,Offshore North Carolina,offshore-north-carolina,OB,NC,,region,,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),offshore,48
+SC-LC - South Carolina Lowcountry,SC-LC,South Carolina Lowcountry,south-carolina-lowcountry,IB; SH,SC,,region,SC,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,49
+OS-SC - Offshore South Carolina,OS-SC,Offshore South Carolina,offshore-south-carolina,OB,SC,,region,,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),offshore,50
+GA-CS - Georgia Coastal Sounds,GA-CS,Georgia Coastal Sounds,georgia-coastal-sounds,IB; SH,GA,,region,GA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,51
+FL-NE - Northeast Florida,FL-NE,Northeast Florida,northeast-florida,IB; SH,FL-EAST,,region,FL,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,52
+FL-SC - Space Coast and Indian River Lagoon,FL-SC,Space Coast and Indian River Lagoon,space-coast-indian-river,IB; SH; KY,FL-EAST,,region,FL,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,53
+FL-TC - Treasure Coast,FL-TC,Treasure Coast,treasure-coast,IB; SH,FL-EAST,,region,FL,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,54
+FL-PB - Palm Beaches,FL-PB,Palm Beaches,palm-beaches,IB; SH,FL-EAST,,region,FL,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,55
+FL-SE - Southeast Florida,FL-SE,Southeast Florida,southeast-florida,IB; SH; KY,FL-EAST,,region,FL,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,56
+FL-UK - Upper Keys,FL-UK,Upper Keys,upper-keys,IB; SH; KY,FL-KEYS,,region,FL,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,57
+FL-MK - Middle Keys,FL-MK,Middle Keys,middle-keys,IB; SH; KY,FL-KEYS,,region,FL,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,58
+FL-LK - Lower Keys and Marquesas,FL-LK,Lower Keys and Marquesas,lower-keys-marquesas,IB; SH; KY,FL-KEYS,,region,FL,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,59
+FL-FB - Florida Bay and the Everglades,FL-FB,Florida Bay and the Everglades,florida-bay-everglades,IB; KY,FL-KEYS; FL-WEST,,region,FL,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,60
+FL-TB - Tampa Bay,FL-TB,Tampa Bay,tampa-bay,IB; SH; KY,FL-WEST,,region,FL,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,61
+FL-SW - Southwest Florida,FL-SW,Southwest Florida,southwest-florida,IB; SH; KY,FL-WEST,,region,FL,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,62
+OS-WFS - West Florida Shelf,OS-WFS,West Florida Shelf,west-florida-shelf,OB,FL-WEST; FL-PAN,,region,,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),offshore,63
+FL-BND - Big Bend,FL-BND,Big Bend,florida-big-bend,IB; SH; KY,FL-WEST,,region,FL,Future Build,"Confirmed 2026-11-12 (Capt. Mike: ""these look good""; O32 for O33’s South micro seasons, MAIL 2357)",inshore,63.5
+FL-PH - Florida Panhandle,FL-PH,Florida Panhandle,florida-panhandle-inshore,IB; SH,FL-PAN,,region,FL,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,64
+AL-GC - Alabama Gulf Coast,AL-GC,Alabama Gulf Coast,alabama-gulf-coast,IB; SH; OB,AL,,region,AL,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,65
+MS-SND - Mississippi Sound,MS-SND,Mississippi Sound,mississippi-sound,IB; SH,MS,,region,MS,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,66
+LA-SE - Southeast Louisiana and the Delta,LA-SE,Southeast Louisiana and the Delta,southeast-louisiana-delta,IB; SH; OB,LA,,region,LA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,67
+LA-WC - Western and Central Louisiana,LA-WC,Western and Central Louisiana,western-central-louisiana,IB; SH; KY,LA,,region,LA,Future Build,"Confirmed 2026-11-12 (Capt. Mike: ""these look good""; O32 for O33’s South micro seasons, MAIL 2357)",inshore,67.5
+OS-LA - Offshore Louisiana,OS-LA,Offshore Louisiana,offshore-louisiana,OB,LA,,region,,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),offshore,68
+TX-UC - Upper Texas Coast,TX-UC,Upper Texas Coast,upper-texas-coast,IB; SH,TX,,region,TX,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,69
+TX-CB - Texas Coastal Bend,TX-CB,Texas Coastal Bend,texas-coastal-bend,IB; SH,TX,,region,TX,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,70
+TX-LLM - Lower Laguna Madre and South Padre,TX-LLM,Lower Laguna Madre and South Padre,lower-laguna-madre,IB; SH; KY,TX,,region,TX,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,71
+OS-SCB - Southern California Bight (Offshore),OS-SCB,Southern California Bight (Offshore),southern-california-bight,OB,CA-SOCAL,,region,,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),offshore,72
+CA-SDC - San Diego Coast,CA-SDC,San Diego Coast,san-diego-coast,IB; SH; KY,CA-SOCAL,,region,CA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,73
+CA-SDB - San Diego Bay,CA-SDB,San Diego Bay,san-diego-bay,IB; SH; KY,CA-SOCAL,,region,CA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,74
+CA-OC - Orange County Coast,CA-OC,Orange County Coast,orange-county-coast,IB; SH,CA-SOCAL,,region,CA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,75
+CA-SCI - Catalina and the Southern Channel Islands,CA-SCI,Catalina and the Southern Channel Islands,catalina-southern-channel-islands,IB,CA-SOCAL,,region,CA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,76
+CA-NCI - Northern Channel Islands,CA-NCI,Northern Channel Islands,northern-channel-islands,IB,CA-SOCAL,,region,CA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,77
+CA-MOR - Morro Bay and the Central Coast,CA-MOR,Morro Bay and the Central Coast,morro-bay-central-coast,IB; SH,CA-CEN,,region,CA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,78
+CA-MRY - Monterey Bay,CA-MRY,Monterey Bay,monterey-bay,IB; SH; KY,CA-CEN,,region,CA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,79
+CA-BOC - Bay Area Outer Coast,CA-BOC,Bay Area Outer Coast,bay-area-outer-coast,IB; SH,CA-BAY,,region,CA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,80
+CA-SFB - San Francisco Bay,CA-SFB,San Francisco Bay,san-francisco-bay,IB; SH; KY,CA-BAY,,region,CA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,81
+CA-DEL - Sacramento-San Joaquin Delta,CA-DEL,Sacramento-San Joaquin Delta,sacramento-san-joaquin-delta,IB; SH; KY,CA-BAY,,region,CA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,82
+CA-MEN - Mendocino Coast,CA-MEN,Mendocino Coast,mendocino-coast,IB; SH,CA-NOR,,region,CA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,83
+CA-HUM - Humboldt Coast,CA-HUM,Humboldt Coast,humboldt-coast,IB; SH,CA-NOR,,region,CA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,84
+OR-S - Southern Oregon,OR-S,Southern Oregon,southern-oregon,IB; SH,OR,,region,OR,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,85
+OR-SC - South-Central Oregon,OR-SC,South-Central Oregon,south-central-oregon,IB; SH,OR,,region,OR,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,86
+OR-C - Central Oregon,OR-C,Central Oregon,central-oregon,IB; SH,OR,,region,OR,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,87
+OR-N - North Oregon,OR-N,North Oregon,north-oregon,IB; SH,OR,,region,OR,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,88
+COL - Columbia River Mouth,COL,Columbia River Mouth,columbia-river-mouth,IB; SH,OR; WA-COAST,,region,OR; WA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,89
+OS-PNW - Pacific Northwest Offshore,OS-PNW,Pacific Northwest Offshore,pacific-northwest-offshore,OB,OR; WA-COAST,,region,,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),offshore,90
+WA-MA2 - Westport and Grays Harbor (Marine Area 2),WA-MA2,Westport and Grays Harbor (Marine Area 2),westport-grays-harbor,IB; SH,WA-COAST,,region,WA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,91
+WA-MA4 - Neah Bay (Marine Area 4),WA-MA4,Neah Bay (Marine Area 4),neah-bay,IB,WA-COAST,,region,WA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,92
+WA-MA5 - Western Strait of Juan de Fuca (Marine Area 5),WA-MA5,Western Strait of Juan de Fuca (Marine Area 5),western-strait-juan-de-fuca,IB,WA-SAL,,region,WA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,93
+WA-MA7 - San Juan Islands (Marine Area 7),WA-MA7,San Juan Islands (Marine Area 7),san-juan-islands,IB,WA-SAL,,region,WA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,94
+WA-MA10 - Central Puget Sound (Marine Area 10),WA-MA10,Central Puget Sound (Marine Area 10),central-puget-sound,IB; SH,WA-SAL,,region,WA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,95
+WA-MA11 - Tacoma and Vashon (Marine Area 11),WA-MA11,Tacoma and Vashon (Marine Area 11),tacoma-vashon,IB; SH,WA-SAL,,region,WA,Future Build,Approved 2026-11-09 (M44; was Proposed v3.0),inshore,96

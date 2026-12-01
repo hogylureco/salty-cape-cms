@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Loadout Albie</title>
+<meta name="sc-id" content="BA-09 - Loadout Albie">
+<meta name="sc-version" content="v2_10">
+<meta name="sc-source" content="X_Loadout_albie_dimension_v2_8.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body>
+<figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/ALB.SP.Vs.Bonito.vs.Albies.jpg" alt="Illustration: Bonito vs Albies: Same Water, Different Rhythms. Species stack plate, X vs Y comparison. Down-lane speed, pressure tolerance, surface personality, when they disappear, approach adjustment; mixed schools default to albie sensitivity."></figure>
+<p><strong><em>Inshore Boat · Loadout · Parent:</em></strong> <em>mesh-crate albie and bonito set · Species: False Albacore, Bonito · Method: Casting · Season: Aug–Oct · Bar 1</em></p>
+<p>The lures in this document are pulled directly from my standard-issue mesh crate system, the same one I bring on every inshore trip. This is the albie slice. The full lure engine, covering all inshore species across every category, lives in my Inshore Mesh crate System. What you’re looking at here is the subset that earns its spot when bonito and false albacore are the target.</p>
+<p>Every lure in this crate solves a specific problem. Some solve several. The frequency ranking (#1–#10) reflects how often each lure comes out of the bag during albie season, not how good it is in a vacuum. A #7 isn’t worse than a #2. It’s more specialized. The crate is built so that the top three or four lures handle 80% of scenarios, and the rest fill the gaps that the top four can’t reach.</p>
+<p>One table. Ten lures. This is the crate.</p>
+<table>
+<thead><tr><th><strong>#</strong></th><th><strong>Lure</strong></th><th><strong>Sizes</strong></th><th><strong>Column</strong></th><th><strong>Primary Role</strong></th><th><strong>Go-To Approaches</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>1</strong></td><td><strong>Epoxy Jig</strong></td><td>3/8, 5/8, 1.25 oz</td><td>Top–Mid</td><td>Finesse specialist. First out of the bag.</td><td>All casting approaches</td></tr>
+<tr><td><strong>2</strong></td><td><strong>Surface Eraser</strong></td><td>4″</td><td>Surface–Mid</td><td>Hybrid topwater. Multiple personalities.</td><td>Classic Feed, Walk-and-Gun, Plan B</td></tr>
+<tr><td><strong>3</strong></td><td><strong>Heavy Minnow</strong></td><td>1.25, 2 oz</td><td>Mid–Deep</td><td>Distance puncher. Chop warrior.</td><td>Walk-and-Gun, Run-and-Gun, Stem the Tide</td></tr>
+<tr><td><strong>4</strong></td><td><strong>Peanut Jig</strong></td><td>3/8, 5/8, 1 oz</td><td>Mid</td><td>Imitative swimmer. Slow-bite specialist.</td><td>Long Tactical Drift, Plan B, Short Tactical</td></tr>
+<tr><td><strong>5</strong></td><td><strong>Sand Eel Peanut</strong></td><td>1.25 oz</td><td>Mid–Deep</td><td>Long-range sand eel match.</td><td>Walk-and-Gun, Long Tactical Drift</td></tr>
+<tr><td><strong>6</strong></td><td><strong>Original 7″</strong></td><td>7″ (1/4–1 oz)</td><td>Top–Mid</td><td>Silent finesse. Last-resort converter.</td><td>Long Tactical Drift, Plan B, Short Tactical</td></tr>
+<tr><td><strong>7</strong></td><td><strong>Slow Tail</strong></td><td>3.5″ pre-rigged</td><td>Mid</td><td>Passive swimmer. Dead-drift specialist.</td><td>Long Tactical Drift, Plan B</td></tr>
+<tr><td><strong>8</strong></td><td><strong>Chug Popper</strong></td><td>3.5″</td><td>Surface</td><td>Micro-bait surface disruptor.</td><td>Classic Feed, Walk-and-Gun</td></tr>
+<tr><td><strong>8</strong></td><td><strong>Pop-N-Fly</strong></td><td>5.5″ + fly</td><td>Surface</td><td>Sound + finesse. Micro-bait closer.</td><td>Classic Feed, Long Tactical Drift</td></tr>
+<tr><td><strong>10</strong></td><td><strong>Swim Plugs</strong></td><td>5.5″ Fatty / 7″ in-line</td><td>Subsurface</td><td>Trolling search + subsurface coverage.</td><td>Trolling Recon, Pacing the Deep Water</td></tr>
+</tbody></table>
+<p><em>Frequency rank reflects how often the lure comes out during albie season, not overall quality. The albie lures in this collection are pulled directly from Capt. Mike’s standard-issue mesh crate system, the same one he brings on every inshore trip. For a full breakdown of the crate, see What Is In the Crate below.</em></p>
+<h2 id="s1">Part 1 · One Crate, One Fish, One Window</h2>
+<p>This is the same mesh crate. Albies and bonito use the narrow end of it, and they use it hard. Everything here casts. There is no jigging section and no trolling spread, because when the window opens you have about ninety seconds and both hands full.</p><figure data-kind="action"><img src="https://ik.imagekit.io/hogylures/albie.Casting.x.ib.x.x.x.x.albiesbone-092_nShu2h-qh.jpg" alt="False Albacore, casting, boat"></figure>
+<p>What changes is not the crate, it is the tolerance. Bass forgive a lot. Albies forgive nothing: wrong size, wrong speed, one heavy landing and the pod is gone. So the sizes below run smaller than anywhere else in the system, the leaders run lighter, and the difference between the 3/8 and the 5/8 matters more than the difference between two whole lures does on bass.</p>
+<p>Bonito ride along with all of it. Same lures, same sizes, same reads. They come earlier, they hold tighter to structure, and they will eat a slower presentation than an albie will. Where that changes the call I have said so in the entry.</p>
+<h2 id="s2">What Is In the Crate</h2>
+<table>
+<thead><tr><th><strong>Rank</strong></th><th><strong>Lure</strong></th><th><strong>Size / Weight</strong></th><th><strong>Colors I Carry</strong></th><th><strong>Rigging</strong></th><th><strong>Where It Lives</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>#1</strong></td><td>Epoxy Jig</td><td>3/8, 5/8, 1.25 oz</td><td>Olive, Bone, Amber, Pink</td><td>In-line single, rear-mounted, on the 5/8 and 1.25 oz (EPOIL.P - In-Line Epoxy Jig). VMC treble, as sold, on the 3/8 oz (EPO.P - Epoxy Jig)</td><td>Mesh Roll-Up</td></tr>
+<tr><td><strong>#2</strong></td><td>Surface Eraser</td><td>4" / 3/4 oz</td><td>Amber, Pink, Bone, Olive</td><td>Inline rear single</td><td>Mesh Roll-Up</td></tr>
+<tr><td><strong>#3</strong></td><td>Heavy Minnow</td><td>1.25, 2 oz</td><td>Olive, Silver, Pink, Green</td><td>Inline rear single</td><td>Mesh Roll-Up</td></tr>
+<tr><td><strong>#4</strong></td><td>Peanut Jig</td><td>3/8, 5/8, 1 oz</td><td>Olive, Silver, Amber</td><td>Inline single</td><td>Mesh Roll-Up</td></tr>
+<tr><td><strong>#5</strong></td><td>Sand Eel Peanut</td><td>1.25 oz</td><td>Albie Crack, Olive</td><td>Inline single</td><td>Mesh Roll-Up</td></tr>
+<tr><td><strong>#6</strong></td><td>Hogy Original 7"</td><td>7"</td><td>Bone, Amber, Pink, Black</td><td>4/0 soft circle or 8/0 weighted swimbait</td><td>Mesh Roll-Up</td></tr>
+<tr><td><strong>#7</strong></td><td>Slow Tail</td><td>3.5" / 3/4 oz</td><td>Bone, Olive, Silver</td><td>Pre-rigged internal head</td><td>Swimbait Wallet</td></tr>
+<tr><td><strong>#8</strong></td><td>Chug Popper</td><td>3.5"</td><td>Pink, Bone, Amber</td><td>Inline single + trailing flag</td><td>Plug box</td></tr>
+<tr><td><strong>#8</strong></td><td>Classic Popper (Pop-N-Fly)</td><td>5.5" / 1 5/8 oz</td><td>Bone, Amber</td><td>Belly treble + trailing flag</td><td>Plug box</td></tr>
+<tr><td><strong>#8</strong></td><td>Protail Fly (Pop-N-Fly)</td><td>Trailer, 18" behind</td><td>Olive, Amber</td><td>Weighted fly trailer</td><td>Mesh Roll-Up</td></tr>
+<tr><td><strong>#10</strong></td><td>OG Swimmer Fatty</td><td>5.5" / 1.5 oz, runs 3 to 5 ft</td><td>Bone, Olive, Amber, Black</td><td>Inline singles or belly treble + flag</td><td>Plug box</td></tr>
+<tr><td><strong>#10</strong></td><td>Swimming Plug, In-Line</td><td>7" / 3.5 oz, runs 12 to 30 ft</td><td>Olive, Albie Crack, Pink, Blue</td><td>Inline singles</td><td>MCRATE.P - Mesh Crate (loose)</td></tr>
+</tbody></table>
+<p><strong><em>Rule of thumb:</em></strong> <em>carry at least two of any size and color that is a key go-to. Albies burn through them, the hot color changes inside a week, and running out of the one that is working ends the trip.</em></p>
+<p>* Mesh roll-ups come in several sizes. See hogylures.com for fit and sizing.</p>
+<h2 id="s3">The Rest of the Kit</h2>
+<table>
+<thead><tr><th><strong>Item</strong></th><th><strong>Qty</strong></th><th><strong>Where It Lives</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Fluorocarbon spool, 12 lb</strong></td><td>1</td><td>Side pouch</td></tr>
+<tr><td><strong>Fluorocarbon spool, 15 lb</strong></td><td>1</td><td>Side pouch</td></tr>
+<tr><td><strong>Fluorocarbon spool, 20 lb</strong></td><td>1</td><td>Side pouch</td></tr>
+<tr><td><strong>Inline single hooks, assorted</strong></td><td>Assorted</td><td>MJB.P - Mesh Jig Bag</td></tr>
+<tr><td><strong>Soft circle hooks, 4/0</strong></td><td>Assorted</td><td>MJB.P - Mesh Jig Bag</td></tr>
+<tr><td><strong>Weighted swimbait hooks, 8/0</strong></td><td>Assorted</td><td>MJB.P - Mesh Jig Bag</td></tr>
+<tr><td><strong>Split rings</strong></td><td>50-pack</td><td>MJB.P - Mesh Jig Bag</td></tr>
+<tr><td><strong>Pliers</strong></td><td>1</td><td>Crate pocket</td></tr>
+<tr><td><strong>Split ring pliers</strong></td><td>1</td><td>Crate pocket</td></tr>
+<tr><td><strong>Scissors</strong></td><td>1</td><td>Crate pocket</td></tr>
+<tr><td><strong>Sunscreen</strong></td><td>1</td><td>Crate pocket</td></tr>
+</tbody></table>
+<h2 id="s4">Conditions to Structure</h2>
+<p>Five functions, and the conditions pick one. Wind decides inside or outside. Tide decides drain or pinning. Tidal energy decides tight or broad. Temperature decides how deep. Structure does not have to match to fish the same way, it has to function the same way, which is why this works anywhere albies run.</p>
+<table>
+<thead><tr><th><strong>The Function</strong></th><th><strong>What Sends You There</strong></th><th><strong>Where to Look</strong></th><th><strong>Where the Cast Goes</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Drains bait</strong></td><td>Back half of the outgoing. Light to moderate wind. The default when the tide is dumping and nothing else has declared itself.</td><td>Pond cuts, harbor mouths, inlets, marsh creeks</td><td>Never the mouth itself. The outflow is an injection point, not the structure. Fish the lane it feeds, down-current, and be sitting on it before it fires.</td></tr>
+<tr><td><strong>Pins bait on hard structure</strong></td><td>Spring tide. Wind against tide. Sharp cooling. And after a four-day blow, when clean water reforms here first.</td><td>Rips, shoals, ridges, lumps, choke points</td><td>Edge casts, up-current, worked across the face. The pinning is on the edge, not in the middle of it.</td></tr>
+<tr><td><strong>Carries bait laterally</strong></td><td>Alongshore wind. Neap tide. A stable multi-day pattern.</td><td>The 10 to 20 ft contour, beachfront troughs, outer bars</td><td>Cast ahead along the line of travel, not at where they just showed. Bait is moving through and you are intercepting it.</td></tr>
+<tr><td><strong>Corrals bait in open water</strong></td><td>Light wind and flat water. No structure bite. Slack, when you are trolling to find the system.</td><td>Temperature breaks and clean-water edges</td><td>In-range intercept. Cast ahead of the direction the pod is running and let them come to it. If they sound, that is the jigging case.</td></tr>
+<tr><td><strong>Shelters bait from wind</strong></td><td>Onshore wind. Two or more days of off-color water out front. Heavy rain.</td><td>Harbors, sounds, back bays, the lee of a headland</td><td>Bait pinned to rocky shoreline. Cast tight and parallel, and work the seam between the wash and the clean water.</td></tr>
+</tbody></table>
+<h2 id="s5">Full Water Column Coverage</h2>
+<p>It is all casting, so the column is shallower than the other dimensions and it moves faster. Albies are usually in the top twenty feet and often in the top five, but they will sound the moment the pressure comes on, and knowing where they went is most of the game.</p>
+<table>
+<thead><tr><th><strong>Level</strong></th><th><strong>What I Reach For</strong></th><th><strong>When It Is the Answer</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>On top</strong></td><td>Chug Popper, Classic Popper with the fly, Surface Eraser burned</td><td>When they are committed up and you want to call the rest of the pod in.</td></tr>
+<tr><td><strong>Just under</strong></td><td>Surface Eraser subsurface, Hogy Original 7", Slow Tail</td><td>The refusal zone. Fish that came up and turned off is the commonest albie miss.</td></tr>
+<tr><td><strong>Mid column</strong></td><td>In-Line Epoxy 5/8, Peanut Jig, Sand Eel Peanut</td><td>Where most of it happens. Counted down and worked back through the lane.</td></tr>
+<tr><td><strong>Down deep</strong></td><td>In-Line Epoxy 1.25 oz counted down, Heavy Minnow 2 oz</td><td>They sounded, or they never came up. Drop it, let it hover, crawl it out.</td></tr>
+</tbody></table>
+<h2 id="s6">My Outfits</h2>
+<table>
+<thead><tr><th><strong>Role</strong></th><th><strong>My Rod</strong></th><th><strong>What It Handles</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Light casting</strong></td><td>7' Medium Spinning (7M)</td><td>12 lb fluoro. Epoxies, peanuts, micro metals. The rod in hand most of the season.</td></tr>
+<tr><td><strong>Standard casting</strong></td><td>7' Medium-Heavy Spinning (7MH)</td><td>15 lb fluoro. 1.25 oz and up, wind days, and anything that has to punch.</td></tr>
+<tr><td><strong>Heavy casting</strong></td><td>HCR7MHM - Hogy System 7' Heavy Hybrid Spinning Rod</td><td>The distance stick when the feed sets up eighty yards off and will not come closer.</td></tr>
+</tbody></table>
+<h2 id="s7">Part 2 · The Lures</h2>
+<p>The following pages break down each lure in the Albie System with complete details on how, when, and where to use them. From retrieve styles and rigging setups to key environmental triggers and structure-based sweet spots, each profile gives you the on-water logic behind the gear. Whether you're building a loadout or troubleshooting a tough bite, use these pages to match your tactics to the moment.</p>
+<h2 id="s8">Hogy Epoxy Jig</h2>
+<p><strong>Role:</strong> High-Control Finesse Specialist | <strong>Frequency Rank:</strong> #1</p>
+<p>Few lures are as ingrained in the albie scene around Cape Cod as the Epoxy Jig. Whether you’re approaching feeds off Monomoy, working Vineyard Sound rips, blind casting long drifts on Nantucket, or picking apart ferry lanes near the Oak Bluffs dock, the Epoxy Jig plays everywhere anchovies and silversides show up. It’s the lure you grab first in most situations, and on many days it’s the only one you need.</p>
+<p>Simple design. All of it matters. Resin-filled, keel-weighted, semi-translucent. It transmits light like live bait, an edge over opaque metal in clear water. The fall is a flutter-glide with a hover pause, small bait stalling mid-column. No jig in the crate holds the zone longer. The entry is almost silent. Albies punish every mistake. This one forgives them and converts.</p>
+<p>Epoxy Jigs shine during calm mornings and mid-season bait transitions, those tricky windows when fish are feeding up high but won’t touch metals or hard plastics. The quiet entry, natural hover, and translucent finish keep you stealthy even when fish are skittish. Whether you’re fishing out of Falmouth Harbor, chasing color calls from the gut of Cuttyhunk, or launching into Oak Bluffs silverside pushes, there’s an Epoxy Jig size that fits the conditions.</p>
+<h3 id="s8-1">Setup</h3>
+<table>
+<thead><tr><th><strong>Size</strong></th><th><strong>Rod</strong></th><th><strong>Leader</strong></th><th><strong>Where It Fits</strong></th><th><strong>Notes</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>3/8 oz</strong></td><td>7’ M</td><td>12 lb fluoro</td><td>Slick calm, micro anchovy, bay anchovy feeds</td><td>Unbeatable from kayak or shore in quiet water</td></tr>
+<tr><td><strong>5/8 oz</strong></td><td>7’ M</td><td>12 lb fluoro</td><td>Mixed anchovy/silverside, classic surface feeds</td><td>Everyday hero, natural hover at standard depths</td></tr>
+<tr><td><strong>1.25 oz</strong></td><td>7’ M or MH</td><td>15 lb fluoro</td><td>Windy days, long slicks, deeper calm feeds</td><td>Still fishes high in the column at this weight</td></tr>
+</tbody></table>
+<p><strong>Rigging:</strong> In-line single, rear-mounted, on the 5/8 and 1.25 oz: EPOIL.P - In-Line Epoxy Jig, sold from 5/8 to 2 oz. The 3/8 oz is EPO.P - Epoxy Jig on its VMC treble, as sold. <strong>Storage:</strong> Roll-up mesh bag, dry, tangle-free, high-volume access. <strong>Key Colors:</strong> Olive, Bone, Amber, Pink.</p>
+<h3 id="s8-2">Why It Works</h3>
+<ul><li><strong>Resin body, semi-translucent:</strong> transmits light like live bait, which opaque metals cannot do in clear water</li>
+<li><strong>Keel weight:</strong> flutter-glide on the fall with a hover pause that reads as a stunned baitfish</li>
+<li><strong>Three weights, one shape:</strong> change range and depth without changing what the fish sees</li>
+<li>In-line single, rear-mounted, on the 5/8 and 1.25 oz (EPOIL.P - In-Line Epoxy Jig). The 3/8 oz is EPO.P - Epoxy Jig on its VMC treble, as sold</li></ul>
+<h3 id="s8-3">Salty Cape System Filters</h3>
+<p><strong>System Role.</strong> The everyday. First cast of most sessions and the diagnostic that tells you what kind of day it is.</p>
+<p><strong>Situational Problems Solved.</strong> Fish up high refusing metal. Bait too small to match with anything that casts. Pressured pods that have seen fifteen boats. Feeds that set up just past comfortable range.</p>
+<p><strong>Environmental Factors (E) Water Temp | Sea State | Wind | Current</strong></p>
+<ul><li><strong>Slick calm under 5 knots:</strong> the 3/8 with a quiet entry, the only thing they will tolerate</li>
+<li><strong>Light onshore 5 to 15:</strong> the cleanest epoxy conditions there are, texture on the surface without losing control</li>
+<li><strong>Back half of the outgoing:</strong> the drain window, fish the lane not the mouth</li>
+<li>After a front, water cleaned up and cooling: step down a size and slow everything</li></ul>
+<p><strong>Observational Factors (O) Bait Presence | Fish Behavior | Sonar | Wildlife</strong></p>
+<ul><li><strong>Nervous water with nothing showing yet:</strong> hover it and let them find it</li>
+<li><strong>Bait dimpling, anchovies or silversides:</strong> match the size and reach past the pod</li>
+<li><strong>Terns picking soft at the surface:</strong> fussy fish, go to the 3/8</li>
+<li>A long slick with the blitz eighty yards out: 1.25 oz, and it still fishes high on arrival</li></ul>
+<p><strong>Structure + Approach.</strong> Drains: cast down-current into the lane. Rips: edge casts, up-current, across the face. Open water: intercept ahead of the pod. Shoreline with bait pinned: tight and parallel, work the seam.</p>
+<h3 id="s8-4">Bait Match</h3>
+<p>The Epoxy Jig covers the core albie forage spectrum. The color lineup shifts every season, sometimes every week, but the platform stays constant.</p>
+<table>
+<thead><tr><th><strong>Bait</strong></th><th><strong>Size Range</strong></th><th><strong>Epoxy Jig Size</strong></th><th><strong>Color</strong></th><th><strong>Notes</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Bay anchovies</strong></td><td>1–2"</td><td>3/8 oz</td><td>Olive, Bone, Amber</td><td>Core early-season match. Translucent body sells it.</td></tr>
+<tr><td><strong>Silversides</strong></td><td>2–4"</td><td>5/8 oz</td><td>Silverside, Bone</td><td>Most common mid-season pairing. The default.</td></tr>
+<tr><td><strong>Sand eels</strong></td><td>3–5"</td><td>5/8 oz or 1.25 oz</td><td>Olive, Amber, Albie Crack</td><td>Longer profile than the Epoxy Jig, speed compensates.</td></tr>
+<tr><td><strong>Peanut bunker</strong></td><td>2–4"</td><td>5/8 oz</td><td>Olive, Amber</td><td>Epoxy Jig works but Peanut Jig is the better shape match.</td></tr>
+<tr><td><strong>Glass minnows</strong></td><td>&lt;1"</td><td>3/8 oz</td><td>Bone</td><td>Smallest forage. Ultra-finesse only.</td></tr>
+<tr><td><strong>Micro squid</strong></td><td>2–3"</td><td>5/8 oz</td><td>Pink, Amber, Bone</td><td>Pink pops in tannin-stained or post-front water.</td></tr>
+</tbody></table>
+<h3 id="s8-5">Situation Fit</h3>
+<p>The Epoxy Jig is in play everywhere, but it’s not doing the same job each time.</p>
+<table>
+<thead><tr><th><strong>Situation</strong></th><th><strong>Size</strong></th><th><strong>What the Epoxy Jig Is Doing</strong></th><th><strong>Retrieve</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Calm morning, nervous water, no visible bait</strong></td><td>3/8 oz</td><td>Hovering just long enough to trigger eats from fish you can’t see yet</td><td>Slow-and-Low, Dead Drift</td></tr>
+<tr><td><strong>Unknown bait, can’t ID the forage</strong></td><td>5/8 oz (neutral color)</td><td>Diagnostic tool. First cast tells you something: follow, swirl, eat, or ignore.</td><td>Reel–Reel–Pause</td></tr>
+<tr><td><strong>Classic feed, albies on surface, bait identified</strong></td><td>Match to bait size</td><td>Matching bait and working the lane. The straightforward play.</td><td>Skippy, Twitch–Pause</td></tr>
+<tr><td><strong>Long slick, blitzes 80 yards out</strong></td><td>1.25 oz</td><td>Reaching the zone and still fishing mid-column on arrival</td><td>Reel–Reel–Pause, Steady Wobble</td></tr>
+<tr><td><strong>Rip edges and seam transitions</strong></td><td>5/8 oz or 1.25 oz</td><td>Finesse and control let you work the edge.</td><td>Dead Drift, Slow-and-Low</td></tr>
+<tr><td><strong>Tidal drop-off, fish holding on the slope</strong></td><td>5/8 oz (counted down)</td><td>Countdown and slow-and-low to fish the drop without spooking the pack</td><td>Slow-and-Low</td></tr>
+<tr><td><strong>Post-feed, blitz just collapsed</strong></td><td>5/8 oz</td><td>Kerplunk it where they just were. Sink 3–8 ft. Crawl it back.</td><td>Slow-and-Low, Dead Drift</td></tr>
+<tr><td><strong>Pressure cooker, 15 boats, hours in</strong></td><td>3/8 oz</td><td>Step down everything. Smallest, softest, slowest.</td><td>Dead Drift, Twitch–Pause</td></tr>
+<tr><td><strong>Wind up, feeds out of finesse range</strong></td><td>n/a</td><td><strong>Switch.</strong> Heavy Minnow or Sand Eel Peanut. The Epoxy Jig can’t get there.</td><td>n/a</td></tr>
+<tr><td><strong>Fish committed to topwater</strong></td><td>n/a</td><td><strong>Switch. Surface Eraser or Chug Popper.</strong> The Epoxy Jig isn’t getting attention on top.</td><td>n/a</td></tr>
+</tbody></table>
+<p><em>The last two rows are the “put it down” signals. When the Epoxy Jig stops producing, those are the exits.</em></p>
+<h3 id="s8-6">Retrieve Modes</h3>
+<p>The Epoxy Jig’s resin body and keel weight give it unusually wide retrieve range for a jig. It can skip, hover, dart, glide, and dead-drift, all without re-rigging. That versatility is why it’s #1. Most sessions start with Reel–Reel–Pause as a search mode, then adjust based on what the fish tell you.</p>
+<table>
+<thead><tr><th><strong>Retrieve</strong></th><th><strong>Rod Tip</strong></th><th><strong>Input</strong></th><th><strong>Reel</strong></th><th><strong>Effect</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Skippy</strong></td><td>High (11 o’clock)</td><td>Quick wrist flicks</td><td>Fast bursts</td><td>Skips like panic bait. Built for active blitzes.</td></tr>
+<tr><td><strong>Twitch–Pause</strong></td><td>Neutral (9 o’clock)</td><td>Sharp snaps, long pause</td><td>Medium</td><td>Flutter-drop triggers trailing fish.</td></tr>
+<tr><td><strong>Slow-and-Low</strong></td><td>Low (8 o’clock)</td><td>Let it fall, minimal reeling</td><td>Minimal</td><td>Hover near bottom. Triggers lethargic or pressured fish.</td></tr>
+<tr><td><strong>Dead Drift</strong></td><td>Slightly high</td><td>Soft lifts</td><td>Minimal</td><td>Fly-style swing with current. Zero aggression.</td></tr>
+<tr><td><strong>Reel–Reel–Pause</strong></td><td>Low</td><td>Three cranks, full stop</td><td>Medium</td><td>Dart–pause–trigger. Default search retrieve.</td></tr>
+<tr><td><strong>Steady Wobble</strong></td><td>Low</td><td>None</td><td>Consistent</td><td>Long glide, natural tracking. Good search mode.</td></tr>
+</tbody></table>
+<p><strong>Color Selection.</strong> Start Olive. Amber on anchovies and when it is stained or post-front, Bone in low light. Pink when nothing natural is getting a look. The hot color moves every season and sometimes every week, so ask somebody who fished yesterday.</p>
+<p><strong>What It Replaces / Overlaps.</strong> Overlaps with the Peanut Jig and the Heavy Minnow. Better than the Peanut when you need range, better than the Minnow when the fish are fussy. Falls short once the wind is up past what the 1.25 can punch.</p>
+<h3 id="s8-7">Common Mistakes</h3>
+<ul><li><strong>Fishing one weight.</strong> The 3/8 and the 1.25 are different lures.</li>
+<li><strong>Retrieving it at one speed.</strong> It skips, hovers, darts and drifts, all without re-rigging.</li>
+<li>Staying on it after the two exit signals: wind out of finesse range, or fish committed on top.</li></ul>
+<h3 id="s8-8">Rotate With</h3>
+<ul><li><strong>Peanut Jig:</strong> profile change when they want a fuller body</li>
+<li><strong>Heavy Minnow:</strong> distance and depth change when the wind comes up</li>
+<li><strong>Surface Eraser:</strong> presentation change when they commit on top</li></ul>
+<h3 id="s8-9">From the Crate</h3>
+<p>It’s not always ideal living so close to the boat ramp during albie season. And because of that... I swear, I must be on some kind of watch list with the Falmouth PD.</p>
+<p>Every year, like clockwork, the albies shift their hot color. Usually two or three are in play each season. Last year it was bone, silver, and amber. Probably tracking silversides and bay anchovies.</p>
+<p>Falmouth is ground zero for a lot of albie water, you can head east to Hyannis, keep going to Monomoy (1 hour tops), buzz over to the Vineyard, or fish Buzzards and Vineyard Sound right here. And with our jigging pro staff running six people on a boat, with maybe a T-top and some shut bails involved, we burn through a lot of Epoxy Jigs.</p>
+<p>So pretty much my entire pro staff is splashing one mile from my house multiple times per week. I am close. Too close, according to my wife.</p>
+<p>How do I know when a color shifts? I get the ding… ding… ding… at 4:45 a.m. Often Capt. Terry Nugent is first, he’s always the earliest. If it was good, I get the ding… ding… ding… again at 5 or 6 p.m. The last one is usually Hairball. He fishes the latest.</p>
+<p><strong>The texts always start the same:</strong> “Hey Hogy… how are you? Quick question… you wouldn’t happen to have any (X color) (Y size) laying around? I’m in desperate status.” Then the follow-ups: “I’m here early in my trailer.” “Still around in my trailer.” “Would you mind if…”</p>
+<p><strong>I always give the same response:</strong> “...sounds like you need a re-up.” Because it looks exactly like that. I grab a few from my mesh crate, toss them in a sandwich bag or an old Amazon box, whatever’s lying around in this crazy garage. I roll up in the truck, hop out, drop a bag into their tailgate, a quick-hit chat, handshake… and off we go.</p>
+<p><strong>“Albie Crack.”</strong></p>
+<h2 id="s9">Hogy Surface Eraser</h2>
+<p><strong>Role:</strong> Swiss Army Plug for Uncertain Feeds | <strong>Frequency Rank:</strong> #2</p>
+<p>The Surface Eraser earns its keep when topwater patterns get weird. Whether you’re casting into ghost blitzes off Monomoy, blind-drifting Vineyard Sound slicks, or probing spooky pods near Hedge Fence, this plug shifts between topwater noise, subsurface glide, still-needle suspension, and dead drift, all without re-rigging.</p>
+<p>The design is a very simple micro pencil popper with a rounded nose, paired with a carefully designed weighting system for casting distance, swimming action, and top-to-bottom balance. Tail-weighted with an internal balance system that keeps the belly always down. It casts like a jig, swims like a softbait, and responds to speed, twitch, or glide like a plug. Three lures in one.</p>
+<p>Albies that refuse traditional pencil poppers often fall for the Eraser’s soft-glide profile, especially on calm mornings or post-feed resets. It’s the only lure in the crate that can effectively fish topwater, subsurface, needle-style glide, and dead-drift swing all in a single cast. When fish are picky, pressured, or behaving oddly, the Eraser gives you more retrieve personalities than anything else in the bag.</p>
+<h3 id="s9-1">Setup</h3>
+<table>
+<thead><tr><th><strong>Size</strong></th><th><strong>Weight</strong></th><th><strong>Rod</strong></th><th><strong>Leader</strong></th><th><strong>Where It Fits</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>4″</strong></td><td>3/4 oz</td><td>7’ M</td><td>12 lb fluoro</td><td>Primary albie size. Micro-bait to small silverside. Casts a mile even in wind.</td></tr>
+</tbody></table>
+<p><strong>Rigging:</strong> Inline rear single only. <strong>Storage:</strong> Mesh roll-up. <strong>Key Colors:</strong> Amber, Pink, Bone, Olive.</p>
+<h3 id="s9-2">Why It Works</h3>
+<ul><li><strong>Slim pencil profile:</strong> reads as a silverside or a sand eel without overselling the size</li>
+<li><strong>Internal ballast:</strong> casts into wind and holds its track in chop where soft baits fold</li>
+<li><strong>Through-wire:</strong> survives blues and bonito teeth that bite an Original in half</li>
+<li><strong>Works on top and just under:</strong> two lures in one, which is why it is rank #2</li></ul>
+<h3 id="s9-3">Salty Cape System Filters</h3>
+<p><strong>System Role.</strong> The shape-shifter. The answer when you cannot tell what kind of feed it is yet.</p>
+<p><strong>Situational Problems Solved.</strong> Feeds that will not declare themselves. Fish that refuse both metal and topwater. Wind that takes finesse off the table. Distance you cannot reach with an epoxy.</p>
+<p><strong>Environmental Factors (E) Water Temp | Sea State | Wind | Current</strong></p>
+<ul><li><strong>Heavy wind over 20 knots:</strong> it still casts and still tracks, which almost nothing else does</li>
+<li><strong>Chop with an onshore push:</strong> the wake stays findable in whitecaps</li>
+<li><strong>Slick calm:</strong> work it subsurface with a soft twitch, not on top</li>
+<li><strong>Wind against tide on a rip:</strong> hold the line across the face</li></ul>
+<p><strong>Observational Factors (O) Bait Presence | Fish Behavior | Sonar | Wildlife</strong></p>
+<ul><li><strong>Fish showing briefly and sounding:</strong> cover the area and let them find it</li>
+<li>Multi-boil across a wide area with no single target</li>
+<li><strong>Lazy rolls and single pops:</strong> slow it and keep it just under</li>
+<li>Bait sprayed thin and moving fast down a lane</li></ul>
+<p><strong>Structure + Approach.</strong> Rips: across the face, never down the seam. Lateral lanes: cast ahead along the line of travel. Open water: burn it through the middle of a moving pod. Drains: down-current in the lane, subsurface.</p>
+<h3 id="s9-4">Bait Match</h3>
+<p>The Surface Eraser imitates multiple bait types in a single retrieve, anchovy twitch, peanut skip, bunker glide. Its hybrid action covers a wider forage range than any single-purpose plug.</p>
+<table>
+<thead><tr><th><strong>Bait</strong></th><th><strong>Size Range</strong></th><th><strong>Color</strong></th><th><strong>Retrieve Style</strong></th><th><strong>Notes</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Silversides</strong></td><td>2–4″</td><td>Bone</td><td>Walk-the-Dog, Needle</td><td>Most common pairing. The default.</td></tr>
+<tr><td><strong>Bay anchovies</strong></td><td>1–2″</td><td>Amber, Olive</td><td>Subsurface Twitch</td><td>Small profile sells it. Slow the retrieve.</td></tr>
+<tr><td><strong>Peanut bunker</strong></td><td>2–4″</td><td>Amber, Pink</td><td>Walk-the-Dog, Reel–Reel–Pause</td><td>Skip-and-glide mimics a panicked peanut.</td></tr>
+<tr><td><strong>Sand eels</strong></td><td>3–5″</td><td>Olive</td><td>Needle, Dead Drift</td><td>Long, straight glide matches the profile.</td></tr>
+<tr><td><strong>Glass minnows</strong></td><td>&lt;1″</td><td>Bone, Amber</td><td>Subsurface Twitch</td><td>Slow and subtle. Let the pause work.</td></tr>
+</tbody></table>
+<h3 id="s9-5">Situation Fit</h3>
+<p>The Surface Eraser is in play across most casting approaches, but it shifts personality in each one.</p>
+<table>
+<thead><tr><th><strong>Situation</strong></th><th><strong>What the Eraser Is Doing</strong></th><th><strong>Retrieve</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Active surface feed, visible bait</strong></td><td>Walk-the-dog through the lane. Classic topwater play.</td><td>Walk-the-Dog</td></tr>
+<tr><td><strong>Fish blowing up but not committing on poppers</strong></td><td>Soft glide just under the surface. Mimics wounded bait.</td><td>Subsurface Twitch</td></tr>
+<tr><td><strong>Ghost blitzes, fish showing then vanishing</strong></td><td>Long casts to fast-moving pods without blowing the school</td><td>Reel–Reel–Pause</td></tr>
+<tr><td><strong>Calm morning, spooky fish, soft feeds</strong></td><td>Still-needle suspend. Kill the retrieve and let it sit.</td><td>Needle</td></tr>
+<tr><td><strong>Rip seams, outflow edges, tide transitions</strong></td><td>Dead drift on the swing. Current does the work.</td><td>Dead Drift</td></tr>
+<tr><td><strong>Bait overload, thick bait, choosy fish</strong></td><td>Burn-and-glide to stand out without over-flashing</td><td>Walk-the-Dog (fast)</td></tr>
+<tr><td><strong>Post-feed, blitz just sank</strong></td><td>Suspend it where they were. Needle glide just under the surface.</td><td>Needle, Dead Drift</td></tr>
+<tr><td><strong>Pressure scenario, 15 boats throwing the same lure</strong></td><td>Unique movement breaks the pattern. Nothing else swims like this.</td><td>Subsurface Twitch</td></tr>
+<tr><td><strong>Fish deep, need weight to reach the column</strong></td><td>n/a</td><td><strong>Switch.</strong> In-Line Epoxy Jig counted down or Heavy Minnow.</td></tr>
+<tr><td><strong>Fish locked on loud topwater</strong></td><td>n/a</td><td><strong>Switch. Chug Popper for committed poppers.</strong></td></tr>
+<tr><td><strong>Wind brutal, need pure distance</strong></td><td>n/a</td><td><strong>Switch.</strong> Heavy Minnow outranges it.</td></tr>
+</tbody></table>
+<p><em>The last three rows are the exit signals. The Eraser covers a lot of ground, but when it can’t reach, can’t sink, or can’t compete with a dedicated popper, those are the switches.</em></p>
+<h3 id="s9-6">Retrieve Modes</h3>
+<p>The Surface Eraser’s internal balance system gives it more retrieve personalities than any other lure in the crate. Each one changes what the lure is doing in the water, topwater, subsurface, suspend, drift, without re-rigging. That’s the whole point.</p>
+<table>
+<thead><tr><th><strong>Retrieve</strong></th><th><strong>Rod Tip</strong></th><th><strong>Input</strong></th><th><strong>Reel</strong></th><th><strong>Effect</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Walk-the-Dog</strong></td><td>High (10–11 o’clock), Drop tip as lure gets closer to the boat.</td><td>Rhythmic side-to-side twitches</td><td>Slow, manage slack</td><td>Glides and carves like an erratic baitfish on top.</td></tr>
+<tr><td><strong>Reel–Reel–Pause</strong></td><td>Low (8–9 o’clock)</td><td>Minimal, focus on reel cadence</td><td>Fast bursts + stop</td><td>Darts and stalls. Separates from thick bait.</td></tr>
+<tr><td><strong>Subsurface Twitch</strong></td><td>Slightly low (9 o’clock)</td><td>Sharp twitches on slack line</td><td>Slow to medium</td><td>Pulses and glides subsurface. Picky fish eat it.</td></tr>
+<tr><td><strong>Dead Drift</strong></td><td>Mid (10 o’clock)</td><td>Minimal, occasional soft pulses</td><td>Barely reel</td><td>Tail wag on the swing. Deadly on tide resets.</td></tr>
+<tr><td><strong>Needle</strong></td><td>Neutral (9 o’clock)</td><td>None, straight retrieve</td><td>Ultra-slow and steady</td><td>Suspends and glides mid-column. Shines in clear, calm water.</td></tr>
+</tbody></table>
+<p><strong>Color Selection.</strong> Bone is the default and the low-light call. Amber when it is stained, Pink as the attractor.</p>
+<p><strong>What It Replaces / Overlaps.</strong> Overlaps with the Chug Popper and the Original. Better than the Chug when they will not commit fully on top, better than the Original any time there is wind. Gives way in dead calm on pressured fish, which is Original water.</p>
+<h3 id="s9-7">Common Mistakes</h3>
+<ul><li><strong>Working it like a popper.</strong> The commotion is the track, not a splash.</li>
+<li><strong>Only fishing it on top.</strong> Half its value is the subsurface twitch.</li>
+<li><strong>Reaching for it first in slick calm.</strong> That is the epoxy's water.</li></ul>
+<h3 id="s9-8">Rotate With</h3>
+<ul><li><strong>Chug Popper:</strong> profile change when they want sound</li>
+<li><strong>In-Line Epoxy Jig:</strong> finesse change when they get picky</li>
+<li><strong>Heavy Minnow:</strong> depth change when they sound</li></ul>
+<h3 id="s9-9">From the Crate</h3>
+<p>Over the years of running Hogy Lures, I’ve seen a few breakaway “instant classic” hits. Usually, I can feel them before launch. But the Surface Eraser was a surprise.</p>
+<p>It started as a “just for me” project, part of our 1/n system. We launch ten things, maybe one or two stick. Shops didn’t care. The pro staff wasn’t hyped. Ross gave me a lukewarm “OK...” We brought them in for the spring, but never launched them. Too busy. They sat in boxes almost a year before we released them. I was the only one using them, but with growing optimism.</p>
+<p>Then came that glassy film day in front of Nobska, ripping tide, fish ghosting, albies that were impossible to catch. Hard to reach. Driving everyone nuts. Luckily, I had a few on board. Light braid. Amber Surface Eraser. I could reach them. They crushed it. I tried every retrieve, walked it, twitched it, dead-sticked it. And then it clicked.</p>
+<p>I was fishing with my friend Dave Wasserman, who’s been really good luck at Hogy HQ and a regular on shoots ever since. We filmed it, the clip went viral, and we sold out in 18 hours. That was supposed to be a year’s supply. Three years later, we’ve got multiple sizes and colors. It’s a staple.</p>
+<p>I even broke my crate rule for this one: one in, no out. It’s truly a new capability, not just an improvement. Funny how something that started as an on-purpose misfit, a favor from me to me, became the one lure I never leave behind and almost always have rigged on a rod.</p>
+<h2 id="s10">Hogy Heavy Minnow</h2>
+<p><strong>Role:</strong> Distance Puncher and Chop Warrior | <strong>Frequency Rank:</strong> #3</p>
+<p>The Heavy Minnow is built for those brutal albie days, wind in your face, sketchy feeds 100 yards out, and boats rolling in tight drifts. When fish are pushing fast, hugging structure, or holding deeper in tide, this jig punches through it all.</p>
+<p>Dense lead-core body, keel-weighted, aerodynamic. It punches through headwinds without planing off or bouncing. The 2 oz version casts a spool’s worth of braid in a dead crosswind. It’s compact, short, and deceptively dense, a fat little frame, small profile, heavy for its size. From the side, it’s tiny. No action, no flutter, but it tracks straight on retrieve and falls with a quick slash-and-flutter. This is a speed jig. It wants to move.</p>
+<p>Whether you’re blind bombing outer Buzzards Bay or chasing blitzes off Vineyard Sound in afternoon chop, the Heavy Minnow gives you reach, speed, and tracking in one small, deadly profile. It covers more water with less splash and stays in the zone longer at distance. It’s the jig you throw when others wash out.</p>
+<h3 id="s10-1">Setup</h3>
+<table>
+<thead><tr><th><strong>Size</strong></th><th><strong>Rod</strong></th><th><strong>Leader</strong></th><th><strong>Where It Fits</strong></th><th><strong>Notes</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>1.25 oz</strong></td><td>7’ MH</td><td>15 lb fluoro</td><td>Mid-weight workhorse. Wind to moderate chop.</td><td>Go-to when Epoxy Jig can’t reach</td></tr>
+<tr><td><strong>2 oz</strong></td><td>7’ MH</td><td>15 lb fluoro</td><td>Distance bomber. Heavy wind, deep rips.</td><td>The fat, ugly one. Unstoppable.</td></tr>
+</tbody></table>
+<p><strong>Rigging:</strong> Inline single, rear-mounted. <strong>Storage:</strong> Mesh roll-up bag. <strong>Key Colors:</strong> Olive, Silver, Pink, Green.</p>
+<h4 id="s10-1-1">Micro Metals</h4>
+<p>The Heavy Minnow also comes in 1/2 oz and 3/4 oz, the micro metals. These won't replace the Epoxy Jig in finesse scenarios, but they solve a specific problem: calm water where you need more distance than a 3/8 oz Epoxy Jig can deliver without stepping up to a full-sized jig. They cast farther than a light Epoxy Jig in a smaller profile. What you give up is the Epoxy Jig's hover action and translucent body. What you gain is reach. On greasy calm mornings when the feeds are just out of finesse range, the micro metals bridge the gap.</p>
+<table>
+<thead><tr><th><strong>Size</strong></th><th><strong>Rod</strong></th><th><strong>Leader</strong></th><th><strong>Where It Fits</strong></th><th><strong>Trade-Off vs. Epoxy Jig</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>1/2 oz</strong></td><td>7' M</td><td>12 lb fluoro</td><td>Calm wind, longer cast needed, small profile feeds</td><td>More distance, less hover and translucency</td></tr>
+<tr><td><strong>3/4 oz</strong></td><td>7' M</td><td>12 lb fluoro</td><td>Light breeze, medium-range feeds, slightly deeper column</td><td>Splits the difference between micro finesse and power casting</td></tr>
+</tbody></table>
+<h3 id="s10-2">Why It Works</h3>
+<ul><li><strong>Dense compact body:</strong> the longest cast in the crate per inch of profile</li>
+<li><strong>Paddle tail on a metal head:</strong> thump plus a fast sink rate, which small jigs cannot do</li>
+<li><strong>Cuts wind:</strong> the answer on days that take everything else off the table</li>
+<li><strong>Two weights:</strong> 1.25 for reach, 2 oz for reach and depth together</li></ul>
+<h3 id="s10-3">Salty Cape System Filters</h3>
+<p><strong>System Role.</strong> The wind beater. When distance or depth is the problem and finesse has quit.</p>
+<p><strong>Situational Problems Solved.</strong> Blitzes beyond casting range. Wind that kills epoxies. Fish that sounded and will not come back up. Fast-moving pods along a beach.</p>
+<p><strong>Environmental Factors (E) Water Temp | Sea State | Wind | Current</strong></p>
+<ul><li><strong>Heavy wind over 20 knots:</strong> this is its day</li>
+<li><strong>Wind against tide on a rip:</strong> get down and hold the seam</li>
+<li><strong>Strong current in a drain lane:</strong> the 2 oz stays in the zone</li>
+<li><strong>Cooling water late season:</strong> fish deeper, and this reaches them</li></ul>
+<p><strong>Observational Factors (O) Bait Presence | Fish Behavior | Sonar | Wildlife</strong></p>
+<ul><li>A blitz eighty yards out and moving away</li>
+<li>Fish showing once and sounding hard</li>
+<li>Marks under the bait with nothing breaking</li>
+<li>Whitecaps hiding everything smaller</li></ul>
+<p><strong>Structure + Approach.</strong> Open water: intercept, and lead them further than feels right. Rips: up-current and down the slope. Lateral lanes: cast ahead along the contour. Drains: down-current, deeper in the lane than the epoxy fishes.</p>
+<h3 id="s10-4">Bait Match</h3>
+<p>The Heavy Minnow matches fast-moving, deep-traveling forage. Its compact density mimics bait that’s moving with purpose, not hovering.</p>
+<table>
+<thead><tr><th><strong>Bait</strong></th><th><strong>Size Range</strong></th><th><strong>HM Size</strong></th><th><strong>Color</strong></th><th><strong>Notes</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Bay anchovies</strong></td><td>1–2″</td><td>1/2 oz</td><td>Olive, Silver</td><td>Micro metal. Outranges Epoxy Jig 3/8 in calm water.</td></tr>
+<tr><td><strong>Silversides</strong></td><td>2–4″</td><td>3/4 oz or 1.25 oz</td><td>Silver, Olive</td><td>3/4 oz for calm; 1.25 oz when wind picks up.</td></tr>
+<tr><td><strong>Small butterfish</strong></td><td>2–3″</td><td>3/4 oz or 1.25 oz</td><td>Silver, Green</td><td>Compact shape is close. Speed sells it.</td></tr>
+<tr><td><strong>Sand eels</strong></td><td>3–5″</td><td>1.25 oz</td><td>Olive, Green</td><td>Works but Sand Eel Peanut is the better shape match.</td></tr>
+<tr><td><strong>Juvenile herring</strong></td><td>3–5″</td><td>1.25 or 2 oz</td><td>Silver, Olive</td><td>Closest shape and speed match. The primary pairing.</td></tr>
+<tr><td><strong>Peanut bunker</strong></td><td>2–4″</td><td>3/4 oz or 1.25 oz</td><td>Olive, Pink</td><td>Chaos feeds. Reaction strikes, not imitation.</td></tr>
+<tr><td><strong>Glass minnows</strong></td><td>&lt;1″</td><td>1/2 oz</td><td>Olive, Silver</td><td>Micro metal at distance. Epoxy Jig is still the better imitator.</td></tr>
+</tbody></table>
+<h3 id="s10-5">Situation Fit</h3>
+<p>The Heavy Minnow is a conditions lure, it comes out when the weather or the distance demands it, not when the bait does.</p>
+<table>
+<thead><tr><th><strong>Situation</strong></th><th><strong>Size</strong></th><th><strong>What the Heavy Minnow Is Doing</strong></th><th><strong>Retrieve</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Wind 15+ kts, feeds visible but out of Epoxy Jig range</strong></td><td>1.25 oz</td><td>Punching through headwind to reach the zone</td><td>Fast Reel, Reel–Reel–Pause</td></tr>
+<tr><td><strong>Blitzes 100+ yards out, fast-moving pods</strong></td><td>2 oz</td><td>Distance bomber. Get there first, fish it fast.</td><td>Skippy, Fast Reel</td></tr>
+<tr><td><strong>Mid-tide rips, Hedge Fence, The Hooter</strong></td><td>1.25 oz</td><td>Fishes clean through current without blowing out</td><td>Steady Wobble, Reel–Reel–Pause</td></tr>
+<tr><td><strong>Afternoon chop, deteriorating conditions</strong></td><td>1.25 oz</td><td>Insurance lure. When the finesse window closes, this opens.</td><td>Reel–Reel–Pause</td></tr>
+<tr><td><strong>Mixed-species open water, macks, blues, rogues</strong></td><td>2 oz</td><td>Draws hits from everything. Not subtle, just effective.</td><td>Fast Reel, Skippy</td></tr>
+<tr><td><strong>Blind bombing, no surface signs, searching</strong></td><td>2 oz</td><td>Cover ground. Cast far, reel fast, repeat.</td><td>Fast Reel</td></tr>
+<tr><td><strong>Water goes calm, fish get spooky</strong></td><td>n/a</td><td><strong>Switch.</strong> In-Line Epoxy Jig or Surface Eraser. Splash is too heavy.</td><td>n/a</td></tr>
+<tr><td><strong>Fish on true micro-bait</strong></td><td>n/a</td><td><strong>Switch.</strong> Epoxy Jig 3/8 oz. Too big for the profile.</td><td>n/a</td></tr>
+<tr><td><strong>Fish suspended and slow</strong></td><td>n/a</td><td><strong>Switch.</strong> Peanut Jig or Slow Tail. This jig doesn’t hover.</td><td>n/a</td></tr>
+</tbody></table>
+<p><em>The last three rows are the exit signals. The Heavy Minnow solves distance and conditions, but when the problem is finesse, stealth, or profile, it’s the wrong tool.</em></p>
+<h3 id="s10-6">Retrieve Modes</h3>
+<p>The Heavy Minnow wants speed. Its dense body tracks straight and cuts current, but it doesn’t hover or flutter like the Epoxy Jig. The retrieve range is narrower, fast to medium, but within that range, it’s relentless.</p>
+<table>
+<thead><tr><th><strong>Retrieve</strong></th><th><strong>Rod Tip</strong></th><th><strong>Input</strong></th><th><strong>Reel</strong></th><th><strong>Effect</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Skippy</strong></td><td>High (11 o’clock)</td><td>Quick wrist twitches</td><td>Fast bursts</td><td>Imitates fleeing bait. Great for blitz reaction strikes.</td></tr>
+<tr><td><strong>Twitch–Pause</strong></td><td>Neutral (9 o’clock)</td><td>Two sharp snaps, long pause</td><td>Medium</td><td>Mid-column slash-drop that triggers followers.</td></tr>
+<tr><td><strong>Slow-and-Low</strong></td><td>Low (8 o’clock)</td><td>Let it drop naturally</td><td>Very slow</td><td>Subtle hover at depth. Deadly on pressured fish in current.</td></tr>
+<tr><td><strong>Reel–Reel–Pause</strong></td><td>Low</td><td>None</td><td>Three turns, then stop</td><td>Dart–stall–dart imitates bait on edge.</td></tr>
+</tbody></table>
+<p><strong>Color Selection.</strong> Olive first. Silver in the sun, Green in deeper or greener water, Pink as the attractor.</p>
+<p><strong>What It Replaces / Overlaps.</strong> Overlaps with the Epoxy at the top of its range. Better than it in wind or depth. Skip it on true micro bait, where the profile is too much lure.</p>
+<h3 id="s10-7">Common Mistakes</h3>
+<ul><li>Throwing it at small bait because the wind is up. Wrong problem, wrong fix.</li>
+<li><strong>Fishing it high.</strong> It earns its keep on the countdown.</li>
+<li>Forgetting it jigs vertically when they sound.</li></ul>
+<h3 id="s10-8">Rotate With</h3>
+<ul><li>In-Line Epoxy Jig 1.25 oz: finesse change once the wind lays down</li>
+<li><strong>Sand Eel Peanut:</strong> profile change when the forage goes slim</li>
+<li><strong>Micro metals:</strong> size change when the bait is tiny and the wind is not</li></ul>
+<h3 id="s10-9">From the Crate</h3>
+<p>The Heavy Minnow is a quiet staple here at Hogy. Funny, nobody really talks about them. You don’t see giant 72-unit-per-size/color orders like you do with the Epoxy Jigs or Surface Erasers, but they’re on almost every single order. They just stack up.</p>
+<p>The original 1.25 oz Heavy Minnow mold came from us pouring a lead version of the 3/8 oz Epoxy Jig, a kind of “double wide” design. What came out was a thick, stocky chunk of metal. It caught fish. It cast a mile. But man, the thing was ugly. That always bothered me. So I stretched it out a little to “pretty it up.”</p>
+<p>That’s when I learned it is possible to hear a lot about Heavy Minnows. People were pissed. Luckily, we had some of the old chunky ones in surplus, that held off the mutiny just long enough for us to backtrack the molds. To this day, we still make that same fat, ugly 2 oz version.</p>
+<p>My favorite Heavy Minnow story involves the 2 oz version. I was out fishing with my longtime friend and intern, John Burns. (Intern is an inside joke. John is a highly successful entrepreneur and venture capitalist who’s given me some of the best business guidance I’ve ever gotten. He’s one of the only guys I know who can put on a spreadsheet presentation in the morning and rip albies all afternoon.)</p>
+<p>We were off Oak Bluffs on a windy day. Albies were up, but the feeds were small, scattered, and just out of reach. John was doing his best with the Epoxy Jig, but struggling to get there. What he didn’t know was that I had a couple 2 oz Heavy Minnows on me. Quietly, without a word, I tied one on and started absolutely hammering fish.</p>
+<p>I didn’t gloat, didn’t say a thing, just kept casting and landing, one after another. From his side of the boat, the lure looked like an Epoxy Jig, so he didn’t question it, at first. That was the fun of it. When he finally came over, eyes squinting, trying to make out what I was throwing, the look on his face was worth every fish I’d caught.</p>
+<p>Its effectiveness makes total sense. It’s rare to get a 2 oz lure in such a small profile. It’s basically a solid rectangle. From the side, it’s tiny. No action, no flutter, but it casts a spool’s worth of braid and it gets there. And sometimes, that’s all that matters.</p>
+<h2 id="s11">Hogy Peanut Jig</h2>
+<p><strong>Role:</strong> Imitative Swimmer for Finesse Bites | <strong>Frequency Rank:</strong> #4</p>
+<p>The Peanut Jig shines when albies go subtle. You’re blind casting into soft tide seams, working scattered surface marks, or drifting inside harbor channels. Fish are suspended mid-column, cruising between feeds, or sulking after a blitz collapsed. Nothing fast is working.</p>
+<p>With their thick, tall bodies and mid-body ridgeline, Peanut Jigs create a natural wobble and flash at slow speeds. The tall, keel-weighted body creates a horizontal fall that mimics a stunned peanut bunker, no lure in the crate falls this naturally. Cast, point your rod at 45 degrees, and reel slow. They do the rest.</p>
+<p>This jig gives you time in the strike zone, finesse in the fall, and unmatched realism at slow speeds. It fills the gap between metal and soft plastics when albies need realism without flash. When conditions call for special agents, you reach for The Fixer.</p>
+<h3 id="s11-1">Setup</h3>
+<table>
+<thead><tr><th><strong>Size</strong></th><th><strong>Rod</strong></th><th><strong>Leader</strong></th><th><strong>Where It Fits</strong></th><th><strong>Notes</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>3/8 oz</strong></td><td>7’ M</td><td>12 lb fluoro</td><td>Smallest bait, calm slicks, kayak</td><td>Ultra-finesse. Micro scenarios.</td></tr>
+<tr><td><strong>5/8 oz</strong></td><td>7’ M</td><td>12 lb fluoro</td><td>Outgoing tides, harbor push-outs, suspended bait</td><td>Core size. Natural wobble at standard depths.</td></tr>
+<tr><td><strong>1 oz</strong></td><td>7’ M</td><td>12 lb fluoro</td><td>Current seams, slope zones, deeper suspensions</td><td>Built for deeper water, moderate wind.</td></tr>
+</tbody></table>
+<p><strong>Rigging:</strong> Inline single only, streamlined glide and quick release. <strong>Storage:</strong> Mesh roll-up preferred, jigs don’t tangle, tails stay clean. <strong>Key Colors:</strong> Silver, Amber (3/8 and 5/8 oz), Olive (1 oz).</p>
+<h3 id="s11-2">Why It Works</h3>
+<ul><li><strong>Compact bucktail-style body:</strong> reads as one whole small baitfish</li>
+<li><strong>Slow fall:</strong> hangs in the strike zone where a dense metal is already past them</li>
+<li><strong>Finished bodies:</strong> you match the forage color for color</li>
+<li>Fishes clean on light leader, which is most of why it converts</li></ul>
+<h3 id="s11-3">Salty Cape System Filters</h3>
+<p><strong>System Role.</strong> The fixer. What goes on when they have refused everything else and you need a close look to work in your favor.</p>
+<p><strong>Situational Problems Solved.</strong> Fish that inspect and turn off. Micro bait in glass-clear water. Late-season pressure on a pod that has been fished all week.</p>
+<p><strong>Environmental Factors (E) Water Temp | Sea State | Wind | Current</strong></p>
+<ul><li><strong>Slick calm:</strong> the primary window</li>
+<li><strong>Clear water on a bright day:</strong> it survives the scrutiny</li>
+<li><strong>Slack and the turn:</strong> it works when nothing is moving</li>
+<li>Light onshore with just enough texture to hide the leader</li></ul>
+<p><strong>Observational Factors (O) Bait Presence | Fish Behavior | Sonar | Wildlife</strong></p>
+<ul><li>Fish sipping quietly on top</li>
+<li>Bait dimpling with fish picking through it</li>
+<li>Terns hovering low and not committing</li>
+<li>Nervous water that will not turn into a boil</li></ul>
+<p><strong>Structure + Approach.</strong> Drains: dead drift it in the lane on the ebb. Shoreline with bait pinned: tight, parallel, and slow through the seam. Open water: cast ahead and let it hang. Rips: fish the slack side.</p>
+<h3 id="s11-4">Bait Match</h3>
+<p>The Peanut Jig’s tall, narrow profile is purpose-built for compact forage. It’s the closest shape match to peanut bunker in the crate, and the horizontal fall sells it.</p>
+<table>
+<thead><tr><th><strong>Bait</strong></th><th><strong>Size Range</strong></th><th><strong>PJ Size</strong></th><th><strong>Color</strong></th><th><strong>Notes</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Peanut bunker</strong></td><td>2–4″</td><td>1 oz</td><td>Olive</td><td>The primary match. Horizontal fall is a dead ringer.</td></tr>
+<tr><td><strong>Bay anchovies</strong></td><td>1–2″</td><td>3/8 oz</td><td>Amber</td><td>Dumb luck, launched the color, it hit instantly.</td></tr>
+<tr><td><strong>Silversides</strong></td><td>2–4″</td><td>5/8 oz</td><td>Silver</td><td>Not a perfect shape match but the color carries it.</td></tr>
+<tr><td><strong>Juvenile squid</strong></td><td>2–3″</td><td>5/8 oz</td><td>Amber</td><td>Tall profile is close enough. Slow retrieve sells it.</td></tr>
+<tr><td><strong>Glass minnows</strong></td><td>&lt;1″</td><td>3/8 oz</td><td>Amber</td><td>Micro scenarios. Count it down, barely reel.</td></tr>
+</tbody></table>
+<h3 id="s11-5">Situation Fit</h3>
+<p>The Peanut Jig comes out when the fast stuff fails. It’s a slow-water, slow-bite, slow-drift specialist.</p>
+<table>
+<thead><tr><th><strong>Situation</strong></th><th><strong>Size</strong></th><th><strong>What the Peanut Jig Is Doing</strong></th><th><strong>Retrieve</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Fish following Epoxy Jig but not eating</strong></td><td>5/8 oz</td><td>Step down to an imitator. The wobble converts followers.</td><td>Slow Wobble</td></tr>
+<tr><td><strong>Calm drift cycle, current easing, fish cruising slowly</strong></td><td>5/8 oz</td><td>Glides naturally with low-spook profile and soft fall.</td><td>Dead Drift, Slow Wobble</td></tr>
+<tr><td><strong>Suspended school, sonar shows bait 8–12 ft down</strong></td><td>1 oz</td><td>Count it down and swim it slow through the column.</td><td>Steady Wobble</td></tr>
+<tr><td><strong>Post-feed cleanup, blitz died, fish lingering</strong></td><td>5/8 oz</td><td>Stunned-bait imitation. Drop it where they just were.</td><td>Slow Wobble, Dead Drift</td></tr>
+<tr><td><strong>Harbor push-outs, outgoing tide, bait funneling</strong></td><td>5/8 oz</td><td>Ride the flow and wobble through the funnel.</td><td>Dead Drift</td></tr>
+<tr><td><strong>Mid-column sight marks</strong></td><td>1 oz</td><td>Count it down, swim it slow. Match what sonar shows.</td><td>Steady Wobble</td></tr>
+<tr><td><strong>Fish blitzing aggressively, speed matters</strong></td><td>n/a</td><td><strong>Switch.</strong> In-Line Epoxy Jig Skippy or Surface Eraser. Too slow for the moment.</td><td>n/a</td></tr>
+<tr><td><strong>Wind up, need distance</strong></td><td>n/a</td><td><strong>Switch.</strong> Heavy Minnow. Can’t reach from here.</td><td>n/a</td></tr>
+<tr><td><strong>Fish on micro-bait, Peanut Jig oversized</strong></td><td>n/a</td><td><strong>Switch.</strong> Epoxy Jig 3/8 oz for the downsize.</td><td>n/a</td></tr>
+</tbody></table>
+<p><em>The last three rows are the exit signals. The Peanut Jig fixes the slow bite, but when the problem is speed, distance, or size, step elsewhere.</em></p>
+<h3 id="s11-6">Retrieve Modes</h3>
+<p>The Peanut Jig is built to fish slow. Its tall body and mid-body ridgeline generate wobble and flash at speeds where other metals go dead. Most strikes come on the fall or the pause, not the reel.</p>
+<table>
+<thead><tr><th><strong>Retrieve</strong></th><th><strong>Rod Tip</strong></th><th><strong>Input</strong></th><th><strong>Reel</strong></th><th><strong>Effect</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Slow Wobble</strong></td><td>Low (8 o’clock)</td><td>Minimal</td><td>Very slow or none</td><td>Horizontal fall mimics a stunned peanut. Default.</td></tr>
+<tr><td><strong>Dead Drift</strong></td><td>Slightly high (10 o’clock)</td><td>Occasional soft rod lifts</td><td>Barely reel</td><td>Swings with the tide. Imitates natural current drift.</td></tr>
+<tr><td><strong>Steady Wobble</strong></td><td>Low (8 o’clock)</td><td>None</td><td>Medium to fast</td><td>Tracks straight with thump. For flats and channels.</td></tr>
+</tbody></table>
+<p><strong>Color Selection.</strong> Match the forage and mean it. Silver on silversides, Olive on peanuts, Amber on rain bait. This is the one lure where color matters more than size.</p>
+<p><strong>What It Replaces / Overlaps.</strong> Overlaps with the Epoxy at the small end. Better than it when they want a fuller body, and when the look is going to be long. Comes up short when you need distance or depth.</p>
+<h3 id="s11-7">Common Mistakes</h3>
+<ul><li><strong>Heavy leader.</strong> It needs light line to hang right.</li>
+<li><strong>Fast retrieve by default.</strong> Slow is the entire point.</li>
+<li><strong>Treating color as interchangeable.</strong> It is not, on this one.</li></ul>
+<h3 id="s11-8">Rotate With</h3>
+<ul><li><strong>Epoxy Jig 3/8:</strong> profile change to a slim taper, same finesse water</li>
+<li><strong>Slow Tail:</strong> soft-bait version with a built-in swim</li>
+<li><strong>Hogy Original 7 inch:</strong> quieter still when even this gets refused</li></ul>
+<h3 id="s11-9">From the Crate</h3>
+<p>In business, they don’t talk about dumb luck enough. But that’s exactly what’s happened to me, at least three times, with the Peanut Jig.</p>
+<p>You may or may not remember the old Flutter Pitch Jig we made. It had a herring profile, super thin, with a high ridge-line center of gravity. The net result was this tall, narrow baitfish shape that fluttered like crazy on the fall. One day I was messing around with it and noticed it actually swam pretty well on heavy tuna gear. That gave me the idea: why not 3D scan this thing and shrink it down to peanut bunker size? So we did. And the crazy part? The little one swam and fell even better than the big one.</p>
+<p>A few years later, I tried a smaller anchovy color in Amber. That same year, the bay anchovies were tiny, and people were really struggling to match them. Boom, sold out instantly.</p>
+<p>Then last year, I added a Silver version. Not a perfect shape match, but the lure’s small enough that if we nailed the color, the action would carry it. Well, wouldn’t you know it, that was one of the toughest albie years I can remember, and the Silver Peanut Jig became a weapon.</p>
+<p>I didn’t plan any of those hot bites. Three years in a row, we launched a new peanut color, and three years in a row, it hit. I’m completely fine calling it dumb luck. But three in a row starts to look like something else.</p>
+<h2 id="s12">Hogy Sand Eel Peanut</h2>
+<p><strong>Role:</strong> Long-Range Sand Eel Imitator | <strong>Frequency Rank:</strong> #5</p>
+<p>The Sand Eel Peanut was designed to imitate sand eels and earns its place when long-range casting meets sketchy conditions. It’s a go-to when the bite’s deep, the wind’s up, and albies are running sand eel patterns along contour edges.</p>
+<p>Slim, aerodynamic body with a center-weighted keel. Clean splashdown, deep glide, and directional control with just a subtle amount of flutter. It glides longer than any other finesse jig in the crate, even under slow or slack pressure. The long body also serves as a bite guard: fish bite the jig, not your line. Essential when bluefish or large bonito are in the mix.</p>
+<p>It looks plain in the box. When the situation calls for it, nothing else touches it. Fishes fast right on landing, pierces stiff wind, and covers ground at distance.</p>
+<h3 id="s12-1">Setup</h3>
+<table>
+<thead><tr><th><strong>Size</strong></th><th><strong>Rod</strong></th><th><strong>Leader</strong></th><th><strong>Where It Fits</strong></th><th><strong>Notes</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>1.25 oz</strong></td><td>7’ MH</td><td>15 lb fluoro</td><td>Sand eel match, wind, rip edges, long-range needs</td><td>The one size. Range without profile bloat</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody></table>
+<p><strong>Rigging:</strong> Inline single. <strong>Storage:</strong> Roll-up mesh bag. <strong>Key Colors:</strong> Albie Crack, Olive.</p>
+<h3 id="s12-2">Why It Works</h3>
+<ul><li><strong>Long slim metal:</strong> matches a sand eel silhouette from any angle</li>
+<li><strong>Dense for its profile:</strong> distance without going up in size</li>
+<li>Glides on the retrieve, which is how sand eels actually move</li>
+<li>Light enough to stay in the upper column where the casting fish are</li></ul>
+<h3 id="s12-3">Salty Cape System Filters</h3>
+<p><strong>System Role.</strong> The glide stick. Distance on slim forage, and the only long-range answer when sand eels are the bait.</p>
+<p><strong>Situational Problems Solved.</strong> Sand eels up with albies on them and nothing that casts far enough. Round-profile lures getting refused. Fish working a bar edge you cannot reach.</p>
+<p><strong>Environmental Factors (E) Water Temp | Sea State | Wind | Current</strong></p>
+<ul><li><strong>Onshore wind 5 to 15:</strong> bait held on the bar and still castable</li>
+<li><strong>Heavy wind:</strong> it cuts where soft baits fold</li>
+<li><strong>Back half of the outgoing:</strong> sand eels flush out of the drains</li>
+<li><strong>Bright and clean:</strong> the glide sells better than flash does</li></ul>
+<p><strong>Observational Factors (O) Bait Presence | Fish Behavior | Sonar | Wildlife</strong></p>
+<ul><li>Sand eels visible on the surface with fish working them</li>
+<li>Bait smeared thin along a sandbar edge</li>
+<li>Fish sprayed out and moving down a beach</li>
+<li>Round jigs getting followed and refused</li></ul>
+<p><strong>Structure + Approach.</strong> Lateral lanes: cast ahead along the bar and swim it through. Drains: down-current in the lane. Rips: across the face on the swing. Open water: intercept and let it glide.</p>
+<h3 id="s12-4">Bait Match</h3>
+<p>The Sand Eel Peanut’s long, slim profile is purpose-built for skinny forage. Its slinky directional glide mimics a sand eel’s escape pattern.</p>
+<table>
+<thead><tr><th><strong>Bait</strong></th><th><strong>Size Range</strong></th><th><strong>SEP Size</strong></th><th><strong>Color</strong></th><th><strong>Notes</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Sand eels</strong></td><td>3–5″</td><td>1.25 oz</td><td>Olive</td><td>The primary match. Glide and profile are dead-on.</td></tr>
+<tr><td><strong>Small mackerel</strong></td><td>3–5″</td><td>1.25 oz</td><td>Albie Crack</td><td>Spanish mackerel especially love it in Albie Crack.</td></tr>
+<tr><td><strong>Silversides</strong></td><td>2–4″</td><td>1.25 oz</td><td>Olive</td><td>Works when silversides are running deep.</td></tr>
+<tr><td><strong>Deep peanut bunker</strong></td><td>2–4″</td><td>1.25 oz</td><td>Olive</td><td>Reaches where the Peanut Jig can’t.</td></tr>
+</tbody></table>
+<h3 id="s12-5">Situation Fit</h3>
+<p>The Sand Eel Peanut comes out when the forage is long and thin, the distance is far, or the species mix gets toothy.</p>
+<table>
+<thead><tr><th><strong>Situation</strong></th><th><strong>Size</strong></th><th><strong>What the Sand Eel Peanut Is Doing</strong></th><th><strong>Retrieve</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Sand eels dominant along contour edges</strong></td><td>1.25 oz</td><td>Turnkey match. Glide and profile are dead-on.</td><td>Reel–Reel–Pause, Steady Glide</td></tr>
+<tr><td><strong>Long drifts, open water, fish scattered wide</strong></td><td>1.25 oz</td><td>Stays in the strike zone long enough to trigger reactions.</td><td>Steady Glide</td></tr>
+<tr><td><strong>Wind-punch casting, 15+ kts, need to get there</strong></td><td>1.25 oz</td><td>Pierces stiff wind. Cuts through where Epoxy Jig tumbles.</td><td>Fast Reel, Reel–Reel–Pause</td></tr>
+<tr><td><strong>Mixed-species feeds, blues, macks in the mix</strong></td><td>1.25 oz</td><td>Built-in bite guard. Long body protects the line.</td><td>Fast Reel, Steady Glide</td></tr>
+<tr><td><strong>Bait is round and compact (peanuts, anchovies)</strong></td><td>n/a</td><td><strong>Switch.</strong> Peanut Jig or In-Line Epoxy Jig for the shape match.</td><td>n/a</td></tr>
+<tr><td><strong>Fish want topwater</strong></td><td>n/a</td><td><strong>Switch.</strong> Surface Eraser. This jig doesn’t float.</td><td>n/a</td></tr>
+</tbody></table>
+<p><em>The last two rows are the exit signals. The Sand Eel Peanut solves distance and profile, but when the bait is round or the fish are on top, step elsewhere.</em></p>
+<h3 id="s12-6">Retrieve Modes</h3>
+<p>The Sand Eel Peanut glides. Its slim body and center-weighted keel give it a long, directional track that mimics a sand eel on the move. Keep it moving.</p>
+<table>
+<thead><tr><th><strong>Retrieve</strong></th><th><strong>Rod Tip</strong></th><th><strong>Input</strong></th><th><strong>Reel</strong></th><th><strong>Effect</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Reel–Reel–Pause</strong></td><td>Low (8–9 o’clock)</td><td>Minimal, let it glide</td><td>3 cranks, 1–3 sec pause</td><td>Dart–hover–glide like a sand eel. Great for searching.</td></tr>
+<tr><td><strong>Steady Glide</strong></td><td>Neutral to low (9 o’clock)</td><td>None</td><td>Slow to medium</td><td>Long, straight tracking through mid-column. Default.</td></tr>
+</tbody></table>
+<p><strong>Color Selection.</strong> Albie Crack first, and it is one of the few places I lead with an attractor. Olive when it is natural.</p>
+<p><strong>What It Replaces / Overlaps.</strong> Overlaps with the Epoxy and the Heavy Minnow. Better than both when the forage is truly slim. Wrong tool for depth, which is the vertical Sand Eel Jig's job.</p>
+<h3 id="s12-7">Common Mistakes</h3>
+<ul><li><strong>Working it with hard rod action.</strong> Sand eels glide, they do not dart.</li>
+<li>Reaching for a round profile when sand eels are confirmed. It is the classic miss.</li>
+<li><strong>Fishing it deep.</strong> This is the casting build.</li></ul>
+<h3 id="s12-8">Rotate With</h3>
+<ul><li><strong>In-Line Epoxy Jig:</strong> profile change when the bait goes shorter</li>
+<li><strong>Heavy Minnow:</strong> depth change at the same distance</li>
+<li><strong>Sand Eel Jig, vertical:</strong> method change when they sound</li></ul>
+<h3 id="s12-9">From the Crate</h3>
+<p>Like the Surface Eraser, the Sand Eel Peanut is long and thin, making it a perfect sand eel mimic that also acts like a built-in leader. When bluefish or even large bonito and albies are in the mix, this jig becomes essential.</p>
+<p>Without question, Spanish mackerel love it. I’ve had my best results with the Albie Crack color. It just bombs out there, cuts wind, and fishes fast like a champ.</p>
+<p>It’s not the flashiest lure in the box, but when the situation calls for it? Nothing else touches it.</p>
+<h2 id="s13">Hogy Original 7″</h2>
+<p><strong>Role:</strong> Silent Finesse Softbait | <strong>Frequency Rank:</strong> #6</p>
+<p>Originally a striper staple, this softbait has earned a key role in albie season for its unmatched finesse. Hand-poured with ultra-soft plastic, the Hogy Original 7″ offers a unique combination of subtlety and control that no other softbait in its class can match.</p>
+<p>It’s one of the rare soft plastics that can both walk the dog and fully flex on the pause, allowing it to switch seamlessly between glide, dart, and skitter modes. It lands with almost no splash and holds depth. It’s a finesse topwater with or without the commotion, depending on how you fish it.</p>
+<p>When the bite gets picky or other lures are too loud, this one picks up where the others left off. It combines softbait subtlety with plug-like control, quiet enough for finesse presentations but can still be worked on top when needed. The nuclear finesse option.</p>
+<h3 id="s13-1">Setup</h3>
+<table>
+<thead><tr><th><strong>Size</strong></th><th><strong>Hook</strong></th><th><strong>Weight</strong></th><th><strong>Rod</strong></th><th><strong>Leader</strong></th><th><strong>Where It Fits</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>7″</strong></td><td>4/0 Soft Circle or 8/0 Weighted Swimbait</td><td>1/4–1 oz or weightless</td><td>7’ M</td><td>12–15 lb fluoro</td><td>All-purpose finesse. Rig to conditions.</td></tr>
+</tbody></table>
+<p><strong>Rigging:</strong> Soft circle or weighted swimbait hook, rig your own. <strong>Storage:</strong> Mesh roll-up for quick drying. <strong>Key Colors:</strong> Bone, Amber, Pink, Black.</p>
+<h3 id="s13-2">Why It Works</h3>
+<ul><li><strong>Soft unweighted body:</strong> the quietest thing in the crate</li>
+<li><strong>No built-in action:</strong> everything it does comes from you and the current, so nothing reads mechanical</li>
+<li><strong>Rig-your-own:</strong> soft circle for drift, weighted swimbait hook when you need a little depth</li>
+<li>It converts fish that have refused every hard bait you own</li></ul>
+<h3 id="s13-3">Salty Cape System Filters</h3>
+<p><strong>System Role.</strong> The whisperer. Last call for a pod that has been fished, seen everything, and turned off.</p>
+<p><strong>Situational Problems Solved.</strong> Fish following and refusing across the board. Dead calm where any vibration shuts it down. A pod that has had fifteen boats on it since sunrise.</p>
+<p><strong>Environmental Factors (E) Water Temp | Sea State | Wind | Current</strong></p>
+<ul><li><strong>Calm under 5 knots:</strong> the only real window and the one it owns</li>
+<li><strong>Clear water:</strong> a long look works in its favor</li>
+<li><strong>Slack tide:</strong> it fishes with no current at all</li>
+<li>Late season, cooling, fish gone sour</li></ul>
+<p><strong>Observational Factors (O) Bait Presence | Fish Behavior | Sonar | Wildlife</strong></p>
+<ul><li>Fish following and turning off at the boat</li>
+<li>Nervous water that never becomes a boil</li>
+<li>Lazy rolls and single pops</li>
+<li>A pod that went quiet after being run over</li></ul>
+<p><strong>Structure + Approach.</strong> Open water: cast ahead and dead drift. Drains: let the lane carry it, no retrieve at all. Shoreline with bait pinned: parallel and slow through the seam. Rips: the slack side on a swing.</p>
+<h3 id="s13-4">Bait Match</h3>
+<p>The Original 7″ mimics stunned bait or neutrally buoyant forage. Its ultra-soft body and full-flex action sell realism that hard lures can’t touch.</p>
+<table>
+<thead><tr><th><strong>Bait</strong></th><th><strong>Size Range</strong></th><th><strong>Weight</strong></th><th><strong>Color</strong></th><th><strong>Notes</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Silversides</strong></td><td>2–4″</td><td>1/4–1/2 oz</td><td>Bone, Amber</td><td>The primary match. Subsurface walk is deadly.</td></tr>
+<tr><td><strong>Spearing</strong></td><td>3–5″</td><td>1/4–1/2 oz</td><td>Bone, Black</td><td>Long profile works. Slow retrieve.</td></tr>
+<tr><td><strong>Peanut bunker</strong></td><td>2–4″</td><td>1/2 oz</td><td>Amber</td><td>Full-body flex mimics a stunned peanut.</td></tr>
+<tr><td><strong>Glass minnows</strong></td><td>&lt;1″</td><td>Weightless</td><td>Bone</td><td>Smallest forage. Drift it. Ultra-finesse.</td></tr>
+</tbody></table>
+<h3 id="s13-5">Situation Fit</h3>
+<p>The Original 7″ comes out when everything else has been refused. It’s the last-resort converter.</p>
+<table>
+<thead><tr><th><strong>Situation</strong></th><th><strong>Weight</strong></th><th><strong>What the Original 7″ Is Doing</strong></th><th><strong>Retrieve</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Slick calm, glassy water, blind casting</strong></td><td>1/4 oz or weightless</td><td>Working quietly through glass without a sound.</td><td>Reel–Pause, Walk-Subsurface</td></tr>
+<tr><td><strong>Post-feed, albies linger but won’t crash bait</strong></td><td>1/4–1/2 oz</td><td>Full-body dance and dart on the surface drives fish crazy.</td><td>Twitch–Pause, Walk-Subsurface</td></tr>
+<tr><td><strong>Dead drift a rip, cross-current swing</strong></td><td>1/2–1 oz</td><td>Soft swing with occasional twitches. Current does the work.</td><td>Dead Drift</td></tr>
+<tr><td><strong>Pressure cooker, 15 boats, everything refused</strong></td><td>1/4 oz</td><td>The nuclear option. Softest, quietest, most natural thing in the crate.</td><td>Dead Drift, Still Needle</td></tr>
+<tr><td><strong>Rod tip 12″ underwater, the quiver retrieve</strong></td><td>1/4–1/2 oz</td><td>Submerge the tip and burn it back. The bait quivers a few inches under the surface.</td><td>Submerged Burn</td></tr>
+<tr><td><strong>Wind and distance are the challenge</strong></td><td>n/a</td><td><strong>Switch.</strong> Short-range lure. Heavy Minnow for distance.</td><td>n/a</td></tr>
+<tr><td><strong>Fish blitzing, speed matters</strong></td><td>n/a</td><td><strong>Switch.</strong> In-Line Epoxy Jig Skippy or Surface Eraser. This is a finesse tool.</td><td>n/a</td></tr>
+<tr><td><strong>Need fast rigging, quick changes</strong></td><td>n/a</td><td><strong>Switch.</strong> This is rig-your-own. Grab an In-Line Epoxy Jig or Peanut Jig.</td><td>n/a</td></tr>
+</tbody></table>
+<p><em>The last three rows are the exit signals. The Original 7″ is the ultimate finesse tool, but finesse takes time, and sometimes the moment doesn’t allow it.</em></p>
+<h3 id="s13-6">Retrieve Modes</h3>
+<p>The Original 7″’s ultra-soft body responds to everything, speed, pause, twitch, drift. The full-flex action means it’s always doing something, even when you’re not.</p>
+<table>
+<thead><tr><th><strong>Retrieve</strong></th><th><strong>Rod Tip</strong></th><th><strong>Input</strong></th><th><strong>Reel</strong></th><th><strong>Effect</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Reel–Pause</strong></td><td>Submerged or just above</td><td>Minimal</td><td>Three cranks, 2–4 sec pause</td><td>Wobbles and glides just below surface. Great for tracking fish.</td></tr>
+<tr><td><strong>Twitch–Pause</strong></td><td>Low (8–9 o’clock)</td><td>Soft wrist snaps</td><td>Slow, manage slack</td><td>Erratic dart mimics confused baitfish.</td></tr>
+<tr><td><strong>Dead Drift</strong></td><td>Neutral (9 o’clock)</td><td>Light bumps to activate tail</td><td>Barely reel</td><td>Pulses in current. My call for suspended fish post-feed.</td></tr>
+<tr><td><strong>Skippy (Walk-Subsurface)</strong></td><td>High (10–11 o’clock)</td><td>Fast, short twitches</td><td>Quick bursts</td><td>Skips like a panicked peanut on surface.</td></tr>
+</tbody></table>
+<p><strong>Color Selection.</strong> Bone by default. Amber on squid or stained water, Pink when nothing natural works, Black at night or under heavy cloud.</p>
+<p><strong>What It Replaces / Overlaps.</strong> Overlaps with the Slow Tail and the Peanut Jig. Better than both when they want nothing mechanical at all. Keep it away from bonito or blues, which will bite it in half.</p>
+<h3 id="s13-7">Common Mistakes</h3>
+<ul><li><strong>Fishing it where the teeth are.</strong> Use the Surface Eraser instead.</li>
+<li><strong>Adding weight.</strong> Weight kills the thing that makes it work.</li>
+<li><strong>Giving up on it.</strong> It is slow, and it converts fish nothing else will.</li></ul>
+<h3 id="s13-8">Rotate With</h3>
+<ul><li><strong>Slow Tail:</strong> adds a little movement when dead still is too little</li>
+<li><strong>Peanut Jig:</strong> hard-bait version of the same finesse idea</li>
+<li><strong>Surface Eraser:</strong> durability change when teeth show up</li></ul>
+<h3 id="s13-9">From the Crate</h3>
+<p>I won Dave Peros over on this lure in 2007, when Hogy was just a baby company. We used to make annual trips to the Outer Banks each November, my pre-kid days. That particular year, I was coming off an albie season I was pretty proud of. They were tough fish that year, and the 7″ Amber had been my secret weapon off Racing Beach, just outside Quissett.</p>
+<p>Dave hadn’t seen it in action yet. He was downright indignant that I’d even suggest a soft plastic for albies. We rolled up on a late feed and I said, “Watch this.” I fired a cast and burned it back with the rod tip 12 inches underwater, this weird retrieve I love with the Original. It makes the bait quiver and stay a few inches below the surface. Albies fought over it.</p>
+<p>We crushed that day while everyone else struggled. It may not be the greatest caster, but it’s still my favorite albie lure, and Dave’s too. It was big of him to come around so fast.</p>
+<h2 id="s14">Hogy Slow Tail</h2>
+<p><strong>Role:</strong> Dead-Drift Specialist with Built-In Swim | <strong>Frequency Rank:</strong> #7</p>
+<p>This bait shines in post-feed quiet, drifting current seams, or suspended fish zones where flashier baits get ignored. Whether you’re swinging it through a rip, dead drifting over a contour, or blind casting mid-column, the Slow Tail delivers slow, steady, passive movement that still moves water and draws interest.</p>
+<p>Internal weight and paddle tail swim on the fall, no input needed. Constant motion without spooking pressured fish. The tail pulses like a lone bait drifting beneath the feed, natural and believable in quiet zones. Pre-rigged with internal lead head and paddle tail. No rigging decisions. Grab it, cast it.</p>
+<p>It’s not flashy. It’s not loud. It just works. Especially when the others don’t. Set it and swim it. Zero wrist work required.</p>
+<h3 id="s14-1">Setup</h3>
+<table>
+<thead><tr><th><strong>Size</strong></th><th><strong>Rod</strong></th><th><strong>Leader</strong></th><th><strong>Where It Fits</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>3.5″ (pre-rigged)</strong></td><td>7’ M</td><td>12 lb fluoro</td><td>All-purpose slow finesse. Post-feed. Current drifts. Blind casting mid-column.</td></tr>
+</tbody></table>
+<p><strong>Rigging:</strong> Pre-rigged with internal lead head and paddle tail. <strong>Storage:</strong> Swimbait wallet. <strong>Key Colors:</strong> Bone, Olive, Silver.</p>
+<h3 id="s14-2">Why It Works</h3>
+<ul><li><strong>Twin tail:</strong> flutters at a dead stop and at near-zero forward speed</li>
+<li><strong>Pre-rigged internal head:</strong> consistent swim with no rigging decision to get wrong</li>
+<li><strong>Paddle plus soft body:</strong> movement without the thump of a full paddle tail</li>
+<li>It keeps working when you stop working it, which is what a picky fish wants to see</li></ul>
+<h3 id="s14-3">Salty Cape System Filters</h3>
+<p><strong>System Role.</strong> The slow roller. Movement at zero speed, for fish that want to watch something before they eat it.</p>
+<p><strong>Situational Problems Solved.</strong> Fish that follow and stall. Clear water and a long inspection. Post-blitz pods hovering under the surface with nothing to look at.</p>
+<p><strong>Environmental Factors (E) Water Temp | Sea State | Wind | Current</strong></p>
+<ul><li><strong>Slick calm:</strong> the primary window</li>
+<li>Clear water on a bright day</li>
+<li><strong>Slack and the turn:</strong> it fishes with no current</li>
+<li><strong>Light wind drift:</strong> it rolls naturally without being overpowered</li></ul>
+<p><strong>Observational Factors (O) Bait Presence | Fish Behavior | Sonar | Wildlife</strong></p>
+<ul><li>Post-blitz calm, fish hovering under the surface</li>
+<li>Fish following a faster lure and turning off</li>
+<li>Nervous water with no commitment</li>
+<li>Bait milling in place</li></ul>
+<p><strong>Structure + Approach.</strong> Open water: cast ahead of a hovering pod and let it hang. Drains: drift it in the lane. Rips: the slack side. Shoreline with bait pinned: parallel and dead slow.</p>
+<h3 id="s14-4">Bait Match</h3>
+<p>The Slow Tail matches hovering forage, bait that’s drifting, not fleeing. Its passive action sells the illusion of a lone bait separated from the school.</p>
+<table>
+<thead><tr><th><strong>Bait</strong></th><th><strong>Size Range</strong></th><th><strong>Color</strong></th><th><strong>Notes</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Peanut bunker</strong></td><td>2–4″</td><td>Olive, Bone</td><td>Hovering peanuts in current. The primary match.</td></tr>
+<tr><td><strong>Small silversides</strong></td><td>2–3″</td><td>Bone</td><td>Post-feed drifters. Paddle tail sells the action.</td></tr>
+<tr><td><strong>Anchovy fry</strong></td><td>1–2″</td><td>Olive</td><td>Small profile works. Let the current carry it.</td></tr>
+</tbody></table>
+<h3 id="s14-5">Situation Fit</h3>
+<p>The Slow Tail comes out when the system goes quiet and patience wins.</p>
+<table>
+<thead><tr><th><strong>Situation</strong></th><th><strong>What the Slow Tail Is Doing</strong></th><th><strong>Retrieve</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Post-feed, blitz died, fish lingering</strong></td><td>Soft splash, tail keeps swimming. Draws lingerers.</td><td>Kerplunk, Dead Drift</td></tr>
+<tr><td><strong>Dead drift through a rip, current seam</strong></td><td>Swings naturally. Tail pulses without retrieve. The money play.</td><td>Dead Drift</td></tr>
+<tr><td><strong>Blind casting mid-column, prospecting</strong></td><td>Cast long, let it sink, keep it moving slow.</td><td>Reel–Reel–Pause</td></tr>
+<tr><td><strong>Suspended fish zone, no surface activity</strong></td><td>Passive swimmer holds the column and keeps working.</td><td>Slow Swim</td></tr>
+<tr><td><strong>Fish are actively blitzing, speed matters</strong></td><td><strong>Switch.</strong> In-Line Epoxy Jig or Surface Eraser. Too slow for the moment.</td><td>n/a</td></tr>
+<tr><td><strong>Distance is the problem, feeds far out</strong></td><td><strong>Switch.</strong> Heavy Minnow or Sand Eel Peanut. Limited range.</td><td>n/a</td></tr>
+<tr><td><strong>Wind is strong, can’t cast light lures</strong></td><td><strong>Switch.</strong> Heavy Minnow. Too light for the conditions.</td><td>n/a</td></tr>
+</tbody></table>
+<p><em>The last three rows are the exit signals. The Slow Tail wins the slow game, but it can’t reach far, cast in wind, or keep pace with blitzing fish.</em></p>
+<h3 id="s14-6">Retrieve Modes</h3>
+<p>The Slow Tail’s paddle tail does the work. Your job is to get it there and let the current, gravity, and the tail handle the rest. Less input, more fish.</p>
+<table>
+<thead><tr><th><strong>Retrieve</strong></th><th><strong>Rod Tip</strong></th><th><strong>Input</strong></th><th><strong>Reel</strong></th><th><strong>Effect</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Reel–Reel–Pause</strong></td><td>Low (8–9 o’clock)</td><td>Minimal, let it swim</td><td>Medium, pause 1–2 sec</td><td>Tail moves through the pause. Great for pressured fish.</td></tr>
+<tr><td><strong>Slow-and-Low</strong></td><td>Low (8 o’clock)</td><td>Countdown sinks</td><td>Very slow or dead drift</td><td>Holds depth with subtle pulse. Made for seam transitions.</td></tr>
+<tr><td><strong>Kerplunk</strong></td><td>Mid (9 o’clock), then low</td><td>Let it sink 5–20 sec</td><td>Slow to medium</td><td>Soft splash entry, then clean swim. Post-blitz money.</td></tr>
+<tr><td><strong>Dead Drift</strong></td><td>Slightly high (10 o’clock)</td><td>None, manage slack</td><td>Barely reel</td><td>Pulses naturally on the swing. Money when fish are in the rip.</td></tr>
+</tbody></table>
+<p><strong>Color Selection.</strong> Bone in low light, Olive in the sun, Silver on silversides.</p>
+<p><strong>What It Replaces / Overlaps.</strong> Overlaps with the Original and the Peanut Jig. Better than the Original when dead still is too little, better than the Peanut when they want a soft body. Struggles in wind or current, where it has no authority.</p>
+<h3 id="s14-7">Common Mistakes</h3>
+<ul><li><strong>Fishing it at normal speed.</strong> Slow is in the name.</li>
+<li><strong>Using it in moving water.</strong> It is a calm-water tool.</li>
+<li><strong>Skipping it after a blitz collapses.</strong> That is exactly its moment.</li></ul>
+<h3 id="s14-8">Rotate With</h3>
+<ul><li><strong>Hogy Original:</strong> quieter when even this is too much</li>
+<li><strong>Peanut Jig:</strong> hard body at the same speed</li>
+<li><strong>Epoxy Jig 3/8:</strong> when they want a taper and a hover</li></ul>
+<h3 id="s14-9">From the Crate</h3>
+<p>We were filming with Dave Peros for Salty TV, mid-September on Monomoy. Classic fall run day, gorgeous. Blue skies, puffy clouds, high pressure, crystal-clear water. The fish were there, plenty of them, but it wasn’t easy. We bounced around the shoals, picking at a mix of bass, blues, albies, and bones all hanging in and around the rips.</p>
+<p>What stuck with me that day was the one thing all those fish had in common: they almost all ate on the dead drift. We weren’t doing anything special. Just swinging the Slow Tail down-current and letting it do its thing. No twitch, no burn, no fancy retrieve. Simply casted way up tide and barely kept in contact while the lure swung through the rip with the tide.</p>
+<p>It was one of the smoothest mixed-bag shoots I’ve ever done. Every fish that day felt earned. And the Slow Tail earned almost all of them.</p>
+<h2 id="s15">Hogy Chug Popper</h2>
+<p><strong>Role:</strong> Micro-Bait Surface Disruptor | <strong>Frequency Rank:</strong> #8</p>
+<p>Some seasons, it’s all about the little stuff. When silversides or bay anchovies show up by the millions and the feeds turn micro, only the most subtle surface lures stay in play. The Chug Popper fills that gap, small enough to match the bait, loud enough to get attention.</p>
+<p>Compact resin body floats high with a balanced keel for minimal splash. The cupped face produces crisp surface pulses that mimic wounded microbait. The trailing bucktail flag teaser adds a finesse finish, it flutters on the pause and is often the actual strike trigger. It’s the only true micro-sized topwater chugger on the market.</p>
+<p>Originally part of our FTO (Field Test Offer) experimental series, this lure proved itself instantly. First cast, first fish. It’s a topwater plug for high-pressure days, flat water, and spooky fish. It gives you splash, sound, and subtlety in one cast, a deadly pick whether you’re sight casting, blind searching, or chasing post-feed ghosts.</p>
+<h3 id="s15-1">Setup</h3>
+<table>
+<thead><tr><th><strong>Size</strong></th><th><strong>Rod</strong></th><th><strong>Leader</strong></th><th><strong>Where It Fits</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>3.5″</strong></td><td>7’ M</td><td>12 lb fluoro</td><td>Micro-bait surface feeds. Active blitzes on tiny forage. Sight casting.</td></tr>
+</tbody></table>
+<p><strong>Rigging:</strong> Inline single with trailing flag. <strong>Storage:</strong> Plug box. <strong>Key Colors:</strong> Pink, Bone, Amber.</p>
+<h3 id="s15-2">Why It Works</h3>
+<ul><li><strong>Small cup on a small body:</strong> a real chug at a size an albie will eat</li>
+<li><strong>Half ounce:</strong> casts on the light rod without overloading it</li>
+<li><strong>Trailing flag:</strong> gets eaten more than people expect, especially on the pause</li>
+<li>It calls fish from distance without matching anything, which is the point</li></ul>
+<h3 id="s15-3">Salty Cape System Filters</h3>
+<p><strong>System Role.</strong> The sniper. Surface sound on micro bait, and the lure that brings a scattered pod into range.</p>
+<p><strong>Situational Problems Solved.</strong> Fish up on rain bait and refusing anything sized right. A pod too scattered to cast at. Needing to hold fish in one place long enough to work them.</p>
+<p><strong>Environmental Factors (E) Water Temp | Sea State | Wind | Current</strong></p>
+<ul><li><strong>Calm to light chop:</strong> the small cup still carries on flat water</li>
+<li><strong>Dawn and first light:</strong> albies commit fast in low light</li>
+<li><strong>Light onshore:</strong> enough texture to hide the leader</li>
+<li>Warm stable water mid-season, when they are willing to come up</li></ul>
+<p><strong>Observational Factors (O) Bait Presence | Fish Behavior | Sonar | Wildlife</strong></p>
+<ul><li>Fish showing on top and staying up</li>
+<li>Bait dimpling with albies slashing through it</li>
+<li>A pod scattered across too much water to target</li>
+<li>Big slashes on top, which means they are committed</li></ul>
+<p><strong>Structure + Approach.</strong> Open water: call them in, then work the pod. Rips: across the face on the swing. Drains: at the head of the lane where it dumps. Shoreline: parallel to the wash.</p>
+<h3 id="s15-4">Bait Match</h3>
+<p>The Chug Popper matches the smallest surface forage in the system. When everything else is too big, this is the play.</p>
+<table>
+<thead><tr><th><strong>Bait</strong></th><th><strong>Size Range</strong></th><th><strong>Color</strong></th><th><strong>Notes</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Silverside fry</strong></td><td>1–2″</td><td>Bone</td><td>The primary match. Pop-and-flutter mimics fry scatter.</td></tr>
+<tr><td><strong>Bay anchovies</strong></td><td>1–2″</td><td>Amber, Bone</td><td>Early-season micro feeds. Pop gentle.</td></tr>
+<tr><td><strong>Glass minnows</strong></td><td>&lt;1″</td><td>Bone</td><td>Smallest forage. Ultra-subtle pops.</td></tr>
+<tr><td><strong>Baby chovey</strong></td><td>&lt;1″</td><td>Pink, Amber</td><td>Micro-hatch scenarios. The flag does the closing.</td></tr>
+</tbody></table>
+<h3 id="s15-5">Situation Fit</h3>
+<p>The Chug Popper comes out when the bait is impossibly small and topwater is the answer.</p>
+<table>
+<thead><tr><th><strong>Situation</strong></th><th><strong>What the Chug Popper Is Doing</strong></th><th><strong>Retrieve</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Micro-bait blitz, fry everywhere, fish crashing</strong></td><td>Matching the chaos. Crisp pops draw fish from the scatter.</td><td>Fast Chug</td></tr>
+<tr><td><strong>Estuary mouths, quiet water, subtle feeds</strong></td><td>Quiet landings and gentle sound pull fish up without pressure.</td><td>Chug Popper (slow)</td></tr>
+<tr><td><strong>Open water blind casting, searching with fry scatter</strong></td><td>Long-range, slow retrieves search the zone.</td><td>Chug Popper, Twitch</td></tr>
+<tr><td><strong>Post-feed sight fishing, pinpoint casts to milling fish</strong></td><td>Precision surface work. Let the flag do the closing.</td><td>Pop-Pause, Twitch</td></tr>
+<tr><td><strong>Glassy calm, pure visual topwater</strong></td><td>Nothing beats watching a fish sip a topwater in glass water.</td><td>Twitch (ultra-slow)</td></tr>
+<tr><td><strong>Fish subsurface, not coming up</strong></td><td>n/a</td><td><strong>Switch.</strong> In-Line Epoxy Jig or Slow Tail. This is surface-only.</td></tr>
+<tr><td><strong>Wind makes small topwater impractical</strong></td><td>n/a</td><td><strong>Switch.</strong> Surface Eraser for distance. Pop-N-Fly for wind.</td></tr>
+</tbody></table>
+<p><em>The last two rows are the exit signals. The Chug Popper owns the micro-bait surface game, but it can’t go subsurface and it struggles in wind.</em></p>
+<h3 id="s15-6">Retrieve Modes</h3>
+<p>The Chug Popper’s cupped face and trailing flag give you two strike triggers in every cast, the pop and the flutter. Control the ratio between them.</p>
+<table>
+<thead><tr><th><strong>Retrieve</strong></th><th><strong>Rod Tip</strong></th><th><strong>Input</strong></th><th><strong>Reel</strong></th><th><strong>Effect</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Chug Popper</strong></td><td>Point at 10 o’clock, drop to 8</td><td>One clean downward chug per cycle</td><td>Minimal, tighten line, pause 2–5 sec</td><td>Mimics stunned baitfish recovering. Deadly for trailing fish.</td></tr>
+<tr><td><strong>Fast Chug</strong></td><td>High (10–11 o’clock)</td><td>Quick rhythmic pops, no slack</td><td>Fast, matches rod cadence</td><td>Panic splash trail for feeding frenzies.</td></tr>
+<tr><td><strong>Twitch</strong></td><td>Neutral (9 o’clock)</td><td>Soft wrist flicks, irregular</td><td>Very slow</td><td>Confused bait look. Perfect for slicked-out water and pressure.</td></tr>
+</tbody></table>
+<p><strong>Color Selection.</strong> Bone first, and in glass-calm water. Amber when stained, Pink as the attractor.</p>
+<p><strong>What It Replaces / Overlaps.</strong> Overlaps with the Surface Eraser and the Classic Popper. Better than the Eraser when they want sound, better than the Popper when the bait is truly tiny. Wrong call when they follow and refuse to commit, which is Eraser water.</p>
+<h3 id="s15-7">Common Mistakes</h3>
+<ul><li><strong>Fishing it like the big chug.</strong> Short pulls, not hauls.</li>
+<li><strong>Overlining it.</strong> It needs the light rod to work.</li>
+<li><strong>Giving up after two casts.</strong> It is a calling lure and the third one gets eaten.</li></ul>
+<h3 id="s15-8">Rotate With</h3>
+<ul><li><strong>Classic Popper with the fly:</strong> when they want the sound but not the lure</li>
+<li><strong>Surface Eraser:</strong> presentation change to a wake</li>
+<li><strong>In-Line Epoxy Jig:</strong> drop under when they stop coming up</li></ul>
+<h3 id="s15-9">From the Crate</h3>
+<p>Capt. Ray Jarvis actually caught the first bonitos and albies on the Micro Chug Popper before I even got to wet a line. We had just released these as part of our FTO launch series, our limited run program where we introduce experimental lures straight from the prototype shop.</p>
+<p>Ray was hosting a Salty TV shoot on my behalf and was fishing with Matt Rissell, targeting early-season bones. It was Ray’s first time throwing a popper for bonito, and it worked like magic. Like most of our plugs now, it came rigged with a belly treble and a trailing flag. After watching the footage, and seeing the fish clearly tracking and eating the flag, not the plug, I switched to a rear single with flag. That’s been the standard setup ever since.</p>
+<p>That trip marked the beginning of what we now call the “year of the microbait.” Bait was small and sparse, and bigger plugs just didn’t draw. The Micro Chug Popper was the exception. Albies, bonito, even small stripers, were crushing it.</p>
+<p>It’s a ridiculously fun lure to fish. The takes are super visual, the action is responsive, and it’s one of the few topwaters that works in both blind and sight-cast scenarios. For that reason alone, I think it might be the perfect filming lure.</p>
+<h2 id="s16">Pop-N-Fly, Classic Popper + Protail Fly</h2>
+<p><strong>Role:</strong> Micro-Bait Combo Rig | Frequency Rank: #8</p>
+<p>The rig for bait too small to cast at all. A Classic Popper does the calling, hookless in spirit even when it is not in fact, and a Protail Fly rides about eighteen inches behind it and does the catching. The popper is the casting weight and the noise; the fly is the meal.</p>
+<p>It exists because glass minnows and inch-long anchovies beat every lure in the crate for smallness, and the only way to present something that size at distance is to let something bigger carry it there.</p>
+<p>The Classic Popper paired with a Hogy Protail Fly. The popper throws a sharp, clean splash, just enough to get the attention of fish tracking micro bait. Then, as it pauses, the fly behind it starts its dance: fluttering, flickering, sinking ever so slightly into the zone. You’re watching the surface, waiting for the next pop, and suddenly the line goes tight.</p>
+<p>The popper is simple and deliberate, a floating popper in low-contrast colors like bone or amber. It serves two jobs: casting vessel (delivers the trailing fly with precision and distance, even in wind) and noise attractor (throws just enough splash to pull fish up without spooking them).</p>
+<p>Heavier than the Chug Popper, making it better for casting in wind or reaching deeper fish.</p>
+<p>The fly is built with Hogy’s proprietary Protail plastic, durable, supple material that holds its shape and flash even after repeated strikes. Internally weighted to maintain posture and hang time. It hangs 18–24″ behind the popper, staying in the strike window longer than fast-sinking alternatives. The popper is the marketing department. The fly is the sales closer.</p>
+<h3 id="s16-1">Setup</h3>
+<table>
+<thead><tr><th><strong>Component</strong></th><th><strong>Size</strong></th><th><strong>Rod</strong></th><th><strong>Leader</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Popper</strong></td><td>5.5″ / 1 5/8 oz (3.5″ Chug Popper in calm water)</td><td>7’ MH (7’ M on the Chug Popper)</td><td>20 lb fluoro main, 12 lb dropper to fly</td></tr>
+<tr><td><strong>Protail Fly</strong></td><td>2–3″</td><td>n/a</td><td>12–15 lb fluoro dropper, 18–24″ length</td></tr>
+</tbody></table>
+<p><strong>Rigging:</strong> Popper + trailing fly on dropper. <strong>Storage:</strong> Popper in a plug box, fly in small roll-up bag. <strong>Key Colors:</strong> Bone, Amber (popper); Olive, Amber (fly).</p>
+<h3 id="s16-2">Why It Works</h3>
+<ul><li>The popper supplies casting weight, commotion, and a target the fish can find</li>
+<li>The fly supplies the profile match nothing castable can, and it suspends on the pause</li>
+<li>Fish rise to the noise and eat the small thing next to it, which is the whole trick</li></ul>
+<h3 id="s16-3">Salty Cape System Filters</h3>
+<p><strong>System Role.</strong> The micro-bait closer. When they are up and slashing but refusing everything with a hook-sized body.</p>
+<p><strong>Situational Problems Solved.</strong> Bait under an inch. Fish keyed so tight that even the 3/8 Epoxy is too much lure. Spin anglers holding their own next to a fly rod.</p>
+<p><strong>Environmental Factors (E) Water Temp | Sea State | Wind | Current</strong></p>
+<ul><li><strong>Calm to light chop:</strong> the pause needs a readable surface</li>
+<li>Glass minnow and micro-anchovy windows, usually late August into September</li>
+<li><strong>Light onshore:</strong> enough texture to hide the rig</li></ul>
+<p><strong>Observational Factors (O) Bait Presence | Fish Behavior | Sonar | Wildlife</strong></p>
+<ul><li>Fish slashing through dust-sized bait and touching nothing</li>
+<li>Every lure in the crate drawing follows and refusals</li>
+<li>Terns picking single specks off the surface</li></ul>
+<p><strong>Structure + Approach.</strong> Open water on committed feeds. Drains when micro bait flushes. Cast past the pod, pop it into range, and stop it dead. The eat comes on the pause, on the fly.</p>
+<h3 id="s16-4">Bait Match</h3>
+<p>The Pop-N-Fly combo is purpose-built for micro-bait events. The popper gets attention. The fly closes on the exact size and profile the fish are locked onto.</p>
+<table>
+<thead><tr><th><strong>Bait</strong></th><th><strong>Size Range</strong></th><th><strong>Fly Color</strong></th><th><strong>Notes</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Silversides</strong></td><td>1–3″</td><td>Olive</td><td>Most common pairing. October micro-silverside feeds.</td></tr>
+<tr><td><strong>Bay anchovies</strong></td><td>1–2″</td><td>Amber, Olive</td><td>Early season. Pop gentle, let the fly sink.</td></tr>
+<tr><td><strong>Peanut bunker (micro)</strong></td><td>1–2″</td><td>Amber, Olive</td><td>Late season. Works along seawalls and drop lines.</td></tr>
+<tr><td><strong>Glass minnows</strong></td><td>&lt;1″</td><td>Amber</td><td>Impossible-to-match forage. The fly gets closest.</td></tr>
+</tbody></table>
+<h3 id="s16-5">Situation Fit</h3>
+<p>The Pop-N-Fly combo comes out when fish respond to surface noise but eat subtle, or when nothing else is small enough.</p>
+<table>
+<thead><tr><th><strong>Situation</strong></th><th><strong>What the Combo Is Doing</strong></th><th><strong>Retrieve</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Greasy calm, finicky fish on micro-bait</strong></td><td>Popper gets attention. Fly seals the deal in glass conditions.</td><td>Pop–Pause–Flutter</td></tr>
+<tr><td><strong>Mid-summer bass and blues locked on tiny bait</strong></td><td>Kitchen-sink frustration solved. Range, commotion, finesse.</td><td>Pop–Pause–Flutter</td></tr>
+<tr><td><strong>Late-season albies on October silversides</strong></td><td>Matches size and behavior when everything else gets ignored.</td><td>Pop–Pause–Flutter</td></tr>
+<tr><td><strong>Tight quarters, docks, jetties, OB Steamship lane</strong></td><td>Two chances at a bite in every short cast.</td><td>Pop–Pop–Drift</td></tr>
+<tr><td><strong>Chug Popper getting attention but not closing</strong></td><td>Add the fly. The fly delivers the eat-me profile.</td><td>Pop–Pause–Flutter</td></tr>
+<tr><td><strong>Fish committed to poppers, no need for the fly</strong></td><td>n/a</td><td><strong>Switch. Chug Popper solo. Simpler rig.</strong></td></tr>
+<tr><td><strong>Fish deep, won’t come up</strong></td><td>n/a</td><td><strong>Switch.</strong> In-Line Epoxy Jig counted down or Slow Tail.</td></tr>
+<tr><td><strong>Tangles in wind becoming an issue</strong></td><td>n/a</td><td><strong>Switch. Chug Popper or Surface Eraser. Cleaner cast.</strong></td></tr>
+</tbody></table>
+<p><em>The last three rows are the exit signals. The Pop-N-Fly is the micro-bait closer, but when the rig tangles, the fish go deep, or they’re eating the popper already, simplify.</em></p>
+<h3 id="s16-6">Retrieve Modes</h3>
+<p>The Pop-N-Fly is a two-part system. The popper creates the event. The fly delivers the eat. Control the pause, that’s where the fly works.</p>
+<table>
+<thead><tr><th><strong>Retrieve</strong></th><th><strong>Rod Tip</strong></th><th><strong>Input</strong></th><th><strong>Reel</strong></th><th><strong>Effect</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Pop–Pause–Flutter</strong></td><td>Mid-high (10 o’clock)</td><td>Strong deliberate pops, extended pauses</td><td>Moderate, manage teaser position</td><td>Splash draws fish in; trailing fly delivers the strike. Default.</td></tr>
+<tr><td><strong>Pop–Pop–Drift</strong></td><td>Mid-high</td><td>Two quick pops, long pause</td><td>Slow, manage slack</td><td>Noise first, then silence. Fly sinks and flutters on the drift.</td></tr>
+</tbody></table>
+<p><strong>Pop n’ Fly.</strong> Steady pops with a full stop every third one. The popper calls, the pause lets the fly suspend, and the suspension is where they take it. R1500 - Pop-Fly if you want it coded.</p>
+<h3 id="s16-7">Common Mistakes</h3>
+<ul><li><strong>Popping without pausing.</strong> The fly only fishes when the rig stops.</li>
+<li><strong>Too short a dropper.</strong> Eighteen inches keeps the fly outside the popper’s bubble trail.</li>
+<li><strong>Reaching for it when a 3/8 Epoxy would do.</strong> It is a specialist, not a default.</li></ul>
+<h3 id="s16-8">Rotate With</h3>
+<ul><li><strong>Chug Popper:</strong> when they will eat the noise itself</li>
+<li><strong>Epoxy Jig 3/8:</strong> when the bait grows past an inch</li>
+<li><strong>Peanut Jig:</strong> when they want a body at fly speed</li></ul>
+<h3 id="s16-9">From the Crate</h3>
+<p>I’ve been using this setup for a few years now and even today it still surprises me how well it works.</p>
+<p>The popper throws a sharp clean splash, just enough to get the attention of fish tracking micro bait. Then, as it pauses, the fly behind it starts its little dance, fluttering, flickering, sinking ever so slightly into the zone. You’re watching the surface, waiting for the next pop, and suddenly the line goes tight.</p>
+<p>Last October, fishing off Cuttyhunk and western Buzzards Bay, this setup was pure gold. The bait was so impossibly small, anchovies and pin-sized silversides, that nothing else in the box looked right. Soft plastics were too bulky. Jigs got ignored. Even the epoxy jigs missed the mark. But the Pop n’ Fly hit. Pop once or twice, then pause and let the fly dance. Fish after fish.</p>
+<h2 id="s17">Hogy Swim Plugs</h2>
+<p><strong>Role:</strong> Subsurface Scanners for Trolling and Blind Coverage | <strong>Frequency Rank:</strong> #10 |</p>
+<p>When albies won’t show on top and blind casting starts feeling like a waste, swimming plugs pick up the slack. These subsurface specialists are built for coverage, tracking consistently through deeper lanes, along drop-offs, or over scattered bait that sits just below the surface.</p>
+<p>In clear water or on long scouting passes, they act like underwater searchlights, probing ahead with steady, plug-style thump. Built-in keel weight gives each plug a consistent track and depth control without external weights or trolling rigs. You can dial in your depth, match your bait profile, and quietly rack up bites without ever needing to cast or jig.</p>
+<p>This is the trolling slot in the crate. While every other lure above is a casting tool, the swimming plugs serve Trolling Recon and Pacing the Deep Water. You can’t cast everywhere all the time. Swimming plugs let you fish where you’re not looking, subsurface insurance for when blitzes go quiet and the next feed is still a mile away.</p>
+<h3 id="s17-1">Setup</h3>
+<p>Two options. Each covers a different depth range.</p>
+<table>
+<thead><tr><th><strong>Plug</strong></th><th><strong>Depth</strong></th><th><strong>Speed</strong></th><th><strong>Rod</strong></th><th><strong>Leader</strong></th><th><strong>Where It Fits</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>5.5″ OG Swimmer Fatty, 1.5 oz</strong></td><td>3–5 ft</td><td>3 kts</td><td>7’ MH</td><td>15 lb fluoro (20 lb with blues)</td><td>Post-feed passes, albies sliding off the top, bonito between showings</td></tr>
+<tr><td><strong>7″ Swimming Plug In-Line, 3.5 oz</strong></td><td>12–30 ft</td><td>A touch faster (3.5–4 kts)</td><td>HHR56MHM - Hogy 5'6" Hybrid Conventional Rod</td><td>30 lb fluoro, direct</td><td>Marks that slid to 15–20 ft, shelf passes, rip loops, bigger bait</td></tr>
+</tbody></table>
+<p><strong>Rigging:</strong> Inline singles for a clean hardtail release; the Fatty also runs its factory belly treble with a flag. <strong>Storage:</strong> the Fatty in a plug box or soft wrap, the 7″ loose in the MCRATE.P - Mesh Crate. <strong>Key Colors:</strong> Bone, Olive, Amber, Black (Fatty); Olive, Albie Crack, Pink, Blue (7″).</p>
+<h3 id="s17-2">Why It Works</h3>
+<ul><li><strong>Two plugs, two depths:</strong> the Fatty runs 3 to 5 ft, the 7″ in-line runs 12 to 30 ft on line-out</li>
+<li><strong>Wire-through and pre-rigged:</strong> takes bonito teeth and troll pressure without failing</li>
+<li>Bait-matched finishes lead, because a trolled plug gets a long look</li>
+<li>Trolls or casts, which is why it is the recon lure</li></ul>
+<h3 id="s17-3">Salty Cape System Filters</h3>
+<p><strong>System Role.</strong> The scanner. How you find the system on a slack tide or a dead morning, and how you learn new water.</p>
+<p><strong>Situational Problems Solved.</strong> Nothing showing anywhere. New water you have not fished. A slack hour that most people waste running home.</p>
+<p><strong>Environmental Factors (E) Water Temp | Sea State | Wind | Current</strong></p>
+<ul><li><strong>Slack tide:</strong> my top hour for trolling recon, because you find the system before it fires</li>
+<li><strong>Flat calm with no structure bite:</strong> the open-water corral case</li>
+<li>Post-front, water cleaning up, fish not yet declared</li>
+<li><strong>Any wind:</strong> it tracks at speed where casting has quit</li></ul>
+<p><strong>Observational Factors (O) Bait Presence | Fish Behavior | Sonar | Wildlife</strong></p>
+<ul><li>Nothing on the surface across a wide area</li>
+<li>Birds sitting anchored and tense in one spot</li>
+<li>Marks on a temperature break with nothing breaking</li>
+<li>Bait deep on a contour and no visible feed</li></ul>
+<p><strong>Structure + Approach.</strong> Open water: wide S-turns across temperature breaks and clean-water edges. Lateral lanes: run the 10 to 20 ft contour. Rips: pass the Fatty along the edge. Drains: troll the lane below the mouth, not the mouth.</p>
+<h3 id="s17-4">Bait Match</h3>
+<p>Swimming plugs match calm, directional forage, bait that’s swimming steadily, not panicking. The steady wobble mimics a lone bait cruising through the zone.</p>
+<table>
+<thead><tr><th><strong>Bait</strong></th><th><strong>Size Range</strong></th><th><strong>Plug</strong></th><th><strong>Color</strong></th><th><strong>Notes</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Silversides</strong></td><td>2–4″</td><td>Fatty 5.5″</td><td>Bone</td><td>Skinny water. Grass lines and outflows.</td></tr>
+<tr><td><strong>Anchovy fry</strong></td><td>1–2″</td><td>Fatty 5.5″</td><td>Bone, Olive</td><td>Shallow trolling along inside contours.</td></tr>
+<tr><td><strong>Peanut bunker</strong></td><td>2–4″</td><td>Either</td><td>Olive</td><td>Push-outs in shallow outflows or deeper contours.</td></tr>
+<tr><td><strong>Juvenile bunker / herring</strong></td><td>3–5″</td><td>7″ In-Line</td><td>Olive, Blue</td><td>Mid-column sweeps over deep structure.</td></tr>
+<tr><td><strong>Sand eels</strong></td><td>3–5″</td><td>7″ In-Line</td><td>Olive, Pink</td><td>Deep contour search. Rip pacing.</td></tr>
+</tbody></table>
+<h3 id="s17-5">Situation Fit</h3>
+<p>Swimming plugs come out when nothing is showing and you need to find the system, or when the system is deep and casting can’t reach it.</p>
+<table>
+<thead><tr><th><strong>Situation</strong></th><th><strong>Plug</strong></th><th><strong>What the Plug Is Doing</strong></th><th><strong>Technique</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Nothing showing, need to find the lane</strong></td><td>Either</td><td>Subsurface search mode. Cover ground while you scan.</td><td>Set-and-Forget troll</td></tr>
+<tr><td><strong>Slack tide, no drift direction</strong></td><td>Either</td><td>Keep rods fishing while you wait for the tide to declare.</td><td>Set-and-Forget troll</td></tr>
+<tr><td><strong>Early morning, system hasn’t declared yet</strong></td><td>Fatty 5.5″</td><td>Probe skinny water. Watch for follows and swirls.</td><td>Slow troll, cast-and-crank</td></tr>
+<tr><td><strong>Rip pacing, fish holding in deep current</strong></td><td>7″ In-Line</td><td>Sweep the trailing lane behind the rip.</td><td>Troll-Turn</td></tr>
+<tr><td><strong>Contour patrols, structure edges, eelgrass-to-sand</strong></td><td>Fatty 5.5″</td><td>Track the transition zone where bait stages.</td><td>Slow troll</td></tr>
+<tr><td><strong>Deep sonar arcs, bait or fish mid-screen</strong></td><td>7″ In-Line</td><td>Deploy to 15–20 ft. Target what sonar shows.</td><td>Troll, Surge/Drop</td></tr>
+<tr><td><strong>Surface feeds appear anywhere</strong></td><td>n/a</td><td><strong>Switch.</strong> Stop trolling. Pick up a casting rod. Now.</td><td>n/a</td></tr>
+</tbody></table>
+<p><em>The last row is the exit signal, and it’s the most important one. Swimming plugs find the system. Casting lures fish it. The transition from trolling to casting is the move.</em></p>
+<h3 id="s17-6">Common Mistakes</h3>
+<ul><li><strong>Running it after fish are showing.</strong> It is a finding tool, not a catching tool.</li>
+<li><strong>Leaving on the slack.</strong> Troll through it.</li>
+<li><strong>Not marking the hits.</strong> The point is to come back and cast them.</li></ul>
+<h3 id="s17-7">Rotate With</h3>
+<ul><li><strong>In-Line Epoxy Jig:</strong> once you have found them, stop trolling</li>
+<li><strong>Heavy Minnow:</strong> when the marks are deeper than the diver runs</li>
+<li><strong>Surface Eraser:</strong> when the troll turns something up on top</li></ul>
+<h3 id="s17-8">Techniques</h3>
+<p>Swimming plugs don’t use the same retrieve table as the casting lures. They’re trolling tools. Three techniques cover it.</p>
+<table>
+<thead><tr><th><strong>Technique</strong></th><th><strong>Description</strong></th><th><strong>When</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Set-and-Forget</strong></td><td>Deploy, troll steady, let the plug search.</td><td>Trolling Recon. Finding the lane.</td></tr>
+<tr><td><strong>Troll-Turn</strong></td><td>Gentle turns in the loop. Strikes come on directional change.</td><td>Pacing the Deep Water. Trailing lanes.</td></tr>
+<tr><td><strong>Surge/Drop</strong></td><td>Short burst of speed, then drop back.</td><td>Triggering follows into commits.</td></tr>
+</tbody></table>
+<p><strong>Color Selection.</strong> Match the bait. On the Fatty, Bone on silversides and peanuts, Amber on anchovies, Olive on sand eels. On the 7″, Olive is the default deep pass, Albie Crack in bright, clear water, Pink on squid.</p>
+<p><strong>What It Replaces / Overlaps.</strong> Overlaps with nothing else in this crate, which is why it is here. Wrong tool once a feed is up and visible, at which point you put it away and cast.</p>
+<h3 id="s17-9">From the Crate</h3>
+<p>The swimming plugs don’t have the stories the casting lures do, they’re not the ones you remember because the drama is quieter. No blitz, no visual take, no line-searing run while you scramble for the rod. They’re background lures. They fish while you think.</p>
+<p>But they’re responsible for more “found it” moments than anything else in the crate. Some of my best albie days started with a swimming plug getting bit on a scouting pass while I was scanning the horizon for birds. That first strike tells you everything: depth, direction, speed, bait. It’s the system declaring itself. After that, you put the plugs away and pick up the casting rods. The scanner did its job.</p>
+</body>
+</html>

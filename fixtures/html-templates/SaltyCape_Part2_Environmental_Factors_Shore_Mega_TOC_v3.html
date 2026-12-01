@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Part 2 Environmental Factors (Shore): Reading the Conditions Before You Go</title>
+<meta name="sc-id" content="P2-SHORE - Part 2 Environmental Factors (Shore): Reading the Conditions Before You Go">
+<meta name="sc-version" content="v3">
+<meta name="sc-source" content="SaltyCape_Part2_Environmental_Factors_Shore_Mega_TOC_v1.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body><figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/System/SC.System.Five.Steps.png" alt="Illustration: The Salty Cape System in five steps: Step 1 History (micro seasons) nominates, Step 2 Conditions (the four dials) edits, Step 3 On Scene (B.A.S.E. read) decides, Step 4 Structure (method and approach) positions, Step 5 The Mode (execution) executes; with a May morning in Buzzards Bay as the worked example."></figure>
+<h2 id="s0-part-2-intro">Part 2 Intro: Reading the Conditions Before You Go</h2>
+<p>Salty Cape System • Part 2 Environmental Factors • Shore Mega Edition v1.1</p>
+<p>Salty Cape System • Part 2 Environmental Factors • Shore Mega Edition v1.1</p>
+<p><strong>Salty Cape System</strong></p>
+<p><strong>Part 2: Environmental Analysis</strong></p>
+<p><strong>Table of Contents</strong></p>
+<p><em>Coach-Ready • NOAA + NASA Plug-In Aware • Spot Suggestion + Coach Diagnostic</em></p>
+<h3 id="s0-1">Part 2: Environmental Analysis, The Filter That Validates the Plan</h3>
+<p>You have a clear schedule and you’re fired up for the next session. Your goal now is to assess environmental factors, weather, tides, wind, moon phase, water temperature, and plan accordingly to establish where and when you’re going, and to build a backup plan before you leave.</p>
+<p>Environmental analysis is the filter that determines whether historical intel holds up under current conditions. In the Salty Cape System, this step is non-optional. Before arriving at your spot, you align weather, tide, wind, and light with expected patterns. If the inputs don’t match the forecasted scenario, you pivot fast.</p>
+<aside data-kind="note"><p><strong>SHORE NOTE: Shore Environmental Analysis Is a Pre-Departure Discipline</strong> On a boat, you can reposition in real time if conditions shift. From shore, you commit to a location when you walk out of your car. The environmental read happens before you leave the house, not on the water. A wrong read costs you the tide. The shore angler who studies conditions the night before and arrives at the right structure an hour early is almost always the one with the best session. Environmental analysis is not optional background work. It is your primary planning tool.</p></aside>
+<p>The core variables are the same as the boat system: wind, tide, weather, moon, and temperature. What changes is how each one applies. From shore, tide determines which structures are fishable and when. Wind determines casting geometry and bait concentration direction. Temperature tells you which species to target and which windows to prioritize. Moon phase shapes both feeding intensity and night-fishing opportunity. Weather determines not just fish behavior but how far you can cast and whether the bite will be on or off.</p>
+<h3 id="s0-2">How This Document Feeds the Apps</h3>
+<p>This document is structured as a rules engine for two complementary apps. The Salty Cape Coach is plugged into NOAA and NASA data feeds, wind, tides, barometric pressure, sea surface temperature, chlorophyll, swell forecasts, and historical weather, so most of the data inputs in this document are already automated. The angler does not check tide tables and pressure charts manually; the app reads them and surfaces actionable advice.</p>
+<ul><li><strong>The Spot Suggestion App</strong> is pre-trip and predictive. It answers “where should I go, given today’s conditions?” It filters spots by safety, environmental fit, and timing, and outputs a confidence-scored recommendation.</li>
+<li><strong>The Coach App</strong> is on-scene and diagnostic. It answers “I’m here, why isn’t this working?” It reads the same NOAA data plus the angler’s observations, and diagnoses whether conditions are wrong, timing is off, presentation is wrong, or observational confirmation is missing.</li></ul>
+<p>Throughout this document, green-tinted Coach Trip Output boxes show how each environmental factor translates into actionable Coach output. These are pattern examples, the actual app outputs combine multiple factors at once.</p>
+<aside data-kind="note"><p><strong>DATA SOURCES: What Coach Reads Automatically</strong> • NOAA: Wind forecast + historical wind (24/48/72 hr), tide tables, barometric pressure trend, swell direction &amp; period, marine forecast, lightning, fog probability, future weather window • NASA / NOAA satellite: Sea Surface Temperature (SST), chlorophyll concentration, water clarity proxy • Solunar tables: Major and minor windows tied to local moonrise/moonset/transit • Lunar calendar: Phase, age, illumination percentage • User input (Coach mode only): Surface activity, water clarity observed, bait/birds present, lure choice, retrieve, casting angle</p></aside>
+<p><em>This document stands alongside the Environmental factors embedded in the Shore Structure and Gear docs. The tables here, particularly the Wind × Tide × Structure matrix and the species temperature windows, are intentionally detailed versions of the summary filters found in those documents. Use this doc for pre-trip planning; use the embedded E-factor tables in the gear and structure docs for on-water reference.</em></p>
+<h3 id="s0-3">Canonical EF Reference Index</h3>
+<p><em>All 32 canonical Shore EF codes, indexed to the section in this doc where each is taught. Cross-references match SC_E_Factors_Shore_DB v2 and the modes DB EF Driver Stack column.</em></p>
+<table>
+<thead><tr><th>Code</th><th>Name</th><th>Layer</th><th>Section in This Doc</th></tr></thead>
+<tbody>
+<tr><td>SH.EF100</td><td>Onshore Wind 5-15kt: Bait Pinned to Windward</td><td>Wind</td><td><a href="#s1-2">§2.1 Wind and Bait Concentration</a></td></tr>
+<tr><td>SH.EF101</td><td>Offshore Wind 5-15kt: Calm Casting</td><td>Wind</td><td><a href="#s1-2">§2.1 Wind and Bait Concentration</a></td></tr>
+<tr><td>SH.EF110</td><td>Wind Against Tide on Shore Structure</td><td>Wind</td><td><a href="#s3-wind-tide-interaction">§1.4 Wind + Tide Interaction</a></td></tr>
+<tr><td>SH.EF120</td><td>Heavy Wind 20+kt: Casting Compromised</td><td>Wind</td><td><a href="#s1-3">§2.2 Wind Speed and Shore Casting Impact</a></td></tr>
+<tr><td>SH.EF130</td><td>Calm &lt;5kt: Sight Fishing Window</td><td>Wind</td><td><a href="#s1-3">§2.2 Wind Speed and Shore Casting Impact</a></td></tr>
+<tr><td>SH.EF140</td><td>Recent Wind Shift (Last 6-12 hrs)</td><td>Wind</td><td><a href="#s1-4">§2.3 Wind History</a></td></tr>
+<tr><td>SH.EF150</td><td>Sustained 2+ Days Same Direction</td><td>Wind</td><td><a href="#s1-4">§2.3 Wind History</a></td></tr>
+<tr><td>SH.EF200</td><td>Outgoing Mid-Stage: Peak Shore Rip Window</td><td>Tide</td><td><a href="#s2-3">§1.2 Current Stage and Feeding Behavior</a></td></tr>
+<tr><td>SH.EF210</td><td>Slack Tide: Reposition or Sight</td><td>Tide</td><td><a href="#s2-3">§1.2 Current Stage and Feeding Behavior</a></td></tr>
+<tr><td>SH.EF220</td><td>Spring Tide: Strongest Currents, Narrow Windows</td><td>Tide</td><td><a href="#s4-2">§3.1 Moon × Tidal Energy</a></td></tr>
+<tr><td>SH.EF221</td><td>Neap Tide: Softer, Longer, More Access</td><td>Tide</td><td><a href="#s4-2">§3.1 Moon × Tidal Energy</a></td></tr>
+<tr><td>SH.EF230</td><td>Building Tide Phase 2: Setup Window</td><td>Tide</td><td><a href="#s2-3">§1.2 Current Stage and Feeding Behavior</a></td></tr>
+<tr><td>SH.EF250</td><td>Tide Height Access Constraint</td><td>Tide</td><td><a href="#s2-2">§1.1 Tide and Shore Structure Access</a></td></tr>
+<tr><td>SH.EF300</td><td>Dawn: First Light Window</td><td>Light</td><td><a href="#s5-2">§4.1 Light and Feeding Behavior</a></td></tr>
+<tr><td>SH.EF301</td><td>Dusk: Last Light Window</td><td>Light</td><td><a href="#s5-2">§4.1 Light and Feeding Behavior</a></td></tr>
+<tr><td>SH.EF310</td><td>Bright Midday: Subsurface or Wade</td><td>Light</td><td><a href="#s5-2">§4.1 Light and Feeding Behavior</a></td></tr>
+<tr><td>SH.EF320</td><td>Overcast: Extended Window</td><td>Light</td><td><a href="#s5-3">§4.2 Cloud Cover and Overcast</a></td></tr>
+<tr><td>SH.EF330</td><td>Night: Hard Structure Programs</td><td>Light</td><td><a href="#s4-3">§3.2 Moon × Night Light</a></td></tr>
+<tr><td>SH.EF400</td><td>Falling Barometric Pressure</td><td>Pressure</td><td><a href="#s6-barometric-pressure">§4.3 Barometric Pressure Cycle</a></td></tr>
+<tr><td>SH.EF401</td><td>Post-Frontal High Pressure</td><td>Pressure</td><td><a href="#s6-barometric-pressure">§4.3 Barometric Pressure Cycle</a></td></tr>
+<tr><td>SH.EF420</td><td>Pre-Frontal Building Wind</td><td>Pressure</td><td><a href="#s6-barometric-pressure">§4.3 Barometric Pressure Cycle</a></td></tr>
+<tr><td>SH.EF500</td><td>Phase 1: Spring Arrival (45-55°F)</td><td>Temp</td><td><a href="#s7-2">§5.1 Shore Temperature Ranges by Species</a></td></tr>
+<tr><td>SH.EF520</td><td>Phase 2-3: Peak Activation (55-74°F)</td><td>Temp</td><td><a href="#s7-2">§5.1 Shore Temperature Ranges by Species</a></td></tr>
+<tr><td>SH.EF540</td><td>Phase 3: Midsummer (65-74°F)</td><td>Temp</td><td><a href="#s7-2">§5.1 Shore Temperature Ranges by Species</a></td></tr>
+<tr><td>SH.EF560</td><td>Phase 4-5: Fall Migration (50-72°F dropping)</td><td>Temp</td><td><a href="#s7-3">§5.2 Temperature Trend</a></td></tr>
+<tr><td>SH.EF600</td><td>New Moon Spring Tide: Dark Night Trophy</td><td>Moon</td><td><a href="#s4-2">§3.1</a>; <a href="#s4-3">§3.2 Moon × Night Light</a></td></tr>
+<tr><td>SH.EF610</td><td>Full Moon Spring Tide: Worm Hatch Trigger</td><td>Moon</td><td><a href="#s4-2">§3.1</a>; <a href="#s4-3">§3.2 Moon × Night Light</a></td></tr>
+<tr><td>SH.EF710</td><td>Heavy Fog: Extended Topwater + Caution</td><td>Visibility</td><td><a href="#s5-3">§4.2 Cloud Cover</a>; <a href="#s15-safety">§8.2 Safety</a></td></tr>
+<tr><td>SH.EF720</td><td>Stained Water: Attractor Lures</td><td>Visibility</td><td><a href="#s8-water-clarity">§5.4 Chlorophyll and Water Clarity</a></td></tr>
+<tr><td>SH.EF800</td><td>Wet Rocks Slip Hazard</td><td>Safety</td><td><a href="#s15-safety">§8.2 Wave Period and Safety</a></td></tr>
+<tr><td>SH.EF810</td><td>Wave Wash on Jetty / Rocks</td><td>Safety</td><td><a href="#s15-safety">§8.2 Wave Period and Safety</a></td></tr>
+<tr><td>SH.EF820</td><td>Rising Tide Wading Trap</td><td>Safety</td><td><a href="#s2-2">§1.1 Tide and Shore Structure Access</a></td></tr>
+</tbody></table>
+<h2 id="s1-wind">Wind: Where It Pins the Bait</h2>
+<h3 id="s1-1">Wind</h3>
+<p>Wind is the most operationally significant variable for shore anglers. On a boat, wind affects drift, sea state, and casting angle. From shore, wind determines four things: casting distance and accuracy, bait concentration direction, which structures become productive or unproductive, and which side of which landmass to be on. Getting the wind right is the difference between a productive session and a frustrating one.</p>
+<h3 id="s1-2">Wind and Bait Concentration</h3>
+<p>Wind pushes surface water. With that surface water moves plankton, sand eels, silversides, and other baitfish. The food chain follows the wind. From shore, this translates directly: the windward side of any structure collects bait. The leeward side is quiet. Fish stage on the windward edge waiting for what the wind delivers.</p>
+<table>
+<thead><tr><th>Wind Direction</th><th>Bait and Fish Concentration</th><th>Shore Application</th></tr></thead>
+<tbody>
+<tr><td>SW 5-15 mph (ideal shore wind)</td><td>Bait pushed toward NE-facing shores, points, and rip edges. Classic Cape summer wind.</td><td>Fish NE-facing structure. Great for topwater. Casting with or across the wind. The best all-around shore fishing condition.</td></tr>
+<tr><td>S 10-20 mph</td><td>Bait pushed to south-facing open beach and inlet mouths. Surf picks up. Productive with right gear.</td><td>Heavier lures required. Metals and pencil poppers outperform soft presentations. Focus on beach troughs and inlet seams.</td></tr>
+<tr><td>W or NW (post-frontal)</td><td>Wind pushes bait offshore on open beach. Protected structure (harbors, lees, estuaries) maintains concentration.</td><td>Move to protected structure: harbor mouths, estuary channels, leeward points. Clear conditions favor subsurface and finesse.</td></tr>
+<tr><td>E or NE 10-20 mph</td><td>Bait pushed to W-facing shores. Surf builds on east-facing beaches. Classic “bad for albies” wind.</td><td>Find lee. Look for W or NW-facing harbor entrances, canal positions, or structures sheltered from the fetch. Bite often goes down in open water.</td></tr>
+<tr><td>N wind</td><td>Cooling and clearing effect. Bait concentrates in harbors and protected inlets.</td><td>Harbor mouths and estuary outflows. Subsurface presentations. Water clarity often improves.</td></tr>
+<tr><td>Offshore wind (any direction blowing away from shore)</td><td>Bait pushed offshore on the open beach. Shore bite degrades quickly on exposed beaches.</td><td>Switch to harbor, canal, or sheltered inlet. The open beach is not productive in a sustained offshore wind from shore.</td></tr>
+</tbody></table>
+<h3 id="s1-3">Wind Speed and Shore Casting Impact</h3>
+<table>
+<thead><tr><th>Wind Speed</th><th>Shore Casting Reality</th><th>Lure Adjustment</th></tr></thead>
+<tbody>
+<tr><td>0-8 mph</td><td>Ideal. Any lure works. Full range of presentations available.</td><td>Full lure selection. Softbaits, light poppers, and unweighted presentations viable.</td></tr>
+<tr><td>8-15 mph (typical summer SW)</td><td>Light chop. Mild headwind in some positions. Casting manageable with proper technique.</td><td>Moderate-weight lures. 1-1.5 oz metals and plugs preferred over very light softbaits.</td></tr>
+<tr><td>15-25 mph</td><td>Significant headwind impact on light lures. Soft plastics and light poppers lose range and accuracy.</td><td>Metals and pencil poppers only for distance. Dog walkers and soft presentations for close-range, wind-sheltered water only.</td></tr>
+<tr><td>25+ mph</td><td>Most topwater presentations are not manageable. Safety consideration for jetty and point fishing.</td><td>Heavy metals and knife jigs. Consider moving to sheltered water. Canal fishing (if wind direction allows) often produces better than open beach in these conditions.</td></tr>
+</tbody></table>
+<h3 id="s1-4">Wind History: Where the Water Pushed Life (24 / 48 / 72 Hours)</h3>
+<p>This is one of the biggest app opportunities and one of the most under-used variables in shore fishing. Today’s wind is a snapshot. The last 72 hours is what actually moved the bait. The Coach reads NOAA historical wind data and computes a backward-looking biomass triangulator: where has the water been pushing life, and where is it still concentrated when you arrive?</p>
+<p><strong>The basic principle:</strong> surface bait moves with sustained surface currents, which are wind-driven. A 3-day SW blow has pushed bait toward NE-facing shores. Even after the wind drops, the bait stays on those shores for 24-48 hours before redistributing. The angler arriving the morning after the blow ends fishes the loaded shoreline before it dissolves.</p>
+<ul><li><strong>Sustained onshore wind (3+ days):</strong> Exposed structure may be loaded, but possibly dirty/rough. Verify clarity before committing.</li>
+<li><strong>Sustained offshore wind:</strong> Open beach likely depleted. Bait and fish pulled off the sand. Pivot to protected structure.</li>
+<li><strong>Sustained side-shore wind:</strong> Points, bars, and rips on the receiving (downwind) side become better. Upwind side becomes quieter.</li>
+<li><strong>Calm after a blow:</strong> Fish the previous loading pattern before it dissolves. The 24-48 hours after a sustained regime ends is often the highest-value shore window.</li>
+<li><strong>Hard NE/E blow:</strong> Albie/bonito shore bite often degrades due to dirty water and displaced bait. Wait for recovery.</li></ul>
+<table>
+<thead><tr><th>5-Day Wind Regime</th><th>Bait Direction</th><th>Target Shore</th><th>Coach Run Plan Template</th></tr></thead>
+<tbody>
+<tr><td>Sustained SW (3+ days, 10+ mph)</td><td>NE-facing structure</td><td>NE-facing points, harbor mouths, rip edges</td><td>Prioritize NE-facing structure. Albies/bass viable on clean lee-side water.</td></tr>
+<tr><td>Sustained S (3+ days, 10+ mph)</td><td>S-facing beaches</td><td>South-facing open beach, south-facing inlet mouths</td><td>Heavier surf gear. Beach troughs and inlet seams primary.</td></tr>
+<tr><td>Sustained NE / E (3+ days)</td><td>W-facing shores</td><td>Protected W or NW-facing harbors, canal</td><td>Skip exposed E-facing beaches. Find the lee. Albies often gone.</td></tr>
+<tr><td>Sustained N / NW</td><td>Bait pulled off open beach</td><td>Harbor mouths, estuary channels, leeward points</td><td>Clean clear water program. Subsurface, finesse.</td></tr>
+<tr><td>Calm after sustained blow (24-48 hr post)</td><td>Held position from previous regime</td><td>Same structure that wind was loading</td><td>GO TO LOADED STRUCTURE NOW. Window dissolves in 24-48 hours.</td></tr>
+<tr><td>Mixed / no sustained direction</td><td>No triangulation possible</td><td>Read tide, structure, observation directly</td><td>Wind not a factor. Use other variables.</td></tr>
+<tr><td>Sustained offshore wind</td><td>Bait offshore</td><td>Sheltered harbors, canals, estuaries</td><td>Open beach not productive. Pivot to inside structure.</td></tr>
+</tbody></table>
+<aside data-kind="output"><p><strong>COACH TRIP OUTPUT: Wind History Examples</strong></p><p><strong>Example 1:</strong> ”Past 72-hour wind suggests bait may be stacked on NE-facing structure. Start with wind-receiving points, but verify clarity before committing.”</p><p><strong>Example 2:</strong> ”Sustained NE for 3 days has displaced albie bait. Skip exposed ocean structure. Today’s productive water is in lee-side harbors. Confirm clarity at arrival before committing the morning.”</p><p><strong>Example 3:</strong> ”Wind dropped overnight after 4-day SW blow. Bait still loaded on NE-facing rip. RUN TODAY. The held window dissolves within 24 hours as the new regime forms.”</p></aside>
+<h3 id="s1-5">Finding the Lee: The Shore Angler’s Stormproof Move</h3>
+<p>Cape Cod and southern New England shore fishing benefits from one specific geographic advantage: complex coastline. There is almost always a lee somewhere in driving range. The angler who knows the lee positions for each wind direction can fish productively in conditions that would shut down a lower-skilled angler entirely. Coach can pre-compute lee positions from wind direction + shore orientation.</p>
+<ul><li><strong>SW wind (typical summer):</strong> Lee on NE-facing shores. Look at Vineyard Sound north shore, Buzzards Bay east shores, Cape Cod Bay south shores.</li>
+<li><strong>NE wind:</strong> Lee on SW-facing shores. Look at Buzzards Bay west shores, Vineyard Sound south side, parts of Nantucket Sound.</li>
+<li><strong>S wind:</strong> Lee on N-facing shores. Cape Cod Bay south side, Vineyard Haven harbor, sheltered estuary mouths.</li>
+<li><strong>N wind:</strong> Lee on S-facing shores. Most south-facing beaches and inlets. Canal options depending on direction.</li>
+<li><strong>Canal fishing:</strong> Cape Cod Canal direction-dependent. SW wind = west-end better. NE wind = east-end better.</li>
+<li>Always check NOAA tide table for the lee location, productive lee often coincides with productive tide stage when planned well.</li></ul>
+<h3 id="s1-6">Elevation and Exposure: How Shoreline Shape Affects Fishability</h3>
+<p>The physical shape of the shoreline matters as much as wind direction itself. The same 18 mph wind is different at a 30-foot elevated jetty than at a low-profile open beach at sea level. Elevated structure extends casting range, improves visibility, and reduces wind-felt-at-rod-tip. Low-profile beaches are more sensitive to wind, lose casting efficiency fast, and often become unfishable in moderate conditions.</p>
+<ul><li><strong>Elevated structure (jetties, bluffs, high cliffs):</strong> Extends casting range, wind speed at rod tip is often higher than sea level but the angle of attack lets you cast more efficiently. Improves visibility, see surface activity at distance. Less spray on the angler. More fishable in heavier wind.</li>
+<li><strong>Low-profile beaches (open beach, low jetties, flat shore):</strong> More sensitive to wind. Reduced casting efficiency in adverse conditions. Spray and chop hit angler directly. Often unfishable in 18+ mph onshore.</li>
+<li><strong>Sheltered harbor structure:</strong> Wind-protected by topography and breakwaters. Casting and presentation easier in heavy wind. Lower-elevation structure but functionally fishable in conditions that close the open beach.</li></ul>
+<table>
+<thead><tr><th>Shore Type</th><th>Wind Tolerance</th><th>Best Wind Range</th><th>Coach Filter Use</th></tr></thead>
+<tbody>
+<tr><td>High jetty / bluff (ocean-facing)</td><td>Tolerates 20+ mph</td><td>8-25 mph</td><td>Stays viable in heavier wind that closes open beaches.</td></tr>
+<tr><td>Low jetty / point</td><td>Up to 18 mph</td><td>5-18 mph</td><td>Closes around 18 mph onshore. Pivot needed.</td></tr>
+<tr><td>Open beach (exposed)</td><td>Up to 15 mph</td><td>0-15 mph</td><td>Closes around 15 mph onshore. Pivot to sheltered.</td></tr>
+<tr><td>Sheltered harbor mouth</td><td>Tolerates 25+ mph</td><td>Any direction</td><td>Default fallback in heavy wind.</td></tr>
+<tr><td>Canal (wind-direction dependent)</td><td>Variable</td><td>Aligned with canal</td><td>Coach checks canal axis vs wind direction.</td></tr>
+<tr><td>Estuary inside</td><td>Tolerates 30+ mph</td><td>Any</td><td>Always fishable from a wind perspective.</td></tr>
+</tbody></table>
+<aside data-kind="note"><p><strong>SHORE NOTE: The Best Conditions on Paper Only Matter If You Can Fish Them</strong> Coach should never recommend a structure that can’t be effectively fished in the conditions. A perfect tide stage at an exposed jetty in 22 mph onshore is unfishable, the recommendation should be a different structure with adequate conditions, not the perfect-on-paper structure with bad weather. The Spot Suggestion App’s filter logic must include fishability before environmental fit.</p></aside>
+<h2 id="s2-tide-current">Tide &amp; Current: Access and Feeding</h2>
+<h3 id="s2-1">Tides and Current</h3>
+<p>Movement is everything in saltwater fishing. If the water isn’t moving, chances are the fish aren’t either. Understanding what’s actually moving, and why, is the foundation of effective shore planning.</p>
+<p>Tide is the vertical rise and fall of sea level caused by gravitational pull. Current is the horizontal movement of water that tidal rise and fall creates. The tide changes the height of the water; the current is what moves bait and fish sideways. Shore anglers use the tide for access and timing; they use the current for positioning and presentation.</p>
+<h3 id="s2-2">Tide and Shore Structure Access</h3>
+<p>From shore, tide stage is an access filter before it’s anything else. Structures that are highly productive at one tide stage may be completely unfishable at another. The first planning question is always: will my target structure be accessible, and will it be “on” when I arrive?</p>
+<table>
+<thead><tr><th>Shore Structure</th><th>High Tide</th><th>Low Tide</th><th>Best Stage</th></tr></thead>
+<tbody>
+<tr><td>Open beach trough</td><td>Trough filled, bait active in the lane. Bass cruise the lip. Primary night window.</td><td>Bar exposed as a visual reference. Trough visible and chartable. Scout your fishing tide.</td><td>First half incoming (night). Dawn high on summer mornings.</td></tr>
+<tr><td>Beach rip (bar break)</td><td>Rip narrows or disappears as the bar submerges. Reduced funnel effect.</td><td>Maximum rip flow. Bar exposed and draining hard. Maximum bait concentration.</td><td>Outgoing, any stage. Peak rip on the ebb.</td></tr>
+<tr><td>Boulder field</td><td>Boulders submerged. Ambush zones active. Fish move freely through the structure.</td><td>Structure mostly exposed and unfishable. Some deep pockets remain productive.</td><td>Late flood through early ebb. Maximum water-column access.</td></tr>
+<tr><td>Jetty face and tip</td><td>Current lane along the face active. Tip productive on the outgoing seam.</td><td>Long-range presentation required. Fish hold deeper. Requires heavier lures.</td><td>First two hours of outgoing. Dawn on the tide change.</td></tr>
+<tr><td>Shoreline rip (point or bar)</td><td>Rip line forms and strengthens on the flood. Best topwater window.</td><td>Rip may reduce or shift position. Some points produce better on ebb.</td><td>Building to peak: both directions. First two hours of each change.</td></tr>
+<tr><td>Estuary or inlet mouth</td><td>Bait drawn in with flooding tide. Predators follow. Focus on the mouth.</td><td>Maximum bait export. Bass stage outside waiting to intercept.</td><td>Outgoing tide, peak flush. The golden window.</td></tr>
+<tr><td>Wading flat (estuary or bay)</td><td>Flooded. Bait spread across newly covered terrain. Active striper hunting window.</td><td>Drains. Fish retreat to channels and creek mouths.</td><td>First half of flood. Leading edge of the tide.</td></tr>
+<tr><td>Canal (Cape Cod)</td><td>Depends on tidal direction. Two strong windows per day.</td><td>Depends on tidal direction. Two strong windows per day.</td><td>First two hours of each tidal direction. Dawn on the breaking tide.</td></tr>
+<tr><td>Pier or piling structure</td><td>Tautog and fluke accessible at most depths. Squid jigging best at night any stage.</td><td>Bottom structure more exposed. Heavier jigs needed. Tautog may go deep.</td><td>Any stage for most species. Outgoing for squid. Any for tautog.</td></tr>
+</tbody></table>
+<p><em>Use low tide for scouting. Walk your structure when the water is out. Bar positions, trough depth, rocky outcrops, rip breaks, all reveal themselves at low tide in ways the flooding tide hides. The angler who has walked a flat at dead low has a significant advantage over one who has only fished it at high water.</em></p>
+<h3 id="s2-3">Current Stage and Feeding Behavior</h3>
+<p><strong>Current stage:</strong> building, peak, slacking, and slack, shapes how and where fish position at every structure type. Fish rarely hold in the strongest flow. They stage at the edges: eddies, seams, and back pockets where they can conserve energy and ambush bait delivered by the current.</p>
+<table>
+<thead><tr><th>Current Stage</th><th>Fish Behavior and Position</th><th>Shore Presentation</th></tr></thead>
+<tbody>
+<tr><td>Slack tide: no flow</td><td>Fish scatter, mill, or hold tight to structure. Large fish may prowl slowly and strike opportunistically. Bait dispersed and unpredictable.</td><td>Downsize lures. Try slow-rolling oversized softbaits for cruising trophies around heavy structure. Work deep holes and shaded eddies. Long pauses. Methodical approach.</td></tr>
+<tr><td>Building current: early flow</td><td>Fish alert and shifting into position. Moving to the front side of structure to intercept incoming bait. Most active and catchable window early in this stage.</td><td>Present from downcurrent to intercept staging fish. Moderate jigs or swimbaits. Fish faster retrieves. Prospect aggressively and cover water. This is the search phase.</td></tr>
+<tr><td>Peak flow: strong current</td><td>High activity but focused on ambush zones only. Downcurrent eddies, seams behind boulders, backs of rips. Front side of structure is swept clean.</td><td>Position downcurrent. Use lures heavy enough to stay in the strike zone. Focus on seam edges and back-eddy pockets. Swing presentations excel here.</td></tr>
+<tr><td>Declining current: waning flow</td><td>Fish shift behind structure. Deeper eddies and troughs. Feeding still happening but more focused and less competitive. Finesse window.</td><td>Present from the side or slightly uptide. Use neutral-buoyancy or slower-sinking baits. Slow the retrieve. Work tighter to cover. Fish that didn’t eat at peak often commit now.</td></tr>
+</tbody></table>
+<aside data-kind="note"><p><strong>SHORE NOTE: The Current Is Your Delivery System, Not Your Enemy</strong> Shore anglers who fight the current cast perpendicular to it and retrieve against it, giving the lure unnatural action and making presentation exhausting. The angler who uses the current casts uptide, lets the swing deliver the lure through the strike zone, and retrieves just enough to maintain tension and tracking. Every productive shore cast on a rip or inlet is a current-assisted delivery. The current is not something you overcome, it is the mechanism by which your lure reaches feeding fish.</p></aside>
+<h3 id="s2-4">Shore Structure × Tide × Current: The Planning Matrix</h3>
+<p>This matrix is the primary pre-trip planning tool for shore structure selection. Cross-reference your target structure with the available tide window and current stage to confirm you are planning to fish the productive window.</p>
+<table>
+<thead><tr><th>Structure</th><th>Best Tide Stage</th><th>Best Current Stage</th><th>Primary Species</th><th>Shore Priority</th></tr></thead>
+<tbody>
+<tr><td>Shoreline rip / point</td><td>Building flood or ebb</td><td>Building to peak</td><td>Stripers, blues</td><td>HIGHEST: Phase 1-3 sequence produces from building to slack</td></tr>
+<tr><td>Beach trough (night)</td><td>Incoming (any stage)</td><td>Moderate to strong</td><td>Large stripers</td><td>HIGH: Productive for extended night window</td></tr>
+<tr><td>Beach rip (bar break)</td><td>Outgoing</td><td>Peak to declining</td><td>Stripers, blues</td><td>HIGH: Peak bait funnel on ebb</td></tr>
+<tr><td>Jetty face and tip</td><td>Outgoing</td><td>Building to peak</td><td>Stripers, albies, blues</td><td>HIGH: Peak outgoing produces consistently</td></tr>
+<tr><td>Estuary / inlet mouth</td><td>Outgoing</td><td>Peak flush</td><td>Stripers, albies</td><td>HIGH: Bait export window is the primary event</td></tr>
+<tr><td>Boulder field</td><td>Late flood / early ebb</td><td>Moderate</td><td>Stripers, blues</td><td>MEDIUM: Requires specific tide stage for full coverage</td></tr>
+<tr><td>Canal (Cape Cod)</td><td>Breaking tide, either direction</td><td>First two hours</td><td>Stripers (all sizes)</td><td>HIGHEST: Dawn on the breaking tide is the top window</td></tr>
+<tr><td>Wading flat</td><td>Incoming, first half</td><td>Building</td><td>Stripers (sight fishing)</td><td>MEDIUM: Narrow window but high quality</td></tr>
+<tr><td>Pier / piling</td><td>Any</td><td>Any (slower = better)</td><td>Tautog, fluke, squid</td><td>LOWER: Less tide-sensitive; more species-specific</td></tr>
+<tr><td>Open beach (day)</td><td>Any</td><td>Moderate preferred</td><td>Stripers, blues</td><td>MEDIUM: Wind and bait concentration matter more than tide stage alone</td></tr>
+</tbody></table>
+<h2 id="s3-wind-tide-interaction">Wind + Tide Interaction: Fishability &amp; Safety</h2>
+<p>Wind direction relative to tidal current direction is one of the most important fishability filters from shore. The same wind speed and tide stage can produce a clean, smooth fishery one day and a dangerous, unfishable surf zone the next, depending on whether wind and tide are working with each other or against. The Coach reads NOAA wind forecast and NOAA tide tables together to surface a fishability call before the angler commits.</p>
+<ul><li><strong>Wind WITH tide (same direction):</strong> Cleaner water. Smoother seams. Easier casting. Surf and chop reduced. Standard productive condition.</li>
+<li><strong>Wind AGAINST tide (opposing):</strong> Sharper rips. Better feeding compression. BUT rougher, often dangerous at exposed structure. Stand-off jetty tips and exposed points.</li>
+<li><strong>Strong wind + slack tide:</strong> Usually poor. Chop without delivery current. Bait scattered, presentation noisy. Skip or wait for current to build.</li>
+<li><strong>Long-period swell + exposed rock or jetty:</strong> NO-GO regardless of local wind. Rogue waves can sweep anglers off jetty tips. Period &gt;10 sec at 4ft+ on exposed structure is the safety gate.</li>
+<li><strong>Wind shifts within tide window:</strong> trip plan should account for forecast wind change during the productive tide stage. NOAA hourly wind forecast is the input.</li>
+<li>Wind direction relative to shore orientation determines which structures are in the lee and which are exposed. Coach can pre-filter by shore orientation.</li></ul>
+<table>
+<thead><tr><th>Wind × Tide Configuration</th><th>Effect</th><th>Fishability</th><th>Coach Action</th></tr></thead>
+<tbody>
+<tr><td>Wind WITH tide, light</td><td>Smooth surface, clean lanes</td><td>Excellent</td><td>GO. Standard program.</td></tr>
+<tr><td>Wind WITH tide, moderate</td><td>Clean rolling chop, good seam definition</td><td>Good</td><td>GO. Productive lane fishing.</td></tr>
+<tr><td>Wind AGAINST tide, light</td><td>Building chop at the seam, rip sharpens</td><td>Good</td><td>GO. Watch for productive compression.</td></tr>
+<tr><td>Wind AGAINST tide, moderate</td><td>Sharp rip, defined seams, rougher</td><td>Marginal at exposed structure</td><td>Fish inside seam, lee side, or harbor mouth alternative.</td></tr>
+<tr><td>Wind AGAINST tide, heavy</td><td>Steep chop, dangerous at jetty tips</td><td>Unfishable at exposed</td><td>Move to harbor mouths, canals, or sheltered beaches.</td></tr>
+<tr><td>Strong wind + slack</td><td>Chop without delivery</td><td>Poor</td><td>Wait for current to build. Scout window.</td></tr>
+<tr><td>Long-period swell + exposed jetty</td><td>Rogue wave risk</td><td>NO-GO</td><td>Hard skip. Choose lee or non-elevated structure.</td></tr>
+<tr><td>Calm + any tide</td><td>Glass surface, light current</td><td>Good for finesse</td><td>Light gear, longer leaders, careful approach.</td></tr>
+</tbody></table>
+<aside data-kind="output"><p><strong>COACH TRIP OUTPUT: Wind+Tide Examples</strong></p><p><strong>Example 1:</strong> ”Wind against outgoing tide will sharpen the rip but increase danger at the jetty tip. Fish the inside seam, not the exposed face. Move to harbor mouth alternative if surf builds past 3 ft.”</p><p><strong>Example 2:</strong> ”NOAA wind forecast 12kt SW, light against incoming. Smooth seams, mild chop, productive lanes. STANDARD GO. Run primary point structure.”</p><p><strong>Example 3:</strong> ”NOAA: 22 kt NE, ebb tide. Wind-against-tide HEAVY. Exposed beach NO-GO. Pivot to lee-side harbor mouth or canal, both will fish on this regime if your target species supports it.”</p></aside>
+<h2 id="s4-moon-phase">Moon Phase</h2>
+<h3 id="s4-1">Moon Phase</h3>
+<p>Moon shapes shore fishing through two completely separate channels: tidal energy (how strong the current runs) and night light (how visual feeders behave overnight). The Coach should treat these as two distinct app outputs, not one combined moon factor. NOAA tide predictions already incorporate moon strength; the Coach reads tide range and current speed directly. Lunar calendar reads phase and illumination for the night-light dimension.</p>
+<h3 id="s4-2">Moon × Tidal Energy</h3>
+<p>Moon phase modulates tidal range and current intensity. Spring tides (full and new moon) produce higher highs, lower lows, and stronger currents. Neap tides (first and last quarter) produce smaller tide ranges and weaker currents. From shore, this means rip strength, structure activation, and the sharpness of feeding windows all vary on a 14-day cycle.</p>
+<ul><li><strong>New / Full Moon (spring tides):</strong> Stronger current. Better-defined rips. Sharper, shorter feeding windows. Concentrated action.</li>
+<li><strong>First / Last Quarter (neap tides):</strong> Weaker flow. Softer rips. Longer but less intense windows. Spread-out action.</li>
+<li>3-4 days around full or new moon = peak tidal energy. Best window for rip-driven structure (points, bars, inlets).</li>
+<li><strong>Quarter moons can be sleeper-productive:</strong> less competition, fish less pressured, longer windows for finesse approaches.</li></ul>
+<h3 id="s4-3">Moon × Night Light</h3>
+<p>Moon illumination at night drives a fundamentally different fishery. Bright nights enable visual feeding by stripers, snook, and other crepuscular predators. Dark nights force fish to feed by vibration, silhouette, and contrast. Lure choice and presentation should match the available light.</p>
+<ul><li><strong>Full Moon nights:</strong> Visual night feeding. Open water, shadow lines, big plugs. Stripers actively patrol and feed. Surface and subsurface both productive.</li>
+<li><strong>New Moon nights:</strong> Vibration, silhouette, dark structure, slower presentations. Feeding tighter to structure where fish use ambush. Bigger soft plastics, slow retrieves, dark lures.</li>
+<li><strong>Waxing/Waning crescents:</strong> limited moon, fish similar to new moon.</li>
+<li><strong>Waxing/Waning gibbous:</strong> moderate light, fish closer to full moon pattern.</li>
+<li><strong>Moon below horizon:</strong> even on full moon, when moon is below horizon the night fishes dark.</li></ul>
+<h3 id="s4-4">Solunar Major and Minor Windows</h3>
+<p>Solunar theory holds that fish feeding peaks at four daily windows tied to moon position. The Coach can pre-compute these from local moonrise/moonset/transit and overlay on the trip plan timing.</p>
+<ul><li><strong>Major (1.5-2 hours):</strong> Moon directly overhead OR underfoot. Strongest feeding window.</li>
+<li><strong>Minor (45-75 minutes):</strong> Moonrise OR moonset. Secondary feeding window.</li>
+<li><strong>Solunar windows compound with tide stage and weather.</strong> Solunar major + tide change + low light = peak.</li>
+<li>Solunar windows alone won’t rescue a dead trip, they amplify productive setups.</li></ul>
+<table>
+<thead><tr><th>Phase</th><th>Tidal Energy</th><th>Night Light</th><th>Best Shore Pattern</th></tr></thead>
+<tbody>
+<tr><td>Full Moon</td><td>Spring (peak)</td><td>Bright: visual night feeding</td><td>Big plugs at night. Surface in moonlight. Sharp tide windows day.</td></tr>
+<tr><td>Waning Gibbous</td><td>Spring receding</td><td>Moderate-bright</td><td>Continuing full-moon pattern, declining slowly.</td></tr>
+<tr><td>Last Quarter</td><td>Neap (weakest)</td><td>Half: dim</td><td>Sleeper window. Finesse and night with vibration baits.</td></tr>
+<tr><td>Waning Crescent</td><td>Neap building back</td><td>Dark</td><td>Pre-new-moon recovery. Dark night program.</td></tr>
+<tr><td>New Moon</td><td>Spring (peak)</td><td>Dark: vibration/silhouette night</td><td>Hungry dawn. Dark night with dark plugs/big swimmers.</td></tr>
+<tr><td>Waxing Crescent</td><td>Spring receding</td><td>Dim</td><td>Recovering. Standard daytime tide-driven program.</td></tr>
+<tr><td>First Quarter</td><td>Neap (softer)</td><td>Half: moderate</td><td>Quiet phase. Standard daytime, modest night.</td></tr>
+<tr><td>Waxing Gibbous</td><td>Building toward spring</td><td>Moderate-bright</td><td>Pre-full-moon ramp.</td></tr>
+</tbody></table>
+<aside data-kind="output"><p><strong>COACH TRIP OUTPUT: Moon Examples</strong></p><p><strong>Example 1:</strong> ”Full moon + strong outgoing = high rip energy and visual night feeding. Fish shadow edges and open-water seams. Big plugs (Pencil Popper, large soft plastic) starting at moonrise.”</p><p><strong>Example 2:</strong> ”New moon tonight + spring tide. Dark night = vibration program. Use dark soft plastics, slow retrieves, fish tight to structure. Solunar major 0245-0445 amplifies the peak.”</p></aside>
+<h2 id="s5-weather-light">Weather &amp; Light</h2>
+<h3 id="s5-1">Light, Weather, and Barometric Pressure</h3>
+<p>Light, cloud cover, barometric pressure, and forecast weather work together to determine when fish will feed and how. From shore, the angler commits before leaving, so reading future weather matters as much as reading current conditions. The Coach reads NOAA hourly forecast (cloud cover, wind, pressure) and surfaces an integrated weather-driven trip recommendation.</p>
+<h3 id="s5-2">Light and Feeding Behavior</h3>
+<p>Light influences how fish feed, how they position, and how they detect prey. Low light tilts fish toward shallow water, visual silhouette feeding, and aggressive surface presentations. Bright light drives fish deeper, tighter to structure, and into more selective behavior.</p>
+<ul><li><strong>Low light (dawn, dusk, overcast):</strong> Fish move shallower. Rely more on silhouette and contrast. Surface programs viable. Big silhouettes work.</li>
+<li><strong>Bright midday:</strong> Fish hold deeper or tighter to structure. Become more selective. Subtle presentations, downsize.</li>
+<li><strong>Clear water + bright light:</strong> Maximum visual selectivity. Light leaders, natural patterns, finesse.</li>
+<li><strong>Dirty water or low light:</strong> Vibration and contrast become more important than realism. Dark/loud lures excel.</li></ul>
+<h3 id="s5-3">Cloud Cover and Overcast</h3>
+<p>Overcast extends the productive shore window. The dawn-quality bite that normally closes 90 minutes after sunrise can hold all day under heavy cloud. The Coach reads NOAA cloud cover forecast hourly and surfaces extended-window predictions when cloud is forecast to hold.</p><figure data-kind="action"><img src="https://ik.imagekit.io/hogylures/gear.x.x.x.x.x.x.x.outfits-002_8wHroMRiS.jpg" alt="Striped Bass, casting, shore"></figure>
+<ul><li><strong>Heavy overcast all day:</strong> Surface window extended through midday. Topwater stays in rotation. Maximum trip productivity.</li>
+<li><strong>Partial cloud (mixed sun/cloud):</strong> Variable conditions. Watch for cloud-edge feeds. Active observation pays.</li>
+<li><strong>Clear bright sky:</strong> Standard 90-minute dawn window then deeper presentations. Push midday for shaded structure (under bridges, undercut banks).</li></ul>
+<h3 id="s5-4">Future Weather: Will the Window Hold?</h3>
+<p>Future weather matters from shore because the angler commits before leaving the house. NOAA hourly forecast for the next 24-48 hours tells the Coach whether the planned trip window will hold or close. The angler can then plan around the closing point, fish earlier, fish later, or pivot.</p>
+<ul><li><strong>Wind increasing during tide window:</strong> Fish earlier. The first part of the tide window will be productive; the back end will be unfishable.</li>
+<li><strong>Wind laying down after a blow:</strong> Fish the first calm window. Bait still loaded from the previous regime. 24-hour held position.</li>
+<li><strong>Front arriving later:</strong> Pre-front bite may open now. Push the trip into the falling-pressure phase.</li>
+<li><strong>NE building overnight:</strong> Albie/bonito plan may be gone by morning. Fish today or skip albies entirely.</li>
+<li><strong>Lightning forecast:</strong> hard NO-GO at exposed structure (jetties, points, open beach).</li>
+<li><strong>Heavy rain forecast within trip window:</strong> estuary mouths and harbor inlets will be affected within hours of rain start.</li></ul>
+<aside data-kind="output"><p><strong>COACH TRIP OUTPUT: Future Weather Examples</strong></p><p><strong>Example 1:</strong> ”Best window is before 9:30 AM. Wind builds against tide after that, reducing casting distance and increasing surf. Plan dawn arrival, fish the front of the tide window, off the water by 10.”</p><p><strong>Example 2:</strong> ”NE wind builds overnight to 18 mph by dawn. Today’s albie plan dissolves by tomorrow morning. RUN TODAY OR SKIP. Tomorrow pivot to lee-side striper program.”</p></aside>
+<h2 id="s6-barometric-pressure">Barometric Pressure: Chase or Sulk?</h2>
+<p>Barometric pressure is one of the most reliable predictors of feeding aggression. The Coach reads NOAA hourly barometric pressure data, current value, trend over last 6/12/24 hours, and forecast for next 24 hours. The key working principle is the same as offshore: rate of change matters more than absolute value.</p>
+<p>Pressure cycles run 24-72 hours from peak high to peak low and back, driven by passing weather systems. The shore angler who reads the pressure trajectory selects the trip into the productive window of the cycle and avoids the dormant phase.</p>
+<ul><li><strong>Slowly falling pressure (&lt;</strong> 1 mb / 6 hr over 18+ hours): Sustained productive window. GO NOW. Bite window expanding.</li>
+<li><strong>Falling pressure (1-2 mb / 6 hr):</strong> Pre-front aggression building. PRIME 12-24 hour window. Multi-species feeds common.</li>
+<li><strong>Rapidly falling (&gt;</strong> 2 mb / 3 hr): Front arriving fast. Trip window narrowing. Push trip into next 6-12 hours or wait until post-recovery.</li>
+<li><strong>Stable pressure (24+ hours):</strong> Historical patterns most likely to hold. No bite-window edge but no suppression either. Standard program.</li>
+<li><strong>Rapid pressure spike (rising sharply post-front):</strong> Expect refusals, deeper holding, finesse required. Downsize, slow down, fish deeper seams.</li>
+<li><strong>Post-front bluebird (NW wind + clear sky + high pressure):</strong> Pretty day, often tough bite. Shore anglers should expect refusals at exposed structure. Pivot to deep harbor mouths or estuary channels.</li>
+<li><strong>Pre-front overcast + SW wind:</strong> HIGH-CONFIDENCE shore window. Falling pressure + warm push + cloud cover stack. Surface programs at peak.</li></ul>
+<table>
+<thead><tr><th>Pressure Reading (NOAA)</th><th>Trend Interpretation</th><th>Trip Window</th><th>Coach Action</th></tr></thead>
+<tbody>
+<tr><td>Falling &gt; 2 mb / 3 hr</td><td>Front arriving fast. Aggression imminent.</td><td>URGENT GO. Push next 6-12 hr.</td><td>Send urgent trip recommendation. Pre-front shore window.</td></tr>
+<tr><td>Falling 1-2 mb / 6 hr</td><td>Pre-front building 24-36 hr ahead.</td><td>PRIME 12-24 hr window.</td><td>High-confidence trip suggestion.</td></tr>
+<tr><td>Falling slowly (&lt; 1 mb / 6 hr)</td><td>Steady downward trend.</td><td>GO. Sustained productive.</td><td>Standard trip recommendation.</td></tr>
+<tr><td>Stable mid-range (1010-1015, 24+ hr)</td><td>Neutral system.</td><td>Standard. No edge.</td><td>Trip viability driven by other factors.</td></tr>
+<tr><td>Stable low (1003-1010, 24+ hr)</td><td>Bottom of cycle.</td><td>GO. Often surprisingly productive.</td><td>Sustained-feed trip.</td></tr>
+<tr><td>Rising sharply (&gt; 2 mb / 6 hr)</td><td>Front passing. Suppression starting.</td><td>ABORT or wait.</td><td>Wait recommendation. Skip 24-72 hr.</td></tr>
+<tr><td>Stable high (1018+ for 24+ hr)</td><td>Post-frontal entrenched.</td><td>Marginal. Skip 1-2 days.</td><td>Wait until next falling cycle.</td></tr>
+<tr><td>Bluebird post-front (high + NW)</td><td>Suppressed despite pretty day.</td><td>Tough bite. Marginal trip.</td><td>Recommend finesse only. Lower confidence.</td></tr>
+</tbody></table>
+<aside data-kind="output"><p><strong>COACH TRIP OUTPUT: Pressure Examples</strong></p><p><strong>Example 1:</strong> ”Pressure rose sharply in the last 12 hours. Expect fish tight to structure. Downsize, slow down, and fish deeper seams. Move to harbor mouth alternative, exposed beach will produce refusals today.”</p><p><strong>Example 2:</strong> ”Pre-front overcast + SW wind + falling pressure 1.4 mb/6hr = HIGH-CONFIDENCE shore window. PEAK trip suggestion. Pre-stage topwater, fish primary point structure at first light. Window holds today + first half tomorrow.”</p><p><strong>Example 3:</strong> ”Bluebird day forecast, post-frontal high pressure + NW wind. Pretty conditions but suppressed bite. If running, deep harbor mouth + finesse only. Otherwise wait 36-48 hr for next falling cycle.”</p></aside>
+<h2 id="s7-water-temperature-trends-sst">Water Temperature, Trends &amp; SST</h2>
+<h3 id="s7-1">Water Temperature, Trends, and SST</h3>
+<p>Water temperature is the species filter for shore fishing. It tells you which fish are even in range, how active they will be, and whether your target species program is viable today. Coach reads NOAA buoy SST + NASA satellite SST imagery and overlays both phase (current temperature) and TREND (rising, falling, stable) onto the species filter.</p>
+<h3 id="s7-2">Shore Temperature Ranges by Species</h3>
+<table>
+<thead><tr><th>Temperature Range</th><th>Striper</th><th>Bluefish</th><th>Albie / Bonito</th><th>Tautog</th><th>Fluke</th></tr></thead>
+<tbody>
+<tr><td>Below 50°F</td><td>Pre-season; sluggish</td><td>Out of range</td><td>Out of range</td><td>Active (cold-water spec.)</td><td>Out of range</td></tr>
+<tr><td>50-55°F</td><td>Spring activation; estuary</td><td>Out of range</td><td>Out of range</td><td>Active</td><td>Out of range</td></tr>
+<tr><td>55-60°F</td><td>Strong spring action</td><td>Arriving</td><td>Out of range</td><td>Peak</td><td>Pre-season</td></tr>
+<tr><td>60-65°F</td><td>Peak spring/early summer</td><td>Building</td><td>Pre-season</td><td>Peak</td><td>Building</td></tr>
+<tr><td>65-70°F</td><td>Day → night/dawn shift</td><td>Peak</td><td>Building (67°F+)</td><td>Declining</td><td>Peak</td></tr>
+<tr><td>70-75°F</td><td>Night/dawn/dusk only</td><td>Peak; hot</td><td>PEAK</td><td>Out of summer range</td><td>Peak</td></tr>
+<tr><td>75°F+</td><td>Night only or out</td><td>May leave shallows</td><td>Active but stressed</td><td>Out</td><td>Active but stressed</td></tr>
+</tbody></table>
+<h3 id="s7-3">Temperature Trend: Direction Matters More Than Number</h3>
+<p>Water temperature is commonly viewed as a static measurement, but in practice, fish respond more to temperature TRENDS than absolute values. The Coach reads NOAA buoy SST history (24/48/72 hours) and NASA satellite trend, and uses the direction of change to drive trip recommendations alongside the current temperature.</p>
+<ul><li><strong>Rising temperature:</strong> Encourages fish to push shallow. Extends feeding windows. Spring activation, summer warm-water arrivals.</li>
+<li><strong>Falling temperature:</strong> Can trigger aggressive feeding (pre-cold-front, season transition). Often precedes movement out of an area. Late-season run.</li>
+<li><strong>Stable temperature:</strong> Leads to predictable, repeatable patterns. Historical patterns hold. Best for plan-and-execute trips.</li>
+<li>3-day rising trend through species threshold (e.g., 65°F → 68°F): species activation imminent. Spot Suggestion App should surface this.</li>
+<li>3-day falling trend in late summer (e.g., 72°F → 68°F): albie window holding longer than expected. Coach should extend albie recommendations.</li>
+<li>Temperature stable + favorable phase = highest-confidence trip configuration.</li></ul>
+<h3 id="s7-4">SST and NOAA / NASA Plug-In: Shore Species Filter</h3>
+<p>From shore, SST is not as surgical as offshore (no edge fishing on temperature breaks). But NOAA buoy SST and NASA satellite SST drive a powerful species-availability filter. The Coach reads SST + temperature trend + season phase together to determine which targets are viable.</p>
+<table>
+<thead><tr><th>SST Range</th><th>Trend</th><th>Species Available from Shore</th><th>Coach Filter</th></tr></thead>
+<tbody>
+<tr><td>Warming 52-60°F</td><td>Rising</td><td>Spring estuary striper activation</td><td>Estuary/flat program. Schoolies dominant.</td></tr>
+<tr><td>60-68°F</td><td>Stable or rising</td><td>Broad striper activity (day OK)</td><td>Standard daytime program.</td></tr>
+<tr><td>68-72°F</td><td>Stable</td><td>Bass shifting night/dawn/dusk; bluefish peak</td><td>Day window narrows. Mid-day push deeper or shaded.</td></tr>
+<tr><td>67-73°F + clear water</td><td>Stable</td><td>Albie / bonito window</td><td>Confirm clarity (NASA chlorophyll). Run albie program.</td></tr>
+<tr><td>Above 72°F</td><td>Stable</td><td>Bass night-only; albies viable</td><td>Night/dawn/dusk for bass. Daytime albies.</td></tr>
+<tr><td>Below 62°F (mid-season)</td><td>Falling</td><td>Albie reliability drops fast</td><td>Skip albies. Bass program holding.</td></tr>
+<tr><td>Falling sharply through threshold</td><td>Falling &gt; 2°F / 48 hr</td><td>Late-season run trigger</td><td>Push trip: feeding aggression building before exit.</td></tr>
+</tbody></table>
+<h3 id="s7-5">Cape Shore Season Calendar</h3>
+<p>Cape and Islands shore fishing follows a predictable seasonal calendar driven by water temperature and migration patterns. The Coach uses this calendar plus current SST + trend to surface season-appropriate species programs.</p>
+<table>
+<thead><tr><th>Month</th><th>SST Range</th><th>Primary Species</th><th>Pattern Notes</th></tr></thead>
+<tbody>
+<tr><td>April</td><td>42-50°F</td><td>Tautog, early schoolie striper</td><td>Spring tautog peak. Estuary striper activation in late month.</td></tr>
+<tr><td>May</td><td>48-58°F</td><td>Striper (schoolie + keeper), early bluefish</td><td>Migratory wave arrives. Estuary mouths and harbor flats peak.</td></tr>
+<tr><td>June</td><td>55-64°F</td><td>Striper peak, bluefish building, fluke arriving</td><td>Peak shore striper window. Bait runs (sand eel, bunker).</td></tr>
+<tr><td>July</td><td>62-72°F</td><td>Striper (shifting night), bluefish peak, fluke peak, early albie</td><td>Daytime striper transitioning to night/dawn/dusk. Late-month albie arrivals.</td></tr>
+<tr><td>August</td><td>68-75°F</td><td>Albie peak, striper night, bluefish, fluke</td><td>Albie/bonito primary daytime target. Striper exclusively night.</td></tr>
+<tr><td>September</td><td>65-72°F</td><td>Albie peak continuing, fall striper run begins</td><td>Best month overall: both albie and striper viable.</td></tr>
+<tr><td>October</td><td>58-66°F</td><td>Fall striper run peak, late albies, bluefish run</td><td>Striper migration through. Albie window closes mid-month.</td></tr>
+<tr><td>November</td><td>50-58°F</td><td>Late striper run, tautog returning</td><td>Striper run tail. Tautog as albies depart.</td></tr>
+</tbody></table>
+<h2 id="s8-water-clarity">Water Clarity</h2>
+<p>From shore, chlorophyll satellite imagery (NASA) is mostly useful for albie/bonito decisions. These species refuse stained water aggressively, and the Coach can pre-filter spots by satellite clarity proxy. For bass and other species, chlorophyll is secondary, most of these species fish through some staining without issue.</p>
+<ul><li><strong>Clean blue water (low chlorophyll):</strong> Primary albie/bonito program. Clear visibility for visual feeders.</li>
+<li><strong>Slightly off-color (moderate chlorophyll):</strong> Bass and bluefish productive. Albies marginal, check secondary clarity factors (recent rain, wind history).</li>
+<li><strong>Stained / green-tinged:</strong> Bass productive. Albies refuse. Skip albie program until water clears (24-72 hr post-rain or post-blow).</li>
+<li><strong>Recovery timing:</strong> After heavy rain or sustained NE blow, clarity returns 24-72 hours later. Coach can predict recovery window from NOAA + NASA history.</li></ul>
+<aside data-kind="output"><p><strong>COACH TRIP OUTPUT: Temperature/SST/Clarity Examples</strong></p><p><strong>Example 1:</strong> ”Water is 69°F and stable. Albies are environmentally viable, but clarity and wind direction must confirm the plan. Check NASA chlorophyll imagery + 72-hr wind history before committing the morning.”</p><p><strong>Example 2:</strong> ”Satellite color suggests stained water near exposed points. Favor harbor mouths or cleaner lee-side structure for albies. Bass program viable at exposed water, albies are not.”</p><p><strong>Example 3:</strong> ”NOAA buoy SST 67°F and trending falling 0.5°F/24hr. Albie window closing within 5-7 days. Push remaining albie trips into the next week. After that pivot to fall striper run.”</p></aside>
+<h2 id="s9-salinity-freshwater-influence">Salinity &amp; Freshwater Influence</h2>
+<p>Rain and freshwater runoff reorganize the food chain in a way that shore anglers feel immediately. After heavy rain, surface salinity drops around estuary mouths and harbor inlets. Bait that depends on clean saltwater, sand eels, silversides, bay anchovies, moves. Predators follow the bait. Understanding where things go after rain is the difference between fishing the right structure and fishing water the fish have just vacated.</p>
+<p><strong>The salt wedge:</strong> the boundary where freshwater from surface runoff meets the denser saltwater below, is a bait concentration point. Fish position just on the saltwater side of this line, often very precisely. From shore, the salt wedge is usually visible as a color boundary or a scum line at the surface. It is one of the most consistent post-rain feeding locations when the wind and tide allow you to reach it.</p>
+<table>
+<thead><tr><th>Freshwater / Rain Event</th><th>Shore Application</th></tr></thead>
+<tbody>
+<tr><td>Heavy rain within 24 hours</td><td>Estuary mouths and harbor inlets may be murky or discolored. Albies will have moved. Stripers may still be present in the deep channel below the fresh surface layer. Target the edges where fresh and salt water meet, not the center of the outflow.</td></tr>
+<tr><td>24-48 hours post-rain</td><td>Water beginning to clear. Bait starting to return to normal distribution. The edges of the affected zone, where clean ocean water meets the clearing estuary outflow, are often highly productive. Fish the color boundary.</td></tr>
+<tr><td>48-72 hours post-rain</td><td>Water clearing. Conditions returning to normal. Bait reestablishing in normal positions. Usually the best fishing of the post-rain cycle as concentrations rebuild and fish feed aggressively before full normalization.</td></tr>
+<tr><td>Dry period (no rain for 5+ days)</td><td>Salt pushes deep inland. Estuaries and backwater creeks hold clear, saline water. Wading flats and estuary channels can be highly productive. Peak bait density in normal positions.</td></tr>
+<tr><td>Tidal flushing from a creek or marsh drain</td><td>Even in dry conditions, the outgoing tide exports fresh-brackish water from marshes and drains. This produces a localized, short-duration bait flush at the drain mouth on every ebb. A consistent micro-window for stripers and bluefish.</td></tr>
+</tbody></table>
+<aside data-kind="output"><p><strong>COACH TRIP OUTPUT: Tide/Current Driven</strong> “Current is building at your structure. Do not leave yet. This is the setup phase before the window opens. Stay 20-30 minutes. If no bait or bird activity by peak flow, move to backup structure.”</p></aside>
+<h2 id="s10-wave-direction-energy">Wave Direction &amp; Energy: A Feeding Modifier</h2>
+<h3 id="s10-1">Wave Direction and Energy: Beyond Safety, A Feeding Modifier</h3>
+<p>Wave energy is often treated by shore anglers as a safety or comfort factor, how rough is it, can I cast, is it dangerous? But waves also play a direct role in how bait, and therefore predators, position along the shoreline. The Coach reads NOAA swell forecast (direction, height, period) and uses both the safety dimension and the feeding-modifier dimension to surface trip recommendations.</p>
+<h3 id="s10-2">How Waves Influence Feeding</h3>
+<p>Wave direction relative to structure determines whether food gets concentrated or scattered. Aligned wave energy and wind reinforce water movement and create defined feeding lanes. Cross or parallel waves disperse energy and scatter the bait.</p>
+<ul><li><strong>Waves pushing INTO structure (head-on):</strong> Compress water and push food toward edges. Create defined feeding zones. Higher probability of fish holding tight to structure.</li>
+<li><strong>Waves hitting parallel or sideways:</strong> Disperse energy across a wider area. Fish spread out and become less predictable. Search-mode fishing required.</li>
+<li><strong>Aligned wind and waves (same direction):</strong> Reinforce movement of water and food. Stronger, more defined feeding lanes. Best surface program setup.</li>
+<li><strong>Opposing wind and waves:</strong> Confused surface, scattered bait, presentation difficult. Often poor surface fishing despite favorable individual factors.</li></ul>
+<table>
+<thead><tr><th>Wave × Structure Configuration</th><th>Bait Behavior</th><th>Predator Position</th><th>Coach Read</th></tr></thead>
+<tbody>
+<tr><td>Waves head-on into jetty/point</td><td>Compressed against the windward face</td><td>Tight to the windward edge</td><td>Fish the windward face, expect tight strike zones</td></tr>
+<tr><td>Waves parallel to beach (longshore)</td><td>Distributed along the beach</td><td>Spread, mobile</td><td>Search mode. Cover water. Less concentrated.</td></tr>
+<tr><td>Waves into rip / inlet</td><td>Compressed at the bar break</td><td>On the inside seam</td><td>Peak rip fishing. Cast across the seam.</td></tr>
+<tr><td>Waves crossing rip at angle</td><td>Asymmetric concentration</td><td>One side of rip stronger than other</td><td>Read which side is loaded; Coach can predict from wave direction</td></tr>
+<tr><td>Aligned wind+wave into structure</td><td>Maximum compression</td><td>Peak feeding zones</td><td>PEAK condition for that structure type</td></tr>
+<tr><td>Opposing wind+wave</td><td>Confused, scattered</td><td>Disorganized feeding</td><td>Less productive despite individual favorable factors</td></tr>
+<tr><td>Calm (no wave action)</td><td>Dispersed naturally</td><td>Cruising mode</td><td>Finesse, slow presentations, sight fishing where viable</td></tr>
+</tbody></table>
+<h2 id="s11-microstructure-positioning">Microstructure Positioning</h2>
+<h3 id="s11-1">Microstructure Positioning: Fish Don’t Use Structure, They Use Parts of It</h3>
+<p>Shore anglers often think in terms of large features: jetties, sandbars, points, troughs. But fish rarely occupy the entire structure. They position on specific sections within it, based on environmental forces. The Coach’s Spot Suggestion App identifies the structure; the Coach App diagnoses which part of the structure should be fishing right now.</p>
+<h3 id="s11-2">Key Microstructure Zones</h3>
+<ul><li><strong>Up-current edges:</strong> The leading face of the structure where the current first contacts. Bait gets pushed here; predators stage waiting. Most consistent ambush position at peak flow.</li>
+<li><strong>Down-current eddies:</strong> The slack zone immediately behind the structure where the current breaks. Predators rest here, dart out to ambush. Especially productive at peak flow when active predators need shelter.</li>
+<li><strong>Depth transitions:</strong> Where the bottom contour changes, deep to shallow, sand to rock, channel to flat. These are visual fish lanes, predators travel along contour breaks.</li>
+<li><strong>Inside vs outside seams:</strong> On rips, points, and inlets, two seams exist, the inside (calmer water side) and outside (open water side). Each holds fish under different conditions.</li></ul>
+<h3 id="s11-3">Microstructure Activation by Environmental Force</h3>
+<p>These zones shift their activation patterns with tide stage, current strength, wave energy, and wind direction. The Coach can read these factors and direct the angler to the specific microstructure that should be fishing.</p>
+<table>
+<thead><tr><th>Microstructure</th><th>Best Activation</th><th>Current Stage</th><th>Coach Direction</th></tr></thead>
+<tbody>
+<tr><td>Up-current edge (leading face)</td><td>Peak current flow with delivery</td><td>Building to peak</td><td>“Cast uptide and swing across the edge”</td></tr>
+<tr><td>Down-current eddy (back pocket)</td><td>Peak current: predators in shelter</td><td>Peak</td><td>“Position downcurrent; cast into the back pocket”</td></tr>
+<tr><td>Depth transition (drop-off)</td><td>Active current moving along contour</td><td>Building or declining</td><td>“Walk the contour; fish parallel to the break”</td></tr>
+<tr><td>Inside seam (rip / inlet)</td><td>Building current; safer water in heavier conditions</td><td>Building to peak</td><td>“Fish the inside seam if the outside is too rough”</td></tr>
+<tr><td>Outside seam (rip / inlet)</td><td>Peak flow; serious fish on the open-water edge</td><td>Peak</td><td>“Outside seam with heavy lure; cast across”</td></tr>
+<tr><td>Rip mouth (where rip meets ocean)</td><td>Peak outgoing tide</td><td>Peak ebb</td><td>“Rip mouth peak window: heaviest gear, longest casts”</td></tr>
+<tr><td>Bait drain / creek mouth</td><td>First hour of outgoing</td><td>Outgoing start</td><td>“First hour of ebb: micro-window”</td></tr>
+<tr><td>Boulder front face</td><td>Building current into the boulder field</td><td>Building</td><td>“Front face of the boulders, current delivery”</td></tr>
+<tr><td>Boulder back eddy</td><td>Peak current in surrounding area</td><td>Peak</td><td>“Behind the boulders; let lure swing into the eddy”</td></tr>
+</tbody></table>
+<aside data-kind="output"><p><strong>COACH TRIP OUTPUT: Microstructure Examples</strong></p><p><strong>Example 1:</strong> ”You’re at the right rip but on the wrong side. Current is building, fish should be on the inside seam, not the outside face. Move 30 yards to the inside; cast uptide and swing through the seam edge.”</p><p><strong>Example 2:</strong> ”Peak ebb at the inlet mouth. Active fish are in the down-current eddy behind the jetty, not the open mouth. Reposition to the back pocket, cast into the eddy, let the lure get pulled out by the current.”</p></aside>
+<aside data-kind="note"><p><strong>SHORE NOTE: Structure Creates Opportunity, Microstructure Defines the Strike Zone</strong> The angler who walks onto the right structure but fishes the wrong part of it can spend an entire tide cycle 50 yards from the actual fish. Coach App’s value is largest here: the angler is in the right place but the strike zone is 30 yards left or 50 yards farther up the rip. Diagnostic feedback that surfaces the microstructure read is the highest-value Coach output.</p></aside>
+<h2 id="s12-presentation-geometry">Presentation Geometry: Where Environment Becomes Technique</h2>
+<h3 id="s12-1">Presentation Geometry: Where Environment Becomes Technique</h3>
+<p><strong>Environmental factors do not catch fish:</strong> presentation does. Wind, current, and structure combine to determine the correct angle of presentation, which is one of the most important and often overlooked elements of shore fishing. This is the biggest “coach layer” in the shore system. The Spot Suggestion App gets you to the right place; the Coach App’s job is to diagnose your presentation when you’re there and the fish aren’t eating.</p>
+<p>Fish position facing into current, using structure to intercept food as it moves naturally through the system. Your goal is to present your lure in a way that matches that natural movement. The current is moving water past structure; bait is moving with the current; predators are facing into the current to ambush. Your lure has to look like that bait, moving the way that bait moves.</p>
+<h3 id="s12-2">Core Presentation Angles</h3>
+<ul><li><strong>Up-current cast (highest-percentage presentation):</strong> Cast UP-current of the strike zone. Let the lure sweep naturally with the current through the strike zone. Retrieve speed minimal, the current does the work. Most natural presentation. Productive on rips, inlets, jetties, points, anywhere with current.</li>
+<li><strong>Cross-current cast (controlled depth and tracking):</strong> Cast PERPENDICULAR to the current. Maintains controlled depth and tracking through the strike zone. Effective when fish are spread or holding deeper. Useful for working a contour break or scanning for fish.</li>
+<li><strong>Down-current retrieve (low-percentage):</strong> Retrieving against the natural flow. Generally low-percentage unless fish are aggressively chasing (blitz, schooled bait push). Avoid as default. Use only when up-current and cross-current are unavailable.</li></ul>
+<aside data-kind="note"><p><strong>SHORE NOTE: The System Principle</strong> The best lure presented at the wrong angle will fail. A good lure presented at the right angle will consistently produce. Presentation geometry is more important than lure selection in most shore situations. The Coach App’s first diagnostic question on a refusing fish is rarely “is your lure right?” It is more often “is your angle right?”</p></aside>
+<h3 id="s12-3">Casting Angle × Wind × Current: The Coach Diagnostic Matrix</h3>
+<p>When current and wind are aligned, casting is straightforward. When they conflict, the angler must compromise, and getting the compromise right is the diagnostic gold the Coach App can deliver.</p>
+<table>
+<thead><tr><th>Wind Direction</th><th>Current Direction</th><th>Best Cast</th><th>Diagnostic Note</th></tr></thead>
+<tbody>
+<tr><td>Wind WITH current</td><td>Same direction</td><td>Up-current with the wind at back</td><td>Easiest casting. Lure swings naturally.</td></tr>
+<tr><td>Wind AGAINST current</td><td>Opposing</td><td>Cross-current to manage both</td><td>Compromise. Wind helps lure depth; current does the swing.</td></tr>
+<tr><td>Wind cross to current</td><td>90° to current</td><td>Up-current with wind quartering</td><td>Read which side wind is helping.</td></tr>
+<tr><td>Wind in face, current toward you</td><td>Both opposing angler</td><td>Heavy lure, short cast, work close</td><td>Distance compromised. Fish closer water.</td></tr>
+<tr><td>Calm + current</td><td>Current only</td><td>Up-current cast, swing through</td><td>Easiest current-only fishing.</td></tr>
+<tr><td>Wind only, no current (slack)</td><td>Slack tide</td><td>Cross-wind, work surface</td><td>Search mode. Cover water until current returns.</td></tr>
+</tbody></table>
+<h3 id="s12-4">Diagnostic Rules: When Fish Are Visible But Refusing</h3>
+<p>This is the highest-value Coach diagnostic flow. Fish are visible (you can see them, or you saw a boil, or you know they’re there from sonar/observation), but they are refusing the lure. Run through the presentation geometry checks before changing lures.</p>
+<ul><li><strong>Current moving left-to-right:</strong> Cast uptide (right) and swing the lure naturally left through the strike zone. If you’re casting straight at the fish, you’re presenting against the natural movement.</li>
+<li><strong>Wind in face:</strong> Heavier lure for distance, OR move 50 yards to a position where wind is at your back or quartering. Wind in face usually means you’re not reaching the strike zone correctly.</li>
+<li><strong>Fish visible but refusing:</strong> Check angle first. Then leader visibility (downsize). Then lure size (downsize). Then retrieve speed (slow down).</li>
+<li><strong>Current seam present:</strong> Cast PARALLEL to the seam, not perpendicular. The seam is the strike zone, your lure should travel along it, not across it.</li>
+<li><strong>Refusing in clear water:</strong> Leader visibility is often the issue. Drop leader test, lengthen leader, switch to fluorocarbon.</li></ul>
+<aside data-kind="output"><p><strong>COACH TRIP OUTPUT: Presentation Geometry Examples</strong></p><p><strong>Example 1:</strong> ”Your wind is opposing your casting angle. Move 50 yards down the beach to cast across the seam instead of directly into the wind. The fish should still be there, your presentation is the issue, not your location.”</p><p><strong>Example 2:</strong> ”Current is moving left-to-right and you’re casting straight at the boil. Cast 30 yards to your right (uptide) and let the lure swing through where the boil was. The natural movement matters more than your distance to the surface activity.”</p><p><strong>Example 3:</strong> ”Fish visible but refusing. Check angle first, are you casting parallel to the seam or across it? Then leader (drop one size). Then lure size (downsize one step). Most refusals at this scenario are angle, not lure.”</p></aside>
+<h2 id="s13-how-the-species-respond">How the Species Respond: Temperature &amp; Conditions</h2>
+<p>Compact field reference for species GO/NO-GO. Each species’ primary environmental drivers in one row.</p>
+<table>
+<thead><tr><th>Species</th><th>Best SST</th><th>Best Tide</th><th>Best Wind</th><th>Best Light</th><th>Pressure</th></tr></thead>
+<tbody>
+<tr><td>Striper (day)</td><td>55-68°F</td><td>Building flood/ebb</td><td>SW 5-15</td><td>Dawn, dusk, overcast</td><td>Stable or falling</td></tr>
+<tr><td>Striper (night)</td><td>60-75°F</td><td>Incoming peak</td><td>Light any direction</td><td>Dark or moonlight</td><td>Stable</td></tr>
+<tr><td>Bluefish</td><td>60-75°F</td><td>Building flood/ebb</td><td>SW 8-20</td><td>Any (low light best)</td><td>Stable or falling</td></tr>
+<tr><td>Albie / Bonito</td><td>67-73°F</td><td>Outgoing peak</td><td>SW 5-15 calm</td><td>Dawn-mid-morning, overcast</td><td>Stable or slowly falling</td></tr>
+<tr><td>Tautog</td><td>50-65°F</td><td>Slow current any stage</td><td>Light any direction</td><td>Bright OK</td><td>Stable</td></tr>
+<tr><td>Fluke</td><td>60-72°F</td><td>Moderate flow</td><td>Light to moderate</td><td>Bright OK (shaded structure)</td><td>Stable</td></tr>
+<tr><td>Squid (pier)</td><td>55-72°F</td><td>Any</td><td>Light</td><td>Night with light source</td><td>Stable</td></tr>
+</tbody></table>
+<p>This Quick Reference is the most-used Coach lookup. Pair with the GO/NO-GO matrices in Section 6 (albie) and the temperature ranges in Section 5 for full filtering.</p>
+<h2 id="s14-false-albacore">False Albacore: The Full Shore Playbook</h2>
+<h3 id="s14-1">False Albacore: Full Shore Environmental Profile</h3>
+<p>False albacore (Albie) deserves a dedicated environmental profile because the species responds to environmental factors more sharply than any other shore target. Albies are the canary, they confirm or refuse trip conditions faster than any other species. The Coach’s albie program is the most environment-driven recommendation engine in the shore system.</p>
+<h3 id="s14-2">Albie Environmental Requirements</h3>
+<ul><li><strong>SST:</strong> 67-73°F primary. Below 65°F unreliable. Above 75°F stressed but still active.</li>
+<li><strong>Water clarity:</strong> Clean. Stained or green water = refusal. NASA chlorophyll low to moderate.</li>
+<li><strong>Wind history:</strong> Sustained NE/E for 2+ days = degraded program. Allow 24-72 hr recovery.</li>
+<li><strong>Tide:</strong> Outgoing primary at inlet/harbor/jetty structure. Building current activates structure.</li>
+<li><strong>Pressure:</strong> Stable to slowly falling. Rapid spike = refusals.</li>
+<li><strong>Light:</strong> Dawn through mid-morning peak. Overcast extends. Bright midday narrows window.</li>
+<li><strong>Bait:</strong> Bay anchovy, peanut bunker, silversides. Bait must be present and visible.</li></ul>
+<h3 id="s14-3">Albie GO/NO-GO Decision Matrix</h3>
+<table>
+<thead><tr><th>Variable</th><th>GO</th><th>PIVOT / Marginal</th><th>NO-GO</th></tr></thead>
+<tbody>
+<tr><td>SST</td><td>67-73°F</td><td>65-67°F or 73-75°F</td><td>Below 65°F or above 76°F</td></tr>
+<tr><td>Clarity (NASA chlorophyll)</td><td>Clean blue</td><td>Slightly off-color</td><td>Green/stained</td></tr>
+<tr><td>72-hr wind history</td><td>Calm or steady SW</td><td>Mixed</td><td>Sustained NE/E 2+ days</td></tr>
+<tr><td>Pressure trend</td><td>Stable or slowly falling</td><td>Mild rise</td><td>Rapid spike (&gt;2 mb/3hr)</td></tr>
+<tr><td>Tide</td><td>Building outgoing or peak</td><td>Slack or weak</td><td>Wrong stage for structure</td></tr>
+<tr><td>Light</td><td>Dawn-mid-morning, overcast all day</td><td>Late morning</td><td>Bright midday clear</td></tr>
+<tr><td>Bait visible (on arrival)</td><td>Bay anchovy, peanut bunker, silversides</td><td>Sparse</td><td>No bait</td></tr>
+<tr><td>Wind direction</td><td>SW or aligned with shore lee</td><td>Light cross</td><td>Strong onshore E/NE</td></tr>
+</tbody></table>
+<aside data-kind="note"><p><strong>COACH ALBIE TRIP OUTPUT</strong> “Fish the east-facing harbor mouth from 6:00-8:30 AM. Outgoing tide, SW wind, stable pressure, NOAA SST 70°F support albies. NASA chlorophyll clean. Arrive before first light and position on the ocean-side seam. Bait check on arrival is mandatory, abort to backup structure if no bay anchovy visible by 6:30.”</p></aside>
+<h2 id="s15-safety">Safety: Reading the Shore Hazards</h2>
+<p><strong>Wave period:</strong> the time between wave crests, is the safety variable. NOAA buoy data reports both height and period. Period is often more important than height for shore fishing safety: a 3 ft swell at 8 second period is comfortable; a 3 ft swell at 14 second period at an exposed jetty is potentially dangerous (rogue wave risk).</p><figure data-kind="action"><img src="https://ik.imagekit.io/hogylures/cccanal.jpg.jpg" alt="Striped Bass, shore"></figure>
+<ul><li><strong>Short period (under 8 sec) at any height:</strong> Choppy, manageable, lure tracking compromised but not dangerous. Standard fishability filter.</li>
+<li><strong>Long period (10+ sec) at 4+ ft:</strong> Rogue wave risk on exposed structure. NO-GO at jetty tips and exposed rocky points. Move to non-elevated structure or sheltered alternatives.</li>
+<li><strong>Mixed/confused periods (cross-swells):</strong> Hardest to read. Often indicates passing storm or wind-shift event. Fishability marginal.</li>
+<li>Coach reads NOAA swell direction + height + period and pre-filters exposed structure when the long-period swell threshold is exceeded.</li></ul>
+<aside data-kind="output"><p><strong>COACH TRIP OUTPUT: Wave-Driven Examples</strong></p><p><strong>Example 1:</strong> ”NOAA swell: 5 ft at 12 sec period from SE. Long-period swell at exposed jetty creates rogue wave risk. NO-GO at jetty tip. Pivot to harbor mouth or low-profile beach where swell impact is reduced.”</p><p><strong>Example 2:</strong> ”NOAA swell aligned with wind into your NE-facing point. Maximum compression on the windward face. PEAK feeding zone. Fish tight to the structure edge, bait will be compressed there.”</p></aside>
+<aside data-kind="note"><p><strong>SHORE NOTE: Wave Direction Helps Determine Concentration vs Scattering</strong> Wave direction relative to structure tells you whether fish are concentrated or scattered along that piece of structure. The same shoreline can fish completely differently on different days based on swell direction alone, even with everything else the same. Reading the swell direction at planning time, before commit, is one of the most under-utilized shore tactical reads.</p></aside>
+<h2 id="s16-from-conditions-to-confirmation">From Conditions to Confirmation: The Two-App Handoff</h2>
+<h3 id="s16-1">Two-App Architecture: Spot Suggestion + Coach Diagnostic</h3>
+<p>This document feeds two complementary apps in the Salty Cape system. They are pre-trip and on-scene. They have different inputs, different logic, and different outputs. Together they cover the full angler workflow from “where should I go?” through “why isn’t this working?” The angler interacts with the Spot Suggestion App at planning time and with the Coach App during the trip itself.</p>
+<h3 id="s16-2">App 1: Spot Suggestion (Pre-Trip, Predictive)</h3>
+<p><strong>Question it answers:</strong> “Where should I go, given today’s conditions?”</p>
+<h4 id="s16-2-1">Inputs (NOAA + NASA + system data)</h4>
+<ul><li>Wind forecast + 72-hour wind history (NOAA)</li>
+<li>Tide stage / current timing (NOAA)</li>
+<li>Moon phase + solunar windows (lunar calendar)</li>
+<li>Pressure trend (NOAA hourly)</li>
+<li>Future weather window (NOAA hourly forecast)</li>
+<li>SST current + trend (NOAA buoy + NASA satellite)</li>
+<li>Chlorophyll / clarity (NASA satellite, mostly for albies/bonito)</li>
+<li>Swell direction, height, period (NOAA)</li>
+<li><strong>User input:</strong> shore platform, target species, available time window, range willingness</li></ul>
+<h4 id="s16-2-2">Logic: Filter Spots By</h4>
+<ul><li><strong>Safety / access:</strong> Is the spot fishable? Is the swell/wind/tide combo safe?</li>
+<li><strong>Environmental fit:</strong> Does the wind favor this structure? Is the tide stage right? Is the species in range?</li>
+<li><strong>Timing:</strong> Is the user arriving before, during, or after the expected window?</li>
+<li><strong>Confidence score:</strong> High = multiple factors aligned. Low = one or more key variables missing.</li></ul>
+<h4 id="s16-2-3">Output Example</h4>
+<aside data-kind="note"><p><strong>🎯 SPOT SUGGESTION: TOMORROW DAWN</strong> “Fish the east-facing harbor mouth from 6:00-8:30 AM. Outgoing tide, SW wind 10kt, stable pressure, and water temperature 70°F support albies. NASA chlorophyll clean. Arrive before first light and position on the ocean-side seam. Confidence: HIGH (5 of 6 factors aligned).”</p></aside>
+<h3 id="s16-3">App 2: Coach Diagnostic (On-Scene)</h3>
+<p><strong>Question it answers:</strong> “I’m here, why isn’t this working?”</p>
+<h4 id="s16-3-1">Inputs</h4>
+<ul><li>Same NOAA + NASA environmental data</li>
+<li><strong>USER OBSERVATIONS:</strong> surface activity? water clarity (visible)? bait visible? birds present? fish showing but refusing? reaching the seam? lure choice / retrieve / casting angle?</li></ul>
+<h4 id="s16-3-2">Logic: Diagnose the Problem</h4>
+<p>The Coach diagnoses by ruling out one category at a time. Conditions wrong vs Right but timing wrong vs Right but presentation wrong vs Right but observations missing.</p>
+<table>
+<thead><tr><th>Diagnostic Category</th><th>Symptoms</th><th>Coach Read</th></tr></thead>
+<tbody>
+<tr><td>Wrong conditions</td><td>Tide slack, pressure spike, wind wrong, dirty water, temp out of window</td><td>“Conditions don’t support today’s plan. Pivot to backup or wait.”</td></tr>
+<tr><td>Right conditions, wrong timing</td><td>Current not yet built, window already closed, bite likely later</td><td>“Stay 20 minutes: conditions still building.” OR “Window has passed, move or call it.”</td></tr>
+<tr><td>Right conditions, wrong presentation</td><td>Wrong angle, wrong lure weight, wrong depth, wrong retrieve, leader too heavy</td><td>“Adjust presentation: see the geometry section.”</td></tr>
+<tr><td>Right conditions, missing observational confirmation</td><td>No bait visible, no birds, no surface activity</td><td>“Move or wait depending on tide stage. No life = move.”</td></tr>
+</tbody></table>
+<h4 id="s16-3-3">Output Example</h4>
+<aside data-kind="output"><p><strong>🔍 COACH DIAGNOSTIC OUTPUT</strong> “Conditions are still building. Current has not reached peak yet. Stay 20 minutes. Cast uptide and swing the lure through the inside seam. If no bait or birds show by peak flow, move to your backup structure.”</p></aside>
+<h3 id="s16-4">The Diagnostic Flow: “Why Isn’t This Working?”</h3>
+<p>The killer Coach feature is a “Why isn’t this working?” button that the angler taps when they’re on-scene and not catching. The diagnostic flow runs through the four categories in order:</p>
+<ul><li><strong>Step 1: Are conditions right?</strong> Coach reads NOAA + NASA against the structure’s GO/NO-GO matrix. If conditions are wrong, Coach surfaces “Conditions don’t support this, pivot or wait.”</li>
+<li><strong>Step 2: Is timing right?</strong> Compare current time to the optimal window for this structure + tide stage. If timing is off (early or late), Coach says “Stay X minutes” or “Window has passed.”</li>
+<li><strong>Step 3: Is presentation right?</strong> Coach prompts user observations: angle, lure, retrieve. Walks through Section 10 diagnostic rules.</li>
+<li><strong>Step 4: Is observational confirmation present?</strong> Coach prompts: bait visible? birds? surface activity? If observations are missing despite right conditions and timing, the call is “Move” or “Wait based on tide stage.”</li></ul>
+<table>
+<thead><tr><th>User Symptom</th><th>Likely Diagnostic Category</th><th>Coach Action</th></tr></thead>
+<tbody>
+<tr><td>“Fish should be here, but aren’t showing”</td><td>Right conditions, missing observation OR wrong timing</td><td>Check temp trend, clarity, timing, bait observation, pressure spike. Decide stay/move.</td></tr>
+<tr><td>“Fish are showing but won’t eat”</td><td>Wrong presentation</td><td>Check light, clarity, lure size, presentation angle, leader visibility. Geometry first.</td></tr>
+<tr><td>“Spot looks good but is unfishable”</td><td>Wrong conditions (safety/fishability)</td><td>Check wind direction, fetch, swell period, wind-against-tide. Pivot to alternate.</td></tr>
+<tr><td>“Bite died suddenly”</td><td>Window closed OR conditions changed</td><td>Check slack current, pressure change, light shift, bait moved, window closed.</td></tr>
+<tr><td>“I see fish far out but can’t reach”</td><td>Wrong position OR wrong gear</td><td>Reposition (microstructure section). Or heavier lure. Or different structure access.</td></tr>
+<tr><td>“Bait everywhere but no predators”</td><td>Right conditions, missing predator confirmation</td><td>Window may not have opened. Stay through tide change OR pressure trend confirms suppression.</td></tr>
+</tbody></table>
+<h3 id="s16-5">Final App Logic: The Four Diagnostic Questions</h3>
+<p>The shore app architecture answers four questions in order. Both Spot Suggestion and Coach use this same four-question framework, Spot Suggestion answers them BEFORE the trip; Coach answers them DURING the trip with on-scene observations added in.</p>
+<ul><li><strong>1. Can I fish it safely?</strong> Wind, swell period, fetch, tide interaction. Hard gates.</li>
+<li><strong>2. Is the structure active?</strong> Tide stage, current strength, moon phase. Time-driven.</li>
+<li><strong>3. Is the target species viable?</strong> SST trend, season phase, clarity, pressure. Species filter.</li>
+<li><strong>4. What should I adjust?</strong> Presentation angle, lure weight, depth, retrieve, stay/move decision. Coach diagnostic.</li></ul>
+<aside data-kind="note"><p><strong>SHORE NOTE: The Best System Line</strong> The Spot App predicts the opportunity. The Coach App diagnoses the reality. Together they cover the full shore angler workflow: pre-trip planning, on-scene diagnostics, and post-trip learning. NOAA + NASA data feeds the predictions; user observation confirms or refutes them; the framework in this document translates both into actionable advice. Environmental factors create the opportunity. Observation confirms it. Presentation capitalizes on it. The apps make this loop tractable.</p></aside>
+<h3 id="s16-6">Coach Trip Suggestion Templates</h3>
+<h4 id="s16-6-1">Template 1: Peak Confidence Trip</h4>
+<aside data-kind="note"><p><strong>🎯 PEAK CONFIDENCE: ALBIE TOMORROW DAWN</strong> Multi-factor stack: NOAA wind 8kt SW (lee on NE-facing harbor), pressure stable 1014 mb, NOAA SST 70°F stable, NASA chlorophyll clean, outgoing tide peak 0530-0830, solunar minor 0615-0700. Last 72 hr wind: light SW (clean water, no displacement).</p><p><strong>Run plan:</strong> Arrive harbor mouth 0500 (pre-light). Position on ocean-side seam. Outgoing tide will export bay anchovy through the mouth, albies stage outside. Confirm bait visible at first light before committing.</p><p><strong>Window:</strong> 0530-0830 primary. Wind builds to 14kt by 1000, may close window. Off the water by 0900 if surf builds.</p></aside>
+<h4 id="s16-6-2">Template 2: Coach On-Scene Diagnosis</h4>
+<aside data-kind="note"><p><strong>🔍 COACH DIAGNOSIS: “WHY ISN’T THIS WORKING?”</strong></p><p><strong>Conditions check:</strong> Wind, tide, pressure, SST all support albies today. ✓</p><p><strong>Timing check:</strong> 0615, current still building. Peak ebb at 0700. Window not yet open. ⚠</p><p><strong>Observation check:</strong> User reports no bait visible yet. ⚠</p><p><strong>Diagnosis:</strong> Conditions are still building. Current has not reached peak yet. Stay 20-30 minutes. Cast uptide and swing through the inside seam with a 1.25 oz casting jig. If no bait or bird activity by peak flow (0700), move to backup structure (canal east-end, 12-min drive).</p></aside>
+<h4 id="s16-6-3">Template 3: Pivot Recommendation</h4>
+<aside data-kind="note"><p><strong>🔄 PIVOT: CONDITIONS WRONG FOR PRIMARY PLAN</strong> NOAA: 22 kt NE building, ebb tide, NASA chlorophyll showing stained water at exposed points. Albie program is OFF for today, wind direction + water clarity both fail. Pre-trip plan dissolves.</p><p><strong>Pivot:</strong> Bass program in the lee. Cape Cod Canal east-end (NE wind aligned), or Vineyard Haven harbor mouth (sheltered NE-facing structure with clear water inside). Outgoing tide still active for both.</p><p><strong>Coach call:</strong> If you committed to albies and they aren’t viable, do not grind the wrong species program. Switch targets to whatever the conditions actually support today.</p></aside>
+<p><strong>End of Section 11:</strong> Two-App Architecture.</p>
+<p><strong><em>This concludes Part 2:</em></strong> <em>Environmental Factors: Shore Mega Edition v1.1.</em></p>
+<p>saltycape.com</p>
+<p>saltycape.com</p>
+</body>
+</html>

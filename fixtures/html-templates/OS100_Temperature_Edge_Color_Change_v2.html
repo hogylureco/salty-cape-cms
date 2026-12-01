@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Temperature Edge / Color Change</title>
+<meta name="sc-id" content="OS100 - Temperature Edge / Color Change">
+<meta name="sc-version" content="v2">
+<meta name="sc-source" content="4_SYSTEM_SaltyCape_Offshore_Part4_Structure_Approach_v1_11.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body><figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/Offshore/OS100.S.Temperature.Edge.Cross.Section.jpg" alt="Illustration: Temperature Edge / Color Change. Structure diagram, cross-section. Labeled: the front; color line on the surface; sst swing 3 to 8 f; bait layer; bluefin feed up into it from below; thermocline; oxygen sets the ceiling."></figure>
+<h2 id="overview">Overview</h2>
+<p><strong>OS100 Temperature Edge / Color Change</strong></p>
+<p><em>The most important structural feature in the offshore system</em></p>
+<p><strong>What It Is</strong></p>
+<p>The boundary where blue Gulf Stream-influenced water meets green inshore shelf water. Made visible at the surface as an actual color change, sometimes a distinct line, sometimes a gradient over 50 yards. The color change IS the temperature break. When you see it with your eyes, you are standing at one of the highest-value structural features in offshore fishing.</p>
+<table>
+<tbody>
+<tr><td><strong>Green Water: Inshore Side</strong> Nutrient-rich, biologically productive, often cooler. Phytoplankton gives it color. Higher food-chain density. BFT often patrol here: cool water, efficient feeding. Bait concentrates on this side of the break.</td><td><strong>Blue Water: Gulf Stream Side</strong> Gulf Stream-influenced, warm, clear. Less nutrient density but energy-rich. YFT, mahi, marlin, warm-water pelagics. Warm-water bait: halfbeaks, flying fish, squid. The species line shifts here.</td></tr>
+</tbody></table>
+<p>The edge itself is where both species meet and where the highest-value fishing often occurs. Bait cannot easily cross a strong temperature boundary. It pins along the edge. BFT work the green side. YFT work the blue side. Both patrol the edge itself.</p>
+<p><strong>How to Find It</strong></p>
+<ul><li><strong>Satellite temperature chart pre-trip:</strong> shows where the edge should be and what shape it holds</li>
+<li><strong>Temperature transducer on approach:</strong> 2°F+ shift over a short distance confirms you’ve crossed</li>
+<li><strong>Eyes on scene:</strong> the color change is often visually distinct on calm days</li>
+<li><strong>Combination:</strong> chart shows location, transducer confirms, eyes verify on arrival</li></ul>
+<p><strong>Reading the Edge: Shape Over Color</strong></p>
+<p><strong>Rule of Thumb:</strong> A clearly defined edge that holds its shape day over day beats the warmest pixel on the chart. Continuity and persistence matter more than peak temperature.</p>
+<table>
+<thead><tr><th>Edge Type</th><th>How to Read It</th></tr></thead>
+<tbody>
+<tr><td>Sharp, defined line: holds shape over days</td><td>Highest value. Bait cannot cross it. Fish predictably stacked on both sides. Work parallel first, then probe both sides.</td></tr>
+<tr><td>Gradual gradient: wide transition zone</td><td>Lower value. Bait can move through it. Fish less predictably positioned. Find the steepest part of the gradient. That’s the fishable section.</td></tr>
+<tr><td>Persistent edge with warm-water finger extending</td><td>Best case. Delivery and compression combined. The terminus of the finger is the highest-value single position on the chart.</td></tr>
+<tr><td>Diffuse, no clear edge (post-NE blow)</td><td>Low value. Water mixed. No compression geometry. Consider whether the trip is viable for edge-dependent approaches.</td></tr>
+</tbody></table>
+<p><strong>BASE Tells</strong></p>
+<ul><li>Color change visible at surface, actual visual line or distinct color gradient</li>
+<li>Temp transducer shifts noticeably (2°F+) as you approach: confirm before committing</li>
+<li>Sonar shows bait concentrated at the boundary, stacked between two water masses</li>
+<li>Birds working the edge rather than random open water</li>
+<li>Sea state changes slightly at strong edges, chop direction can differ on each side</li></ul>
+<aside data-kind="note"><p><strong>Approach Cross-References</strong></p><p><strong>OA800c</strong></p><p><strong>OA800a</strong></p><p><strong>OA100</strong></p><p><strong>OA600</strong></p><p><strong>OA300</strong></p></aside>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R200, R400, R401, R420, R500, R600, R800, R900, R1000, R1400, R1600, R1601, R1602, R1606, R1607, R6200, R1802, R2501, R2502, R2700, R2704, R2900, R2901</p>
+<h2 id="approaches">Approaches</h2>
+<h3 id="oa050-diagnostic-drift">OA050 - Diagnostic Drift</h3>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS100.A.Cast.OA050.Diagnostic.Drift.v2.jpg" alt="Illustration: Diagnostic Drift on Temperature Edge / Color Change. Casting approach, top view."><figcaption>OA050 - Diagnostic Drift</figcaption></figure>
+<p><a href="https://saltycape.com/part-4-offshore-approach-library#oa050-diagnostic-drift">The full entry: OA050 - Diagnostic Drift, in the Part 4 Offshore Approach Library</a></p>
+<h3 id="oa100-classic-approach-breaking-fish">OA100 - Classic Approach Breaking Fish</h3>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS100.A.Cast.OA100.Classic.Approach.Breaking.Fish.jpeg" alt="Illustration: Classic Approach Breaking Fish on Temperature Edge / Color Change. Casting approach, top view."><figcaption>OA100 - Classic Approach Breaking Fish</figcaption></figure>
+<p><a href="https://saltycape.com/part-4-offshore-approach-library#oa100-classic-approach-breaking-fish">The full entry: OA100 - Classic Approach Breaking Fish, in the Part 4 Offshore Approach Library</a></p>
+<iframe src="https://www.youtube.com/embed/D28qHaGnafc" title="Casting Epoxy Jigs for Early-Season Bluefin at Regal Sword"></iframe><h3 id="oa100b-walk-and-gun">OA100b - Walk and Gun</h3>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS100.A.Cast.OA100b.Walk.and.Gun.jpg" alt="Illustration: Walk and Gun on Temperature Edge / Color Change. Casting approach, top view."><figcaption>OA100b - Walk and Gun</figcaption></figure>
+<p><a href="https://saltycape.com/part-4-offshore-approach-library#oa100b-walk-and-gun">The full entry: OA100b - Walk and Gun, in the Part 4 Offshore Approach Library</a></p>
+<iframe src="https://www.youtube.com/embed/C56FQyg0okU" title="Casting Harness Jigs and Sliders for Bluefin East of Chatham"></iframe><h3 id="oa100c-run-and-gun">OA100c - Run and Gun</h3>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS100.A.Cast.OA100c.Run.and.Gun.jpg" alt="Illustration: Run and Gun on Temperature Edge / Color Change. Casting approach, top view."><figcaption>OA100c - Run and Gun</figcaption></figure>
+<p><a href="https://saltycape.com/part-4-offshore-approach-library#oa100c-run-and-gun">The full entry: OA100c - Run and Gun, in the Part 4 Offshore Approach Library</a></p>
+<iframe src="https://www.youtube.com/embed/X5guZ0Hqdjk" title="Casting Protail Paddles for Late-Fall Bluefin on Stellwagen Bank"></iframe><h3 id="oa300-long-tactical-drift-blind-casting">OA300 - Long Tactical Drift Blind Casting</h3>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS200.A.Cast.OA300.Long.Tactical.Drift.Blind.Casting.jpeg" alt="Illustration: Long Tactical Drift Blind Casting on Warm-Core Eddy. Casting approach, top view."><figcaption>OA300 - Long Tactical Drift Blind Casting</figcaption></figure>
+<p><a href="https://saltycape.com/part-4-offshore-approach-library#oa300-long-tactical-drift-blind-casting">The full entry: OA300 - Long Tactical Drift Blind Casting, in the Part 4 Offshore Approach Library</a></p>
+<h3 id="oa600-tactical-drift">OA600 - Tactical Drift</h3>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS400.A.Jig.OA600.Tactical.Drift.v2.jpg" alt="Illustration: Tactical Drift on Contour Lines (Depth Bands). Casting approach, top view."><figcaption>OA600 - Tactical Drift</figcaption></figure>
+<p><a href="https://saltycape.com/part-4-offshore-approach-library#oa600-tactical-drift">The full entry: OA600 - Tactical Drift, in the Part 4 Offshore Approach Library</a></p>
+<h3 id="oa600a-tactical-drift-stem-jigging">OA600a - Tactical Drift Stem Jigging</h3>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS400.A.Jig.OA600a.Tactical.Drift.Stem.Jigging.v2.jpg" alt="Illustration: Tactical Drift Stem Jigging on Contour Lines (Depth Bands). Jigging approach, top view."><figcaption>OA600a - Tactical Drift Stem Jigging</figcaption></figure>
+<p><a href="https://saltycape.com/part-4-offshore-approach-library#oa600a-tactical-drift-stem-jigging">The full entry: OA600a - Tactical Drift Stem Jigging, in the Part 4 Offshore Approach Library</a></p>
+<iframe src="https://www.youtube.com/embed/NX5PqgH3R0M" title="Jigging Sand Eel Jigs for Yellowfin and Bluefin at The Gully"></iframe><h3 id="oa800-tactical-troll-series">OA800 - Tactical Troll Series</h3>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS100.A.Troll.OA800.Tactical.Troll.Series.jpg" alt="Illustration: Tactical Troll Series on Temperature Edge / Color Change. Trolling approach, top view."><figcaption>OA800 - Tactical Troll Series</figcaption></figure>
+<p><a href="https://saltycape.com/part-4-offshore-approach-library#oa800-tactical-troll-series">The full entry: OA800 - Tactical Troll Series, in the Part 4 Offshore Approach Library</a></p>
+<h3 id="oa800a-recon-parallel-passes">OA800a - Recon Parallel Passes</h3>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS400.A.Troll.OA800a.Recon.Parallel.Passes.v2.jpg" alt="Illustration: Recon Parallel Passes on Contour Lines (Depth Bands). Trolling approach, top view."><figcaption>OA800a - Recon Parallel Passes</figcaption></figure>
+<p><a href="https://saltycape.com/part-4-offshore-approach-library#oa800a-recon-parallel-passes">The full entry: OA800a - Recon Parallel Passes, in the Part 4 Offshore Approach Library</a></p>
+<h3 id="oa800c-tactical-passes">OA800c - Tactical Passes</h3>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS100.A.Troll.OA800c.Tactical.Passes.jpg" alt="Illustration: Tactical Passes on Temperature Edge / Color Change. Trolling approach, top view."><figcaption>OA800c - Tactical Passes</figcaption></figure>
+<p><a href="https://saltycape.com/part-4-offshore-approach-library#oa800c-tactical-passes">The full entry: OA800c - Tactical Passes, in the Part 4 Offshore Approach Library</a></p>
+</body>
+</html>

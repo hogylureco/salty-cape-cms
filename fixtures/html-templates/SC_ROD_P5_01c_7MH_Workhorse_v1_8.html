@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>7MH Workhorse</title>
+<meta name="sc-id" content="SC_ROD_P5_01c - 7MH Workhorse">
+<meta name="sc-version" content="v1_8">
+<meta name="sc-source" content="SC_ROD_P5_01c_7MH_Workhorse_v1_6.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body><figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/250624%20-%20Topwater%20Stripers%20Micro%20Bait%20Surface%20Eraser%20Still%2010.jpg" alt="An angler with a rod aboard a center console under way"></figure>
+<p><em>Power casting. Versatile jigging. Serious fish control.</em></p>
+<p>The whole outfit, the way I rig it.</p>
+<table>
+<thead><tr><th><strong>The outfit</strong></th><th><strong>7’ Medium-Heavy · HLTI7MH · moderate-fast</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Rod</strong></td><td>7’ Medium-Heavy, moderate-fast, short butt. 3/4 to 4oz, target 1 to 2.5oz.</td></tr>
+<tr><td><strong>Reel</strong></td><td>4000–5000 spinning. I run a 4000.</td></tr>
+<tr><td><strong>Line</strong></td><td>30lb braid.</td></tr>
+<tr><td><strong>Leader</strong></td><td>25–30lb fluoro for bass, 15lb for albies, 30–40lb for groundfish. Loop knot on plugs, direct tie on jigs.</td></tr>
+<tr><td><strong>Fishes</strong></td><td>Stripers and blues of any size, sea bass, fluke, scup and big tog to 130 feet, albies in the wind, and jetty tog from shore.</td></tr>
+<tr><td><strong>Step up</strong></td><td>7’ Heavy Hybrid for cows in heavy current, lures past 2.5oz or jigs past 6.5oz. From a jetty, the 7’6" Plugger for heavy plugs at distance.</td></tr>
+<tr><td><strong>Step down</strong></td><td>7’ Medium for lures under an ounce in flat calm.</td></tr>
+</tbody></table>
+<h2 id="when">When You Would Use It</h2>
+<p><strong>Rod #2 in the system, and the backbone.</strong> The rod for stripers, blues, and heavier plugs or jigs. This is the daily driver most often in hand.</p>
+<p>The lightweight, heavy-duty, big-lure, big-fish rod. It bridges the gap between finesse and heavy tackle: on open beaches and rip lines it throws large dog walkers, poppers and sliders with precision, and around shoal crests and drop-offs it drops heavy jigs and holds bottom contact in current.</p>
+<p><strong>More days end on this rod than any other in the system.</strong> If you own one inshore rod, own this one.</p>
+<p><strong>If this rod were a pickup, it would be a Toyota Tundra.</strong> Reliable, versatile, and strong enough to haul when you need it, but still your daily driver. It is the workhorse I count on for plugs, swimbaits and mid-depth jigging.</p>
+<ul><li><strong>When it is the call:</strong> Lures between 1 and 2.5oz, and fish anywhere from schoolies to cows. Four reads point here:<ul><li><strong>Wind came up and you lost distance.</strong> Enough backbone to punch a 2oz Heavy Minnow into it and still track true.</li>
+<li><strong>Bait stepped up in size.</strong> The profile range matches adult herring, bunker and larger sand eels.</li>
+<li><strong>Fish moved off the surface.</strong> Same rod jigs to 130 feet without a swap, which is most of why it stays in hand.</li>
+<li><strong>You do not know what you are walking into.</strong> The widest lure range in the system, so it covers the change.</li></ul></li>
+<li><strong>When it is not:</strong> Lures under an ounce in flat calm on spooky fish. Step down to the 7’ M and enjoy the day more.</li></ul>
+<aside data-kind="output"><p><strong>METHOD:</strong> Casting · Jigging → <strong>LURE RANGE:</strong> 1–2.5oz → <strong>ROD:</strong> HLTI7MH - 7’ MH Workhorse. The trigger: you want one rod on the deck and no wrong answers.</p></aside>
+<h2 id="action">The Action: Moderate-Fast</h2>
+<p><strong>This rod is moderate-fast.</strong> That one spec is why it snaps a 1oz epoxy into the wind, lobs a 4oz plug, and slow-pitches a 6.5oz jig in 130 feet, all on the same blank.</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Rods/Rod.Action.Moderate.Fast.png" alt="Rod action chart with moderate-fast highlighted"></figure>
+<h3 id="action-1">Why moderate-fast for the everyday inshore rod</h3>
+<p>This is the most-asked question about the rod and the answer explains the whole design.</p>
+<ul><li><strong>Fast is too stiff below the tip:</strong> A true fast-action blank does not play nice with 2 to 3oz plugs or softbaits. It will not load properly, which forces you to muscle the cast and kills distance.</li>
+<li><strong>Moderate is too soft:</strong> A full moderate blank bogs down with lighter offerings. Snap-casting a 1oz epoxy feels sluggish, and long casts into a headwind lose both power and accuracy.</li>
+<li><strong>Moderate-fast is just right:</strong> The tip section is crisp enough for accurate snap casts with lighter jigs and plugs, and it transitions quickly into a midsection that loads deep for heavy offerings. You get three casts on one blank.</li></ul>
+<h3 id="action-2">Fast versus moderate-fast</h3>
+<p>Fast feels good in the shop. It feels crisp, it feels sensitive, and it loads in your hands off the rack. Then you take one fishing.</p>
+<table>
+<thead><tr><th></th><th><strong>Fast</strong></th><th><strong>Moderate-fast (this rod)</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Where it bends</strong></td><td>Top third only, stiff below</td><td>Tip first, then the midsection</td></tr>
+<tr><td><strong>A 1oz epoxy into wind</strong></td><td>Snaps it out</td><td>Snaps it out off the tip</td></tr>
+<tr><td><strong>A 2 to 4oz plug</strong></td><td>Will not load. You muscle it and lose distance</td><td>Slow the stroke and lob it off the mid</td></tr>
+<tr><td><strong>A cow shaking its head on braid</strong></td><td>Every surge goes straight to the hook</td><td>The midsection cushions it</td></tr>
+<tr><td><strong>A 6.5oz jig in 100 feet</strong></td><td>No load on the lift, no cushion on the fall</td><td>Loads on the lift, stays tight on the fall</td></tr>
+<tr><td><strong>A trolled swimmer</strong></td><td>The tip whips and the plug wanders</td><td>Absorbs the pull and the plug tracks true</td></tr>
+</tbody></table>
+<p>The bend runs uniform from the tip into the mid. No hinge, no abrupt handoff. That is what anglers mean when they call a rod forgiving, and it is why more big fish stay on at the boat.</p>
+<h3 id="action-3">The upgrade: two actions in one blank</h3>
+<p>Here is what separates these rods from a generic moderate-fast stick. The blank has two distinct sections, and you cast each one on purpose.</p>
+<p>The 7MH is a fairly stout blank, stiff right up through the tip when at rest. Pick it up in a shop and it does not feel like a moderate-fast rod.</p>
+<p><strong>As soon as it loads, on a cast or during a fight, its true character shows up.</strong> The top 18 inches load quickly for accurate delivery of mid-weight plugs, then the blank transitions into a deep-loading midsection that carries heavy jigs and swimbaits and cushions braid shock on a violent headshake.</p>
+<p>That is why people who judge it at rest underestimate it, and why people who fish it keep it on the deck all season.</p>
+<p>That gives you three casts on one blank:</p>
+<ul><li><strong>Snap off the top:</strong> Lures lighter than the target, 3/4 to 1oz. A short, sharp stroke loads the top 18 inches and fires the lure with speed and accuracy.</li>
+<li><strong>Regular snap cast:</strong> Lures in the target range, 1 to 2.5oz. A full, smooth stroke loads the tip and the midsection together. The everyday cast, and where the rod throws farthest with the least effort.</li>
+<li><strong>Slow lob off the center:</strong> Heavy lures, to 4oz. A longer, slower stroke lets the weight sink past the tip into the mid, then unloads. Past 2oz I slow my cast down and still hit full distance.</li></ul>
+<figure><img src="https://ik.imagekit.io/hogylures/Rods/HLTI7MH.Three.Casts.On.One.Blank.png" alt="Three casts on one blank, shown at 7MH weights"></figure>
+<ul><li><strong>The rule at the light end:</strong> Keep light lures on the snap. A lob will not load anything and the lure falls out of the cast halfway there.</li>
+<li><strong>The rule at the heavy end:</strong> Slow the stroke. Snapping a heavy lure costs you yards and puts shock straight into the leader.</li></ul>
+<p><strong>Those three casts are three rods in one blank.</strong> It is why the lineup runs on a handful of rods, and why a guest picks one up and casts it without a lesson.</p>
+<h3 id="action-4">How the Action Shapes the Retrieve</h3>
+<ul><li><strong>Controlled plug work:</strong> Keeps large topwaters, sliders and swimmers tracking steady through chop, seams and current.</li>
+<li><strong>Jig balance:</strong> Moderate backbone lifts 3 to 4oz jigs with control, holding depth along ledges, wrecks and shoal crests.</li>
+<li><strong>Cadence without overpowering:</strong> Stiff enough to drive a sharp pop, soft enough that the plug still works. That balance is what keeps a big walker walking in chop.</li></ul>
+<h3 id="action-5">Action for Fighting Fish</h3>
+<ul><li><strong>Backbone for big fish:</strong> Turns cows and gator blues in heavy current or near structure while protecting leaders under load.</li>
+<li><strong>Forgiving fight:</strong> Smooth midsection cushions braid shock during long runs and violent head shakes.</li></ul>
+<h2 id="outfit">The Outfit in Detail</h2>
+<p>A rod on its own is half an answer. This is the whole one.</p>
+<table>
+<thead><tr><th><strong>Spec</strong></th><th><strong>Value</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Action</strong></td><td>Moderate-Fast</td></tr>
+<tr><td><strong>Power</strong></td><td>Medium-Heavy</td></tr>
+<tr><td><strong>Length</strong></td><td>7'</td></tr>
+<tr><td><strong>Reel class</strong></td><td>4000-5000 (I run a 4000)</td></tr>
+<tr><td><strong>Reel type</strong></td><td>Spinning</td></tr>
+<tr><td><strong>Main line</strong></td><td>20-40lb braid (30lb everyday)</td></tr>
+<tr><td><strong>Leader</strong></td><td>25-30lb for bass (40-50lb around structure); 15lb for albies; 30-40lb for groundfish</td></tr>
+<tr><td><strong>Lure range</strong></td><td>3/4oz - 4oz (4oz is pushing it, lob cast only)</td></tr>
+<tr><td><strong>Target weight</strong></td><td>1 - 2.5oz target</td></tr>
+<tr><td><strong>Methods</strong></td><td>Casting; Jigging (to 130 ft); Trolling (to 14 ft)</td></tr>
+<tr><td><strong>Drag range</strong></td><td>10-15lb</td></tr>
+<tr><td><strong>MPN</strong></td><td>HLTI7MH</td></tr>
+<tr><td><strong>MSRP</strong></td><td>$224.95</td></tr>
+</tbody></table>
+<p><strong>A note on the lure range.</strong> The storefront title lists 3/4oz to 2oz and the product URL says 3/4oz to 3oz. The working range runs to 4oz on a lob cast, but that is pushing it. <strong>Target 1 to 2.5oz</strong> and the rod is in its element. A snap cast with an oversized lure on any rod is a problem; slow the stroke and load the mid instead.</p>
+<h3 id="outfit-1">Methods</h3>
+<table>
+<thead><tr><th><strong>Method</strong></th><th><strong>Weight Window</strong></th><th><strong>What It Covers</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Casting</strong></td><td>3/4oz – 2.5oz snap, lob to 4oz</td><td>Casting jigs, soft stick baits, swimbaits, topwater plugs, subsurface plugs</td></tr>
+<tr><td><strong>Jigging</strong></td><td>3/4oz – 6.5oz</td><td>Jigging to 6.5oz, to 130 ft depending on current, with casting jigs and groundfish jigs</td></tr>
+<tr><td><strong>Trolling</strong></td><td>To roughly 14 ft of depth</td><td>Lightweight swimming plugs. An underrated trolling stick</td></tr>
+</tbody></table>
+<h3 id="outfit-2">Reel</h3>
+<ul><li><strong>4000–5000 class:</strong> The match, and the most-used pairing in the whole system. Balances casting distance against cranking power without going heavy in the hand.</li>
+<li><strong>Drag:</strong> You will fish 10 to 15lb. Smoothness through a long fight matters more than the maximum number on the box.</li></ul>
+<h3 id="outfit-3">Line, Leader and Knots</h3>
+<ul><li><strong>Main line: 30lb braid.</strong> The everyday number, and the one most inshore fishing should run.</li>
+<li><strong>Leader:</strong> 25 to 30lb fluorocarbon for bass, stepping to 40 or 50 around structure where abrasion sets the number. 15lb for albies, 20lb when blues crash the feed. 30 to 40lb for groundfish, 40 to 60lb mono on deep boulder fields.</li>
+<li><strong>Length:</strong> About a rod length for casting.</li>
+<li><strong>Connection:</strong> Loop knot on plugs and softbaits, which need the freedom to walk and swim. Improved clinch or Palomar on casting jigs. Direct tie to groundfish jigs.</li>
+<li><strong>When jigging deep:</strong> Step the leader up and keep the same knot. Hard bottom chews fluoro, so on deep boulder fields I go to 40 to 60lb mono.</li></ul>
+<p><strong><em>Full reasoning, knots and rigging:</em></strong> <em>Inshore Terminal Tackle.</em></p>
+<h3 id="outfit-4">Build and Endurance</h3>
+<ul><li><strong>Compact butt length:</strong> Ergonomic in tight quarters and adds effective working length to the 7’ blank. The short-butt law at the middle of the system.</li>
+<li><strong>System-matched:</strong> Balanced for the larger plugs, paddles and groundfish jigs in the lure system.</li>
+<li><strong>Durable hardware:</strong> Built to withstand braided line, powerful hooksets and repeated strain on big inshore fish.</li></ul>
+<h2 id="fits">Where This Rod Fits</h2>
+<p>The species docs start from the fish. This page starts from the rod. The 7’ MH is a core rod in the striper, groundfish and albie docs, and the jetty and tog rod in the shore doc. Follow a line to the species doc for the whole fishery, or stay here for everything this one rod does.</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Rods/HLTI7MH.Where.It.Fits.Map.png" alt="Where the 7MH fits: five species docs, thirteen rods"></figure>
+<p>The calendar answer. Every micro season this rod is in my hand, fishery by fishery.</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Rods/HLTI7MH.Season.Calendar.png" alt="The 7MH calendar by micro season"></figure>
+<h2 id="season">Through the Season, Species by Species</h2>
+<p>This is the backbone. More of my days end on this rod than any other. Here is what it does in each fishery, micro season by micro season.</p>
+<h3 id="season-1">Bass and Blues</h3>
+<p>More striper days end on this rod than any other in the system, and it is the one I would hand someone with one trip to get right. It throws big dog walkers and poppers along rip lines, works heavy paddletails around shoal crests and boulder fields, and jigs to 6.5oz with the same outfit.</p>
+<ul><li><strong>Boat:</strong> I cast most of my inshore plugs between 1oz and 3.5oz on this rod, along with swimbaits up to 3oz. With lures over 2oz I slow my cast and still hit full distance. For albies in the wind, I throw the 2oz Heavy Minnow.</li>
+<li><strong>Jigging stripers:</strong> My go-to striper jigging setup. Swimbaits up to 3oz and Sand Eel Jigs to 6.5oz, to 130 feet depending on current.</li>
+<li><strong>Trolling:</strong> An underrated trolling stick. The moderate action absorbs the pull of light swimming plugs to about 14 feet and keeps them tracking true.</li>
+<li><strong>From shore:</strong> Great for working jetties or walking the beach at sunrise and sunset when fish are in close. For long-range surf work I step up to a longer rod.</li></ul>
+<table>
+<thead><tr><th><strong>Micro season</strong></th><th><strong>Window</strong></th><th><strong>What I tie on</strong></th><th><strong>The read</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>703 Large River System Stripers</strong></td><td>May 1–20</td><td>OG Swim Plug 7", Pro Tail Paddle 5.5–6.5"</td><td>First fresh fish at the river mouths, on herring and pogies.</td></tr>
+<tr><td><strong>705 Early Season Pogy Bass</strong></td><td>May 1–Jun 15</td><td>OG Swim Plug 7", 6.5" Pro Tail Paddle, 10" Original</td><td>Big fish on adult pogies want a rod that turns them. In heavy current with an XL plug, the Hammer.</td></tr>
+<tr><td><strong>741 Early Season Herring Stripers</strong></td><td>May 1–Jun 15</td><td>OG Swim Plug 7", Pro Tail Paddle 5.5–6.5"</td><td>Herring fish come through the Sounds behind the first bait pushes.</td></tr>
+<tr><td><strong>711 - Spring Stripers</strong></td><td>May 1–Jun 15</td><td>Dog Walker 6", Charter Grade Popper 1 5/8oz</td><td>Cape Cod Bay gets its spring topwater.</td></tr>
+<tr><td><strong>713 Squid Rips</strong></td><td>May 15–Jul 15</td><td>Swim Plug 5–7", Pro Tail Paddle 5.5", Slow Tail 4.5"</td><td>Amber and pink, matched to the squid actually swimming.</td></tr>
+<tr><td><strong>726 Topwater Bluefish</strong></td><td>Jul 1–Sep 20</td><td>Surface Eraser, Charter Grade Popper</td><td>Topwater blues with no wire and no clip.</td></tr>
+<tr><td><strong>715 Jigging Stripers (June)</strong></td><td>Jun 1–30</td><td>Sand Eel Jig, Pro Tail Paddle</td><td>Fish drop off the surface. Same rod, no swap.</td></tr>
+<tr><td><strong>759 Squid Run (Cape Cod Bay)</strong></td><td>Jun 1–Jul 30</td><td>Squid-profile plugs and softbaits</td><td>The squid program moves into the Bay.</td></tr>
+<tr><td><strong>742 Summer Rips Bass and Blues</strong></td><td>Jun 15–Sep 15</td><td>Dog Walker 6", Surface Eraser, Pro Tail Paddle</td><td>Rip lines on a moving tide.</td></tr>
+<tr><td><strong>743 Resident Structure Stripers</strong></td><td>Jun 1–Sep 30</td><td>OG Swimmer 7", Hogy Original 7–10"</td><td>Boulders and reefs. The OG Swimmer is about the top weight for a clean snap cast.</td></tr>
+<tr><td><strong>722 Summer Mode: Daytime Jigging</strong></td><td>Jul 1–Aug 31</td><td>Squinnow and a Biki teaser, Sand Eel Jig, Perfect Needle</td><td>50 to 130 feet depending on current. The Hammer on peak tide.</td></tr>
+<tr><td><strong>723 Summer Mode: Nighttime Stripers</strong></td><td>Jul 1–Aug 31</td><td>Needlefish, Hogy Original 10"</td><td>Buzzards Bay turns nocturnal by July. Worked slowly, this is the whole program.</td></tr>
+<tr><td><strong>760 Fall Open Water Bass and Blues</strong></td><td>Sep 15–Nov 15</td><td>OG Swim Plug 5.25" Stubby, Pro Tail Paddle 4.25–6.5", 1oz Peanut Jig</td><td>Still the default. Cows in a tight rip go to the Hammer.</td></tr>
+<tr><td><strong>761 Fall Structure Bass</strong></td><td>Sep 15–Nov 30</td><td>Pro Tail Paddle, Sand Eel Jig</td><td>Fish settle onto boulder fields, wrecks and contour edges as the water cools.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>Lure</strong></th><th><strong>Why It Works Here</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Hogy Original 7–10"</strong></td><td>Smaller Originals snap-cast neatly; the parabolic midsection makes lob-casting a 10" stickbait smooth and controlled, then cushions during slow sweep retrieves.</td></tr>
+<tr><td><strong>Pro Tail Paddles 5–6.5", 1.25–3oz</strong></td><td>Rod power matches perfectly. Lighter paddles snap-cast with precision; heavier swimbaits to 3oz lob cleanly off the midsection.</td></tr>
+<tr><td><strong>Slow Tails 5–6"</strong></td><td>The sensitive tip keeps these subtle paddles alive in clear or cold water, when bass shy off larger baits.</td></tr>
+<tr><td><strong>Charter Grade Slider 5" / 1.5oz</strong></td><td>Light sliders load the tip for crisp snap casts. On the retrieve the lower 18 inches stays firm enough to impart long, smooth glides.</td></tr>
+<tr><td><strong>Charter Grade Poppers 1 5/8oz</strong></td><td>The rod’s stiffness drives sharp pops without overpowering the lure, keeping cadence natural even in chop.</td></tr>
+<tr><td><strong>Dog Walkers 6" and XL 8.25"</strong></td><td>Classic walkers snap-cast crisply; the XL benefits from a slower lob. The moderate-fast blank keeps both walking smoothly through rips. Cows in a hard rip with the XL are the Hammer’s job.</td></tr>
+<tr><td><strong>OG Swimmer 7" / 1.75oz</strong></td><td>About the maximum weight for a clean snap cast with this rod. Once swimming, the parabolic bend maintains a steady natural roll across boulders and reefs.</td></tr>
+<tr><td><strong>6" Chug Popper / 1 7/8oz</strong></td><td>Big chug, big commotion. The heavy side of the medium-heavy lets me max out a popper this size, loudly.</td></tr>
+<tr><td><strong>OG Swim Plug 7"</strong></td><td>Herring and pogy arrivals in spring. A wide-body, mid-column profile where the current delivers.</td></tr>
+<tr><td><strong>Stubby Needle 5", 2oz and Perfect Needle 7"</strong></td><td>Sand eel contours in June and summer.</td></tr>
+</tbody></table>
+<aside data-kind="capt-mike"><p><strong>FIELD STORY · 713 SQUID RIPS · ONE ROD, TWO METHODS</strong></p><p>The gulls promised topwater, and then I saw the fleet spread out, never a good sign in a rip. What I did see was fat targets on the bottom in herring dots and squid pool noodles. I slow jigged a 5 oz Protail Paddle on the 7’ MH with pinpoint drops. If the fish pushed back up, the same rod would send that paddle out on a slow, happy lob off the midsection.</p><p><em>From Salty Cape TV: Slow-Pitch Jigging Protail Paddles for Stripers at Banana Shoal</em></p></aside>
+<aside data-kind="capt-mike"><p><strong>FIELD STORY · 742 SUMMER RIPS · BLUES AND THE SURFACE ERASER</strong></p><p>The lure is the hero. It turns over mid-cast and shoots right to where you pointed it, and in a greasy calm a wire leader or a clip would have been a non-starter. A moderate rod that loads evenly helps on the hit. I skip the hookset and keep working it until I am tight. An abrupt pull from a fast rod yanks the lure out of the fish’s mouth.</p><p><em>From Salty Cape TV: Surface Erasers for Bluefish on the Hedge Fence Rips</em></p></aside>
+<p><strong>The full striper system:</strong> The Best Spinning Rods for Striped Bass.</p>
+<p><strong>From the beach:</strong> The Shore Rod System.</p>
+<h3 id="season-2">Groundfish and Tog</h3>
+<p>My choice for mid-depth jigging, to 130 feet depending on current. I almost always run the Hogy Squinnow Jig with a Biki teaser rig, whether I am on sea bass or fluke, and the rod works jigs to 6.5oz while staying sensitive to subtle takes from sea bass, fluke and scup.</p>
+<ul><li><strong>Big tog:</strong> The 2.0oz Biki Jig and green crab on deeper piles and nasty rock. Slow lift, short thump, dead-stick.</li>
+<li><strong>From the jetty:</strong> The jetty tog rod. Straight down along the rocks with a 1.6 to 2.0oz Biki Jig and green crab, drag set before the drop.</li></ul>
+<table>
+<thead><tr><th><strong>Micro season</strong></th><th><strong>Window</strong></th><th><strong>What I tie on</strong></th><th><strong>The read</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>717 Inshore Fluke</strong></td><td>Jun 1–Sep 30</td><td>Sand Eel Jig 3–6.5oz, Squinnow 2–3oz</td><td>Clean sand, moving water, drift speed in the zone. Lift 1 to 2 feet and touch bottom each cycle.</td></tr>
+<tr><td><strong>733 Summer Scup &amp; Sea Bass</strong></td><td>Jul 1–Aug 30</td><td>Squinnow to 6.5oz with a Biki teaser</td><td>Fish drop deep and spread out over live bottom. Short hops with bottom contact between them.</td></tr>
+<tr><td><strong>757 Fall Inshore Sea Bass &amp; Scup</strong></td><td>Aug 20–Sep 30</td><td>Squinnow 2–4oz, teasers</td><td>The same bait push that brings the albies pulls big bottom fish back in.</td></tr>
+<tr><td><strong>735 Fall Tog</strong></td><td>Oct 1–Nov 15</td><td>Biki Jig 2.0oz, green crab</td><td>Big fish on the deeper piles as the water cools.</td></tr>
+<tr><td><strong>762 Jetty and Canal Tautog</strong></td><td>Apr 1–Nov 15</td><td>Biki Jig 1.6–2.0oz and green crab</td><td>From the jetty. Set the drag before you drop, because a tog heads straight back for cover.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>Lure</strong></th><th><strong>Why It Works Here</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Squinnow Jigs 2–6.5oz</strong></td><td>The moderate backbone lifts these slow-pitch jigs with control, keeping contact without pulling them too fast through current.</td></tr>
+<tr><td><strong>Sand Eel Jigs 3–6.5oz</strong></td><td>Plenty of backbone to work heavy drops while keeping the flutter sharp and consistent.</td></tr>
+<tr><td><strong>Groundfish Biki Jigs 1.6–2.0oz</strong></td><td>The sensitive tip makes light takes obvious on subtle fluke or scup bites in current. With a green crab, the 2.0oz is the big-tog jig on deeper piles and nasty rock.</td></tr>
+<tr><td><strong>Jig-Biki Teaser Rig</strong></td><td>The blank keeps dropper rigs vertical and animated, with enough power to subdue a pair of 5lb sea bass at once.</td></tr>
+<tr><td><strong>Diesel Mack Rig</strong></td><td>Mackerel in current or with a heavy sinker, when the 7’ M runs out of backbone.</td></tr>
+</tbody></table>
+<p><strong>The full groundfish system:</strong> The Best Rods for Groundfish.</p>
+<h3 id="season-3">Albies and Bonito</h3>
+<p>The 7MH comes out when conditions demand it, roughly 20% of the time. Wind over 15 knots, feeds at 100 yards, fish deep in the rip. It is the insurance rod, the one that solves distance, weight and depth when the 7’ M cannot reach.</p>
+<ul><li><strong>Offshore crossover:</strong> Bonito and the smallest school fish on sand eels or peanuts. Epoxy jigs to 2oz snap-cast cleanly off the tip, and 2oz Heavy Minnows load the mid for distance. Real tuna work belongs to the Hammer.</li></ul>
+<table>
+<thead><tr><th><strong>Micro season</strong></th><th><strong>Window</strong></th><th><strong>What I tie on</strong></th><th><strong>The read</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>739 Hardtails</strong></td><td>Jul 25–Oct 30</td><td>Heavy Minnow 1.25–2oz, Epoxy Jig 1.25oz, Sand Eel Peanut 1oz, Deep Diver</td><td>Wind over 15 knots, feeds at 100 yards, fish deep in the rip. 15lb fluoro, 20lb if blues crash the feed.</td></tr>
+<tr><td><strong>760 Fall Open Water (shared)</strong></td><td>Sep 15–Nov 15</td><td>Heavy Minnow 1.25–2oz, Sand Eel Peanut 1oz, Epoxy Jig 1.25oz</td><td>Bigger bait and more wind. The 7MH comes out more as the run goes on.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>Lure</strong></th><th><strong>Why It Works Here</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Heavy Minnow 1.25–2oz</strong></td><td>The MH blank has the backbone to drive these dense metals into headwinds and reach distant feeds. Lighter sizes cast cleanly off the tip; the 2oz loads deeper into the mid.</td></tr>
+<tr><td><strong>Sand Eel Peanut 1oz</strong></td><td>Weight gets the lure down when fish are deep in the rip, and the moderate-fast tip still gives it a natural flutter.</td></tr>
+<tr><td><strong>Epoxy Jig 1.25–2oz</strong></td><td>Loads smoothly for distance with lighter line. Smaller sizes snap-cast crisply off the tip; 2oz versions benefit from a slower, deeper load.</td></tr>
+<tr><td><strong>Deep Diver</strong></td><td>Fish deep in the rip. The 7MH handles the diving resistance.</td></tr>
+</tbody></table>
+<aside data-kind="capt-mike"><p><strong>FIELD STORY · 739 HARDTAILS, FIRST ALBIE · THEY DON’T JUST DISAPPEAR</strong></p><p>Albies don’t just disappear when they stop jumping. I have seen it in drone footage: a few stragglers keep circulating. On a last-minute trip the fleet put the school down. I made a blind cast with a 3/8 oz silverside Epoxy Jig on a light leader, slow and low, and came tight on my first albie of the season. My buddy did one better. He switched to a Heavy Minnow, picked up 10 or 15 feet of range, and got his fish in the melee. That is why a Heavy Minnow now sits rigged on a second rod.</p><p><em>From Salty Cape TV: Drift-Casting Hogy Epoxy Jigs for Albies at Martha’s Vineyard</em></p></aside>
+<p><strong>The full albie system:</strong> The Best Rods for False Albacore and Bonito.</p>
+<h2 id="outfits">Striped Bass Spinning Outfits: The Full Picture</h2>
+<p>This is the rod most striper days end on. <strong>These are the spinning outfits that cover the fishery</strong>, and the choice is set by lure weight and by how much structure you are fishing.</p>
+<table>
+<thead><tr><th><strong>Outfit</strong></th><th><strong>Reel</strong></th><th><strong>Line and Leader</strong></th><th><strong>When It Is the Right Call</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>7’ MH Workhorse</strong> · The backbone</td><td>4000–5000 spinning</td><td>30lb braid · 25–30lb fluoro</td><td><strong>The everyday answer.</strong> 1 to 2.5oz plugs and jigs, schoolies through big fish, most water most days</td></tr>
+<tr><td><strong>7’ M Finesse</strong> · The light end</td><td>3000–4000 spinning</td><td>20lb braid · 12 or 25lb fluoro</td><td><strong>Small forage and calm water.</strong> Spring schoolies, albies mixed in, anything under 1.5oz</td></tr>
+<tr><td><strong>7’6" Plugger</strong> · Shore side</td><td>5000–8000 spinning</td><td>30–50lb braid · 30–60lb fluoro</td><td><strong>Shore only, plugs past 2.25oz.</strong> Jetty corners, boulder fields and pocket beaches, where six extra inches buy reach. On the boat, the Hammer takes the heavy end</td></tr>
+<tr><td><strong>7’ Heavy Hybrid</strong> · The hammer</td><td>6000–8000 spinning</td><td>40–60lb braid · 30–80lb fluoro</td><td><strong>Cows in heavy current, the XL Dog Walker, jigs to 8.5oz.</strong> Softest spinning rod in the system, and my first pick for heavy jigging</td></tr>
+</tbody></table>
+<h2 id="faq">FAQ</h2>
+<h3 id="faq-1">Can I use this rod exclusively inshore?</h3>
+<p>Yes. I use mine on almost every trip, from early spring stripers to late-season albies. It is a big-lure rod with a light touch, so all the mid-range plugs and softbaits stay in play.</p>
+<p><strong>Places it has carried the day:</strong> stripers in the Nantucket rips, stripers in the Monomoy rips, deep sea bass off Gay Head, vertical jigging for big stripers in heavy current, and the OG Swimmer tight to the rocks.</p>
+<h3 id="faq-2">When should I reach for it?</h3>
+<p>When heavier plugs and deeper jigs are required. It comes out for cows in rips, for vertical jigging on ledges, and any time distance and control matter more than finesse.</p>
+<h3 id="faq-3">What is the best outfit for it?</h3>
+<p>A 4000 to 5000 spinning reel (I run a 4000) with 30lb braid and a 25 to 30lb fluorocarbon leader. That balance maximizes casting distance while leaving you enough drag and cushion for the biggest fish this rod will meet.</p>
+<h3 id="faq-4">How does it compare to the 7’ M?</h3>
+<p>The M is more fun on small lures and light line and it is the better albie-on-rain-bait rod. The MH covers roughly twice the lure range and lands bigger fish with less drama. <strong>Own both if you can. For stripers, own the MH if you can only own one. For albies, own the M.</strong></p>
+<h2 id="fasttrack">Fast-Track</h2>
+<ul><li><strong>Do not know what you are walking into:</strong> This rod, 4000 reel, Heavy Minnow tied on.</li>
+<li><strong>Cows in a rip:</strong> Big paddle or slider, lob cast, let the mid do the lifting.</li>
+<li><strong>Albies in wind:</strong> 2oz Heavy Minnow. That is the pairing this rod was built for.</li>
+<li><strong>Marks mid-column, dead surface:</strong> Count down a Pro Tail Paddle. Same rod, no swap.</li>
+<li><strong>Pogy giants in May:</strong> OG Swim Plug 7" or a 6.5" Paddle. The Hammer and an XL Dog Walker in heavy current.</li>
+<li><strong>Squid in the rips in June:</strong> Amber or pink, matched to the squid actually swimming.</li>
+<li><strong>Jetty tog:</strong> 2.0oz Biki Jig and green crab, drag set before the drop.</li>
+<li><strong>Sea bass to 130 feet:</strong> Squinnow with a Biki teaser above it.</li>
+<li><strong>Lures pass 2.5oz:</strong> Slow the stroke and lob, or step up to the 7’ Heavy Hybrid.</li></ul>
+<h2 id="next">Where to Go Next</h2>
+<ul><li><strong>Across to stripers:</strong> The Best Spinning Rods for Striped Bass. This rod as the default, month by month.</li>
+<li><strong>Across to groundfish:</strong> The Best Rods for Groundfish. Mid-depth jigging and big tog.</li>
+<li><strong>Across to albies:</strong> The Best Rods for False Albacore and Bonito. The insurance rod for wind and range.</li>
+<li><strong>Across to shore:</strong> The Shore Rod System. Jetties, the beach at first light, and jetty tog.</li>
+<li><strong>Step down:</strong> The 7’ Medium Finesse Rod.</li>
+<li><strong>Step up:</strong> The 7’ Heavy Hybrid for cows in current, lures past 2.5oz and jigs past 6.5oz. From a jetty, the 7’6" Heavy Plugger.</li></ul>
+<p><strong>The whole system, one season:</strong> every rod across the five species docs, and when each one is working.</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Rods/Rod.System.One.Season.png" alt="The whole system, one season"></figure>
+</body>
+</html>

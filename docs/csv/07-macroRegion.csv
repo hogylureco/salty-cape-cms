@@ -1,0 +1,35 @@
+id,code,name,slug,level,state,status,code_status,sort
+ME - Maine,ME,Maine,maine,macro_region,ME,Future Build,Added v3.0 (state as macro),10
+NH - New Hampshire,NH,New Hampshire,new-hampshire,macro_region,NH,Future Build,Added v3.0 (state as macro),20
+MA-NOSH - North Shore,MA-NOSH,North Shore,north-shore,macro_region,MA,Future Build,Code added v3.0 (Tron code); name v2.1,31
+MA-BOS - Boston Harbor,MA-BOS,Boston Harbor,boston-harbor,macro_region,MA,Future Build,Added v3.0 (ruled 2026-11-07),32
+MA-SOSH - South Shore,MA-SOSH,South Shore,south-shore,macro_region,MA,Future Build,Code added v3.0 (Tron code); name v2.1,33
+MA-CAPE - Cape Cod,MA-CAPE,Cape Cod,cape-cod,macro_region,MA,In system now,Code added v3.0 (Tron code); name v2.1,34
+MA-SOCO - South Coast,MA-SOCO,South Coast,south-coast,macro_region,MA,In system now,Code added v3.0 (Tron code); name v2.1,35
+RI - Rhode Island,RI,Rhode Island,rhode-island,macro_region,RI,In system now,Kept v2.1 name; code added v3.0,40
+CT - Connecticut,CT,Connecticut,connecticut,macro_region,CT,Future Build,Added v3.0 (ruled 2026-11-07),50
+NY-LIS - Long Island Sound,NY-LIS,Long Island Sound,long-island-sound,macro_region,NY,Future Build,"v2.1 name kept, now NY side only (ruled 2026-11-07)",61
+NY-LI - Long Island,NY-LI,Long Island,long-island,macro_region,NY,In system now,Code added v3.0; name v2.1,62
+NY-NYC - New York City,NY-NYC,New York City,new-york-city,macro_region,NY,Future Build,Code added v3.0; name v2.1,63
+NJ - New Jersey,NJ,New Jersey,new-jersey,macro_region,NJ,Future Build,Added v3.0; replaces v2.1 Jersey Shore and Delaware Bay,70
+DE - Delaware,DE,Delaware,delaware,macro_region,DE,Future Build,"Added v3.0 (state as macro, no regions yet)",80
+MD - Maryland,MD,Maryland,maryland,macro_region,MD,Future Build,"Added v3.0 (state as macro, no regions yet)",90
+VA - Virginia,VA,Virginia,virginia,macro_region,VA,Future Build,Approved 2026-11-09 (M44); was Proposed v3.0,100
+NC - North Carolina,NC,North Carolina,north-carolina,macro_region,NC,Future Build,Approved 2026-11-09 (M44); was Proposed v3.0,110
+SC - South Carolina,SC,South Carolina,south-carolina,macro_region,SC,Future Build,Approved 2026-11-09 (M44); was Proposed v3.0,120
+GA - Georgia,GA,Georgia,georgia,macro_region,GA,Future Build,Approved 2026-11-09 (M44); was Proposed v3.0,130
+FL-EAST - East Coast,FL-EAST,East Coast,florida-east-coast,macro_region,FL,Future Build,Approved 2026-11-09 (M44); was Proposed v3.0 (Tron FL split ruled 2026-11-06),141
+FL-KEYS - Keys,FL-KEYS,Keys,florida-keys,macro_region,FL,Future Build,Approved 2026-11-09 (M44); was Proposed v3.0 (Tron FL split ruled 2026-11-06),142
+FL-WEST - West Coast,FL-WEST,West Coast,florida-west-coast,macro_region,FL,Future Build,Approved 2026-11-09 (M44); was Proposed v3.0 (Tron FL split ruled 2026-11-06),143
+FL-PAN - Panhandle,FL-PAN,Panhandle,florida-panhandle,macro_region,FL,Future Build,Approved 2026-11-09 (M44); was Proposed v3.0 (Tron FL split ruled 2026-11-06),144
+AL - Alabama,AL,Alabama,alabama,macro_region,AL,Future Build,Approved 2026-11-09 (M44); was Proposed v3.0,150
+MS - Mississippi,MS,Mississippi,mississippi,macro_region,MS,Future Build,Approved 2026-11-09 (M44); was Proposed v3.0,160
+LA - Louisiana,LA,Louisiana,louisiana,macro_region,LA,Future Build,Approved 2026-11-09 (M44); was Proposed v3.0,170
+TX - Texas,TX,Texas,texas,macro_region,TX,Future Build,Approved 2026-11-09 (M44); was Proposed v3.0,180
+CA-SOCAL - Southern California,CA-SOCAL,Southern California,southern-california,macro_region,CA,Future Build,"Approved 2026-11-09 (M44); was Proposed v3.0 (West Coast after, per Tron)",191
+CA-CEN - Central Coast,CA-CEN,Central Coast,central-coast,macro_region,CA,Future Build,"Approved 2026-11-09 (M44); was Proposed v3.0 (West Coast after, per Tron)",192
+CA-BAY - San Francisco Bay Area,CA-BAY,San Francisco Bay Area,san-francisco-bay-area,macro_region,CA,Future Build,"Approved 2026-11-09 (M44); was Proposed v3.0 (West Coast after, per Tron)",193
+CA-NOR - North Coast,CA-NOR,North Coast,california-north-coast,macro_region,CA,Future Build,"Approved 2026-11-09 (M44); was Proposed v3.0 (West Coast after, per Tron)",194
+OR - Oregon,OR,Oregon,oregon,macro_region,OR,Future Build,"Approved 2026-11-09 (M44); was Proposed v3.0 (West Coast after, per Tron)",200
+WA-COAST - Washington Coast,WA-COAST,Washington Coast,washington-coast,macro_region,WA,Future Build,"Approved 2026-11-09 (M44); was Proposed v3.0 (West Coast after, per Tron)",211
+WA-SAL - Puget Sound and the Salish Sea,WA-SAL,Puget Sound and the Salish Sea,puget-sound-salish-sea,macro_region,WA,Future Build,"Approved 2026-11-09 (M44); was Proposed v3.0 (West Coast after, per Tron)",212

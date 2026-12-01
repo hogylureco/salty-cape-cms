@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Best Means Framework</title>
+<meta name="sc-id" content="SS-BM - The Best Means Framework">
+<meta name="sc-version" content="v1_5">
+<meta name="sc-source" content="SC_Best_Means_Framework_v1_3.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body>
+<figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/x.x.x.x.x.x.x.x.gear-meshcrate-loaded-007_j5-O4af0r.jpg" alt="A Hogy mesh crate loaded with lure boxes"></figure>
+<p>SALTYCAPE.COM • HOGY LURES</p>
+<p><strong>The Best Means Framework</strong></p>
+<p><em>How the Salty Cape System Prioritizes Casting, Jigging, and Trolling, and Why Best Means Wins Anyway</em></p>
+<p><strong>Here is the verdict up front.</strong> In this system we prioritize casting first, jigging second, and trolling third. That is the order we want to fish. But wanting is not deciding. The decision is always best means: the method, then the approach, then the lure that gives the highest probability of a bent rod in the water in front of you, in that order. When the water agrees with the priority order, we cast. When it does not, the priority order steps aside and best means takes the wheel.</p>
+<p>The mesh crate is what makes that possible. One crate carries the tools for all three methods across the full water column, so switching from the method you prefer to the method that works costs you sixty seconds, not a trip back to the dock. The crate is the physical expression of the framework: pre-committed to best means before you ever leave the ramp.</p>
+<table>
+<thead><tr><th><strong>THE PRIORITY ORDER: CASTING, JIGGING, TROLLING</strong></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>The priority order is not arbitrary and it is not just preference. Each method earns its rank for a reason.</p>
+<ul><li><strong>Casting first.</strong> It is my personal favorite, and statistically that holds true at Hogy Lure Co across all twenty years I have run it. It is the most interactive, the most visual, and the most skill-rewarding method in the system. When fish are on or near the surface and within range, casting puts you in direct conversation with the feed. It is also the most demanding: distance, accuracy, timing, and retrieve all live in your hands.</li>
+<li><strong>Jigging second.</strong> I like the pinpoint accuracy and the interaction with the electronics. It is less technical than casting, but it is not exactly not interactive: you pay careful attention to depth, boat positioning, jig cadence, and sink. It is the most precise method and the one that keeps the lure in the strike zone longest. When fish are under the boat at a depth you can read on sonar, a vertical drop beats a hundred blind casts.</li>
+<li><strong>Trolling third.</strong> Great for covering water, large groups, or new anglers. It is the least technical on paper, but I make it technical with my tactical approach and light-tackle moves. When fish are spread out or unlocated, trolling searches water no casting program can touch. It ranks third not because it catches fewer fish but because it asks the least of the angler by default. It is also the system's best scouting tool: a trolling pass is fishing and searching at the same time.</li></ul>
+<p>So the order reflects engagement and skill expression, not raw catch rate. On plenty of days, the third-priority method is the first-probability method. That is exactly the tension this framework exists to resolve.</p>
+<table>
+<thead><tr><th><strong>WHAT BEST MEANS ACTUALLY MEANS</strong></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>Best means is the highest-probability path given everything the water is telling you: where the fish sit in the column, what structure they are using, what the food chain is delivering, what conditions allow, and what you can actually execute. In plain terms it comes down to three sight rules, and I mean sight literally:</p>
+<ul><li><strong>If I can see fish with my own eyes, I cast to them.</strong> Visible fish, actual structure I can put a lure on, or clear-cut topwater tells: birds tight, bait spraying, boils, craters. If my eyes have a target, the rod delivers to it. Casting is an eyes-forward method.</li>
+<li><strong>If I can see fish on my finder, I jig to them.</strong> Marks pinned at a depth, marks glued to structure, or a deep target structure the screen says is holding. The sounder just handed me an exact address; a vertical drop delivers to that address better than anything else. Jigging is a screen-forward method.</li>
+<li><strong>If fish are scattered, I troll through them.</strong> No eye target, no pinned marks, loose dots across the zone, or nothing at all. Trolling covers water at controlled depth until the eyes or the screen produce a target, and then I climb back up the ladder.</li></ul>
+<p>Around those three rules runs the read. B.A.S.E. is how I gather the evidence: Birds and Bait, Activity, Structure, Echoes, in that order, farthest-visible first. The cascade tells me which sight rule I am actually in. Then the environmental and observational factors adjust the execution: wind edits the weight, tide edits the depth, light edits the color, temperature edits the speed. The sight rule picks the method; B.A.S.E. confirms it; the factors tune it. That is the whole loop, and it re-runs every thirty minutes without contact.</p>
+<p>From there the framework resolves in a fixed order, and the order matters:</p>
+<table>
+<thead><tr><th><strong>Decision</strong></th><th><strong>Question</strong></th><th><strong>What Drives It</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>1. Method</strong></td><td>Cast, jig, or troll?</td><td>Water column position of the fish. Sonar, surface sign, bait depth. This is a five-second read: top means cast, under means jig, spread means troll.</td></tr>
+<tr><td><strong>2. Approach</strong></td><td>Which coded program within the method?</td><td>Structure and geometry. How you position, drift, swing, or pass so the lure spends maximum time in the strike zone.</td></tr>
+<tr><td><strong>3. Lure</strong></td><td>Which tool from the crate?</td><td>Bait profile, depth band, and conditions. By the time method and approach are set, the crate narrows the lure choice to two or three obvious candidates.</td></tr>
+</tbody></table>
+<p>Notice what that order forbids. You do not pick a favorite lure and reverse-engineer a reason to throw it. You do not pick an approach because it worked last Tuesday. Method comes from the fish, approach comes from the structure, lure comes from the bait. Every decision upstream narrows the one below it, which is why the last step feels automatic when the first two are honest.</p>
+<table>
+<thead><tr><th><strong>WHERE PRIORITY MEETS BEST MEANS</strong></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>The priority order and best means are not rivals. The priority order is a tiebreaker and a default, and it applies at every level of the cascade: methods first, then approaches, then lures. When two paths carry roughly equal probability, take the higher-priority one. When probability separates them, probability wins. In practice it works like this:</p>
+<table>
+<thead><tr><th><strong>What the Water Shows</strong></th><th><strong>Sight Rule</strong></th><th><strong>Best Means</strong></th><th><strong>Does Priority Apply?</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Fish breaking on a rip seam, birds working</strong></td><td>Eyes have a target</td><td>Casting into the swing</td><td>Yes, and it agrees. Priority and probability aligned. The dream scenario.</td></tr>
+<tr><td><strong>Marks stacked at 30 ft on a boulder field, dead surface</strong></td><td>Finder has a target</td><td>Jigging vertical to the marks</td><td>No. Casting blind over deep fish is near-zero probability. Best means overrides.</td></tr>
+<tr><td><strong>Fish scattered across a channel, no concentrated marks</strong></td><td>Scattered</td><td>Trolling the channel at depth</td><td>No. Trolling covers ten times the water. Cast when the marks concentrate.</td></tr>
+<tr><td><strong>Mixed read: some surface, some marks at 20 ft</strong></td><td>Eyes and finder both</td><td>Cast the surface, jig when it pauses</td><td>Yes. Probability is close, so priority breaks the tie toward casting first.</td></tr>
+<tr><td><strong>Nothing visible, nothing on sonar</strong></td><td>Scattered (or empty)</td><td>Trolling as search mode</td><td>No. No target on the eyes or the screen yet. Troll until the water gives you one, then climb the priority ladder.</td></tr>
+</tbody></table>
+<p>The last row is the pattern to internalize. Trolling is often how a trip starts and casting is how it finishes. The priority order describes the direction we are always trying to move: from search toward contact, from coverage toward precision, from the boat doing the work toward the angler doing the work. Best means tells you when you have earned the climb.</p>
+<table>
+<thead><tr><th><strong>THE MESH CRATE: BEST MEANS MADE PHYSICAL</strong></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>A framework you cannot execute is a poster, not a system. The mesh crate is the execution layer. It is built so that every method, every strike zone, and every major bait profile is covered by a small set of archetypes, pre-sorted by role. When the read says switch methods, the crate says go ahead.</p>
+<h2 id="s1">One Crate, Three Methods, Full Column</h2>
+<table>
+<thead><tr><th><strong>Method</strong></th><th><strong>Crate Coverage</strong></th><th><strong>Role in the Framework</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Casting</strong></td><td>Dog walkers, poppers, and surface erasers up top. Originals, sliders, and needlefish just under. Paddletails and casting jigs for mid-column.</td><td>The priority method. Surface through mid-column, horizontal delivery, angler-driven action.</td></tr>
+<tr><td><strong>Jigging</strong></td><td>Epoxy and heavy minnow jigs for fast vertical work. Flutter, knife, and bottom-thumper groundfish jigs. Teaser systems for selective or scattered fish.</td><td>The precision method. Vertical delivery to a diagnosed depth, longest continuous strike-zone time.</td></tr>
+<tr><td><strong>Trolling</strong></td><td>Tube and worm rigs, deep-diver swim plugs, and heavy swimming rigs.</td><td>The coverage method. Controlled depth across distance. Search and catch in the same pass.</td></tr>
+</tbody></table>
+<p>Cross-functionality is the quiet engine of the crate. A knife jig like the SE.P - Sand Eel Jig covers offshore bottom work and doubles as a fast vertical tool when stripers mark mid-column in a rip. A flutter jig like the SQ.P - Squinnow Jig works summer fluke drifts and probes haddock marks with the same drop. An epoxy jig casts to an albie spray and drops on a bait cloud without a re-tie. That doubling is deliberate. It means the crate never punishes a method change, which means the priority order never becomes an excuse to keep fishing the wrong program.</p>
+<p>The crate also enforces the decision order. Because it is organized by role and strike zone rather than by brand or novelty, you cannot rummage for a favorite. You reach into the section that the method and approach already selected, and the bait profile picks the lure. Steps one through four of the trip narrow the field; the crate makes step five obvious.</p>
+<table>
+<thead><tr><th><strong>BEST MEANS VS PREFERENCES</strong></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>The system operates on the Best Means Mindset by default, and it will automatically run that way. But plenty of folks are keen to one method over another. Some want to work on a technique, much like a golfer at a range hitting balls. Some simply may not have the said gear. All of that is fine, and honestly, that is the interesting part of the complexity of fishing: with the right adjustments and moves, lures in the hands of an experienced angler can make almost any method work. The guides are segmented by casting, jigging, and trolling for exactly that reason. You make the call.</p>
+<table>
+<thead><tr><th><strong>THE BOTTOM LINE</strong></th></tr></thead>
+<tbody>
+</tbody></table>
+<p><strong>Priority is the direction. Best means is the decision.</strong> We would rather be casting, and the whole system is tuned to earn casting windows as often as possible. But the fish do not care what we would rather be doing. So we run the sight rules: eyes on fish, cast. Finder on fish, jig. Fish scattered, troll. B.A.S.E. makes the read, the factors make the adjustment, and the crate hands us the lure. Casting, jigging, trolling in that order when the water allows it. Best means for method, approach, and lure, in that order, every single time.</p>
+<p>Capt. Mike's Playbook • SaltyCape.com</p>
+</body>
+</html>

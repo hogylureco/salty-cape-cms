@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Entire Mesh Crate Loadout</title>
+<meta name="sc-id" content="X_Loadout_entire_mesh_crate - Entire Mesh Crate Loadout">
+<meta name="sc-version" content="v3_10">
+<meta name="sc-source" content="X_Loadout_entire_mesh_crate_v3_8.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body>
+<figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/x.x.x.x.x.x.x.x.gear-meshcrate-loaded-004_nHm4ko9E2.png" alt="A Hogy mesh crate packed with lure boxes"></figure>
+<p><strong>Inshore Boat · Loadout · Parent:</strong> entire mesh crate (superset of all species cores) · Species: Striped Bass, Bluefish, False Albacore, Bonito, Groundfish · Method: Casting, Jigging, Trolling · Season: Apr–Nov · Bar 1</p>
+<p><strong>Capt. Mike's Mesh Crate: Inshore Complete System</strong></p>
+<p><em>Every Lure, Every Method, One Crate</em></p>
+<p>By Captain Mike Hogan, Hogy Lure Company</p>
+<p><strong>One Crate, One Season: The Power of a Tight Kit</strong></p>
+<p><strong>The goal:</strong> System Driven Approach rooted in maximum effectiveness with minimal gear. My Arsenal, fitting to the confines of just one Mesh Crate is tight by design but gives me everything I need to:</p>
+<ul><li>Fish All Levels of the water Column</li>
+<li><strong>Fish Method Diverse:</strong> casting, jigging, and trolling</li>
+<li>Match any bait type</li>
+<li>Make a ruckus when attractors are the better move</li>
+<li>Load my truck in the same amount of time as a golfer!</li>
+<li>Outfit My Buddy John who has Epic Gear Problem!</li></ul>
+<p>I’ve filmed the last three seasons of Salty Cape with just one crate of lures, and most trips, I didn’t even touch half of them. A few new items rotated in as testing demanded, but the foundation stayed the same: a well-thought-out, field-proven mix that covers all realistic scenarios without wasting space or mental bandwidth.</p>
+<p>Why I Fish <strong>Better with a Lean System</strong></p>
+<ul><li>Faster Decisions = More time with the lure in the water</li>
+<li>Smarter Reads = Lure choice is driven by the situation, not guesswork</li>
+<li>Clutter-Free Boat = No more stepping over piles of “OCD Triggering” crap</li>
+<li>Simple AND fast <strong>Load-Out =</strong> Pack in minutes, not hours. 15 minutes of extra sunrise time a big deal.</li>
+<li>Fewer Distractions = I’m fishing, not fumbling</li>
+<li>Save $ = Systematized Inventory peak performing lures will last you a long time. No wasted $$ on lures designed to catch fishermen.</li>
+<li>Not in the Dog House = Home on <strong>time = win for everyone</strong></li></ul>
+<h2 id="s1">Inside one mesh crate, you have</h2>
+<p>Every major baitfish body profile represented. Coverage for all water column levels: surface, mid, and bottom.</p>
+<p><strong>Tools for all core methods:</strong> light tackle casting, vertical jigging, and trolling.</p>
+<p>A complete system that adapts to any forage and condition.</p>
+<p>One crate. Every bait. Every zone. Every method.</p>
+<h2 id="s2">Full Water Column Coverage</h2>
+<p>My mesh crate system is a <strong>self-contained toolkit</strong> designed for multiple situations, capable of handling all the usual suspects, stripers, blues, albies, and even groundfish. These species demand versatility: some days they sip sand eels mid-column, other days they crash bunker on the surface, and sometimes they sulk tight to bottom structure.</p>
+<p>This loadout is tuned for exactly that reality. Every strike zone is covered with lures built for durability, distance, and lifelike action, no matter the species.</p>
+<ul><li><strong>Surface Zone</strong> → <em>Dog Walkers, Surface Erasers, and Poppers</em> create explosive commotion for stripers and blues, and double as high-speed plugs for albies.</li>
+<li><strong>Near Surface</strong> → <em>Originals and Needlefish</em> glide and track naturally, built for bass tight to structure or subtle feeds just under the chop.</li>
+<li><strong>Mid-Depth</strong> → <em>Protail Paddles</em> thump and swim strong in current, while <em>Epoxy, Peanut, and Heavy Minnow jigs</em> add range, flash, and stability across stripers, blues, and albies.</li>
+<li><strong>Deep Column</strong> → <em>Sand Eel Jigs, Squinnows, and Biki-Style Jigs</em> drop fast and fish vertical with precision, probing ledges, rips, and wrecks where stripers overlap with cod, haddock, and other groundfish.</li></ul>
+<h2 id="s3">Baitfish Ready</h2>
+<p>Every major body profile on the Cape has an answer in the crate. This is the short version of what shows up, when, and what I tie on for it.</p>
+<table>
+<thead><tr><th><strong>Baitfish</strong></th><th><strong>Profile</strong></th><th><strong>When</strong></th><th><strong>What I Throw</strong></th><th><strong>Color</strong></th></tr></thead>
+<tbody>
+<tr><td>Silversides</td><td>Short and skinny, 2 to 5 in</td><td>May to Oct</td><td>In-Line Epoxy Jig, Surface Eraser, Chug Popper</td><td>Silverside</td></tr>
+<tr><td>Bay Anchovies</td><td>Short and skinny, 1.5 to 3 in</td><td>Aug to Oct</td><td>In-Line Epoxy Jig, Peanut Jig, Chug Popper</td><td>Amber</td></tr>
+<tr><td>Peanut Bunker</td><td>Short and fat, 2 to 4 in</td><td>Aug to Nov</td><td>OG Swim Plug, Protail Paddle, Classic Popper</td><td>Olive, Bone</td></tr>
+<tr><td>Sand Eels</td><td>Long and skinny, 4 to 8 in</td><td>May to Jul, Oct to Nov</td><td>Perfect Needle, Sand Eel Jig, Slow Tail</td><td>Olive</td></tr>
+<tr><td>American Eels</td><td>Long and skinny, 12 to 30 in</td><td>Jun to Oct, nights</td><td>Hogy Original, Perfect Tube, Slappy Swim Eel</td><td>Black, Bone, Pink</td></tr>
+<tr><td>Adult Pogies</td><td>Big and fat, 8 to 14 in</td><td>May to Oct</td><td>OG Swim Plug, Protail Paddle, Dog Walker</td><td>Olive, Bone</td></tr>
+<tr><td>Squid</td><td>Big and fat, 4 to 12 in</td><td>May to Jul, Sep to Oct</td><td>Protail Paddle, Squid-Biki</td><td>Amber, Bone, Pink</td></tr>
+<tr><td>Mackerel</td><td>Big and fat, 8 to 16 in</td><td>May to Oct</td><td>Dog Walker, OG Swim Plug, In-Line Epoxy Jig</td><td>Bone, Silverside</td></tr>
+<tr><td>Mullet</td><td>Big and fat, 6 to 12 in</td><td>Sep to Oct</td><td>OG Swim Plug, Surface Eraser, Protail Paddle</td><td>Bone, Silver</td></tr>
+<tr><td>Herring</td><td>Big and fat adult, small juvenile</td><td>Apr to May, Sep to Nov</td><td>OG Swim Plug, Protail Paddle</td><td>Olive, Bone, Silver</td></tr>
+<tr><td>Crabs and Crustaceans</td><td>Bottom forage, 1 to 5 in</td><td>Year-round</td><td>Squinnow, Biki Jig, Jig Biki Teaser</td><td>Olive, Pink, Green</td></tr>
+<tr><td>Sand Dab</td><td>Bottom forage, 4 to 10 in</td><td>May to Oct</td><td>Biki Jig, Peanut Jig, Slow Tail</td><td>Olive, Bone</td></tr>
+<tr><td>Cinder Worms</td><td>Override hatch, 2 to 4 in</td><td>Late May to Jun</td><td>Perfect Tube, Epoxy Jig 3/8 oz, Slow Tail</td><td>Pink</td></tr>
+</tbody></table>
+<h2 id="s4">Color, Kept Simple</h2>
+<p>Ten colors cover the season. Seven match the bait and three are there to force a look when matching is not working. Two of the right one beats one each of twenty.</p>
+<table>
+<thead><tr><th><strong>Color</strong></th><th><strong>When I Reach For It</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Match the Bait</strong></td></tr>
+<tr><td>Olive</td><td>My default. Sand eels, juvenile herring, anything with a green-brown back. If I could carry one color this is it.</td></tr>
+<tr><td>Bone</td><td>Low light, dirty water, and any time I want the lure to read as a silhouette. Peanut bunker, adult pogies, mullet.</td></tr>
+<tr><td>Silver</td><td>Bright sun and clean water when the bait is flashing. Silversides, mackerel, mullet.</td></tr>
+<tr><td>Amber</td><td>Squid. Always start here on a squid feed. Also the lead color on bay anchovies.</td></tr>
+<tr><td>Shrimp</td><td>Micro forage and the finesse end. Bay anchovies, shrimp, and small crustaceans.</td></tr>
+<tr><td>Black</td><td>Night. Eels along the rocks after dark and the mussel-bed program. Nothing reads as a silhouette like black does.</td></tr>
+<tr><td>Blue</td><td>Herring and butterfish, anything with a blue back. It is the Blue Butter finish on the 6.5" Protail Paddle at 4 and 5 oz.</td></tr>
+<tr><td><strong>Attractors</strong></td></tr>
+<tr><td>Albie Crack</td><td>The pure attractor. It imitates nothing. When fish are up and picking and no natural color is getting a look, this is what changes the answer.</td></tr>
+<tr><td>Pink</td><td>Crosses over. It matches worm hatches and lady crabs in June, and the rest of the year it is an attractor I go to when the natural colors stall.</td></tr>
+<tr><td>Green</td><td>Deep water and groundfish. Holds its color further down than the rest of the palette, so it works as much on visibility as on imitation.</td></tr>
+</tbody></table>
+<h2 id="s5">The Crate</h2>
+<h3 id="s5-1">How I Think About Lures</h3>
+<p>The following entries will walk you through my personal philosophy on lures and how each piece fits into the broader Salty Cape System. This isn’t a catalog of every option out there, it’s a curated system I’ve built, refined, and stress-tested to cover every situation I might realistically encounter on the water.</p>
+<p><strong>What’s Missing (and Why)</strong></p>
+<p>You’ll notice a few staples missing, bucktails, flutter spoons, and other traditional standbys, for example. That’s intentional. I’ve made hard decisions to keep this system lean, efficient, and hyper-functional. My constraint? Everything must fit into one milk-crate-sized mesh bag. This “go bag” has to be ready at a moment’s notice, able to cover every scenario I can predict, and plenty I can’t.</p>
+<h3 id="s5-2">Tight Systems, Better Angling</h3>
+<p>Every lure in the crate earns its place by doing double duty. Redundancy is the enemy of mobility. A weighted paddletail, for example, can stand in for a bucktail jig in most applications, but not the other way around. That kind of substitution and compression is baked into how I think about lure categories.</p>
+<p>You’ll see these trade-offs throughout the system. And while every angler builds their kit a little differently, I believe the exercise of stripping things down, cutting the clutter, forces sharper thinking and better decisions. It has made me a better angler. It might help you, too.</p>
+<table>
+<thead><tr><th>Lure</th><th>Baitfish Body Profile</th><th>Water Column</th><th>Lure Body Shape Description</th><th>How It Swims (Angler vs Built-In)</th><th>Baitfish Imitated</th></tr></thead>
+<tbody>
+<tr><td>Classic Popper</td><td>Big + Fat</td><td>Surface</td><td>Concave face, cup shape</td><td>Angler pops/splashes</td><td>Bunker, herring</td></tr>
+<tr><td>Chug Popper</td><td>Big + Fat</td><td>Surface</td><td>Deep cup, bulkier</td><td>Angler heavy pops</td><td>Squid, stunned bunker, stunned herring, peanut bunker</td></tr>
+<tr><td>Surface Eraser (Pencil)</td><td>Long + Skinny</td><td>Surface → Subsurface</td><td>Long, slender</td><td>Angler skippy / drift glide</td><td>Sand eels, silversides, herring, squid, pogies</td></tr>
+<tr><td>Dog Walker</td><td>Big + Fat</td><td>Surface</td><td>Slim stick profile</td><td>Angler-driven zigzag</td><td>Bunker, herring, mullet, mackerel</td></tr>
+<tr><td>Needlefish (Perfect Needle, Stubby Needle)</td><td>Long + Skinny</td><td>Subsurface</td><td>Stick-like, narrow</td><td>Angler slow-glide</td><td>Sand eels, herring, eels</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Swimmer (OG)</td><td>Big + Fat</td><td>Subsurface</td><td>Lipless, shallow-diver</td><td>Built-in wobble/roll</td><td>Pogies, herring, squid</td></tr>
+<tr><td>Hogy Original</td><td>Long + Skinny</td><td>Surface → Subsurface</td><td>Soft stickbait</td><td>Angler twitch/glide</td><td>Eels, squid, sand eels</td></tr>
+<tr><td>Protail Paddle</td><td>Big + Fat</td><td>Subsurface → Vertical</td><td>Shad-style swimbait, boot tail</td><td>Built-in thump</td><td>Bunker, peanut bunker, herring</td></tr>
+<tr><td>Slowtail</td><td>Short + Fat</td><td>Subsurface → Vertical</td><td>Paddle w/ hair finesse</td><td>Angler finesse + subtle hover</td><td>Sand eels, peanuts, squid, small pogies</td></tr>
+<tr><td>Slappy Swim Eel</td><td>Long + Skinny</td><td>Subsurface → Vertical</td><td>Long eel-style softbait</td><td>Built-in eel kick</td><td>Sand eels, squid, eels</td></tr>
+<tr><td>Sand Eel Jig</td><td>Long + Skinny</td><td>Vertical</td><td>Slim, elongated jig</td><td>Built-in flutter + lift/drop</td><td>Sand eels</td></tr>
+<tr><td>Squinnow</td><td>Crustacea / Short + Fat</td><td>Vertical</td><td>Compact, rounder jig</td><td>Built-in thump</td><td>Juvenile scup, butterfish, crabs, lobsters</td></tr>
+<tr><td>Epoxy Jig</td><td>Short + Skinny</td><td>Surface → Subsurface → Vertical</td><td>Compact resin body</td><td>Angler-driven flutter / twitch</td><td>Anchovies, silversides, bay rainbait</td></tr>
+<tr><td>Heavy Minnow Jig</td><td>Short + Skinny</td><td>Surface → Subsurface → Vertical</td><td>Compact metal, weighted</td><td>Angler burn + drop</td><td>Sand eels, silversides, anchovies</td></tr>
+<tr><td>Peanut Jig</td><td>Short + Fat</td><td>Surface → Subsurface → Vertical</td><td>Chunky peanut bunker profile</td><td>Angler flutter + swim</td><td>Peanut bunker, juvenile herring</td></tr>
+<tr><td>Peanut Sand Eel Jig</td><td>Long + Skinny</td><td>Surface → Subsurface → Vertical</td><td>Slender peanut/sand eel hybrid</td><td>Angler burn, drop, glide</td><td>Sand eels, silversides, small anchovies</td></tr>
+<tr><td>Tube &amp; Worm</td><td>Long + Skinny</td><td>Trolling</td><td>Tubing rig w/ trailing worm</td><td>Angler slow troll</td><td>Sandworms, eels</td></tr>
+<tr><td>Deep Diver Plug</td><td>Big + Fat</td><td>Trolling</td><td>Lip-diver crankbait</td><td>Built-in dive wobble</td><td>Pogies, herring, mackerel</td></tr>
+<tr><td>Diesel Mackerel Rig</td><td>Big + Fat</td><td>Trolling</td><td>Heavy-duty swimming rig</td><td>Built-in wobble/kick</td><td>Mackerel, pogies</td></tr>
+<tr><td>Biki Jig</td><td>Crustacea / Squid</td><td>Vertical</td><td>Multi-hook squid/crab teaser</td><td>Built-in squid-pulse</td><td>Squid, small crabs</td></tr>
+<tr><td>Biki Teaser Rig</td><td>Crustacea / Squid</td><td>Vertical / Troll</td><td>Linked teaser chain</td><td>Multi-lure flutter</td><td>Squid, sand eels, crabs</td></tr>
+<tr><td>Crab Jig / Soft Crab</td><td>Crustacea</td><td>Bottom</td><td>Compact crab body</td><td>Angler drag/hop</td><td>Green crabs, calico crabs, sand crabs</td></tr>
+<tr><td>Squid Jig / Teaser</td><td>Squid</td><td>Vertical / Troll</td><td>Tubular, tentacle imitator</td><td>Built-in flutter/pulse</td><td>Squid</td></tr>
+<tr><td>Micro Epoxy / Tiny Stickbait</td><td>Short + Skinny</td><td>Surface → Subsurface</td><td>Ultra-small transparent resin</td><td>Angler finesse flutter</td><td>Anchovies, glass minnows, rainbait</td></tr>
+</tbody></table>
+<p>A deeper Look At Mike’s Crate:</p>
+<h2 id="s6">Topwater Plugs</h2>
+<p>Topwater plugs are designed to create surface disruption and elicit reaction strikes from fish feeding high in the column or holding near structure. These lures provide repeatable visual and acoustic triggers, through concussive pops, directional chugs, or side-to-side walking motion. Built for low light, surface chop, or dispersed feeding conditions, topwater plugs are deployed when visual presence and stimulus are required to initiate a commitment.</p>
+<ul><li><strong>Classic Popper:</strong> Moderate/Heavy Disruption while covering Moderate ground at moderate speed, one trick pony.</li>
+<li><strong>Chug Popper:</strong> Heavy disruption, pinpoint areas at slow speed with heavy pops. One trick pony.</li>
+<li><strong>Pencil:</strong> Moderate disruption, covering serious ground at high speeds, also fishes like a stick bait, softbait, casting jig, dogwalker, twitch bait.</li>
+<li><strong>Dog Walker:</strong> Moderate Disruption while covering Moderate ground at medium speeds</li></ul>
+<h3 id="s6-1">Surface Zone, Topwater Plugs</h3>
+<p>Topwater is the strike-attraction layer. Dog Walkers, Surface Erasers, and Poppers create splash, commotion, and visual triggers that pull fish up from below. Stripers and blues eat them aggressively, albies smash pencils burned at speed, and oversized poppers even work offshore for surface-hunting groundfish like pollock. These lures live in the top 0–3 feet but can be pushed harder or lighter depending on cadence and retrieve.</p>
+<p><strong>Mesh Crate Inventory – Topwater Plugs</strong></p>
+<table>
+<thead><tr><th>Plug Type</th><th>Product</th><th>Size</th><th>Colors</th><th>Boat Rod</th><th>Surf Rod</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Chugger</td><td>Hogy Charter Grade Chug Popper</td><td>3.5"</td><td>Pink, Albie Crack, Amber, Bone, Olive</td><td>7M</td><td>HPSR7M - Pocket Surf 7' M</td><td>Skinny water, small open water stripers and albies. Heavy disruption, slow retrieve.</td></tr>
+<tr><td>Chugger</td><td>Hogy Charter Grade Macro Chug Popper</td><td>6"</td><td>Bone, Olive</td><td>7MH, 7HHB</td><td>HPSR7MH - Pocket Surf 7' MH</td><td>Bigger profile. Big bass in structure. Slower retrieve, strong surface push.</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Classic Popper</td><td>Hogy Charter Grade Classic Popper</td><td>5.5"</td><td>Pink, Bone, Olive, Amber</td><td>7MH</td><td>HPSR7MH - Pocket Surf 7' MH</td><td>Moderate disruption. Versatile go-to popper for most inshore conditions.</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Pencil</td><td>Surface Eraser</td><td>4"</td><td>Pink, Bone, Olive, Amber</td><td>7M</td><td>HPSR7M - Pocket Surf 7' M</td><td>Moderate disruption. Covers ground fast. Doubles as stick bait, softbait, casting jig, dogwalker, twitch bait.</td></tr>
+<tr><td>Pencil</td><td>Surface Eraser</td><td>5"</td><td>Pink, Bone, Olive, Amber</td><td>7MH</td><td>HPSR7MH - Pocket Surf 7' MH</td><td>Moderate disruption. Versatile multi-style retrieve.</td></tr>
+<tr><td>Pencil</td><td>Surface Eraser</td><td>6"</td><td>Pink, Bone, Olive, Amber</td><td>7MH, 7HHB</td><td>9' Heavy Surf (reference spec)</td><td>Larger bait profile. Excellent when speed and flash matter.</td></tr>
+<tr><td>Dog Walker</td><td>Dog Walker</td><td>6"</td><td>Pink, Bone, Olive, Amber</td><td>7MH</td><td>HPSR7MH - Pocket Surf 7' MH</td><td>Moderate disruption. Medium-speed retrieve, walking side-to-side.</td></tr>
+<tr><td>Dog Walker</td><td>Dog Walker</td><td>8.25"</td><td>Pink, Bone, Olive, Amber</td><td>7HHB</td><td>9' Heavy Surf (reference spec)</td><td>Big walker. Great for aggressive fish in open water or near structure.</td></tr>
+<tr><td>Teaser Fly</td><td>Hogy Protail Fly</td><td>Trailer (~18″ behind popper)</td><td>Amber</td><td>7M</td><td>HPSR7M - Pocket Surf 7' M</td><td>Weighted fly trailer</td></tr>
+</tbody></table>
+<h2 id="s7">Subsurface Plugs</h2>
+<p>When fish are holding just below the surface and not feeding visibly, subsurface plugs provide an efficient solution for staying in the strike zone. These lures replicate fleeing or disoriented bait with built-in actions such as a tight roll (swimmer) or a subtle, straight pull (needle). Each is designed to maintain position in the upper water column while covering water methodically and drawing reaction strikes just beneath surface awareness..</p>
+<ul><li><strong>Needlefish (</strong>Hogy Perfect Needle): Stick like presentation, minor disruption, long distance, sand eel and eel imitation.</li>
+<li><strong>Finnish Shallow Swimmer</strong> (Hogy “OG” Swimmer): Moderate swimming wobble, rattle disruption, short to medium game, large baitfish imitation, floats, can serve as topwater.</li>
+<li><strong>Stubby Needlefish</strong> (Hogy Stubby Needle<strong>):</strong> Same stick-like presentation in a shorter 5", 2 oz body. Minor disruption, long distance, smaller sand eel imitation.</li></ul>
+<h3 id="s7-1">Subsurface Zone, Subsurface Plugs</h3>
+<p>Subsurface plugs bridge the gap between visible feeds and structure-hugging fish. Swimmers wobble with built-in roll, and Needles drift with subtle presence. They live primarily in the 2–8 ft depth range, but their versatility lets them rise toward surface action or sink to intercept fish just above the mid-column. Go-to for pressured stripers, blitzing blues, or albies on silversides.</p>
+<h3 id="s7-2">Mesh Crate Inventory – Subsurface Plugs</h3>
+<table>
+<thead><tr><th>Plug Type</th><th>Product</th><th>Size</th><th>Colors</th><th>Boat Rod</th><th>Surf Rod</th><th>Storage</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Needlefish</td><td>Hogy Perfect Needle</td><td>7"</td><td>Olive, Bone, Black</td><td>7HHB</td><td>9' Heavy Surf (reference spec)</td><td>Plug box</td><td>Subtle stickbait. Sand eel imitation. Long cast. Great for calm or clear water.</td></tr>
+<tr><td>Swimmer</td><td>Hogy OG Swimmer</td><td>7"</td><td>Olive, Bone, Black</td><td>7MH</td><td>HPSR7MH - Pocket Surf 7' MH</td><td>Plug box</td><td>Floating swimmer. Moderate wobble and rattle. Can double as topwater. Imitates bunker/herring.</td></tr>
+<tr><td>Needlefish</td><td>Hogy Stubby Needle</td><td>5"</td><td>Olive, Bone, Black</td><td>7MH</td><td>9' Heavy Surf (reference spec)</td><td>Plug box</td><td>Stubby needle at 2 oz. Smaller sand eel profile. Long cast.</td></tr>
+</tbody></table>
+<h2 id="s8">Soft Stick Baits</h2>
+<p>Nothing beats a soft stick bait when fish are wary or water clarity is high. These lures fish quiet, drop horizontal, and undulate with every twitch or sweep. I lean on them in skinny water, near weed lines, or when I’m casting to sighted fish from a distance. This is your surgical presentation, for the times when splash equals spook.</p>
+<ul><li>Small 7” (Hogy Original): Small bait, surface, high finesse</li>
+<li>Large (10” Hogy Original): Large bait, surface, high finesse</li></ul>
+<h3 id="s8-1">Surface to Deep, Soft Stick Baits*</h3>
+<p>Soft stick baits span the full column depending on rigging and retrieve. Weightless, they twitch and glide on top like a wake bait; lightly weighted, they swim mid-column or suspend just below bait schools; rigged on heavier heads, they drop into deeper zones and can even be dead-drifted in current seams. Their subtle roll and horizontal fall make them deadly for stripers in clear water, albies in skinny feeds, or even groundfish responding to an eel-like drop. With trolling rigs, Originals can also swim shallow contours and rip lines.</p>
+<h3 id="s8-2">Mesh Crate Inventory – Soft Stick Baits</h3>
+<table>
+<thead><tr><th>Bait Type</th><th>Product</th><th>Size</th><th>Colors</th><th>Rigging Options</th><th>Boat Rod</th><th>Surf Rod</th><th>Storage</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Soft Stick Bait</td><td>Hogy Original</td><td>7"</td><td>Pink, Bone, Amber, Black</td><td>4/0 Soft Circle, 8/0 Weighted Swimbait Hook</td><td>7M</td><td>HPSR7M - Pocket Surf 7' M</td><td>MJB.P - Mesh Jig Bag</td><td>Subtle surface/just-sub-surface presentation. High finesse. Excellent for sight casting, pressured fish, or clear water.</td></tr>
+<tr><td>Soft Stick Bait</td><td>Hogy Original</td><td>10"</td><td>Pink, Bone, Amber, Black</td><td>6/0 Soft Circle, 10/0 Weighted Swimbait Hook</td><td>7M, 7MH</td><td>9' Heavy Surf (reference spec)</td><td>MJB.P - Mesh Jig Bag</td><td>Large-profile finesse bait. Casts well despite soft action. Effective for big fish in calm or clear conditions. Strong near weed lines or structure.</td></tr>
+<tr><td>Rigging</td><td>Hogy Barbarian Swimbait Hook</td><td>4/0–7/0 belly-weighted</td><td>n/a</td><td>Belly-weighted swimbait hook</td><td>n/a</td><td>n/a</td><td>MJB.P - Mesh Jig Bag (in package)</td><td>Rigs Originals and paddles weedless / weighted</td></tr>
+<tr><td>Rigging</td><td>Hogy Keeper Circle Hook</td><td>4/0–7/0 inline</td><td>n/a</td><td>Inline soft circle</td><td>n/a</td><td>n/a</td><td>MJB.P - Mesh Jig Bag (in package)</td><td>Unweighted Original drifts, tube and worm trailers</td></tr>
+</tbody></table>
+<h2 id="s9">Swimbaits</h2>
+<p>This is your day-in, day-out producer. Paddle tails cover water, eel tails work deep, twin tails finesse the edges. I think of swimbaits as the “crankbait of the salt”, they do a lot with a little. The trick is tuning the size, weight, and retrieve speed to match what’s happening. When in doubt, I start with a paddle tail. If I get follows but no eats, I shift to an eel tail or switch cadence.</p>
+<ul><li><strong>Paddle Tail (</strong>Hogy Protail Paddle): Full spectrum coverage, fast slow, cast jig,big bait, small bait. Most versatile lure in line up.</li>
+<li><strong>Eel Tail</strong> (Hogy Slappy Swim Eel + Deep Thumper head<strong>):</strong> Search and drop eel imitation, bottom bouncing eel imitation, sand eel slow jigging.</li>
+<li><strong>Twin Tail</strong> (Hogy Slow Tail): Very small slow presentation on finicky bass, blues albies on micro bait, very shallow water.</li></ul>
+<h3 id="s9-1">Surface to Bottom, Swimbaits*</h3>
+<p>Swimbaits are full-spectrum producers. Paddle tails thump and push water in the top 10 feet, cover current-driven mid-zones, and drop to bottom with heavier heads. Swim Eels imitate sand eels or true eels down deep, perfect for stripers sulking in rips or haddock hugging ledges. Slowtails hover mid-column for finesse bites on finicky albies. With rigging adjustments, swimbaits fish as casting lures, vertical slow-pitch jigs, or even trolling baits. This makes them one of the most re-purposable tools in the crate</p>
+<table>
+<thead><tr><th>Bait Type</th><th>Product</th><th>Size/Weight</th><th>Colors</th><th>Rigging Options</th><th>Boat Rod</th><th>Surf Rod</th><th>Storage</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Paddle Tail</td><td>Hogy Protail Paddle</td><td>3.5" / 1oz</td><td>Bone, Olive</td><td>Pre-Rigged</td><td>7M</td><td>HPSR7MH - Pocket Surf 7' MH</td><td>Mesh Roll-Up Jig Bag</td><td>I err on multiple weights, not multiple colors. Bone and Olive cover it all.</td></tr>
+<tr><td>Paddle Tail</td><td>Hogy Protail Paddle</td><td>5.5" / 2oz</td><td>Bone, Olive</td><td>Pre-Rigged</td><td>7MH</td><td>HPSR7MH - Pocket Surf 7' MH</td><td>Mesh Roll-Up Jig Bag</td><td>Versatile size. Perfect for inshore structure and medium-depth zones.</td></tr>
+<tr><td>Paddle Tail</td><td>Hogy Protail Paddle</td><td>6.5" / 3oz, 4oz, 5oz, 6oz</td><td>Bone, Olive</td><td>Pre-Rigged</td><td>7HHB</td><td>9' Heavy Surf (reference spec) at 3–4 oz; Canal Rod 10'6"–11' (reference spec) at 5–6 oz</td><td>Mesh Roll-Up Jig Bag</td><td>Offshore/structure sizes. Build coverage through weight range, not color diversity.</td></tr>
+<tr><td>Eel Tail</td><td>Hogy Slappy Swim Eel</td><td>8"</td><td>Olive, Black, Bone</td><td>Thumper and Deep Thumper Heads (1/2–6oz)</td><td>7HHB, 7MH</td><td>9' Heavy Surf (reference spec)</td><td>Swimbait Wallet</td><td>Sand eel profile. Great for drop and retrieve, bouncing, or jigging in current.</td></tr>
+<tr><td>Eel Tail</td><td>Hogy Slappy Swim Eel</td><td>13"</td><td>Olive</td><td>Thumper and Deep Thumper Heads (1/2–6oz)</td><td>7HHB</td><td>Canal Rod 10'6"–11' (reference spec)</td><td>BAG.P - Mesh Tube Pouch</td><td>XL presentation for trophy stripers or deeper deployments.</td></tr>
+<tr><td>Twin Tail</td><td>Hogy Slow Tail</td><td>3.5" / 3/4oz</td><td>Bone, Olive</td><td>Pre-Rigged</td><td>7M</td><td>HPSR7M - Pocket Surf 7' M</td><td></td><td></td></tr>
+</tbody></table>
+<h2 id="s10">Casting Jigs</h2>
+<p>Casting jigs are small bait problem-solvers. They cut wind, reach blitzes, and fish small bait effectively. Epoxy jigs are for finesse, hovering, fluttering, twitching. Metal jigs are for punching, burning, sinking, darting. Both belong in your core lineup. Fish these when you’re dealing with selective eaters, wind, or distance problems, especially from the beach or kayak.</p>
+<ul><li><strong>Hogy Epoxy Jig Lure:</strong> Finesse, precision, micro-match, fish slow, medium or fast. Medium Distance</li>
+<li><strong>Hogy Heavy Minnow:</strong> Longest Range, high speed retrieve</li>
+<li><strong>Hogy Peanut Jigs</strong> (Olive, Silver and Amber): Medium Range, Highly Imitative Slow to Medium Retrieve</li>
+<li><strong>Hogy Sand eel Peanuts:</strong> Long Distance, fast, imitative</li></ul>
+<p><strong>Top to Bottom, Casting Jigs</strong></p>
+<p>Casting jigs are true water-column spanners. Burn them fast across the top for albies and blues, let them flutter mid-depth for sand eels and peanuts, or drop them vertically as pin-point jigs for stripers and groundfish. Epoxy Jigs cover finesse, Heavy Minnows punch wind and current, and Peanut Jigs nail selective feeds. Their ultra-method versatility, casting, jigging, trolling in a pinch, makes them indispensable. <em>A Surface Eraser or heavy jig can even double as a trolling plug in shallow rips.</em></p>
+<table>
+<thead><tr><th>Bait Type</th><th>Product</th><th>Size/Weight</th><th>Colors</th><th>Hook Style</th><th>Boat Rod</th><th>Surf Rod</th><th>Storage</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Casting Jig</td><td>Hogy Peanut Jig</td><td>3/8oz</td><td>Silver, Amber</td><td>Inline Single</td><td>7M</td><td>HPSR7M - Pocket Surf 7' M</td><td>Roll-Up Mesh Bag</td><td>Ultra finesse. Light line, kayak, or calm water application.</td></tr>
+<tr><td>Casting Jig</td><td>Hogy Peanut Jig</td><td>5/8oz</td><td>Silver, Amber</td><td>Inline Single</td><td>7M</td><td>HPSR7M - Pocket Surf 7' M</td><td>Roll-Up Mesh Bag</td><td>Surface feeds with small bait.</td></tr>
+<tr><td>Casting Jig</td><td>Hogy Peanut Jig</td><td>1oz</td><td>Olive, Silver</td><td>Inline Single</td><td>7M</td><td>HPSR7M - Pocket Surf 7' M</td><td>Roll-Up Mesh Bag</td><td>Match-the-hatch for Peanut bunker blitzes.</td></tr>
+<tr><td>Casting Jig</td><td>Hogy Peanut Jig</td><td>2oz</td><td>Olive, Silver</td><td>Inline Single</td><td>7MH</td><td>HPSR7MH - Pocket Surf 7' MH</td><td>Roll-Up Mesh Bag</td><td>Long cast option or deeper feeds.</td></tr>
+<tr><td>Casting Jig</td><td>Hogy Peanut Sand Eel Jig</td><td>1.25oz</td><td>Olive, Albie Crack</td><td>Inline Single</td><td>7MH</td><td>HPSR7MH - Pocket Surf 7' MH</td><td>Roll-Up Mesh Bag</td><td>Sand eel imitators</td></tr>
+<tr><td>Casting Jig</td><td>Hogy Heavy Minnow Jig</td><td>1.25oz</td><td>Silver, Pink, Green, Olive</td><td>Inline Single</td><td>7MH</td><td>HPSR7MH - Pocket Surf 7' MH</td><td>Roll-Up Mesh Bag</td><td>Good mid-weight universal jig. Covers distance with flash.</td></tr>
+<tr><td>Casting Jig</td><td>Hogy Heavy Minnow Jig</td><td>2oz</td><td>Silver, Pink, Green, Olive</td><td>Inline Single</td><td>7MH</td><td>HPSR7MH - Pocket Surf 7' MH</td><td>Roll-Up Mesh Bag</td><td>Long-range bullet jig</td></tr>
+<tr><td>Casting Jig</td><td>Hogy Epoxy Jig Lure</td><td>3/8oz</td><td>Olive, Pink, Bone, Albie Crack, Amber</td><td>VMC Treble</td><td>7M</td><td>HPSR7M - Pocket Surf 7' M</td><td>Roll-Up Mesh Bag</td><td>Micro-presentation. Light Outfits, Kayak, Greasy Calm.</td></tr>
+<tr><td>Casting Jig</td><td>Hogy In-Line Epoxy Jig</td><td>5/8oz</td><td>Olive, Pink, Bone, Albie Crack, Amber</td><td>Inline Single</td><td>7M</td><td>HPSR7M - Pocket Surf 7' M</td><td>Roll-Up Mesh Bag</td><td>Castable Size for smaller bait.</td></tr>
+<tr><td>Casting Jig</td><td>Hogy In-Line Epoxy Jig</td><td>7/8oz</td><td>Olive, Pink, Bone, Albie Crack, Amber</td><td>Inline Single</td><td>7M</td><td>HPSR7M - Pocket Surf 7' M</td><td>Roll-Up Mesh Bag</td><td>Versatile mid-weight. for most conditions.</td></tr>
+<tr><td>Casting Jig</td><td>Hogy In-Line Epoxy Jig</td><td>1.25oz</td><td>Olive, Pink, Bone, Albie Crack, Amber</td><td>Inline Single</td><td>7M, 7MH</td><td>HPSR7MH - Pocket Surf 7' MH</td><td>Roll-Up Mesh Bag</td><td>Long Distance, holds up in current or chop.</td></tr>
+<tr><td>Casting Jig</td><td>Hogy In-Line Epoxy Jig</td><td>2oz</td><td>Olive, Pink, Bone, Amber</td><td>Inline Single</td><td>7MH</td><td>HPSR7MH - Pocket Surf 7' MH</td><td>Roll-Up Mesh Bag</td><td>Heavy epoxy for deep or long-range finesse.</td></tr>
+</tbody></table>
+<h2 id="s11">Vertical Jigs</h2>
+<p>Vertical jigs do one job better than anything else: get deep, fast, and fish vertical water with precision. They shine in current, near structure, or over marks. Whether I’m slow-pitching an eel tail or bombing a sand eel jig to sonar targets, this group is about efficiency at depth.</p>
+<ul><li><strong>Fast Jigging: Hogy Sand Eel Jig Assist Style,</strong> Casting Jigs (Re-Purposed from casting) Swimbaits (Re-Purposed from casting lures)</li>
+<li><strong>Primary Function:</strong> Cover water column, draw reaction strikes</li>
+<li><strong>Slow Jigging</strong> Swimbaits Paddle and Eels (Re-Purposed from Casting Lures), Casting Jigs (Re-Purposed from Casting Lures)</li>
+<li><strong>Primary Function:</strong> Stay in a specific zone, draw convenience strikes</li></ul>
+<p><strong>Mesh Crate Inventory – Vertical Jigs</strong></p>
+<p><strong>Purpose:</strong> Vertical jigs do one job better than anything else: get deep fast and fish vertical water with precision. I rely on them in current, over deep structure, or when targeting sonar marks. While many of my casting lures double as vertical tools, I carry one dedicated vertical jig: the Hogy Sand Eel Jig (Assist Style). These jigs are optimized for fast drops, reliable hookups, and efficient retrieves, especially in deep or high-flow scenarios.</p>
+<table>
+<thead><tr><th>Bait Type</th><th>Product</th><th>Size/Weight</th><th>Colors</th><th>Hook Style</th><th>Boat Rod</th><th>Surf Rod</th><th>Storage</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Vertical Jig</td><td>Hogy Sand Eel Jig (Assist)</td><td>3.5oz</td><td>Olive, Albie Crack, Pink</td><td>Assist Hook</td><td>7MH–7HHB</td><td>N/A</td><td>Roll-Up Mesh Bag</td><td>Fast drop, compact profile. Excellent for precise vertical targets.</td></tr>
+<tr><td>Vertical Jig</td><td>Hogy Sand Eel Jig (Assist)</td><td>4.5oz</td><td>Olive, Albie Crack, Pink</td><td>Assist Hook</td><td>7MH–7HHB</td><td>N/A</td><td>Roll-Up Mesh Bag</td><td>Midweight vertical option.</td></tr>
+<tr><td>Vertical Jig</td><td>Hogy Sand Eel Jig (Assist)</td><td>6.5oz</td><td>Olive, Albie Crack, Pink</td><td>Assist Hook</td><td>7MH–7HHB</td><td>N/A</td><td>Roll-Up Mesh Bag</td><td>Deeper water or faster drift.</td></tr>
+<tr><td>Vertical Jig</td><td>Hogy Sand Eel Jig (Assist)</td><td>8.5oz</td><td>Olive, Albie Crack, Pink</td><td>Assist Hook</td><td>7HHB–5'6" HHBR</td><td>N/A</td><td>Roll-Up Mesh Bag</td><td>For heavy current or structure fishing in 80ft+.</td></tr>
+</tbody></table>
+<p><strong>Note:</strong> I regularly repurpose other lures, casting jigs, paddletails, eel swimbaits, for vertical work.</p>
+<ul><li><strong>Fast Jigging</strong>: Repurposed casting jigs, sand eel jigs, swimbaits <em>Function</em>: Cover full water column, trigger reaction strikes</li>
+<li><strong>Slow Jigging</strong>: Repurposed swimbaits, soft paddles, eel tails <em>Function</em>: Hover in the strike zone, tempt convenience bites</li></ul>
+<p><strong>Bottom to Full Column, Vertical Jigs</strong></p>
+<p>Vertical jigs dominate the deep zones but can be worked anywhere in the column. Sand Eel Jigs drop fast for precise bottom targeting, Squinnows add thump for suspended fish, and Biki-Style rigs bring in haddock, cod, or stripers stacked mid-column. They’re method-flexible: snap-jig them high for reaction strikes, slow-pitch them for finesse, or dead-drift them naturally in current. When you need efficiency at depth, or to sweep the entire column in one pass, vertical jigs are the tool.</p>
+<h2 id="s12">Trolling Lures</h2>
+<p>Sometimes the fish won’t come to you, and you need to meet them on their terms. Deep divers cover water and draw reactions. Tubes crawl through structure and hang in the zone. Both are set-and-forget solutions when casting isn’t cutting it or you’re exploring new water.I treat trolling like radar, swim until I get a beep, then switch to cast gear once I’ve found the school.</p>
+<ul><li><strong>Hogy Charter Grade Swim Plug 7″ (Deep Diver):</strong> Search, hold depth, deliver bait at speed</li>
+<li><strong>Tube:</strong> Pin point Hard Structure Positioning, resident fish, deliver bait crawl</li>
+<li><strong>Hogy Charter Grade OG Swimmer, 5.5″ and 7″</strong> (Repurposed from Casting Lures)</li></ul>
+<table>
+<thead><tr><th>Bait Type</th><th>Product</th><th>Size/Weight</th><th>Colors</th><th>Hook Style</th><th>Boat Rod</th><th>Surf Rod</th><th>Storage</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Tube</td><td>Hogy Perfect Tube</td><td>12", 16", 19"</td><td>Black, Pink, Olive</td><td>Single Siwash</td><td>5'6" HHBR</td><td>N/A</td><td>Mesh Tube Pouch</td><td>Use 3oz or 4oz trolling weights. Internal wire for consistent tracking.</td></tr>
+<tr><td>Worms</td><td>Sea Worm / Fishbites / Fleece Strip</td><td>N/A</td><td>Natural, Pink</td><td>N/A</td><td>N/A</td><td>N/A</td><td>Tackle box (with weights)</td><td>Fishbites and fleece strips substitute for sea worms</td></tr>
+<tr><td>Weight</td><td>Hogy In-Line Trolling Sinker</td><td>3oz, 4oz</td><td>Black</td><td>Ball-bearing</td><td>N/A</td><td>N/A</td><td>MJB.P - Mesh Jig Bag</td><td>Triple-swivel rigging prevents twist</td></tr>
+<tr><td>Swimmer Plug</td><td>Hogy Charter Grade Swim Plug 7″ (Deep Diver)</td><td>7" / 3.5oz</td><td>Olive, Albie Crack, Pink, Blue</td><td>Inline Singles / Single Treble Belly</td><td>5'6" HHBR, 7HHB cast</td><td>Boat only</td><td>MCRATE.P - Mesh Crate (loose)</td><td>Inline hooks for easy release, treble optional for head strikes</td></tr>
+<tr><td>Shallow Plug</td><td>Hogy Charter Grade OG Swimmer 7″</td><td>7" / 1.75oz</td><td>Olive, Bone, Amber, Black, Albie Crack</td><td>Single Belly Treble + Flag / Inline Options</td><td>7MH</td><td>Boat only</td><td>Mesh Roll-Up / Plug box</td><td>Cast or troll-ready, matches bunker or herring</td></tr>
+<tr><td>Small Swimmer</td><td>Hogy Charter Grade OG Swimmer 5.5″</td><td>5.5" / 1.5oz</td><td>Olive, Bone, Amber, Black</td><td>Inline Singles</td><td>7MH</td><td>N/A</td><td>Mesh Roll-Up</td><td>Smaller profile for fast-trolling finicky species</td></tr>
+</tbody></table>
+<p><strong>Deeper Zones, Trolling Lures</strong></p>
+<p>Trolling lures typically focus on the deeper zones, holding baits in the strike window as you cover ground. Tubes crawl along bottom contours for resident bass, Deep Divers hold mid to deep layers for stripers and blues, and Diesel Mack rigs mimic true mackerel for offshore or mixed feeds.</p>
+<p>Surface Erasers and Shallow Divers can be repurposed to troll rip lines or skinny contours when predators hold higher. <em>That dual role, search and catch, makes trolling one of the most efficient scouting methods in the system.</em></p>
+<h2 id="s13">Groundfish Jigs</h2>
+<p>Groundfish demand lures that stay tight to the bottom, withstand tough mouths, and still look natural in current. This category is built around compact jig designs and teaser systems that either thump, flutter, or carry scent. They are equally at home on inshore flats for fluke and sea bass as they are on offshore ledges for cod, haddock, or pollock.</p>
+<p>The goal is efficiency. I leave the dozens of bottom rigs at home and rely on a small set of archetypes:</p>
+<ul><li><strong>Bottom Thumpers</strong> like the Groundfish Biki Jig, which sit upright and pulse a biki hair skirt for tautog and sea bass.</li>
+<li><strong>Flutter Jigs</strong> like the Squinnow, which pulse and fall naturally, mimicking crabs and small squid when fluke and scup are feeding by sight.</li>
+<li><strong>Knife Jigs</strong> like the Sand Eel Jig, long and slim for cutting through current and reaching fish fast in 200+ feet, while doubling as a perfect sand eel imitation.</li>
+<li><strong>Teaser Systems</strong> like Jig-Biki Rigs and Squid Biki Rigs, which multiply presentations with multiple small targets above a main jig, deadly when fish are selective or scattered.</li></ul>
+<p>Every groundfish jig in this crate doubles into another role. A Squinnow is as effective on summer fluke drifts as it is probing haddock marks on gravel edges. A Sand Eel Jig covers offshore cod and pollock, but can also double as a fast-strike vertical tool when stripers mark mid-column in a rip. A Biki Rig designed for tautog on rock piles will just as easily take sea bass on wreck edges.</p>
+<p><strong>Mesh Crate Inventory – Groundfish Jigs</strong></p>
+<table>
+<thead><tr><th>Jig Type</th><th>Product</th><th>Size/Weight</th><th>Colors</th><th>Hook Style</th><th>Rods</th><th>Storage</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Bottom Thumper</td><td>Groundfish Biki Jig</td><td>1–2 oz</td><td>Olive, Pink, Green</td><td>VMC Barbarian</td><td>7M, 7MH</td><td>Mesh Roll-Up Jig Bag</td><td>Upright sit, biki hair skirt, for tautog, fluke, sea bass.</td></tr>
+<tr><td>Flutter Jig</td><td>Squinnow Groundfish Jig</td><td>1.75–6.5 oz</td><td>Olive, Pink, Green</td><td>Inline Single</td><td>7M, 7MH, 7HHB</td><td>Mesh Roll-Up Jig Bag</td><td>Compact flutter fall, imitates crabs and squid, versatile inshore to nearshore.</td></tr>
+<tr><td>Knife Jig</td><td>Sand Eel Jig (Assist)</td><td>3.5–16 oz</td><td>Olive, Albie Crack, Pink, Green</td><td>Assist/Inline</td><td>7MH–HHB, HHBR</td><td>Mesh Roll-Up Jig Bag</td><td>Fast sink, cuts current, sand eel match, offshore cod/pollock/halibut.</td></tr>
+<tr><td>Teaser Rig</td><td>Jig-Biki Rig</td><td>2 teasers</td><td>Olive, Pink</td><td>Assist/Teaser</td><td>Paired w/ jig</td><td>Teaser Rig Wallet</td><td>Baitless teaser system, mimics crabs/shrimp, multiplies hookups.</td></tr>
+<tr><td>Teaser Rig</td><td>Mini Squid Biki Rig</td><td>3 mini jigs</td><td>Bone, Pink, Amber</td><td>Squid Hooks</td><td>Paired w/ jig</td><td>Teaser Rig Wallet</td><td>Pre-tide or when squid are sparse, extra attraction from distance.</td></tr>
+</tbody></table>
+<h3 id="s13-1">Groundfish Role in the System Groundfish jigs complete the vertical column in my mesh crate. They are the anchor of the system, literally. While my surface plugs and swimmers pull fish up, and my paddletails and casting jigs cover mid-depths, these tools pin the bottom. With just four archetypes, I can handle inshore fluke on sandy shoals, tautog on rockpiles, sea bass on wrecks, haddock on gravel edges, cod on ledges, and even halibut offshore.</h3>
+<p><strong>Now Go Deeper</strong></p>
+<p><em>This is the whole crate. The next three take it apart one fishery at a time.</em></p>
+<p>Everything above is the complete inshore system, every lure I carry and where it lives. What it cannot tell you is how any of it changes when you are chasing one fish. A 5.5 inch Protail on a rip edge for bass is a different conversation than the same paddle for albies on peanut bunker. Same lure, different read, different retrieve. That is what the dimension guides are for. Each one is this crate seen through a single fishery, with the sizes, colors, and calls that matter for that fish and nothing that does not.</p>
+<table>
+<thead><tr><th><strong>Dimension</strong></th><th><strong>What It Covers</strong></th><th><strong>Season</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>The Bass and Blues Dimension</strong></td><td>The widest slice of the crate. Topwater through bottom, May into November, and the one where almost every lure in here gets used.</td><td>May to Nov</td></tr>
+<tr><td><strong>The Albie Dimension</strong></td><td>The light casting end. Micro forage, fast fish, small profiles and long casts. Epoxies, peanut jigs, and the Chug Popper do most of the work.</td><td>Aug to Oct</td></tr>
+<tr><td><strong>The Groundfish Dimension</strong></td><td>The bottom of the crate. Biki jigs, Squinnows, sand eels, and teaser rigs, from 15 feet inshore out to 400 on the banks.</td><td>Apr to Nov</td></tr>
+</tbody></table>
+<p>Fishing offshore? Tuna runs its own crate. See Capt. Mike’s Mesh Crate: The Tuna System.</p>
+</body>
+</html>

@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Monomoy Flats</title>
+<meta name="sc-id" content="MO.MF.fs - Monomoy Flats">
+<meta name="sc-version" content="v1_9">
+<meta name="sc-source" content="MO_MF_fs_Monomoy_Flats_v1_7.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body><figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/lure.x.x.x.x.x.x.x.genericlur-085_n2mUq5N71.jpg" alt="An angler on the bow of a flats boat, rod bent, over clear shallow water"></figure>
+<h2 id="notes">Capt. Mike's Notes.</h2>
+<p><em>North Monomoy West Flats · Morris Island Bars · South Monomoy West Troughs · Powder Hole</em></p>
+<p><em>Miles of clean sand cut by troughs and channels, sand eels as the main forage, and striped bass you can often see before you cast to them. This is the sight-fishing water on Cape Cod.</em></p>
+<h3 id="notes-1">Meta Block</h3>
+<table>
+<tbody>
+<tr><td><strong>Spot ID / Region / Macro Region</strong></td><td>MO.MF.fs - Monomoy Flats │ MO - Monomoy │ West side of North and South Monomoy, Chatham</td></tr>
+<tr><td><strong>Lat/Long (centroid)</strong></td><td>41.6400, -70.0041 (MEDIUM confidence; Boat MEGA v128 audited coordinate)</td></tr>
+<tr><td><strong>Platform</strong></td><td>Wading and shallow-draft boat. Light tackle and fly water first, everything else second</td></tr>
+<tr><td><strong>Structure Types</strong></td><td>S1000 - Tidal Flat; S1200 - Sandbar; S705 - Deep Channel; S400 - Contour Lines</td></tr>
+<tr><td><strong>Depth Range</strong></td><td>2 to 20 ft</td></tr>
+<tr><td><strong>Target Species</strong></td><td>STB - Striped Bass; BLF - Bluefish</td></tr>
+<tr><td><strong>Hazards</strong></td><td>Miles of shifting sand with no fixed marks. The bars move every winter and the chart is a starting point, not a record. Getting grounded on a dropping tide out here is a long wait, and the run back to Chatham is exposed. Seals and the sharks that follow them are a real consideration on this shoreline. Federal wilderness rules apply on parts of Monomoy, including seasonal shorebird closures.</td></tr>
+<tr><td><strong>Micro Seasons</strong></td><td>713 - Squid Rips: Stripers on Squid; 742 - Summer Rips Bass and Blues; 760 - Fall Open Water Bass and Blues</td></tr>
+<tr><td><strong>Approach Code Prefix / Count</strong></td><td>MO.MF / 3 child approaches (B.C1, B.C2, B.J1)</td></tr>
+</tbody></table>
+<h3 id="notes-2">The take</h3>
+<p>Monomoy is the one place on the Cape where the whole game is seeing fish. Miles of clean sand in two to eight feet, sand eels everywhere, and bass that cruise the edges of the troughs in water so shallow you read them by their wake before you read them on the sounder.</p>
+<p>It rewards a light rod and punishes a heavy one. The fish are spooky, the water is clear, and a 3.5 inch soft plastic landed ten feet ahead of a cruiser outfishes anything you can throw at them blind. That is also why it takes more discipline than any other spot in the system: the failure mode here is fishing the map instead of the fish.</p>
+<h3 id="notes-3">Nearby Spots</h3>
+<p><em>Three Monomoy Featured Spots within 8 NM. Stage Harbor is the inside pivot on a blown-out day.</em></p>
+<h3 id="notes-4">Stage Harbor / Hardings</h3>
+<table>
+<tbody>
+<tr><td><strong>Lat/Long</strong></td><td>41.6637° N, -69.9971° W</td></tr>
+<tr><td><strong>Distance &amp; Direction</strong></td><td>≈1.5 NM NNE</td></tr>
+<tr><td><strong>Profile</strong></td><td>The inside estuary system at Chatham with a harbor mouth, channel edges and protected water.</td></tr>
+<tr><td><strong>Run Logic</strong></td><td>The wind fallback and the early-season option. When the flats are unfishable, this is still open and it is on the way home.</td></tr>
+</tbody></table>
+<h3 id="notes-5">Around the Point / Shovelful Shoal</h3>
+<table>
+<tbody>
+<tr><td><strong>Lat/Long</strong></td><td>41.5370° N, -70.0122° W</td></tr>
+<tr><td><strong>Distance &amp; Direction</strong></td><td>≈6.2 NM S</td></tr>
+<tr><td><strong>Profile</strong></td><td>Rip and shoal water around the south end of Monomoy. Bass and blues on structure and current.</td></tr>
+<tr><td><strong>Run Logic</strong></td><td>The step up in scale. Fish the flats at first light, then run south when the tide builds a rip.</td></tr>
+</tbody></table>
+<h3 id="notes-6">Handkerchief</h3>
+<table>
+<tbody>
+<tr><td><strong>Lat/Long</strong></td><td>41.5313° N, -70.0309° W</td></tr>
+<tr><td><strong>Distance &amp; Direction</strong></td><td>≈6.6 NM S</td></tr>
+<tr><td><strong>Profile</strong></td><td>Shoal system southwest of Monomoy in 8 to 40 ft. Bass on the rip and a bottom program on the edges.</td></tr>
+<tr><td><strong>Run Logic</strong></td><td>The open-water alternate on a settled day when the flats have gone quiet in bright sun.</td></tr>
+</tbody></table>
+<h3 id="notes-7">Relevant Boat Ramps</h3>
+<table>
+<thead><tr><th>Ramp</th><th>Town</th><th>Context</th></tr></thead>
+<tbody>
+<tr><td>BR.NS.CHA.MR - Mitchell River Ramp</td><td>Chatham</td><td>41.6730, -69.9650. The closest launch to the north end of the flats, about 3 miles.</td></tr>
+<tr><td>BR.NS.CHA.BH - Barn Hill Ramp</td><td>Chatham</td><td>41.6790, -69.9650. The second Chatham option, roughly the same run.</td></tr>
+<tr><td>BR.NS.HAR.SQ - Saquatucket Harbor</td><td>Harwich</td><td>41.6694, -70.0580. The western approach. Longer run but a better launch in a hard easterly.</td></tr>
+</tbody></table>
+<h2 id="p1">Salty System Part 1: The Pattern Layer™, Historical Analysis</h2>
+<h3 id="p1-1">Location &amp; Overview</h3>
+<p>Monomoy Flats is the shallow sand shelf running down the west side of North and South Monomoy, from the Morris Island bars south past the Powder Hole. Broad flats in 2 to 8 ft are cut by deeper troughs and channels that drain them.</p>
+<p>Sand eels are the primary forage, with small crabs second and silversides moving through in season. Bass spread across the flats on high water and fall back into the troughs as it drops.</p>
+<p>Strategically it is depth as structure. There is almost no hard bottom here. A six-inch change, a patch of dark bottom or an isolated hard spot becomes a feeding lane, and the whole read is finding those features and the fish using them.</p>
+<ul><li><strong>Structure:</strong> the flats themselves are S1000 - Tidal Flat, the bar edges are S1200 - Sandbar, and the draining lanes are S705 - Deep Channel against S400 - Contour Lines.</li>
+<li><strong>Current:</strong> ACT1636 west of Morris Island is the working clock with Chatham, Stage Harbor (8447505) for water level. Both are local proxies and the flats lag them.</li>
+<li><strong>Fallback zones:</strong> Stage Harbor inside on a hard wind, Around the Point and Handkerchief for open-water structure.</li></ul>
+<p>Monomoy is the Cape's sight-fishing shelf.</p>
+<h3 id="p1-2">Structure &amp; Approach: Monomoy Flats</h3>
+<p><em>What this spot is most known for.</em></p>
+<p>Shallow clear water over clean sand is one archetype and it runs two programs: B700b - Flats, Casting to a Single Fish when you can see fish, and B700d - Flats, Blind Casting Over Productive Flats when you cannot but the lanes are still holding them. The troughs that drain the flats run B701 - Channels, Tactical Drifts Along Channel Edges.</p>
+<h3 id="p1-3">What Makes This Spot Fishy: Monomoy Flats</h3>
+<h3 id="p1-4">You Can See Them</h3>
+<p>Clear water and two feet of depth means wakes, pushes and cruising shapes. That is the entire appeal, and it is why this water draws light tackle and fly anglers from well off Cape rather than local boats looking for numbers.</p>
+<h3 id="p1-5">Sand Eels Everywhere</h3>
+<p>The forage base is sand eels, which is what makes a slim profile so much more effective here than a bulky one. Crabs matter on the shallowest flats and silversides move through, but sand eels set the template.</p>
+<h3 id="p1-6">Depth as Structure</h3>
+<p>Six inches of depth change, a dark patch of bottom or an isolated hard spot is all the structure there is, and in low water and low light those features become visible feeding lanes. Learn to read them and the flats stop looking featureless.</p>
+<h3 id="p1-7">Tide Controls Access</h3>
+<p>High water is when you can get across the flats and when fish spread over them. Low water is when you read the map and learn where the lanes and troughs actually run. Those two jobs are both worth doing and they are not the same trip.</p>
+<h3 id="p1-8">Wade or Float</h3>
+<p>This is one of the few places in the system that fishes as well on foot as it does from a boat. Shallow-draft boats work the outer edges and the troughs, waders work the inside lanes, and the reports describe both catching on the same tide.</p>
+<h3 id="p1-9">Pressure Profile</h3>
+<p>Busier than it looks, and the pressure is concentrated. Everybody is working the same handful of accessible flats on the same stage of tide. Move a mile and the crowd disappears.</p>
+<h3 id="p1-10">Key Sub-Spots: Monomoy Flats</h3>
+<p><em>Four sub-spots. The centroid is audited; the other three are working estimates. This is shifting sand, so every coordinate here is a starting point that the winter can move.</em></p>
+<h3 id="p1-11">North Monomoy West Flats</h3>
+<table>
+<tbody>
+<tr><td><strong>Lat/Long</strong></td><td>41.6400° N, -70.0041° W (MEDIUM confidence)</td></tr>
+<tr><td><strong>Depth</strong></td><td>2 to 8 ft over clean sand, cut by 10 to 14 ft troughs</td></tr>
+<tr><td><strong>Structure</strong></td><td>S1000 - Tidal Flat; S1200 - Sandbar</td></tr>
+<tr><td><strong>Description</strong></td><td>The broad flats on the west side of North Monomoy, clean sand cut by troughs. The most accessible piece of the system from the Chatham ramps.</td></tr>
+<tr><td><strong>Loop Role</strong></td><td>The primary. Sight casting on high water and trough edges as it drops.</td></tr>
+</tbody></table>
+<h3 id="p1-12">Morris Island Bars</h3>
+<table>
+<tbody>
+<tr><td><strong>Lat/Long</strong></td><td>41.6580° N, -69.9950° W (LOW confidence)</td></tr>
+<tr><td><strong>Depth</strong></td><td>2 to 10 ft with a hard depth break on the bar edge</td></tr>
+<tr><td><strong>Structure</strong></td><td>S1200 - Sandbar; S1000 - Tidal Flat</td></tr>
+<tr><td><strong>Description</strong></td><td>The bars off Morris Island, where the flat breaks hard into deeper water. In moving water the break shows as a pressure edge or a white-water line.</td></tr>
+<tr><td><strong>Loop Role</strong></td><td>The structure stop. Fish hold on the break when they are not up on the flat, and it fishes in more wind than the open sand.</td></tr>
+</tbody></table>
+<h3 id="p1-13">South Monomoy West Troughs</h3>
+<table>
+<tbody>
+<tr><td><strong>Lat/Long</strong></td><td>41.5900° N, -70.0100° W (LOW confidence)</td></tr>
+<tr><td><strong>Depth</strong></td><td>3 to 16 ft, deeper troughs between flats</td></tr>
+<tr><td><strong>Structure</strong></td><td>S705 - Deep Channel; S400 - Contour Lines</td></tr>
+<tr><td><strong>Description</strong></td><td>The deeper troughs between flats down the west side of South Monomoy. Three to sixteen feet, with the lanes draining the shallows.</td></tr>
+<tr><td><strong>Loop Role</strong></td><td>The drop-tide stop. When the flats empty, this is where the fish go, and it holds them through the bottom of the tide.</td></tr>
+</tbody></table>
+<h3 id="p1-14">Powder Hole</h3>
+<table>
+<tbody>
+<tr><td><strong>Lat/Long</strong></td><td>41.5650° N, -70.0060° W (LOW confidence)</td></tr>
+<tr><td><strong>Depth</strong></td><td>2 to 12 ft in and around the basin mouth</td></tr>
+<tr><td><strong>Structure</strong></td><td>S1000 - Tidal Flat; S705 - Deep Channel</td></tr>
+<tr><td><strong>Description</strong></td><td>The basin and its mouth at the south end. Protected water with a defined lane in and out.</td></tr>
+<tr><td><strong>Loop Role</strong></td><td>The far end of the run and the quietest of the four. Worth the distance on a settled day.</td></tr>
+</tbody></table>
+<h3 id="p1-15">Seasonal Timing &amp; Bait Presence</h3>
+<h3 id="p1-16">April</h3>
+<p>Too early for most of it. The occasional early fish shows on the warmest inside water, but the program has not started.</p>
+<h3 id="p1-17">May</h3>
+<p>The flats turn on. First real sight-casting window of the year, with fish moving up on clean water and bright days.</p>
+<h3 id="p1-18">June</h3>
+<p>Peak. Sand eels thick, fish spread across the flats, and the longest daylight of the year to see them in.</p>
+<h3 id="p1-19">July</h3>
+<p>Still strong but the fish get spookier and the window narrows to the edges of the day. Bright calm days go to the waders.</p>
+<h3 id="p1-20">August</h3>
+<p>Slowest of the summer. Warm water pushes fish to the troughs and the deeper edges for most of the day.</p>
+<h3 id="p1-21">September</h3>
+<p>Comes back. Cooler water, bait moving, and the fish feed harder in the open.</p>
+<h3 id="p1-22">October</h3>
+<p>Fall run on the flats. Fewer people and the most aggressive fish of the year, but the weather picks the days.</p>
+<h3 id="p1-23">November</h3>
+<p>Done for most purposes. A mild week can still produce on the Morris Island break.</p>
+<h3 id="p1-24">Seasonal Opportunity Index: Monomoy Flats</h3>
+<p><em>Scores 0 to 5 for session quality. Use comparatively against Stage Harbor and the Monomoy rip spots.</em></p>
+<table>
+<thead><tr><th>Species</th><th>Method</th><th>Apr</th><th>May</th><th>Jun</th><th>Jul</th><th>Aug</th><th>Sep</th><th>Oct</th><th>Salty Textbook Approach</th><th>Salty PB Approach</th></tr></thead>
+<tbody>
+<tr><td>Striped Bass (sight)</td><td>Sight cast, high water</td><td>1</td><td>4</td><td>5</td><td>4</td><td>3</td><td>4</td><td>4.5</td><td>B700b - Flats: Casting to a Single Fish</td><td>MO.MF.fx.B.C1 - Striper Sight Casting West Flats</td></tr>
+<tr><td>Striped Bass (blind)</td><td>Blind cast the lanes</td><td>1</td><td>3.5</td><td>4</td><td>3.5</td><td>3</td><td>4</td><td>4</td><td>B700d - Flats: Blind Casting Over Productive Flats</td><td>MO.MF.fx.B.C2 - Striper Casting High Water Lanes</td></tr>
+<tr><td>Striped Bass (trough)</td><td>Edge work on the drop</td><td>1.5</td><td>4</td><td>4.5</td><td>4</td><td>3.5</td><td>4</td><td>4</td><td>B701 - Channels: Tactical Drifts Along Channel Edges</td><td>MO.MF.fx.B.J1 - Striper Jigging West Troughs</td></tr>
+<tr><td>Bluefish</td><td>Cast, surface and mid</td><td>0</td><td>1</td><td>3</td><td>4</td><td>4</td><td>3.5</td><td>2.5</td><td>B700d - Flats: Blind Casting Over Productive Flats</td><td>MO.MF.fx.B.C2 - Striper Casting High Water Lanes</td></tr>
+</tbody></table>
+<h2 id="p2">Salty System Part 2: The Conditions Layer™, Environmental Factors</h2>
+<h3 id="p2-1">Tide Strategy: Monomoy Flats</h3>
+<p><strong><em>Reference:</em></strong> <em>current station ACT1636 west of Morris Island, water level Chatham, Stage Harbor (8447505). Both are local proxies and the flats lag them, so use the structure response to confirm the clock rather than the other way around.</em></p>
+<table>
+<thead><tr><th>Tide Stage</th><th>Current Direction</th><th>Rating</th><th>Why It Fishes</th><th>Prime Window Within Stage</th></tr></thead>
+<tbody>
+<tr><td>High water</td><td>Flooding then easing</td><td>5 / Prime</td><td>Fish spread across the flats to feed on sand eels and crabs in water you can see into. This is the sight-casting window and the access window at the same time.</td><td>The hour either side of the top</td></tr>
+<tr><td>Falling</td><td>Draining into the troughs</td><td>4.5 / Prime</td><td>Fish slide off the flats into the nearest lane and stack on the edges. Follow them down rather than staying on drying sand.</td><td>First half of the drop</td></tr>
+<tr><td>Low water</td><td>Slack to early flood</td><td>3 / Strong</td><td>Fishing narrows to the troughs and the bar breaks, but the map-reading is worth as much as the fishing. Mark the lanes you will fish on the next high.</td><td>Read the map, fish the edges</td></tr>
+</tbody></table>
+<p><strong>High Water (Primary Program).</strong> Drift quietly across likely lanes and cast ahead of cruising fish. This is when the flats are both accessible and loaded.</p>
+<p><strong>Falling (Secondary Program).</strong> Slide with the fish toward the nearest trough and work the edges as the flat empties.</p>
+<p><strong>Low Water.</strong> Read the map. Mark the lanes, the dark bottom and the hard spots, then fish the bar breaks and trough edges.</p>
+<h3 id="p2-2">Wind Strategy: Monomoy Flats</h3>
+<p><em>Wind is the single biggest variable on this spot, and not because of sea state. It decides whether you can see.</em></p>
+<table>
+<thead><tr><th>Condition</th><th>Call</th><th>Routing / Notes</th></tr></thead>
+<tbody>
+<tr><td>Calm to 8 kt</td><td>GO: prime</td><td>The sight-casting condition. Clear water, visible fish, and the spookiest fish of the season. Long casts, light leader.</td></tr>
+<tr><td>E / NE 8 to 15 kt</td><td>GO: clear water</td><td>Offshore on the west-side flats. The clearest water for sight casting, which also makes fish highly boat-aware. Pole or idle quietly.</td></tr>
+<tr><td>W / SW 8 to 15 kt</td><td>GO: with texture</td><td>Onshore here. Adds enough chop to hide the boat but pushes the drift across shallow bars and costs you sight lines.</td></tr>
+<tr><td>Over 15 kt any direction</td><td>CAUTION</td><td>You lose the visual read entirely and the program becomes blind casting. Still fishable, but the reason to be here is gone.</td></tr>
+<tr><td>Over 20 kt</td><td>NO-GO</td><td>Open exposed water with a long run back to Chatham. Fish Stage Harbor instead.</td></tr>
+</tbody></table>
+<p><strong>Prime Winds.</strong> Calm for pure sight fishing, or a light easterly for clear water with just enough breeze to work with.</p>
+<p><strong>Problematic Winds.</strong> Anything over 15 kt takes the visual read away. West and southwest also push the drift across bars you would rather not cross.</p>
+<h3 id="p2-3">Weather Considerations: Monomoy Flats</h3>
+<h3 id="p2-4">Light and Sun</h3>
+<p>Sun angle matters more here than on any other spot in the system. High bright sun with calm water is the best sighting condition and the worst behaving fish. Overcast flattens the read but relaxes them.</p>
+<h3 id="p2-5">Water Clarity</h3>
+<p>Clean water is the requirement, not a bonus. A stirred-up flat after a hard blow can take a day or two to clear, and until it does the program is blind casting.</p>
+<h3 id="p2-6">Exposure and the Run Home</h3>
+<p>Miles of open shallow water with no shelter and a long run back to Chatham. The fishing stays possible in more wind than the ride home stays pleasant, which is the trap on this spot.</p>
+<h3 id="p2-7">Wind × Tide Matrix: Monomoy Flats</h3>
+<h3 id="p2-8">High Water</h3>
+<table>
+<thead><tr><th>Sub-Spot / Zone</th><th>Calm (Prime)</th><th>E / NE light</th><th>W / SW 10 to 15</th><th>Over 15 kt</th></tr></thead>
+<tbody>
+<tr><td>North Monomoy West Flats</td><td>Prime. Sight casting at its best.</td><td>Prime; clearest water.</td><td>Workable; blind cast the lanes.</td><td>Blind casting only.</td></tr>
+<tr><td>Morris Island Bars</td><td>Prime on the break.</td><td>Prime.</td><td>Strong; the break still reads.</td><td>The last place to stay open.</td></tr>
+<tr><td>South Monomoy West Troughs</td><td>Good; fish are up on the flats.</td><td>Good.</td><td>Workable.</td><td>Blind.</td></tr>
+<tr><td>Powder Hole</td><td>Prime and quiet.</td><td>Prime.</td><td>Workable.</td><td>Protected but far.</td></tr>
+</tbody></table>
+<h3 id="p2-9">Falling</h3>
+<table>
+<thead><tr><th>Sub-Spot / Zone</th><th>Calm (Prime)</th><th>E / NE light</th><th>W / SW 10 to 15</th><th>Over 15 kt</th></tr></thead>
+<tbody>
+<tr><td>North Monomoy West Flats</td><td>Prime. Follow fish to the lanes.</td><td>Prime.</td><td>Workable.</td><td>Blind.</td></tr>
+<tr><td>Morris Island Bars</td><td>Prime. The break loads as the flat drains.</td><td>Prime.</td><td>Strong.</td><td>Strong.</td></tr>
+<tr><td>South Monomoy West Troughs</td><td>Prime. This is where they go.</td><td>Prime.</td><td>Strong.</td><td>Strong.</td></tr>
+<tr><td>Powder Hole</td><td>Strong on the lane out.</td><td>Strong.</td><td>Workable.</td><td>Workable.</td></tr>
+</tbody></table>
+<h3 id="p2-10">Low Water</h3>
+<table>
+<thead><tr><th>Sub-Spot / Zone</th><th>Calm (Prime)</th><th>E / NE light</th><th>W / SW 10 to 15</th><th>Over 15 kt</th></tr></thead>
+<tbody>
+<tr><td>North Monomoy West Flats</td><td>Map reading. Mark the lanes.</td><td>Same.</td><td>Same.</td><td>Same.</td></tr>
+<tr><td>Morris Island Bars</td><td>Fish the break.</td><td>Fish the break.</td><td>Workable.</td><td>Workable.</td></tr>
+<tr><td>South Monomoy West Troughs</td><td>The fishing stop at the bottom.</td><td>Same.</td><td>Strong.</td><td>Strong.</td></tr>
+<tr><td>Powder Hole</td><td>Thin. Access is the issue.</td><td>Thin.</td><td>Thin.</td><td>Closed.</td></tr>
+</tbody></table>
+<h2 id="p3">Salty System Part 3: The B.A.S.E. Layer™, Observational Factors</h2>
+<h3 id="p3-1">Observation Factors (B.A.S.E.)</h3>
+<p><em>This is the most visual spot in the system. Your eyes do most of the work and the sounder does very little.</em></p>
+<h3 id="p3-2">B: Birds &amp; Bait</h3>
+<ul><li>Terns working low over a flat point to sand eels pushed up, and that is a straight line to the fish underneath.</li>
+<li>Sand eel spray on the surface or eels flipping on a dropping tide is the cleanest bait read here.</li></ul>
+<h3 id="p3-3">A: Activity</h3>
+<ul><li><strong>Wakes and pushes across the flat:</strong> cruising fish. Lead them by ten feet, do not cast at them.</li>
+<li>Nervous water or bait dimpling over dark bottom: feeding fish in a lane. Work the edges before fishing through the middle.</li>
+<li>Tails or backs showing in a foot of water: the shot of the day. Small profile, long cast, one presentation.</li></ul>
+<h3 id="p3-4">S: Structure</h3>
+<ul><li>Small depth changes, dark bottom and isolated hard spots become visible feeding lanes in low water and low light.</li>
+<li>The bar creates a hard depth break, and in moving water it throws a pressure edge or a white-water line you can fish like structure.</li>
+<li>The trough concentrates moving water and gives fish a depth refuge next to shallow feeding water. That combination is the whole spot in one sentence.</li></ul>
+<h3 id="p3-5">E: Echoes (Sonar)</h3>
+<ul><li><strong>Sonar is limited in two feet of water.</strong> Use it to map the troughs and the lanes on the way in, then put your eyes back on the water.</li>
+<li>Marks stacked in a trough on a dropping tide: the fish have left the flat. Go to the edge program.</li></ul>
+<h3 id="p3-6">B.A.S.E. Overrides, Observation-to-Action Lookup</h3>
+<table>
+<thead><tr><th>What You See</th><th>What It Means</th><th>Capt. Mike's Notes</th></tr></thead>
+<tbody>
+<tr><td>Wakes or pushes on the flat</td><td>Cruising fish in feeding mode</td><td>MO.MF.fx.B.C1 - Striper Sight Casting West Flats. Lead by ten feet and let the lure sit.</td></tr>
+<tr><td>Nothing visible, good water, high tide</td><td>Fish are there but not showing</td><td>MO.MF.fx.B.C2 - Striper Casting High Water Lanes. Work the edges of the lanes systematically.</td></tr>
+<tr><td>Flat draining, fish sliding off</td><td>The tide has ended the flat program</td><td>MO.MF.fx.B.J1 - Striper Jigging West Troughs. Follow them to the nearest lane.</td></tr>
+<tr><td>Terns low over the sand</td><td>Sand eels pushed up</td><td>Slim profile only. A bulky lure gets refused when they are locked on eels.</td></tr>
+<tr><td>A boil behind the lure with no take</td><td>The fish saw the boat or the leader</td><td>Lengthen both before changing lures. On this spot the presentation is almost always the problem.</td></tr>
+<tr><td>Chop over 15 kt, no visual read</td><td>The reason to be here is gone</td><td>Fish the Morris Island break or run inside to Stage Harbor.</td></tr>
+</tbody></table>
+<h2 id="p4">Salty System Part 4: The Structure &amp; Approach Layer™</h2>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/S1000.A.Cast.B700b.Casting.Single.Fish.v2.jpg" alt="Diagram of Flats: Casting to a Single Fish (B700b) on Tidal Flat"><figcaption>B700b - Flats: Casting to a Single Fish</figcaption></figure><figure><img src="https://ik.imagekit.io/hogylures/Rods/Rod.System.Fight.Off.The.Hip.png" alt="Fighting a fish off the hip"></figure>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/S1000.A.Cast.B700d.Blind.Casting.Over.Productive.Flats.jpeg" alt="Diagram of Flats: Blind Casting Over Productive Flats (B700d) on Tidal Flat"><figcaption>B700d - Flats: Blind Casting Over Productive Flats</figcaption></figure>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/S705.A.Jig.B701.Tactical.Edge.Drift.jpeg" alt="Diagram of Channels: Tactical Drifts Along Channel Edges (B701) on Deep Channel"><figcaption>B701 - Channels: Tactical Drifts Along Channel Edges</figcaption></figure>
+<h3 id="p4-1">The Pre-Trip Filter</h3>
+<ul><li><strong>Season gate.</strong> May through October, with June the peak and October the quietest good fishing of the year.</li>
+<li><strong>Wind gate.</strong> Calm to 8 kt for sight fishing, up to 15 kt for a working day. Over 15 kt and the visual read is gone; over 20 kt stay off.</li>
+<li><strong>Tide gate.</strong> Plan around high water for access and sight casting, and the first half of the drop for the trough program. Low water is a map-reading trip.</li>
+<li><strong>Light gate.</strong> Sun high enough to see into the water for sight casting. Overcast and low light favor blind casting the lanes.</li></ul>
+<h3 id="p4-2">The Approach Plan</h3>
+<table>
+<thead><tr><th>Approach (PB ID)</th><th>Season</th><th>Target</th><th>Zone / Depth</th><th>Expected Forage</th><th>First Pick</th><th>Backup</th><th>Finesse / Tough Day</th></tr></thead>
+<tbody>
+<tr><td>MO.MF.fx.B.C1 - Striper Sight Casting West Flats</td><td>May to Oct; high water</td><td>Striped Bass</td><td>North flats and Powder Hole, 2 to 8 ft</td><td>Sand eels, crabs</td><td>Hogy Slow Tail 3.5 in Olive</td><td>Hogy Original 7 in Bone unweighted</td><td>Hogy Slow Tail 3.5 in Black Silver, longer leader</td></tr>
+<tr><td>MO.MF.fx.B.C2 - Striper Casting High Water Lanes</td><td>May to Oct; high water</td><td>Striped Bass, Bluefish</td><td>Lanes and dark bottom, 2 to 8 ft</td><td>Sand eels, silversides</td><td>Hogy In-Line Epoxy Jig 5/8 oz Olive</td><td>Hogy Dog Walker 6 in Bone</td><td>Hogy Slow Tail 3.5 in Olive</td></tr>
+<tr><td>MO.MF.fx.B.J1 - Striper Jigging West Troughs</td><td>May to Oct; falling tide</td><td>Striped Bass</td><td>Troughs and bar breaks, 8 to 16 ft</td><td>Sand eels</td><td>Hogy Sand Eel Jig 3.5 oz Olive</td><td>Hogy In-Line Epoxy Jig 1 1/4 oz Silverside</td><td>Hogy Slow Tail 4.5 in Bone</td></tr>
+</tbody></table>
+<h3 id="p4-3">By Tide Planning</h3>
+<table>
+<thead><tr><th>Tide Stage</th><th>Primary Zone</th><th>Method</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Early flood</td><td>Morris Island Bars</td><td>Work the break</td><td>Fish stage on the edge before moving up. The flat is not covered yet.</td></tr>
+<tr><td>Last of the flood</td><td>North Monomoy West Flats</td><td>Sight cast ahead of cruisers</td><td>Fish move up with the water. This is when to be in position, not running.</td></tr>
+<tr><td>High water</td><td>North flats and Powder Hole</td><td>Sight cast, then blind cast the lanes</td><td>The main window. Quiet approach, long casts, small profiles.</td></tr>
+<tr><td>First of the drop</td><td>Flat edges into the lanes</td><td>Follow the fish down</td><td>The single most productive stage if you move with them instead of staying put.</td></tr>
+<tr><td>Mid drop</td><td>South Monomoy West Troughs</td><td>Edge work on the lane</td><td>Fish stack where the flat drains. Fish the edge, not the middle.</td></tr>
+<tr><td>Low water</td><td>Troughs and bar breaks</td><td>Fish the edges, mark the map</td><td>Half fishing, half homework. Log every lane for the next trip.</td></tr>
+</tbody></table>
+<h2 id="p5">Salty System Part 5: The Gear &amp; Technique Layer™</h2>
+<h3 id="p5-1">Capt. Mike's Master Gear Picks, Monomoy Flats</h3>
+<p><em>Light tackle first. A 7 to 8 ft medium or medium-light rod with 10 to 20 lb braid and a 15 to 20 lb fluorocarbon leader is the outfit this spot is built around.</em></p>
+<table>
+<thead><tr><th>Species / Target</th><th>Method</th><th>Structure</th><th>Best Timing</th><th>Top Picks</th></tr></thead>
+<tbody>
+<tr><td>Striped Bass (sight)</td><td>Sight cast, skinny water</td><td>S1000 - Tidal Flat, 2 to 8 ft</td><td>High water, good light</td><td>Hogy Slow Tail 3.5 in (Olive) │ Hogy Original 7 in (Bone) unweighted │ Hogy Slow Tail 3.5 in (Black Silver)</td></tr>
+<tr><td>Striped Bass (blind)</td><td>Blind cast lanes</td><td>S1000 - Tidal Flat; S1200 - Sandbar, 2 to 8 ft</td><td>High water, flat light</td><td>Hogy In-Line Epoxy Jig 5/8 oz (Olive) │ Hogy Dog Walker 6 in (Bone) │ Hogy Slow Tail 3.5 in (Olive)</td></tr>
+<tr><td>Striped Bass (trough)</td><td>Edge work</td><td>S705 - Deep Channel; S400 - Contour Lines, 8 to 16 ft</td><td>Falling tide</td><td>Hogy Sand Eel Jig 3.5 oz (Olive) │ Hogy In-Line Epoxy Jig 1 1/4 oz (Silverside) │ Hogy Slow Tail 4.5 in (Bone)</td></tr>
+<tr><td>Bluefish</td><td>Cast, surface and mid</td><td>S1000 - Tidal Flat, 2 to 8 ft</td><td>Jul to Sep, low light</td><td>Hogy Dog Walker 6 in (Amber) │ Hogy In-Line Epoxy Jig 5/8 oz (Olive)</td></tr>
+</tbody></table>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/products/SE4GR-TAS_765f6667-c0f7-4870-8274-321e087c27fe.jpg?v=1718283578" alt="Hogy Sand Eel Jig, 3.5oz, Olive"><figcaption>SE - Hogy Sand Eel Jig (3.5oz, Olive)</figcaption></figure>
+<h3 id="p5-2">Lure Notes</h3>
+<h3 id="p5-3">Skinny Water / Light Tackle</h3>
+<p><strong>Note:</strong> Slim beats bulky here, every time. Sand eels are the template and a wide profile gets looked at and refused.</p>
+<ul><li><strong>Hogy Slow Tail 3.5 in, Olive or Black Silver.</strong> The core sight-casting lure. It lands quietly, sinks slowly and matches a sand eel better than anything else in the box.</li>
+<li><strong>Hogy Original 7 in, Bone, unweighted.</strong> For fish in a foot of water where anything with lead lands too hard and blows the shot.</li>
+<li><strong>Hogy In-Line Epoxy Jig 5/8 oz, Olive.</strong> Distance and a slim profile for blind casting the lanes, and the answer when a breeze cuts your casting range.</li>
+<li><strong>Hogy Sand Eel Jig 3.5 oz, Olive.</strong> The trough lure. Slim enough to match the forage and heavy enough to hold the edge in a draining lane.</li>
+<li><strong>Hogy Dog Walker 6 in, Bone.</strong> Low light over the flats, and the fun way to fish it when the bass are willing to come up. Amber when blues are on the flat.</li></ul>
+<h2 id="safety">Safety &amp; Access</h2>
+<p>Wading and shallow-draft boat. This is one of the few spots in the system that fishes as well on foot as it does from a skiff.</p>
+<table>
+<thead><tr><th>Item</th><th>Detail</th></tr></thead>
+<tbody>
+<tr><td>Shifting sand</td><td>Miles of it, with no fixed marks. The bars move every winter, so treat the chart as a starting point and your own waypoints as the record.</td></tr>
+<tr><td>Grounding</td><td>Getting stuck on a dropping tide out here is a long wait in an exposed place. Know your route out before the water leaves.</td></tr>
+<tr><td>Wading depth</td><td>Watch the tide behind you as much as the water in front. A trough that was ankle deep on the way out is not on the way back.</td></tr>
+<tr><td>Seals and sharks</td><td>Both are a real part of this shoreline. Give seals room, and think about where you wade and how long you stand in one place.</td></tr>
+<tr><td>Wilderness rules</td><td>Parts of Monomoy are federal wilderness with seasonal shorebird closures. Check current restrictions before landing.</td></tr>
+<tr><td>Exposure</td><td>Open shallow water with no shelter and a long run back to Chatham. The fishing stays possible in more wind than the ride home does.</td></tr>
+<tr><td>Navigation</td><td>Watch the sounder and the chart while fishing skinny water. Depth changes quickly and wind can erase your return route.</td></tr>
+<tr><td>Regulations</td><td>Striped bass slot limits change year to year. Confirm current Massachusetts rules before keeping fish.</td></tr>
+</tbody></table>
+<h2 id="qa">Q&amp;A with Capt. Mike</h2>
+<h3 id="qa-1">Where is Monomoy Flats?</h3>
+<p>Monomoy Flats is the shallow sand shelf on the west side of North and South Monomoy in Chatham, running from the Morris Island bars south past the Powder Hole. The working centroid is 41.6400, -70.0041, about 3 miles from the Chatham ramps.</p>
+<h3 id="qa-2">How do I get to Monomoy Flats?</h3>
+<p>Launch at BR.NS.CHA.MR - Mitchell River Ramp at 41.6730, -69.9650 or BR.NS.CHA.BH - Barn Hill Ramp at 41.6790, -69.9650 in Chatham, both about 3 miles from the north end of the flats. BR.NS.HAR.SQ - Saquatucket Harbor at 41.6694, -70.0580 in Harwich is the western approach and the better launch in a hard easterly. Parts of Monomoy are federal wilderness with seasonal closures, so check current restrictions before landing.</p>
+<h3 id="qa-3">When is the best time to fish Monomoy Flats?</h3>
+<p>High water and the first half of the drop, from May through October. June is the peak month and October is the quietest good fishing of the year. Calm or light wind for sight casting, because the whole point of this spot is seeing the fish.</p>
+<h3 id="qa-4">What fish can you catch at Monomoy Flats?</h3>
+<p>Striped bass primarily, from schoolies through fish in the 30 inch class, with bluefish through the summer. This is a striped bass sight-fishing shelf rather than a mixed-species spot.</p>
+<h3 id="qa-5">What is the best tide for fishing Monomoy Flats?</h3>
+<p>High water for access and sight casting, and the first half of the falling tide for the trough program. Fish spread over the flats as the water covers them and fall back into the lanes as it drains, so the productive move is following them down rather than staying on drying sand.</p>
+<h3 id="qa-6">How deep is Monomoy Flats?</h3>
+<p>Two to twenty feet. The flats themselves run 2 to 8 ft over clean sand, with troughs and channels cutting through at 10 to 16 ft, and the bar breaks off Morris Island falling harder than that.</p>
+<h3 id="qa-7">How do I fish Monomoy Flats?</h3>
+<p>At high water, move quietly across the flats and cast ahead of cruising fish with a small slim profile. When you cannot see fish, blind cast the lanes and dark bottom systematically. As the tide drops, slide with the fish toward the nearest trough and work the edges.</p>
+<h3 id="qa-8">What is the best lure for striped bass at Monomoy Flats?</h3>
+<p>A Hogy Slow Tail 3.5 in in Olive is the core sight-casting lure, because sand eels are the forage and a slim profile is what gets eaten. Carry an unweighted Hogy Original 7 in for fish in a foot of water, an In-Line Epoxy Jig 5/8 oz for distance in a breeze, and a Sand Eel Jig 3.5 oz for the troughs.</p>
+<h3 id="qa-9">Is Monomoy Flats good for light tackle and fly fishing?</h3>
+<p>It is the light tackle and fly water on Cape Cod. Clear shallow water, visible fish and sand eel forage make it a sight-fishing shelf first and everything else second. A 7 to 8 ft medium or medium-light rod with 10 to 20 lb braid and a 15 to 20 lb fluorocarbon leader is the outfit it is built around.</p>
+<h3 id="qa-10">Can you wade Monomoy Flats?</h3>
+<p>Yes, and it fishes as well on foot as from a skiff. Reports consistently describe sight casters catching both wading and from shallow-draft boats on the same tide. Watch the water behind you as much as in front, because a trough that was ankle deep on the way out will not be on the way back.</p>
+<h3 id="qa-11">What boat ramp do I use for Monomoy Flats?</h3>
+<p>BR.NS.CHA.MR - Mitchell River Ramp in Chatham at 41.6730, -69.9650 is the closest, about 3 miles from the north end. BR.NS.CHA.BH - Barn Hill Ramp at 41.6790, -69.9650 is the second Chatham option, and BR.NS.HAR.SQ - Saquatucket Harbor at 41.6694, -70.0580 is the western approach.</p>
+<h3 id="qa-12">What is the best month for striped bass at Monomoy Flats?</h3>
+<p>June. Sand eels are thick, fish are spread across the flats, and the long daylight gives you the most hours of usable sighting light. October is the other one worth planning for, with the most aggressive fish of the year and almost nobody out there.</p>
+<h3 id="qa-13">What are the hazards at Monomoy Flats?</h3>
+<p>Shifting sand with no fixed marks, grounding on a dropping tide in an exposed place, and a long run back to Chatham. Seals and the sharks that follow them are a real consideration on this shoreline. Parts of Monomoy are federal wilderness with seasonal shorebird closures.</p>
+<h3 id="qa-14">Are there fishing reports for Monomoy Flats?</h3>
+<p>Monomoy appears constantly in Chatham area reporting from May through October. The recurring themes are schools of bass running tight to the sand feeding on sand eels, sight casters catching both wading and from shallow-draft boats, fish to 30 inches on fly with sand eel, crab and shrimp patterns, and spin anglers needing to lighten up to get bit.</p>
+<h3 id="qa-15">What are the best fishing spots near Monomoy Flats?</h3>
+<p>Stage Harbor and Hardings is the inside pivot on a blown-out day and it is on the way home. Around the Point and Shovelful Shoal is the step up in scale when the tide builds a rip, and Handkerchief is the open-water alternate on a settled day.</p>
+<p><em>, MO.MF.fs · Monomoy Flats · v1.0 · v2.5.4-compliant · 2026-09-16</em></p>
+</body>
+</html>

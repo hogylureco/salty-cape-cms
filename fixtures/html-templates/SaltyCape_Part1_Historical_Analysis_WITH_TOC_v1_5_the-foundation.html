@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Foundation: Patterns Within Patterns</title>
+<meta name="sc-id" content="P1-FOUNDATION - The Foundation: Patterns Within Patterns">
+<meta name="sc-version" content="v1_5">
+<meta name="sc-source" content="SaltyCape_Part1_Historical_Analysis_WITH_TOC_v1_2.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body><figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/System/SC.System.Five.Steps.png" alt="Illustration: The Salty Cape System in five steps: Step 1 History (micro seasons) nominates, Step 2 Conditions (the four dials) edits, Step 3 On Scene (B.A.S.E. read) decides, Step 4 Structure (method and approach) positions, Step 5 The Mode (execution) executes; with a May morning in Buzzards Bay as the worked example."></figure>
+
+<p><strong>SALTYCAPE.COM • HOGY LURES</strong></p>
+<p><strong>Salty Cape System: Part 1</strong></p>
+<p><strong>Historical Analysis: Contents</strong></p>
+<p><strong>System Part 1 · Bar 2 · 2 posts · the foundation of the whole system: what you read, and how you turn it into a repeatable plan</strong></p>
+<p><strong>The Foundation</strong> <strong>2</strong></p>
+<p><em>Patterns Within Patterns</em></p>
+<p>Two Dimensions of History 2</p>
+<p>The Concept of Micro Seasons 2</p>
+<p>Reading the Reports 3</p>
+<p><strong>What Part 1 Is Really After:</strong> The Replication Questions 3</p>
+<p>How the System Answers Them 4</p>
+<p><strong>The Report Tool</strong> <strong>5</strong></p>
+<p><em>Questions to Ask When You Get a Report</em></p>
+<p><strong>First:</strong> What Are You Actually Looking At? 5</p>
+<p>Conditions → Part 2 (Environmental) 5</p>
+<p>The Read → Part 3 (Observational) 6</p>
+<p>Position → Part 4 (Structure &amp; Approach) 6</p>
+<p>Presentation → Part 5 (Gear, Lure &amp; Technique) 6</p>
+<p><strong>SALTYCAPE.COM • HOGY LURES</strong></p>
+<p><strong>Salty Cape System: Part 1</strong></p>
+<p><strong>Historical Analysis</strong></p>
+<p><strong>Mega Edition │ v1.2 │ The Foundation Layer │ Two posts: the system, and the report checklist</strong></p>
+<table>
+<thead><tr><th><strong>POST 1 · THE FOUNDATION</strong> <strong>Historical Analysis: The System</strong></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>Migratory fish repeat themselves. They return to the same water in the same windows year after year, and when they are there, they tend to feed the same way under the same conditions. Historical analysis is how you put that repetition to work.</p>
+<p>It is the foundation of the system, and its job is not to hand you the answer. Its job is to raise the right questions: what worked here before, under conditions like today's, and how do I recreate it? Everything that follows in Parts 2 through 5 is the system answering those questions one layer at a time.</p>
+<h2 id="s1">Two Dimensions of History</h2>
+<p>Part 1 stands on two dimensions, and you read both before you leave the dock.</p>
+<ul><li><strong>Historical Seasonal: the pattern.</strong> The recurring rhythms of the fishery. What should be happening here this time of year, which species are in the rotation, which windows are open, and what the season's forage clock looks like. This is what is plausible.</li>
+<li><strong>Historical Reports: the update.</strong> The recent intel. What has actually been happening lately, who caught what, where, when, and how. This is what is real right now.</li></ul>
+<p>Seasonal tells you what is possible; reports tell you what is current. Held together they produce a working hypothesis, and more usefully, a specific list of questions to answer on the water. Post 2 at the back of this document is the checklist for pulling those answers out of any report.</p>
+<h2 id="s2">The Concept of Micro Seasons</h2>
+<p>The seasonal dimension resolves into three nested tiers, each a different time scale and a different kind of certainty.</p>
+<table>
+<thead><tr><th><strong>Tier</strong></th><th><strong>Time scale</strong></th><th><strong>Certainty</strong></th><th><strong>What it tells you</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Macro: the seasonal map</strong></td><td>Months / the season</td><td>High</td><td>What season it is for this fishery: migration timing, temperature bands, forage cycles.</td></tr>
+<tr><td><strong>Micro season: the mini-seasons</strong></td><td>Days to a few weeks</td><td>Moderate to high</td><td>Which week within the month is worth rearranging your schedule around.</td></tr>
+<tr><td><strong>Micro pattern: the now layer</strong></td><td>Hours to a day</td><td>Lower, on-water</td><td>What is actually happening today. The layer Parts 2 and 3 resolve.</td></tr>
+</tbody></table>
+<p>The middle tier is the one to master. A micro season is a short, recurring window, days to a few weeks, that returns every year because the thing that triggers it returns every year. A forage species arrives on schedule. A spawn finishes and the fish feed hard while they recover. A moon phase stacks the current a certain way. Each opens a window where the fishing is predictably better and predictably specific, then closes it again. Recognizing these windows at home, and reasoning them out in unfamiliar water, is the single highest-leverage skill in historical analysis, because it turns a vague month into a precise week.</p>
+<p>Micro seasons come in five recurring types:</p>
+<ul><li><strong>Moon-driven bait pulses.</strong> The most reliable of all. Forage aggregates or moves on specific moon phases, and the predators follow.</li>
+<li><strong>Post-spawn dispersal windows.</strong> After spawning, a species feeds hard and predictably while it recovers and spreads back out.</li>
+<li><strong>Bait-arrival windows.</strong> A forage species shows up in a defined window and resets the whole board.</li>
+<li><strong>Seasonal-transition windows.</strong> The shift from early to peak, or peak to late, is its own window, with fish caught between modes.</li>
+<li><strong>Storm and pressure windows.</strong> The days after a major weather event produce a compressed, intense bite as bait redistributes.</li></ul>
+<p>No single species owns the calendar. The windows stack and rotate: as one closes another opens, and for stretches several overlap. Seasonal importance is simply knowing which windows are open right now and which matter most, so your hypothesis is built on what is actually in front of you rather than the whole year at once.</p>
+<p><strong>How a micro season turns on.</strong> The date opens it. Inside its window a season is worth a look, and that is a good start, not a weak one. Weather that fits turns it up: the water, the sky, the wind, the front. A solid report from the season's water turns it up most, and one good first-hand report does it. A cold snap or a wrong-way blow knocks it back for a day or two; the dates still stand. Water temperature is one of those weather reads, never the switch. The peak is when it runs full, and from the beach it counts for more than the early end of the window.</p>
+</body>
+</html>

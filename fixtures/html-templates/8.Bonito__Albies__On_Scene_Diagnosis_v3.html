@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bonito &amp; Albies On Scene Diagnosis</title>
+<meta name="sc-id" content="BA-08 - Bonito &amp; Albies On Scene Diagnosis">
+<meta name="sc-version" content="v3">
+<meta name="sc-source" content="8.Bonito__Albies__On_Scene_Diagnosis.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body>
+<figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/ALB.SP.Vs.Bonito.vs.Albies.jpg" alt="Illustration: Bonito vs Albies: Same Water, Different Rhythms. Species stack plate, X vs Y comparison. Down-lane speed, pressure tolerance, surface personality, when they disappear, approach adjustment; mixed schools default to albie sensitivity."></figure>
+<p>You made a plan. You launched. You arrived. Now shut the engine down early and spend ten minutes reading before you cast.</p>
+<p>This is not a checklist to confirm whether your plan was right. This is the moment where you calibrate your eyes to the specific version of the system that showed up today. Every albie day is a new edition of the same book. The chapters are familiar. The details are always different.</p>
+<p><strong>Why this matters for albies specifically:</strong> with most inshore species, environmental forces set the table and structure holds the fish. You read the conditions, find the structure, and fish it. Albies are different. Environmental forces don’t just set the table. They actively build the structure. Wind creates the lane. Tide gives it shape. The bait response to those forces IS the structure you’re fishing. The lane didn’t exist yesterday. It may not exist in two hours. It’s being constructed right now, in front of you, by the interaction of wind, current, and forage.</p>
+<p>That means reading the scene is not about finding where the fish are. It’s about understanding what the system is building, and positioning on the structure it’s creating.</p>
+<p><strong>The Salty Cape B.A.S.E. model</strong> (Birds, Activity, Structure, Echoes) is your on-water decoder. But for bonito and albies, the E in Environmental and the S in Structure are not separate steps. They’re co-producing the thing you’re fishing. This module teaches you to read that synthesis in real time.</p>
+<p><em>This module assumes you have internalized Bonito &amp; Albies | Environmental &amp; Observational Factors and have a starting plan from Bonito &amp; Albies | Planning the Day. If concepts like current phases, bait fingerprints, or bird behavior patterns are unfamiliar, start there.</em></p>
+<h2 id="s1">Seven Reads in Ten Minutes</h2>
+<p>These are sequential. Each read builds on the one before it. By read seven, you should have a working mental model of today’s system and a clear approach decision.</p><figure data-kind="action"><img src="https://ik.imagekit.io/hogylures/albie.Casting.x.ib.x.x.x.x.albiesbone-092_nShu2h-qh.jpg" alt="False Albacore, casting, boat"></figure>
+<h3 id="s1-1">Read 1: What Is the Dominant Force?</h3>
+<p><strong>Time: 60 seconds.</strong> Before you look at anything alive, read the water itself.</p>
+<p>You need to know one thing immediately: what is moving the surface layer right now? Wind or tide? This determines which force is building today’s lane and which is modifying it.</p>
+<table>
+<thead><tr><th><strong>Observation</strong></th><th><strong>What It Tells You</strong></th><th><strong>What It Means for Structure</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Surface drift follows wind direction, not current</strong></td><td>Wind is dominant. Surface layer is being pushed by breeze more than tide.</td><td>Today’s lane is wind-built. Position on wind-receiving shoreline and contour. Lane angle follows wind direction.</td></tr>
+<tr><td><strong>Surface drift tracks with current despite wind</strong></td><td>Tide is dominant. Current velocity is overriding surface wind.</td><td>Today’s lane is tide-driven. Position on current structure: rips, choke points, contour edges. Lane angle follows current.</td></tr>
+<tr><td><strong>Surface moves at a diagonal: neither pure wind nor pure tide</strong></td><td>Compound system. Both forces contributing. Lane runs at an angle between them.</td><td>Set up at the compound angle. Watch bird pacing direction to confirm the true lane. It’s often slightly different than either force alone.</td></tr>
+<tr><td><strong>Surface looks still, disorganized, or confused</strong></td><td>No dominant force yet. Likely slack or transitioning. No lane has declared itself.</td><td>Recon mode. No structure is being built yet. Use sonar to find bait density. Watch for the first push of current to declare direction.</td></tr>
+</tbody></table>
+<p><strong>The output of Read 1:</strong> You know which force is building the lane and what angle it runs. This is the foundation for everything that follows.</p>
+<h3 id="s1-2">Read 2: What Is the Wind Doing to the Water?</h3>
+<p><strong>Time: 60 seconds.</strong> Now refine. Not just direction, character.</p>
+<p>You already know from Bonito &amp; Albies | Environmental &amp; Observational Factors that wind velocity acts as an aggression dial across four levels. On arrival, confirm which level you’re actually in, because the forecast is often wrong by a level, and that level changes everything about execution.</p>
+<table>
+<thead><tr><th><strong>What You See</strong></th><th><strong>Wind Level</strong></th><th><strong>E → S Connection</strong></th><th><strong>Execution Bias</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Glassy. Mirror surface. Every ripple visible.</strong></td><td>Level 1: Greasy Calm. Fish see everything. No surface texture to hide in.</td><td>Wind is not building structure. Any lane that exists is tide-built or contour-guided. The system is fragile and transparent.</td><td>Maximum finesse. Kill motor early. Downsize leader aggressively. Stay outside the visible feed zone. Precision over coverage.</td></tr>
+<tr><td><strong>Light ripple. Texture but still readable.</strong></td><td>Level 2: Light Chop. Ideal albie water. Texture covers both angler and fish.</td><td>Wind is beginning to build surface inertia. Bait bands form and hold. Lane becomes visible and stable.</td><td>All approaches improve. Tactical drifting excels. Walk-and-gun becomes efficient. System is readable and stable.</td></tr>
+<tr><td><strong>Defined chop. Whitecaps occasional. Tracking fish by eye gets harder.</strong></td><td>Level 3: Working Chop. Bite often improves but visual tracking degrades.</td><td>Wind is pinning bait harder. Lanes tighten. Structure becomes more defined but harder to see from the surface.</td><td>Trust birds and sonar over eyes. Longer casts matter. Blind casting ahead of direction becomes important. Step up profile.</td></tr>
+<tr><td><strong>Heavy chop. Whitecaps persistent. Spray. Boat control challenging.</strong></td><td>Level 4: Heavy Seas. Lane may still exist but is hidden. Fish are often more aggressive.</td><td>Wind is building maximum stacking. Bait pinned hard against any available structure. Fewer, stronger pinning points.</td><td>Favor structure that pins bait rather than open-water lanes. Step up profile and weight. Leader sensitivity drops significantly.</td></tr>
+</tbody></table>
+<p><strong>The output of Read 2:</strong> You know the wind level, which sets your finesse-to-aggression dial and tells you how much structure the wind is building vs. how much you need tide or contour to provide it.</p>
+<p><strong>Also confirm:</strong> Is the wind steady or oscillating? Sustained wind builds momentum in the surface layer. Oscillating wind breaks it. A “stable imperfect” wind is almost always better than a “shifting ideal” wind. If it’s oscillating, expect shorter windows and less reliable reappearance patterns.</p>
+<h3 id="s1-3">Read 3: Where Is the Current in Its Cycle?</h3>
+<p><strong>Time: 60 seconds.</strong> Feel the tide. Not the chart, the actual water.</p>
+<p>Your tide app told you what should be happening. The water tells you what is happening. Sometimes they disagree by 30–45 minutes, and that gap changes your timing.</p>
+<table>
+<thead><tr><th><strong>What You Feel / See</strong></th><th><strong>Current Phase</strong></th><th><strong>E → S Connection</strong></th><th><strong>What to Do Right Now</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Boat barely drifts. No directional pull. Water feels slack.</strong></td><td>Slack. No defined lateral movement. System hasn’t declared a lane.</td><td>No structure is being built by current. Any bait is suspended loosely. No pinning.</td><td>Recon mode. Use sonar to find bait density. Watch for the first directional drift to begin. Don’t force action.</td></tr>
+<tr><td><strong>Boat starts to drift with purpose. Subtle directional pull.</strong></td><td>First Push. The turn-on window. Direction is declaring.</td><td>Bait beginning to align. The lane is forming. Structure is being built right now.</td><td>Pay close attention. This is often when the day declares itself. Watch birds shift from circling to pacing. Get positioned.</td></tr>
+<tr><td><strong>Steady drift. Visible current lines. Water has clear momentum.</strong></td><td>Working Velocity. The sweet spot. Lane is stable and readable.</td><td>Maximum structure. Carry lanes stabilized. Bait packed just enough. Repeat patterns emerge.</td><td>Peak interception fishing. Commit to the lane. Set drifts. Read reappearance spacing. This is the window.</td></tr>
+<tr><td><strong>Strong drift. Current lines sharp. Water moving fast.</strong></td><td>Peak Velocity. Stacking intense but windows shorten.</td><td>Bait stacked hard against seams and corners. Structure is sharp but fragile. Mistakes amplify.</td><td>Fish pinning points: rip shoulders, contour corners. Boat positioning critical. Shorter, more intense windows.</td></tr>
+<tr><td><strong>Drift easing. Current still present but softening.</strong></td><td>Declining. System softening rather than disappearing.</td><td>Pinning relaxes. Bait lifts or suspends. Structure is dissolving slowly.</td><td>Expect subsurface tracking. Sonar reveals more than the surface. Shift to mid-column presentations. Think down-tide.</td></tr>
+</tbody></table>
+<p><strong>The output of Read 3:</strong> You know where in the current cycle you are, which tells you whether structure is building, peaking, or dissolving, and how much time you have in this window.</p>
+<h3 id="s1-4">Read 4: Where Is the Bait and What Is It Doing?</h3>
+<p><strong>Time: 2–3 minutes.</strong> This is where Environmental becomes Structure.</p>
+<p>For albies, bait is the structure. It’s not background. It’s the thing you’re fishing. The question is not just “is bait present?” It’s: what is the bait doing in response to the forces you just identified?</p>
+<table>
+<thead><tr><th><strong>Bait Behavior</strong></th><th><strong>What’s Building It</strong></th><th><strong>The Structure It Creates</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Bait sliding laterally in elongated bands. Nervous water brushed sideways.</strong></td><td>Wind or current (or both) carrying bait along contour. Directional force is organized and sustained.</td><td>A carry lane. This is the classic albie highway. Set up ahead of direction. Expect down-lane reappearance.</td></tr>
+<tr><td><strong>Bait pinned against a point, slope, or seam edge. Tight, dense clusters.</strong></td><td>Directional wind or current pushing bait into physical contour. Force meets resistance.</td><td>A pinning zone. Feeds will repeat in a tight footprint. Fish the shoulder, not the loudest water.</td></tr>
+<tr><td><strong>Bait suspended loosely. No directional movement. Scattered or drifting.</strong></td><td>No dominant force organizing bait. Slack current, calm wind, or forces canceling.</td><td>No defined structure yet. Bait is present but not fishable as a system. Wait for a force to declare, or search for localized density.</td></tr>
+<tr><td><strong>Bait flushing from an outflow, harbor mouth, or marsh cut.</strong></td><td>Tidal exchange pushing forage into open water. Injected fuel.</td><td>An injection point feeding a lane. The outflow itself is brief. The lane it fuels extends down-current. Position outside the mouth, not in it.</td></tr>
+<tr><td><strong>Bait popping and scattering in short bursts. Nervous balls that form and break.</strong></td><td>Predators pushing bait. The bait is reacting to pressure from below.</td><td>Fish are already here. Shift immediately from reading to positioning. Determine direction and set up for interception.</td></tr>
+<tr><td><strong>Dense bait on sonar mid-column, minimal surface sign.</strong></td><td>Bait present but not yet pushed up. Conditions haven’t forced it to the surface.</td><td>Subsurface structure. Fish may be tracking below without surface expression. Count down presentations. This can flip to surface violence quickly when wind or velocity builds.</td></tr>
+</tbody></table>
+<p><strong>The output of Read 4:</strong> You know what structure the bait is forming (lane, pinning zone, injection point, or nothing yet) and how the environmental forces are building it.</p>
+<p><strong>Side scan note:</strong> If surface signs are thin, use side scan to find bait density. Anchovies look like grainy, speckled patches. Silversides show as elongated, denser streaks. Peanut bunker appear thicker and more solid. When one side of the screen consistently lights up and the other stays clean, you’re on the edge of a bait band. That’s your lane.</p>
+<h3 id="s1-5">Read 5: What Are the Birds Telling You?</h3>
+<p><strong>Time: 2 minutes.</strong> Birds confirm the E → S connection. They’re showing you whether the structure you identified is functioning.</p>
+<p>You already identified the dominant force, the wind level, the current phase, and what the bait is doing. Now birds either confirm that picture or complicate it.</p>
+<table>
+<thead><tr><th><strong>Bird Behavior</strong></th><th><strong>What It Confirms</strong></th><th><strong>Your Response</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Terns pacing fast and low in a narrow lateral band. Sharp direction changes. Relocating down-line.</strong></td><td>A functioning carry lane. Bait aligned. Fish traveling beneath. The E → S synthesis is working.</td><td>Green light. Structure is active. Set up ahead of the pacing direction. Don’t chase the last splash: slide ahead of the lane.</td></tr>
+<tr><td><strong>Tight hovering or vortexing over calm water. No diving. Circular rotation.</strong></td><td>Pre-feed stacking. Bait corralled below the surface. Structure is loaded but hasn’t fired yet.</td><td>Don’t wait for the blow-up. Start fishing mid-column immediately. You’re fishing the build, not the explosion.</td></tr>
+<tr><td><strong>Wide, lazy circling. Random pecking. No direction or tension.</strong></td><td>Post-feed or non-pelagic activity. Bait present but not aligned. No functioning lane.</td><td>Don’t force a cast. Bait without direction rarely triggers consistent albie pacing. Expand search or wait for a force to organize it.</td></tr>
+<tr><td><strong>Sitting birds. Clustered tightly. Reluctant to move.</strong></td><td>System between cycles. Often slack-to-first-push transition. Birds waiting for the current to build.</td><td>If they feel anchored (not indifferent), stay nearby. Watch for directional drift to begin. The first push often organizes right here.</td></tr>
+<tr><td><strong>Gulls crashing vertically. Heavy mixed flocks. Loud.</strong></td><td>Larger bait (peanuts likely). High density. But vertical crashing alone doesn’t confirm a lane. It confirms bait size.</td><td>Look for lateral relocation within the flock. Gulls tell you density. Terns tell you direction. You need both to confirm alignment.</td></tr>
+<tr><td><strong>Birds absent. No visible flight. Open sky.</strong></td><td>Either no bait, bait too deep for birds, or fish haven’t pushed bait up yet.</td><td>Rely on sonar and surface reads. If bait is on sonar and current is building, the system may activate without bird warning. Don’t leave solely because birds are absent.</td></tr>
+</tbody></table>
+<p><strong>The output of Read 5:</strong> Birds confirm whether the environmental forces are creating a functioning structure, whether it’s about to fire, or whether it hasn’t organized yet.</p>
+<h3 id="s1-6">Read 6: Watch the First Full Feed Cycle</h3>
+<p><strong>Time: 2–3 minutes.</strong> If you get a surface feed while reading the scene, watch the entire cycle before you react. Don’t cast at the first explosion.</p>
+<p>One full cycle tells you three things that drive every decision for the rest of the session:</p>
+<table>
+<thead><tr><th><strong>Measure</strong></th><th><strong>What It Reveals</strong></th><th><strong>How It Connects E to S</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Direction of travel</strong></td><td>Where are feeds reappearing relative to the last one? Down-current? Down-wind? Along contour?</td><td>Confirms which force is driving the lane. If reappearance tracks wind, it’s wind-built. If it tracks current, tide is the engine. This settles any ambiguity from Read 1.</td></tr>
+<tr><td><strong>Feed duration</strong></td><td>How long does the surface window last? Seconds? A full minute? This tells you how stable the stacking is.</td><td>Longer feeds = stable E → S connection. Bait well-pinned. Short feeds = fragile structure or high pressure. The system is there but thin.</td></tr>
+<tr><td><strong>Reappearance spacing</strong></td><td>How far between blow-ups? 30 yards or 150 yards? Tight spacing = small bait, slow pacing. Wide spacing = larger bait, faster velocity.</td><td>Spacing reveals bait type and current speed without needing to identify forage. It also tells you how far ahead to position for the next interception.</td></tr>
+</tbody></table>
+<p><strong>If you don’t get a surface feed in 10 minutes:</strong> That’s data too. If bait is present, current is building, and birds show tension. Stay. The system is loading. If none of those conditions exist, reference your backup zone from the Planning the Day output.</p>
+<h3 id="s1-7">Read 7: Name the System and Choose the Approach</h3>
+<p><strong>Time: 30 seconds.</strong> Everything you just observed connects into one of a few recognizable systems. Name it and choose your approach.</p>
+<p>This is where six reads become one decision. The environmental forces you identified are building a specific type of structure. That structure has a specific approach from The Salty Cape System | Structure &amp; Approach | Bonito &amp; Albies. The table below connects them.</p>
+<table>
+<thead><tr><th><strong>What You’re Seeing</strong></th><th><strong>System Type</strong></th><th><strong>How E Built S</strong></th><th><strong>Approach</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Bait sliding laterally. Feeds reappearing down-lane. Birds pacing a narrow band.</strong></td><td><strong>Open Water Carry</strong></td><td>Wind and/or tide carrying bait along subtle contour. Classic lane.</td><td>Long tactical drift or walk-and-gun. Set up ahead of direction. Cast across the travel line.</td></tr>
+<tr><td><strong>Bait pinned against a point or shoreline bend. Feeds resetting near the same corner.</strong></td><td><strong>Deflected Carry</strong></td><td>Current redirected by shoreline geometry. Bait swings wide and tightens at the bend.</td><td>Short tactical drift around the deflection point. Fish the swing, not the rock.</td></tr>
+<tr><td><strong>Bait flushing from a cut or mouth. Feeds forming just outside the plume.</strong></td><td><strong>Injected Carry</strong></td><td>Tidal exchange injecting bait into moving water. The outflow fuels the lane.</td><td>Position outside the boil. Fish the lane the outflow feeds, not the outflow itself. Peaks mid-tide.</td></tr>
+<tr><td><strong>Bait stacked tight against a seam. Violent, short feeds. Birds stacked vertically.</strong></td><td><strong>Pinning (Rip)</strong></td><td>High velocity pinning bait vertically and horizontally against a defined seam.</td><td>Stem the tide. Cast across the seam edge. Fish the shoulder, not the whitewater. Boat control is everything.</td></tr>
+<tr><td><strong>Bait on sonar but no surface expression. Subtle pushes or lazy rolls only.</strong></td><td><strong>Subsurface Stage</strong></td><td>Forces haven’t pushed bait up yet, or fish are tracking mid-column between bursts.</td><td>Count down presentations. Fish 3–8 feet below surface. Slim profiles. Be ready: this can flip to surface violence when velocity builds.</td></tr>
+<tr><td><strong>No bait. No birds. No current direction. No surface sign.</strong></td><td><strong>No System Active</strong></td><td>Environmental forces not aligned or not strong enough. Nothing is being built here.</td><td>Troll to scout. Or relocate to the backup zone from your Planning the Day output. Don’t wait.</td></tr>
+</tbody></table>
+<p><strong>The output of Read 7:</strong> You have named the system, identified how Environmental forces built the Structure, and chosen the specific approach to run. The session is calibrated. Go fish.</p>
+<h2 id="s2">Field Card: Seven Reads at a Glance</h2>
+<p>Tear this out. Laminate it. Stick it in the console. This is the 10-minute sequence packed onto one page.</p>
+<table>
+<thead><tr><th><strong>#</strong></th><th><strong>Read</strong></th><th><strong>Question</strong></th><th><strong>Output</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>1</strong></td><td><strong>Dominant Force</strong></td><td>Is wind or tide driving the surface layer?</td><td>Lane angle and dominant builder</td></tr>
+<tr><td><strong>2</strong></td><td><strong>Wind Character</strong></td><td>Which wind level am I actually in? Steady or oscillating?</td><td>Finesse-to-aggression dial. Lane stability.</td></tr>
+<tr><td><strong>3</strong></td><td><strong>Current Phase</strong></td><td>Where in the tide cycle am I? Is structure building, peaking, or dissolving?</td><td>Timing window and structure state.</td></tr>
+<tr><td><strong>4</strong></td><td><strong>Bait Behavior</strong></td><td>What is bait doing in response to those forces? Sliding, stacking, suspending, flushing?</td><td>Structure type: lane, pinning, injection, or nothing.</td></tr>
+<tr><td><strong>5</strong></td><td><strong>Bird Confirmation</strong></td><td>Are birds confirming a functioning structure? Pacing, hovering, searching, or absent?</td><td>System active, loading, or not yet organized.</td></tr>
+<tr><td><strong>6</strong></td><td><strong>First Feed Cycle</strong></td><td>Direction? Duration? Spacing? (Watch the full cycle before reacting.)</td><td>Lane confirmed. Interception geometry.</td></tr>
+<tr><td><strong>7</strong></td><td><strong>Name It</strong></td><td>What system type is this? What approach does it call for?</td><td>Structure named. Approach chosen. Go.</td></tr>
+</tbody></table>
+<h3 id="s2-1">The Dynamic Loop</h3>
+<p>These seven reads are not a one-time exercise. The system changes. Wind shifts. Tide phases advance. Bait reorganizes. The structure you identified at minute ten may evolve by minute forty.</p>
+<p>Every time something changes (wind direction rotates, current phase advances, birds shift behavior, feed duration shortens) cycle back through the relevant reads. You don’t need to restart from Read 1 every time. But you need to recognize when the E → S connection has shifted and update your approach accordingly.</p>
+<p><strong>When feeds shorten but direction holds:</strong> the system is tightening, not dying. Adjust execution (presentation, positioning), not location.</p>
+<p><strong>When direction breaks but bait remains:</strong> the force building the lane changed. Return to Read 1 and identify the new dominant force.</p>
+<p><strong>When bait disperses:</strong> the structure dissolved. Either wait for the next current phase to rebuild it, or relocate to your backup zone.</p>
+<p><em>The best albie anglers aren’t the ones who find fish first. They’re the ones who understand what’s building the system, and reposition when it rebuilds somewhere else.</em></p>
+</body>
+</html>

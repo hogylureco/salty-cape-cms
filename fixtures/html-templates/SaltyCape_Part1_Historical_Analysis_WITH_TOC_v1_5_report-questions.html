@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Questions to Ask When You Get a Report</title>
+<meta name="sc-id" content="P1-REPORT - Questions to Ask When You Get a Report">
+<meta name="sc-version" content="v1_5">
+<meta name="sc-source" content="SaltyCape_Part1_Historical_Analysis_WITH_TOC_v1_2.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body><figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/System/SC.System.Five.Steps.png" alt="Illustration: The Salty Cape System in five steps: Step 1 History (micro seasons) nominates, Step 2 Conditions (the four dials) edits, Step 3 On Scene (B.A.S.E. read) decides, Step 4 Structure (method and approach) positions, Step 5 The Mode (execution) executes; with a May morning in Buzzards Bay as the worked example."></figure>
+<h2 id="s3">Reading the Reports</h2>
+<p>Reports are how you update the seasonal hypothesis with what is happening now. The system treats them with discipline rather than chasing them.</p>
+<ul><li><strong>No reports? You are the report.</strong> Reason straight from the patterns: the macro arc, the live micro season, the drivers. A blank slate is not blindness if you know the priors.</li>
+<li><strong>With reports? Adapt with discipline.</strong> Run them through a quick filter before they move you: how old, how close, same conditions, same tide, same bait, and who is reporting and why. One solid report from the season's water turns the season up most; weaker ones add up.</li>
+<li><strong>Mind report decay.</strong> Intel ages fast. A hot report from a different tide three days ago can be worthless, while a quiet note from this morning on your tide can be gold.</li>
+<li><strong>Reweight by season.</strong> Early season reports are thin and the fish are moving, so weight patterns over reports. Peak season they are repeatable. Late season the windows compress, so a fresh report is worth more but expires faster.</li></ul>
+<h2 id="s4">What Part 1 Is Really After: The Replication Questions</h2>
+<p>Whether the signal comes from the seasonal pattern or a fresh report, it points at a past success you want to recreate. Replication is the goal, and replication is a set of questions. The two dimensions of Part 1 raise them. They do not yet answer them.</p>
+<table>
+<thead><tr><th><strong>The question</strong></th><th><strong>What you are trying to match</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>When were they feeding?</strong></td><td>Time of day, stage of tide, the length of the window.</td></tr>
+<tr><td><strong>How were they feeding?</strong></td><td>Blitzing on top, picking deep, scattered, or locked on a single bait.</td></tr>
+<tr><td><strong>Where were they?</strong></td><td>Which structure, which depth, which edge.</td></tr>
+<tr><td><strong>On what?</strong></td><td>Which forage, what size, what profile.</td></tr>
+<tr><td><strong>Under what conditions?</strong></td><td>Wind, light, water temperature, pressure.</td></tr>
+</tbody></table>
+<p>That list is the real output of Part 1. You leave the dock not with a guarantee but with a sharp, specific picture of what you are trying to repeat. The checklist in Post 2 is how you fill it in.</p>
+<h2 id="s5">How the System Answers Them</h2>
+<p>From here, each step closes part of the list. Historical analysis raised the questions; the rest of the system answers them, one layer at a time.</p>
+<table>
+<thead><tr><th><strong>Step</strong></th><th><strong>Which questions it answers</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Part 2: Environmental</strong></td><td>Shapes the intel. Today's wind, tide, and weather tell you which of the conditions you are trying to match are actually in play, and narrow the where and the when.</td></tr>
+<tr><td><strong>Part 3: Observational</strong></td><td>Gives you the visual. On the water, B.A.S.E. confirms how they are feeding and on what, the questions the pattern and the reports could only guess at.</td></tr>
+<tr><td><strong>Part 4: Structure &amp; Approach</strong></td><td>Answers the where, precisely. It turns the read into a position: the structure, the angle, the drift.</td></tr>
+<tr><td><strong>Part 5: Gear, Lure &amp; Technique</strong></td><td>Answers the on-what and the how. It matches the forage and delivers the presentation.</td></tr>
+<tr><td><strong>The loop</strong></td><td>What actually happens becomes a new report and a new mark in the seasonal record, sharpening the next forecast.</td></tr>
+</tbody></table>
+<p><em>Part 1 is the foundation because it asks the questions. Everything after it is the answer, gathered one layer at a time.</em></p>
+<table>
+<thead><tr><th><strong>POST 2 · REPORT TOOL</strong> <strong>Questions to Ask When You Get a Report</strong></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>A report, whether it is a buddy's text or a line in your own log, is only worth anything if you can recreate it. Recreation is a set of answers, and your job is to pull as many of them out of the report as you can while the trail is warm. You will not get them all. You do not need them all. Every answer you do get sharpens the read and routes to a specific part of the system, where it goes to work.</p>
+<table>
+<thead><tr><th><strong>TWO RULES FOR THE CHECKLIST</strong> <strong>Fidelity is additive.</strong> You do not need every answer. A few good ones beat none. Get the tide, the bait, and the shape of the feed, and you have rebuilt most of the trip even if you never learn the exact lure or the exact hour. <strong>Most answers are proxies, and the timestamp is the master key.</strong> Time of day usually stands in for the tide and the light. Pin the exact date and time and you can reverse-engineer both after the fact, then read the weather that has moved through since to judge what still holds. When you cannot match the clock, match the thing it stood for.</th></tr></thead>
+<tbody>
+</tbody></table>
+<h2 id="s6">First: What Are You Actually Looking At?</h2>
+<p><em>Vet the report and pin its coordinates in time before you build on it.</em></p>
+<p>☐ <strong>What was caught: size, numbers, and quality?</strong> Go past the species. Size class and volume tell you whether this was a real pattern or a fluke. A pile of quality fish is worth rearranging your day around; one small bass off a dock is noise. The grade also tells you whether the better fish have moved in yet.</p>
+<p>☐ <strong>Exactly when: the date and the clock time?</strong> Not 'yesterday'. The actual date and the actual time. That timestamp is the master key: from it you can reverse-engineer the tide that was running at that spot, and pull the weather that has passed through since. Pin the when and you can rebuild almost everything else, even from a source who noticed almost nothing.</p>
+<p>☐ <strong>How long ago, and what has changed since?</strong> Report decay, but think in deltas, not just age. What moved through in the gap, a front, a wind swing, a moon change, a few degrees of water temp? The difference between then and now is your adjustment list, not just a reason to discount the report.</p>
+<p>☐ <strong>Who is telling you, and how do they know?</strong> First-hand and recent beats third-hand and stale. A photo, a witness or a first-hand report counts in full; wire and forum reports count less and add up, and every report loses weight with age. Discount the fish story.</p>
+<h2 id="s7">Conditions → Part 2 (Environmental)</h2>
+<p><em>The most transferable answers. You can often match the conditions even when you cannot match the day.</em></p>
+<p>☐ <strong>What was the tide doing, and where in it did the peak fall?</strong> Stage, direction, strength, and how far into the tide the bite peaked. If your source has no clue, the date and time above let you look it up afterward. Match the tide window before the clock every time; the fish were keyed to the water, not your watch.</p>
+<p>☐ <strong>What has the weather done since, and what is coming?</strong> Lay the report's conditions next to today's. A passed front, a backed-around wind, a few degrees of temp, each one tells you what to trust from the report and what to adjust. The interim weather is how you translate an old success into a today plan.</p>
+<p>☐ <strong>Wind, light, and pressure at the time?</strong> Direction and strength of the wind, bright or low light, the barometric trend. These travel well, you can match them on a different date more often than not.</p>
+<h2 id="s8">The Read → Part 3 (Observational)</h2>
+<p><em>What you will be hunting for when you arrive on scene, and how forgiving the window will be.</em></p>
+<p>☐ <strong>How were they feeding?</strong> Blitzing on top, picking deep, scattered, or locked on a single bait. This sets your whole approach before you make a cast.</p>
+<p>☐ <strong>Did the bite ramp up slow, or switch on hard?</strong> The leading edge of the feed. A slow build is a forgiving, wide window, you can be a little late and still get yours. A hard switch-on means it is keyed to something narrow, a tide stage or a slice of light, so you set up early and wait for it rather than running around.</p>
+<p>☐ <strong>Did it taper off or shut off, and how long did it last?</strong> The back edge and the duration size the window. Twenty minutes that died like a switch is a tight, specific trigger you have to be standing in. Three hours that faded slow is a pattern you can fish into. Both change how early you commit and how long you give a spot before you move.</p>
+<p>☐ <strong>On what bait, and what size?</strong> The match-the-hatch answer, and a strong tell on which lures and which structure are in play.</p>
+<p>☐ <strong>Were birds or bait showing?</strong> Working birds, bait flipping on top or stacked on the screen. Tells you what the scene should look like when you roll up on it.</p>
+<h2 id="s9">Position → Part 4 (Structure &amp; Approach)</h2>
+<p><em>Where it happened, precise enough to put yourself back on it.</em></p>
+<p>☐ <strong>Exactly where: structure, depth, edge?</strong> 'The rip' is a start. 'The inside corner of the rip in about twelve feet' is a spot. The more precise, the better you can re-find it.</p>
+<p>☐ <strong>How were the fish relating to the structure?</strong> On the edge, up on top, stacked on the down-current side. Where they sit on the structure is half the read.</p>
+<p>☐ <strong>Boat position, angle, and drift?</strong> How they set up and presented to the spot, if it came up at all.</p>
+<h2 id="s10">Presentation → Part 5 (Gear, Lure &amp; Technique)</h2>
+<p><em>The literal answer, and the least transferable if the conditions differ. Capture it last, weight it least.</em></p>
+<p>☐ <strong>What did they eat: type, size, color?</strong> The headline, but only as good as the conditions it came with. A lure is a way to match the bait and the mood, not a magic word.</p>
+<p>☐ <strong>Retrieve, cadence, and depth fished?</strong> How it was worked usually matters more than the exact model on the snap.</p>
+<p>☐ <strong>Any gear detail that was decisive?</strong> Leader, rig, or rod, but only if it genuinely made the difference.</p>
+<p><strong>The scorecard.</strong> Every box you can tick is a point of fidelity, and the bucket tells you where that answer goes to work. Pin the timestamp, recover the tide and the bait, and read the shape of the feed, and you have rebuilt most of the trip before you ever leave the dock. The rest is gravy.</p>
+</body>
+</html>

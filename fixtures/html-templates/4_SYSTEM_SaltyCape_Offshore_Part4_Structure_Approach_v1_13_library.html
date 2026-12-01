@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Part 4 Offshore Approach Library</title>
+<meta name="sc-id" content="P4-OF-LIB - Offshore Approach Library">
+<meta name="sc-version" content="v1_13">
+<meta name="sc-source" content="4_SYSTEM_SaltyCape_Offshore_Part4_Structure_Approach_v1_11.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body><figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/A7408076.i.jpg" alt="An angler fighting a bluefin tuna from a center console, rod bent"></figure>
+<h2 id="oa100-classic-approach-breaking-fish">OA100 - Classic Approach Breaking Fish</h2>
+<p><strong>How to Fish the Classic Approach Breaking Fish</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS100.A.Cast.OA100.Classic.Approach.Breaking.Fish.jpeg" alt="Illustration: Classic Approach Breaking Fish on Temperature Edge / Color Change. Casting approach, top view."><figcaption>OA100 - Classic Approach Breaking Fish</figcaption></figure>
+<p><strong>OA100 Classic Approach Breaking Fish</strong></p>
+<p><strong>Method:</strong> Casting Skill Level: Intermediate</p>
+<p><strong>Overview</strong></p>
+<p>The foundational offshore casting approach. Fish are visibly on top and you need to close the distance and get into casting position without blowing through the school. Every element of the boat handling is about the final 200 yards: angle of arrival, throttle management, where you cut the engine, how far you coast, where you stop. Everything before the cast is arrival geometry.</p>
+<p><strong>When</strong></p>
+<ul><li><strong>Fish visibly surface-feeding:</strong> blitzing, crashing, rolling, or sustained surface activity</li>
+<li>Birds actively working and diving over a defined area</li>
+<li>Bait visible at the surface being driven: spray, scatter, eruption</li>
+<li>Sea state allows a controlled close, excessive chop makes distance management harder</li></ul>
+<p><strong>Angle of Arrival: The One Rule</strong></p>
+<p><strong>Rule:</strong> Always come from upwind and upcurrent. Never approach from behind the school or through the school. The school is moving in a direction, come from ahead of it, or from the side at an angle. A head-on approach from downwind is the fastest way to end the bite.</p>
+<p><strong>Execution</strong></p>
+<ul><li>Read direction of school movement before committing to an approach angle</li>
+<li>Run to a position ahead of the school, not directly at it</li>
+<li>Cut throttle further out than feels comfortable, 80-150 yards depending on species</li>
+<li>Coast the final distance in silence, engine off, boat drifting into range</li>
+<li>Stop outside the perimeter and cast to the edge, not the middle</li>
+<li><strong>First cast matters most:</strong> make it count before the school adjusts</li></ul>
+<p><strong>Cold-Water BFT vs. Warm-Water YFT: Buffer Distance</strong></p>
+<table>
+<tbody>
+<tr><td><strong>Cold-Water BFT: Large Buffer</strong> Cut throttle at 150+ yards. Coast from 100 yards. Engine noise from a boat approaching at speed sends BFT down immediately and they do not re-engage. One chance: make the approach count. BFT that go down on a blown approach are almost never recovered.</td><td><strong>Warm-Water YFT: Moderate Buffer</strong> Cut throttle at 80-100 yards. More tolerant of boat presence. Will often re-engage after a boat passes through. More opportunities to adjust. Still rewarded by a clean approach, but the penalty for a blown approach is lower.</td></tr>
+</tbody></table>
+<p><strong>Scenarios</strong></p>
+<table>
+<thead><tr><th>What You See</th><th>What It Means</th><th>Your Move</th></tr></thead>
+<tbody>
+<tr><td>Fish staying up, moving slowly</td><td>Controlled approach window is open</td><td>Standard approach: come from ahead and to the side. Cast to the leading edge.</td></tr>
+<tr><td>Fish moving fast and directionally</td><td>School is pushing bait and moving with purpose</td><td>Lead the school: position ahead of its direction of travel. Don’t chase it.</td></tr>
+<tr><td>Fish go down on approach</td><td>Boat came inside the detection cone too fast</td><td>Mark GPS, kill engine, wait 5-10 minutes. BFT sometimes come back up nearby.</td></tr>
+<tr><td>Multiple boats already on the school</td><td>Approach geometry constrained by traffic</td><td>Find the unpressured side. Come from the opposite side from other boats. Don’t add to the pressure from the same angle.</td></tr>
+<tr><td>School goes down right as you stop</td><td>Fish went down naturally between surface windows</td><td>Stay on position. The school hasn’t moved: the window closed. Wait for the next push.</td></tr>
+<tr><td>Fish up briefly then down repeatedly</td><td>Short surface windows: fish feeding mid-column between bursts</td><td>Position on the area, not the last splash. Be ready for the next window rather than chasing the last one.</td></tr>
+</tbody></table>
+<p><strong>Lure Table: OA100 - Classic Approach Breaking Fish</strong></p>
+<table>
+<thead><tr><th>Where and When</th><th>Hogy Lure, Size and Color</th><th>Capt. Mike</th></tr></thead>
+<tbody>
+<tr><td>Bait ball: Ram/Bucket (Bluefin / Mackerel)</td><td>Tuna Slider, 7in, 4oz (6oz to count it down or get under birds)</td><td>The locator, and it swims the layer the mackerel are using.</td></tr>
+<tr><td>Bait ball: Ram/Bucket (Bluefin / Mackerel)</td><td>Tuna Chug Popper, 7in, 4oz</td><td>Calls them up when the feed goes down between shows.</td></tr>
+<tr><td>Bait ball: Ram/Bucket (Bluefin / Mackerel); dropped under the school for the fish that never came up</td><td>Harness Jig</td><td></td></tr>
+<tr><td>Bait ball: Ram/Bucket (Bluefin / Halfbeak schools); on R1602 - Shallow Swimming</td><td>Tuna Slider, 7in, 4oz (6oz to count it down or get under birds)</td><td></td></tr>
+<tr><td>Bait ball: Ram/Bucket (Bluefin / Halfbeak schools); on R400 - Skippy</td><td>Tuna Chug Popper, 7in, 4oz</td><td>The misses are what make them aggressive.</td></tr>
+<tr><td>Bait ball: Ram/Bucket (Bluefin / Halfbeak schools); when the profile has to be slimmer than the popper allows</td><td>Tuna Epoxy Jig, 4oz</td><td></td></tr>
+<tr><td>Bait ball: Ram/Bucket (Bluefin / Sand Eels - surface pods)</td><td>Tuna Slider, 7in, 4oz (6oz to count it down or get under birds)</td><td>Reaches them and covers the top of the column.</td></tr>
+<tr><td>Bait ball: Ram/Bucket (Bluefin / Sand Eels - surface pods)</td><td>Tuna Epoxy Jig, 4oz</td><td>The slim profile match no other casting lure makes.</td></tr>
+<tr><td>Bait ball: Ram/Bucket (Bluefin / Sand Eels - surface pods); for the fish holding under the pod</td><td>Harness Jig</td><td></td></tr>
+<tr><td>Temperature edge: SST edge; cast to fish the pass raised that will not commit</td><td>Tuna Slider, 7in, 4oz (6oz to count it down)</td><td></td></tr>
+</tbody></table>
+<aside data-kind="note"><p><strong>Approach Cross-References</strong></p><p><strong>OS800</strong></p><p><strong>OS100</strong></p><p><strong>OS700</strong></p></aside>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R200, R400, R401, R420, R500, R600, R800, R900, R1000, R1400, R1500, R1600, R1601, R1602, R1603, R1606, R1607, R2501, R2502, R2900, R2901</p>
+<h2 id="oa200-side-scan-search-and-cast">OA200 - Side Scan Search and Cast</h2>
+<p><strong>How to Fish the Side Scan Search and Cast</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS200.A.Cast.OA200.Side.Scan.Search.and.Cast.jpeg" alt="Illustration: Side Scan Search and Cast on Warm-Core Eddy. Casting approach, top view."><figcaption>OA200 - Side Scan Search and Cast</figcaption></figure>
+<p><strong>OA200 Side Scan Search and Cast</strong></p>
+<p><strong>Method:</strong> Casting Skill Level: Advanced</p>
+<p><strong>Overview</strong></p>
+<p>No surface activity. The boat moves slowly in a systematic pattern while side scan sonar reads bait concentration laterally. The stop-and-reposition trigger comes from the screen, not from eyes. When the side scan shows a dense bait concentration off to one side, the boat repositions to place that bait directly below, then stops for the cast. The repositioning move after the screen trigger is the approach.</p>
+<p><strong>When</strong></p>
+<ul><li>No surface activity but historical or environmental evidence suggests fish are in the zone</li>
+<li>Birds in the area but not working, post-feed or subsurface feed underway</li>
+<li>Temperature and tide confirm you’re in the right zone but nothing is showing</li>
+<li>Sea state flat enough for clean side scan returns, heavy chop creates noise</li></ul>
+<p><strong>Execution</strong></p>
+<ul><li><strong>Speed:</strong> 1.5-2 knots, slow enough for clean side scan returns</li>
+<li><strong>Track:</strong> systematic grid or parallel passes across the target zone</li>
+<li>Eyes on the side scan screen as much as the horizon</li>
+<li><strong>Stop trigger:</strong> dense bait concentration showing clearly on one side of the screen</li>
+<li><strong>Reposition:</strong> motor to place the bait directly below or slightly upcurrent of the boat</li>
+<li><strong>Stop, settle, fan-cast across the zone:</strong> surface, mid-column, and count-down presentations</li></ul>
+<p><strong>Electronics Integration</strong></p>
+<p><strong>Side Scan Logic:</strong> The screen tells you which way to reposition. A 50-yard lateral move based on side scan often makes the difference between bait directly below you and bait 100 yards to the side. The move is lateral: not forward. You’re adjusting your position relative to what the screen showed, not chasing the fish.</p>
+<aside data-kind="note"><p><strong>Approach Cross-References</strong></p><p><strong>OS800</strong></p><p><strong>OS900</strong></p><p><strong>OS100</strong></p></aside>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R200, R400, R401, R420, R500, R600, R800, R900, R1000, R1400, R1500, R1600, R1601, R1602, R1603, R1606, R1607, R2501, R2502, R2900, R2901</p>
+<h2 id="oa300-long-tactical-drift-blind-casting">OA300 - Long Tactical Drift Blind Casting</h2>
+<p><strong>How to Fish the Long Tactical Drift Blind Casting</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS200.A.Cast.OA300.Long.Tactical.Drift.Blind.Casting.jpeg" alt="Illustration: Long Tactical Drift Blind Casting on Warm-Core Eddy. Casting approach, top view."><figcaption>OA300 - Long Tactical Drift Blind Casting</figcaption></figure>
+<p><strong>OA300 Long Tactical Drift Blind Casting</strong></p>
+<p><strong>Method:</strong> Casting Skill Level: Intermediate</p>
+<p><strong>Overview</strong></p>
+<p>No surface activity. No sonar mark triggering a stop. Drift line selected based on temperature chart, tide, and historical pattern. Fan-casting systematically while covering water on the drift. The boat handling is entirely about drift line selection and drift management, not reacting to something visible. This is planned, methodical coverage of productive water.</p>
+<p><strong>When</strong></p>
+<ul><li>Zone is confirmed by environmental read but fish are not showing</li>
+<li>Conditions favor a surface presentation but no active feed is visible</li>
+<li>Working a temperature edge, contour line, or known zone on a drift rather than at anchor</li>
+<li><strong>Low tide velocity:</strong> not enough current to force a jigging approach</li></ul>
+<p><strong>Execution</strong></p>
+<ul><li><strong>Drift line setup:</strong> position upwind and upcurrent of the target zone with planned track through productive water</li>
+<li>Natural drift vs. controlled drift: motor-corrected drift slows the track and keeps lures in the zone longer</li>
+<li><strong>Cast coverage:</strong> fan-cast across the drift, cover the width of the productive band with each cast series</li>
+<li><strong>Vary depth:</strong> surface, count-down 5, count-down 10, probe the column on each drift pass</li>
+<li><strong>Reset trigger:</strong> when the drift track exits the productive zone, run back to the start</li></ul>
+<p><strong>Distinction from OA600 Tactical Drift Jigging</strong></p>
+<p><strong>Delineation:</strong> Rod angle and coverage in OA300 are horizontal. You’re fan-casting across the drift, covering the water column laterally. In OA600, the rod works vertically, drops straight down into the water below the boat. Same drift, different rod geometry. Both are techniques hanging off a drift approach.</p>
+<p><strong>Wind and Current Management</strong></p>
+<p>The biggest boat handling challenge in a long tactical drift is keeping the track on the planned line when wind and current are not aligned. Wind pushes the boat one direction. Current pushes another. The planned track through the productive zone requires active management, small motor corrections to hold the angle without becoming a powered approach.</p>
+<p><strong>Lure Table: OA300 - Long Tactical Drift Blind Casting</strong></p>
+<table>
+<thead><tr><th>Where and When</th><th>Hogy Lure, Size and Color</th><th>Capt. Mike</th></tr></thead>
+<tbody>
+<tr><td>Wind line; swung along the lane</td><td>Tuna Slider, 7in, 4oz</td><td></td></tr>
+<tr><td>Wind line; drifted through the line</td><td>Protail Paddle, 6.5in, 3 to 6oz</td><td></td></tr>
+<tr><td>Wind line; along the line when the bait runs small</td><td>Tuna Epoxy Jig, 4oz</td><td></td></tr>
+</tbody></table>
+<aside data-kind="note"><p><strong>Approach Cross-References</strong></p><p><strong>OS100</strong></p><p><strong>OS400</strong></p><p><strong>OS800</strong></p></aside>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R200, R400, R401, R420, R500, R600, R800, R900, R1000, R1400, R1500, R1600, R1601, R1602, R1603, R1606, R1607, R2501, R2502, R2900, R2901</p>
+<h2 id="oa400-sight-casting">OA400 - Sight Casting</h2>
+<p><strong>How to Fish the Sight Casting</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS200.A.Cast.OA400.Sight.Casting.v2.jpg" alt="Illustration: Sight Casting on Warm-Core Eddy. Casting approach, top view."><figcaption>OA400 - Sight Casting</figcaption></figure>
+<p><strong>OA400 Sight Casting</strong>: One Approach, Three Sub-Variants</p>
+<p>Sight casting offshore is one approach with three execution variants. The boat handling logic is identical across all three: controlled close, specific angle geometry, one-cast philosophy. What differs is the target: a breezing school, a fish near a fixed object, or a single white marlin. The approach discipline is the same in all three cases.</p>
+<p><strong>The One-Cast Rule:</strong> Everything before the cast is boat management. The cast is the only moment that matters. Rushed approaches, second-guessing the angle, or trying to recover a blown close all waste the opportunity. Get the approach right and trust the cast.</p>
+<p><strong>Lure Table: OA400 - Sight Casting</strong></p>
+<table>
+<thead><tr><th>Where and When</th><th>Hogy Lure, Size and Color</th><th>Capt. Mike</th></tr></thead>
+<tbody>
+<tr><td>Sip Feed (Bluefin / Butterfish &amp; Halfbeak)</td><td>Tuna Slider, 7in, 4oz (6oz to count it down or get under birds)</td><td>Lands softer than a popper and holds the layer.</td></tr>
+<tr><td>Sip Feed (Bluefin / Butterfish &amp; Halfbeak); lighten the leader at the same time</td><td>Tuna Epoxy Jig, 4oz</td><td></td></tr>
+<tr><td>Sip Feed (Bluefin / Butterfish &amp; Halfbeak); hookless on R1500 - Pop-Fly when the bait is smaller than any hard lure</td><td>Tuna Chug Popper, 7in, 4oz</td><td></td></tr>
+<tr><td>Sip Feed (Bluefin / Single Skipper Halfbeak)</td><td>Tuna Slider, 7in, 4oz (6oz to count it down or get under birds)</td><td>The 4 oz, a quiet entry and no rod work.</td></tr>
+<tr><td>Sip Feed (Bluefin / Single Skipper Halfbeak); on a downgraded leader</td><td>Tuna Epoxy Jig, 4oz</td><td></td></tr>
+<tr><td>Cruisers (Bluefin / Mixed Forage) - slow-cruising subsurface, sight cast</td><td>Tuna Slider, 7in, 4oz (6oz to count it down or get under birds)</td><td>Lead by fifty feet and let it intercept.</td></tr>
+<tr><td>Cruisers (Bluefin / Mixed Forage) - slow-cruising subsurface, sight cast; if they sound before you can present</td><td>Harness Jig</td><td></td></tr>
+<tr><td>Cruisers (Bluefin / Mixed Forage) - slow-cruising subsurface, sight cast; for the quiet second cast</td><td>Protail Paddle, 6.5in, 3 to 6oz</td><td></td></tr>
+</tbody></table>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R111, R200, R230, R400, R401, R500, R600, R800, R1000, R1400, R1601, R1602, R1603, R1606, R1607, R2501, R2502, R2900</p>
+<h2 id="oa400a-sight-casting-breezing-fish">OA400a - Sight Casting Breezing Fish</h2>
+<p><strong>How to Fish the Sight Casting Breezing Fish</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS200.A.Jig.OA400a.Sight.Casting.Under.Pod.Jig.Drop.v2.jpg" alt="Illustration: Sight Casting Under-Pod Jig Drop on Warm-Core Eddy. Jigging approach, top view."><figcaption>OA400a - Sight Casting Breezing Fish</figcaption></figure>
+<p>OA400a <strong>Breezing Fish</strong></p>
+<p>Fish finning or tracking just below the surface, moving directionally. May be a single fish or a small group. The target is a moving object, your approach must account for where the fish will be, not where it is now.</p>
+<ul><li>Read direction of travel before committing to close</li>
+<li>Approach from upwind and upcurrent, drift the final distance</li>
+<li><strong>Lead the direction of travel:</strong> cast to where the fish will be, not where it is</li>
+<li>Cut engine well outside the detection buffer, cold-water BFT require 100+ yards of silence</li>
+<li><strong>One cast philosophy:</strong> everything before is boat positioning</li></ul>
+<p><strong>Scenarios: Breezing Fish</strong></p>
+<table>
+<thead><tr><th>What You See</th><th>What It Means</th><th>Your Move</th></tr></thead>
+<tbody>
+<tr><td>Fish finning steadily, consistent direction</td><td>Relaxed, trackable. Best window.</td><td>Standard close: drift into casting range from upwind. Lead 10-15 feet ahead of direction of travel.</td></tr>
+<tr><td>Fish changes direction on your approach</td><td>Detected the boat: adjusting</td><td>Stop all movement. Wait. If fish resumes heading, adjust your angle and try again.</td></tr>
+<tr><td>Fish tracks lure but refuses</td><td>Interested but not committing. Leader, profile, or speed issue.</td><td>Note the behavior. Adjust leader weight or profile size before the next opportunity.</td></tr>
+<tr><td>Fish goes down on approach</td><td>Boat came inside the detection cone</td><td>Mark GPS. Kill everything. Wait 10 minutes. BFT sometimes resurface nearby.</td></tr>
+<tr><td>Multiple fish in a loose group</td><td>Small pod: don’t spook all of them</td><td>Lead the furthest fish from the boat. Casting to the near fish alerts the group.</td></tr>
+</tbody></table>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R200, R400, R401, R420, R900, R1400, R1500, R1600, R1606, R2501, R2704, R2900, R2901</p>
+<h2 id="oa400b-sight-casting-high-flyer">OA400b - High Flyer and Flotsam Casting</h2>
+<p><strong>How to Fish the High Flyer and Flotsam Casting</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS200.A.Cast.OA400b.Sight.Casting.High.Flyer.jpg" alt="Illustration: a boat approaches a high flyer from down-current, cuts the engine 50+ yards out and idles into casting range, then casts the outer ring first and works in. Current and wind arrows. Top view."><figcaption>OA400b - High Flyer and Flotsam Casting</figcaption></figure>
+<p>OA400b <strong>High Flyer and Flotsam Casting</strong></p>
+<p><strong>Fixed object:</strong> the approach geometry is tip-to-in. You’re approaching from behind and to the side, angling toward the nose end of the fish’s likely orientation. Incremental idles. One cast.</p>
+<ul><li>Spot the fish relative to the object, which side, what orientation</li>
+<li>Approach from behind and to the side, toward the nose, not the tail</li>
+<li><strong>Incremental idles:</strong> short burst, kill engine, drift, read fish reaction, close more</li>
+<li><strong>Stay in the shadow cone:</strong> side-angle window where fish cannot easily detect the hull</li>
+<li><strong>Final 40 yards:</strong> full drift only, engine off</li>
+<li><strong>Multiple fish:</strong> target the furthest from the boat, casting near fish alerts the group</li></ul>
+<p><strong>Scenarios: High Flyer</strong></p>
+<table>
+<thead><tr><th>What You See</th><th>What It Means</th><th>Your Move</th></tr></thead>
+<tbody>
+<tr><td>Fish finning steadily near object, no reaction to boat</td><td>Unaware. Full approach window open.</td><td>Begin tip-to-in incremental close. You have time: don’t rush it.</td></tr>
+<tr><td>Fish speeds up slightly as you approach</td><td>Heard the motor. Not fully spooked.</td><td>Kill engine immediately. Drift. Wait 60 seconds before any further movement.</td></tr>
+<tr><td>Fish sounds (dives suddenly)</td><td>Spooked. Inside the detection cone too fast.</td><td>Mark spot. Shut everything down. Wait 5-10 minutes: fish sometimes resurface.</td></tr>
+<tr><td>Fish turns toward the boat, curious</td><td>Investigating. Could commit.</td><td>Freeze. Let it come. Cast at 40 yards before it gets close enough to see the hull clearly.</td></tr>
+<tr><td>Fish tailing slowly: barely moving</td><td>Deep relaxed mode. Hardest approach.</td><td>Ultra-slow everything. Full drift final 60 yards. Lead further than feels necessary, fish may not move to eat.</td></tr>
+<tr><td>Other boats already working the object</td><td>Approach geometry constrained</td><td>Find the unpressured angle. Come from the side nobody else is using.</td></tr>
+</tbody></table>
+<p><strong>Lure Table: OA400b - High Flyer and Flotsam Casting</strong></p>
+<table>
+<thead><tr><th>Where and When</th><th>Hogy Lure, Size and Color</th><th>Capt. Mike</th></tr></thead>
+<tbody>
+<tr><td>A fresh flyer, green and gold flashes; burned past the flyer and back along it</td><td>In-Line Epoxy Jig, 3.5in, 7/8oz (4in, 1.25oz in wind, to stay off the flyer); Albie Crack first cast; Pink in off-color water; Olive or Amber after two lures</td><td>The epoxy. Burn it past the flyer and back along it.</td></tr>
+<tr><td>The school cooled off after a few fish; walked slow across the top</td><td>Surface Eraser, 4in, 3/4oz (XL 6in, 2.5oz)</td><td>The Surface Eraser, walked slow. Something different.</td></tr>
+<tr><td>Small ones eating, better fish underneath; sunk past the small ones; the bigger fish sit deeper</td><td>Protail Paddle, 6.5in, 3 to 4oz</td><td></td></tr>
+</tbody></table>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R111, R200, R230, R400, R401, R500, R600, R800, R1000, R1400, R1601, R1602, R1603, R1606, R1607, R2501, R2502, R2900</p>
+<h2 id="oa400c-sight-casting-white-marlin">OA400c - Sight Casting White Marlin</h2>
+<p><strong>How to Fish the Sight Casting White Marlin</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS200.A.Cast.OA400c.Sight.Casting.White.Marlin.v2.jpg" alt="Illustration: sight casting a white marlin from a drifting boat. The cast leads the fish along its direction of travel and lands past its line; never on its head. Top view."><figcaption>OA400c - Sight Casting White Marlin</figcaption></figure>
+<p>OA400c <strong>White Marlin</strong></p>
+<p>White marlin sight casting is the offshore tarpon, approaching a high-visibility pelagic target in open water. The fish decides fast and it does not come back. Get the angle right, lead the fish properly, and keep the lure moving.</p>
+<ul><li>Lead 8-12 feet ahead of direction of travel, not at the fish</li>
+<li><strong>Match the pace:</strong> lure moving slightly faster than the marlin so it must accelerate to catch it</li>
+<li>Wait for the track (the moment the fish turns slightly toward the lure) before varying retrieve</li>
+<li><strong>Don’t pause at the bite window.</strong> Keep moving through the strike</li>
+<li>Approach from the side, not from behind, marlin that sees the hull before the lure is a lost opportunity</li></ul>
+<p><strong>Scenarios: White Marlin</strong></p>
+<table>
+<thead><tr><th>What You See</th><th>What It Means</th><th>Your Move</th></tr></thead>
+<tbody>
+<tr><td>Fish finning slowly, steady direction</td><td>Relaxed, trackable. Best case.</td><td>Lead 10-12 feet, match pace. Let the fish find the lure. Minimal angler input.</td></tr>
+<tr><td>Fish accelerates toward lure</td><td>Locked on: hot</td><td>Keep cadence or speed up slightly. Don’t change anything until committed.</td></tr>
+<tr><td>Fish tracks but peels off at 3 feet</td><td>Inspected and refused. Leader or profile issue.</td><td>Assess leader weight and profile before next opportunity, not during this fish.</td></tr>
+<tr><td>Fish ignores lure completely</td><td>Missed the lead, or fish not in feeding mode</td><td>Second cast further ahead. If two clean casts ignored, this fish is done.</td></tr>
+<tr><td>Fish turns toward lure then dives</td><td>Spooked: boat or splash</td><td>Too close, or lure landed too near the fish. Back off and reset.</td></tr>
+<tr><td>Fish rushes and short-strikes</td><td>Hot but missing hookup</td><td>Speed up the last two feet. Move the lure out of reach to force a full commit.</td></tr>
+<tr><td>Lure lands behind the fish</td><td>Cast behind the cone</td><td>That fish is done. Don’t retrieve across it. Reposition for the next opportunity.</td></tr>
+</tbody></table>
+<p><strong>Jigging Approaches</strong>: OA500 to OA700</p>
+<p><strong>Lure Table: OA400c - Sight Casting White Marlin</strong></p>
+<table>
+<thead><tr><th>Where and When</th><th>Hogy Lure, Size and Color</th><th>Capt. Mike</th></tr></thead>
+<tbody>
+<tr><td>A lit-up white behind the bars or tailing on the wall (August into September); led well ahead of a tailing or lit-up fish behind the spread; 30 lb fluoro, long</td><td>10in Original, 1oz rigged; Amber (Bone when overcast)</td><td>The 10" Original, led well ahead.</td></tr>
+<tr><td>Followed the Original without eating; same leader, same cast, a profile change</td><td>Protail Paddle, 6.5in, 2oz (3oz in chop); Olive</td><td></td></tr>
+<tr><td>A white refuses the 10in; step down in size</td><td>Hogy Original, 7in</td><td></td></tr>
+</tbody></table>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R111, R200, R230, R400, R401, R500, R600, R800, R1000, R1400, R1601, R1602, R1603, R1606, R1607, R2501, R2502, R2900</p>
+<h2 id="oa500-search-and-drop">OA500 - Search and Drop</h2>
+<p><strong>How to Fish the Search and Drop</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS400.A.Jig.OA500.Search.and.Drop.jpg" alt="Illustration: Search and Drop on Contour Lines (Depth Bands). Jigging approach, top view."><figcaption>OA500 - Search and Drop</figcaption></figure>
+<p><strong>OA500 Search and Drop</strong></p>
+<p><strong>Method:</strong> Jigging Skill Level: Intermediate</p>
+<p><strong>Overview</strong></p>
+<p>You have a GPS mark, a known zone, or a historical waypoint. No active surface sign, no current sonar mark triggering the stop. Making deliberate, pre-planned stops to probe the water column at specific locations. The pattern of stops is the approach, where you stop relative to the mark, how you position for the drop, the sequence across the zone.</p>
+<p><strong>When</strong></p>
+<ul><li>Known waypoints from previous trips, returning to positions that produced before</li>
+<li>No current surface activity but historical and environmental evidence says fish should be here</li>
+<li>Working a series of known mud spots, high flyers, or contour points along a zone</li>
+<li><strong>Post-recon:</strong> recon troll located the zone, now investigating specific positions methodically</li></ul>
+<p><strong>Execution</strong></p>
+<ul><li>Navigate to first stop position, upwind or upcurrent of the mark</li>
+<li>Stop, let boat settle, deploy jig to the bottom third of the water column or confirmed bait depth</li>
+<li>Work up through the column, if nothing in 5-8 minutes, move to next stop</li>
+<li><strong>Stop spacing:</strong> 50-100 yards between stops across the known zone</li>
+<li><strong>Stop sequence:</strong> systematic grid or along-the-depth-band track, not random</li></ul>
+<p><strong>Distinction from OA700 Troll Scan → Stop and Drop</strong></p>
+<p><strong>Delineation:</strong> In OA500, stop locations are planned before you arrive: GPS marks, known waypoints, systematic grid. In OA700, the stop is triggered by the sonar while trolling. You’re searching until the screen tells you to stop. OA500 is pre-planned. OA700 is reactive.</p>
+<p><strong>Lure Table: OA500 - Search and Drop</strong></p>
+<table>
+<thead><tr><th>Where and When</th><th>Hogy Lure, Size and Color</th><th>Capt. Mike</th></tr></thead>
+<tbody>
+<tr><td>Canyon wall; fish at depth (October); deep marks on the wall: heavy to get down</td><td>Sand Eel Jig, 12oz, 10/0 assist hook; Olive</td><td></td></tr>
+<tr><td>Canyon wall; fish at depth; deep fish, vertical</td><td>Harness Jig, 8oz (4X-strong); Olive</td><td></td></tr>
+</tbody></table>
+<aside data-kind="note"><p><strong>Approach Cross-References</strong></p><p><strong>OS900</strong></p><p><strong>OS1000</strong></p><p><strong>OS500</strong></p><p><strong>OS400</strong></p></aside>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R200, R400, R401, R420, R500, R900, R1400, R1500, R1600, R1603, R1606, R2900, R2901</p>
+<h2 id="oa600-tactical-drift">OA600 - Tactical Drift</h2>
+<p><strong>How to Fish the Tactical Drift</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS400.A.Jig.OA600.Tactical.Drift.v2.jpg" alt="Illustration: Tactical Drift on Contour Lines (Depth Bands). Casting approach, top view."><figcaption>OA600 - Tactical Drift</figcaption></figure>
+<p><strong>OA600 Tactical Drift</strong></p>
+<p><strong>Method:</strong> Casting and Jigging Skill Level: Intermediate</p>
+<p><strong>Overview</strong></p>
+<p>The workhorse of cold-water BFT fishing. A sonar mark, a mud plume, a known bait zone, or a temperature feature has told you fish are in this area. You set up a drift line and work through the zone with vertical presentations. Every technique in the cold-water BFT toolkit hangs off this approach, the drift is the constant, the technique varies.</p>
+<p><strong>When</strong></p>
+<ul><li>Sonar shows bait or fish marks in the zone, any of the BFT structure types</li>
+<li><strong>Mud plume visible:</strong> OS900 grubbing scenario</li>
+<li><strong>Post-recon or post-troll-scan:</strong> zone confirmed, switching to vertical jigging</li>
+<li>No surface activity but environmental and historical confidence is high</li></ul>
+<p><strong>Drift Line Setup</strong></p>
+<ul><li>Position upwind and upcurrent of the mark, the drift carries you through the zone</li>
+<li><strong>Planned track:</strong> not a straight line if the mark or structure requires curving through the productive area</li>
+<li>Natural drift vs. controlled drift: motor correction slows the track and keeps jig in zone longer</li>
+<li><strong>Reset:</strong> when the drift exits the productive zone, run back to the start and repeat</li></ul>
+<p><strong>Contour Depth-Band Tracking: Sub-Note</strong></p>
+<p><strong>Sub-Note:</strong> When sonar confirms fish holding at a specific depth band, use the chart plotter to maintain that contour rather than drifting freely. Adjust the drift track to follow the depth line. This changes your track but not the approach type. It is a positional modifier within Tactical Drift.</p>
+<p><strong>Techniques That Live Inside This Approach</strong></p>
+<table>
+<tbody>
+<tr><td><strong>Technique</strong></td><td><strong>When to Use It</strong></td></tr>
+<tr><td>Water column jigging (standard)</td><td>Bait visible at a specific sonar depth. Drop to confirmed depth, work up through the column with variable cadence.</td></tr>
+<tr><td>Bottom thumping / mud jigging</td><td>OS900 grubbing scenario. Jig to bottom, light contact work, slow sand eel presentation along the substrate.</td></tr>
+<tr><td>Sand eel jig slow presentation</td><td>Sand eel bait zone. Near-bottom work, slow lift-drop. Slim profile essential.</td></tr>
+<tr><td>Slow roll butterfish presentation</td><td>OS800 butterfish cloud. Mid-column near-stationary hang at sonar-confirmed depth. Minimal action.</td></tr>
+<tr><td>Kite fishing / live bait (CCB callout)</td><td>CCB giant bluefin pogy ball. Technique variant: boat positioned on the downcurrent side of the ball. Kite keeps live pogy outside the ball at the surface. Not a separate approach.</td></tr>
+</tbody></table>
+<p><strong>Lure Table: OA600 - Tactical Drift</strong></p>
+<table>
+<thead><tr><th>Where and When</th><th>Hogy Lure, Size and Color</th><th>Capt. Mike</th></tr></thead>
+<tbody>
+<tr><td>Temperature edge: SST edge; on the drift once the edge is located</td><td>Protail Paddle, 6.5in, 3 to 6oz</td><td></td></tr>
+<tr><td>Contour hold; on R2501 Slow Jig at the depth break; first thing down when sand eels show with shapes underneath</td><td>Harness Jig, 4, 6 or 8oz head, 8in tail</td><td>The fall is the lure.</td></tr>
+<tr><td>Contour hold; when they will chase: R2901 Fast Jig</td><td>Sand Eel Jig, 6.5 to 16oz (12oz holds the bottom 20 feet past 140 feet in a hard drift)</td><td></td></tr>
+<tr><td>Contour hold; for the layer above the marks</td><td>Tuna Epoxy Jig, 4oz</td><td></td></tr>
+<tr><td>Sand eel bottom: Bottom mining; on R2800 Bottom Thump: a sediment cloud, then pause</td><td>Harness Jig, 4, 6 or 8oz head, 8in tail</td><td></td></tr>
+<tr><td>Sand eel bottom: Bottom mining; dragged on contact with the bottom</td><td>Sand Eel Jig, 6.5 to 16oz (12oz holds the bottom 20 feet past 140 feet in a hard drift)</td><td></td></tr>
+<tr><td>Sand eel bottom: Bottom mining; on the shallower flats</td><td>Tuna Epoxy Jig, 4oz</td><td></td></tr>
+</tbody></table>
+<aside data-kind="note"><p><strong>Approach Cross-References</strong></p><p><strong>OS800</strong></p><p><strong>OS900</strong></p><p><strong>OS1000</strong></p><p><strong>OS100</strong></p><p><strong>OS700</strong></p></aside>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R200, R400, R401, R420, R500, R600, R800, R900, R1000, R1400, R1500, R1600, R1601, R1602, R1603, R1606, R1607, R2501, R2502, R2900, R2901</p>
+<h2 id="oa700-troll-scan-stop-and-drop">OA700 - Troll Scan Stop and Drop</h2>
+<p><strong>How to Fish the Troll Scan Stop and Drop</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS1000.A.Troll.OA700.Troll.Scan.Stop.and.Drop.jpg" alt="Illustration: Troll Scan Stop and Drop on Thermocline Bait Layer. Trolling approach, top view."><figcaption>OA700 - Troll Scan Stop and Drop</figcaption></figure>
+<p><strong>OA700 Troll Scan → Stop and Drop</strong></p>
+<p><strong>Method:</strong> Trolling and Jigging Skill Level: Advanced</p>
+<p><strong>Overview</strong></p>
+<p>Zone is known but fish location within it is uncertain. Trolling at reduced speed with spread fishing-ready while reading the sonar continuously. The moment the screen shows a significant mark, dense bait cloud, diagonal streaks, orbiting arches, the troll stops, GPS is marked, spread is pulled, and the jig goes down. The stop-and-drop transition is part of the plan from the start, not a surprise reaction.</p>
+<p><strong>When</strong></p>
+<ul><li>Zone confirmed by pre-trip planning but fish location within zone is unknown</li>
+<li>Previous drift jigging produced no contact, expanding search within the zone</li>
+<li>Sea state allows trolling speed but fish are not showing on surface</li>
+<li>Temperature edge or eddy perimeter is large, need to troll to find the productive section</li></ul>
+<p><strong>Execution</strong></p>
+<ul><li><strong>Speed:</strong> 1.5-2.5 knots, slow enough for clean sonar returns while spread stays tracking</li>
+<li><strong>Track:</strong> deliberate, systematic, working the known zone, not open-water searching</li>
+<li><strong>Screen watch:</strong> sonar primary, reading the screen as often as watching the rods</li>
+<li><strong>Stop trigger:</strong> significant sonar mark. Mark GPS before slowing</li>
+<li><strong>Transition sequence:</strong> mark GPS → signal crew → pull spread → circle upwind of mark → stop → drop</li>
+<li><strong>After drop:</strong> work the zone for 10-15 minutes. If nothing, resume troll scan.</li></ul>
+<p><strong>Distinction from OA800b Troll Scan (Trolling)</strong></p>
+<p><strong>Delineation:</strong> OA700 and OA800b share the name Troll Scan but are different approaches. OA700 is a jigging approach, the troll is a search vehicle and the intended outcome is a jigging stop. OA800b is a slower trolling approach where the spread stays in the water longer and the stop-and-jig is one option among several. In OA700, transitioning to jigging is the primary plan. In OA800b, it is one possible outcome.</p>
+<p><strong>Lure Table: OA700 - Troll Scan Stop and Drop</strong></p>
+<table>
+<thead><tr><th>Where and When</th><th>Hogy Lure, Size and Color</th><th>Capt. Mike</th></tr></thead>
+<tbody>
+<tr><td>Scattered multi-depth; stop and drop on R2900 Hit on Drop / Search Drop</td><td>Protail Paddle, 6.5in, 3 to 6oz</td><td>One drop reads the whole column.</td></tr>
+<tr><td>Scattered multi-depth; stop and drop on R2900 Hit on Drop / Search Drop</td><td>Harness Jig, 4, 6 or 8oz head, 8in tail</td><td></td></tr>
+<tr><td>Scattered multi-depth; once the marks cluster</td><td>Sand Eel Jig, 6.5 to 16oz (12oz holds the bottom 20 feet past 140 feet in a hard drift)</td><td></td></tr>
+<tr><td>Scattered multi-depth; trolled on R1802 Troll Scan while you search</td><td>Tuna Slider, 7in, 4oz</td><td></td></tr>
+</tbody></table>
+<aside data-kind="note"><p><strong>Approach Cross-References</strong></p><p><strong>OS800</strong></p><p><strong>OS1000</strong></p><p><strong>OS300</strong></p><p><strong>OS400</strong></p></aside>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R200, R400, R401, R420, R500, R600, R800, R900, R1000, R1400, R1500, R1600, R1601, R1602, R1603, R1606, R1607, R6200, R1802, R2501, R2502, R2700, R2900, R2901, R6400</p>
+<h2 id="oa800-tactical-troll-series">OA800 - Tactical Troll Series</h2>
+<p><strong>How to Fish the Tactical Troll Series</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS100.A.Troll.OA800.Tactical.Troll.Series.jpg" alt="Illustration: Tactical Troll Series on Temperature Edge / Color Change. Trolling approach, top view."><figcaption>OA800 - Tactical Troll Series</figcaption></figure>
+<p>The OA800 series is the offshore trolling family, five primary trolling approaches (OA800a through OA800e). All five primary approaches answer the same opening question differently: what does the boat do, and why? Trolling is search work, structure work, or commit work depending on what the angler knows about fish location at the start. The master decision table below routes which OA800 sub-variant applies based on what is known before the spread goes in the water.</p>
+<p><strong>Trolling Approaches</strong>: OA800a to OA800e</p>
+<p>Five trolling approaches. Each one answers the same opening question differently: what does the boat do, and why? The master decision table below tells you which approach applies based on what you know before you start.</p>
+<table>
+<thead><tr><th>ID</th><th>Approach</th><th>Fish Known?</th><th>Primary Trigger</th><th>Natural Transition</th></tr></thead>
+<tbody>
+<tr><td>OA800a</td><td>Recon</td><td>No</td><td>Strike or observation</td><td>Troll Scan, Tactical Passes, Casting</td></tr>
+<tr><td>OA800b</td><td>Troll Scan</td><td>Zone yes, position uncertain</td><td>Sonar mark</td><td>Jigging: Stop and Drop</td></tr>
+<tr><td>OA800c</td><td>Tactical Passes</td><td>Yes: structure / edge</td><td>Pre-planned geometry</td><td>Stay on pass or Jigging</td></tr>
+<tr><td>OA800d</td><td>Approaching Breaking Fish</td><td>Yes: visible on top</td><td>School direction and speed</td><td>Casting if up / Jigging if down</td></tr>
+<tr><td>OA800e</td><td>High Flyer / Flotsam</td><td>Yes: fixed point</td><td>Object location</td><td>Orbit, Casting, or Jigging</td></tr>
+</tbody></table>
+<p><strong>Lure Table: OA800 - Tactical Troll Series</strong></p>
+<table>
+<thead><tr><th>Where and When</th><th>Hogy Lure, Size and Color</th><th>Capt. Mike</th></tr></thead>
+<tbody>
+<tr><td>Temperature edge: First arrival; the spread in the water before first light; the first 60 minutes decide it</td><td>Bird Bar, 18in frame, four or five bars</td><td>The spread fishes while you learn the program.</td></tr>
+<tr><td>Temperature edge: First arrival; bracketing the column beneath the bars, staggered rods</td><td>Swim Plug, 7in, 3.5oz</td><td></td></tr>
+<tr><td>Temperature edge: First arrival; rigged and waiting on the casting rod for the first show</td><td>Tuna Slider, 7in, 4oz</td><td></td></tr>
+<tr><td>Canyon wall, August into October; the troll is the search; the spread along the wall by day; deliberate passes along the edge, cross it to compare the two sides</td><td>Bird Bar, 18in frame, classic; a second bar in Green Mack; Olive</td><td>Pull fish up.</td></tr>
+<tr><td>Canyon wall; the troll is the search; rigged behind the bar in the spread</td><td>Tuna Slider, 7in, 6oz; Olive</td><td></td></tr>
+</tbody></table>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R500, R800, R900, R1602, R6200, R1802</p>
+<h2 id="oa800a-recon-parallel-passes">OA800a - Recon Parallel Passes</h2>
+<p><strong>How to Fish the Recon Parallel Passes</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS400.A.Troll.OA800a.Recon.Parallel.Passes.v2.jpg" alt="Illustration: Recon Parallel Passes on Contour Lines (Depth Bands). Trolling approach, top view."><figcaption>OA800a - Recon Parallel Passes</figcaption></figure>
+<p><strong>OA800a Recon</strong></p>
+<p><strong>Method:</strong> Trolling Skill Level: Beginner</p>
+<p><strong>Overview</strong></p>
+<p>Search tool. You do not know where the fish are. The troll is a way to cover water efficiently, trigger an opportunistic strike, and locate the productive zone. Speed is higher than tactical trolling. Spread is simpler. The lures are covering water. They are not precision presentations. Recon ends the moment you have confirmed information. You never stay in recon once you know something.</p>
+<p><strong>When</strong></p>
+<ul><li>Arrived in the general region, no specific fish location from reports</li>
+<li>Temperature chart showed a zone of interest but no specific waypoint</li>
+<li>Previous zone has gone cold, resetting to find where fish relocated</li>
+<li>First run of the day before conditions have clarified</li></ul>
+<p><strong>Track Geometry: The Core Skill</strong></p>
+<p>The track is everything in recon. Where do you run and in what pattern? Three primary patterns:</p>
+<table>
+<tbody>
+<tr><td><strong>Pattern</strong></td><td><strong>When to Use It</strong></td></tr>
+<tr><td>Parallel passes along temperature edge</td><td>Edge is known from chart, run parallel on both sides, then switch sides. Locates which side holds fish.</td></tr>
+<tr><td>Arcing loops near eddy perimeter</td><td>Eddy confirmed on chart: arc around the perimeter in expanding loops from the most defined section.</td></tr>
+<tr><td>Grid pattern in open water</td><td>No defined feature: systematic coverage of a zone defined by environmental read. Parallel tracks 0.5 mile apart.</td></tr>
+</tbody></table>
+<p><strong>Transition Triggers: When Recon Ends</strong></p>
+<ul><li><strong>Strike:</strong> fish on. Mark GPS, fight the fish, then transition to targeted approach at the mark</li>
+<li><strong>Bird activity:</strong> working birds spotted, transition to OA800d (Breaking Fish) or casting</li>
+<li><strong>Sonar mark:</strong> significant marks on screen, transition to OA800b (Troll Scan) to work the zone</li>
+<li><strong>Visual surface sign:</strong> bait, slicks, nervous water, transition to OA800c (Tactical Passes) or casting</li></ul>
+<p><strong>Capt. Mike:</strong> Recon is not wasted time. Every pass that produces nothing eliminates water and narrows the search. The goal is information as much as fish, by the time you get a bite on a recon troll, you’ve already learned which sections of the zone are empty.</p>
+<p><strong>Lure Table: OA800a - Recon Parallel Passes</strong></p>
+<table>
+<thead><tr><th>Where and When</th><th>Hogy Lure, Size and Color</th><th>Capt. Mike</th></tr></thead>
+<tbody>
+<tr><td>SST edge; trolled parallel to the break, never across it; S-turn along the lip</td><td>Bird Bar, 18in frame, classic or directional, four or five bars</td><td>The loud half. Splash and a fleeing-school silhouette that pulls tuna up from depth. Four or five bars, no outriggers needed.</td></tr>
+<tr><td>SST edge; run below the bars, past 20 feet</td><td>Swim Plug, 7in, 3.5oz</td><td>The quiet half. It digs past 20 feet and runs below the fish that looked at the bars and went back down.</td></tr>
+<tr><td>SST edge; the flat line behind the inside bars</td><td>Harness Jig, 6oz (or Pro Tail Harness Jig, 9in, 6oz)</td><td>The quiet half on the flat line. A confused lone baitfish behind the inside bars, set for the fish that came up, looked and went back down.</td></tr>
+</tbody></table>
+<aside data-kind="note"><p><strong>Approach Cross-References</strong></p><p><strong>OS100</strong></p><p><strong>OS200</strong></p><p><strong>OS400</strong></p></aside>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R200, R400, R401, R420, R500, R600, R800, R900, R1000, R1400, R1500, R1600, R1601, R1602, R1603, R1606, R1607, R2501, R2502, R2900, R2901</p>
+<h2 id="oa800b-troll-scan">OA800b - Troll Scan</h2>
+<p><strong>How to Fish the Troll Scan</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS400.A.Troll.OA800b.Troll.Scan.jpg" alt="Illustration: Troll Scan on Contour Lines (Depth Bands). Trolling approach, top view."><figcaption>OA800b - Troll Scan</figcaption></figure>
+<p><strong>OA800b Troll Scan</strong></p>
+<p><strong>Method:</strong> Trolling Skill Level: Intermediate</p>
+<p><strong>Overview</strong></p>
+<p>Zone is known. Fish location within the zone is uncertain. Slower than recon. Spread is fully fishing-ready. Sonar is primary: reading the screen is as important as watching the rods. The transition to jigging is part of the plan before you begin. This approach is a bridge: troll until the screen shows you where to stop, then switch to jigging.</p>
+<p><strong>When</strong></p>
+<ul><li>Zone confirmed by pre-trip planning or recon, now working it specifically</li>
+<li><strong>Temperature feature is large:</strong> need to troll to find the productive section within it</li>
+<li>Conditions favor subsurface fishing but surface is quiet, sonar primary</li>
+<li>Previous trip produced in this zone, replicating the search pattern</li></ul>
+<p><strong>Execution</strong></p>
+<ul><li><strong>Speed:</strong> 1.5-2.5 knots, slow enough for clean sonar returns, spread barely tracking</li>
+<li><strong>Track:</strong> tighter turns, more deliberate pattern than recon, working a specific zone</li>
+<li><strong>Screen priority:</strong> watch sonar as much as rods: bait marks, arch returns, diagonal streaks</li>
+<li><strong>Stop trigger:</strong> sonar mark significant enough to investigate, not every return, a notable one</li>
+<li><strong>Transition:</strong> mark GPS → pull spread → circle upwind → drop jig to mark depth</li>
+<li><strong>After investigating:</strong> if productive, stay on OA600 Tactical Drift; if not, resume troll scan</li></ul>
+<p><strong>Distinction from Recon</strong></p>
+<p><strong>Delineation:</strong> Speed and intent. Recon covers open water to find the zone. Troll Scan works a known zone slowly enough to read it with sonar. Recon is a search. Troll Scan is a targeted investigation that ends in a jigging stop.</p>
+<p><strong>Lure Table: OA800b - Troll Scan</strong></p>
+<table>
+<thead><tr><th>Where and When</th><th>Hogy Lure, Size and Color</th><th>Capt. Mike</th></tr></thead>
+<tbody>
+<tr><td>Eddy edge or warm-core water with nothing showing and nothing marked; R1802 Troll Scan down a lane picked for a reason; fish the edge, never the center</td><td>Bird Bar, 18in frame, four or five bars</td><td>The loud half. Splash and a fleeing-school silhouette that pulls tuna up from depth. Four or five bars, no outriggers needed.</td></tr>
+<tr><td>Eddy edge or warm-core water with nothing showing and nothing marked; staggered rods to bracket a mid-column layer</td><td>Swim Plug, 7in, 3.5oz</td><td>The quiet half. It digs past 20 feet and runs below the fish that looked at the bars and went back down.</td></tr>
+<tr><td>Eddy edge or warm-core water with nothing showing and nothing marked; the flat line, 20 to 25 feet below where rising fish are looking</td><td>Harness Jig, 6oz (or Pro Tail Harness Jig, 9in, 6oz)</td><td>The quiet half on the flat line. A confused lone baitfish behind the inside bars, set for the fish that came up, looked and went back down.</td></tr>
+</tbody></table>
+<aside data-kind="note"><p><strong>Approach Cross-References</strong></p><p><strong>OS800</strong></p><p><strong>OS300</strong></p><p><strong>OS400</strong></p></aside>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R500, R800, R900, R1602, R6200, R1802</p>
+<h2 id="oa800c-tactical-passes">OA800c - Tactical Passes</h2>
+<p><strong>How to Fish the Tactical Passes</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS100.A.Troll.OA800c.Tactical.Passes.jpg" alt="Illustration: Tactical Passes on Temperature Edge / Color Change. Trolling approach, top view."><figcaption>OA800c - Tactical Passes</figcaption></figure>
+<p><strong>OA800c Tactical Passes</strong></p>
+<p><strong>Method:</strong> Trolling Skill Level: Advanced</p>
+<p><strong>Overview</strong></p>
+<p>Structure or edge is known and confirmed. Making deliberate, precision passes through or along it with a fully fishing-ready spread. Canyon wall passes. Temperature edge runs. Depth contour trolling. Weed line coverage. This is precision trolling, not searching. You know where you’re going and you know why. The angle of attack relative to the feature is the primary decision.</p>
+<p><strong>Angle of Attack: The Three Options</strong></p>
+<table>
+<thead><tr><th>Angle</th><th>When to Use</th><th>What It Does</th></tr></thead>
+<tbody>
+<tr><td>Parallel</td><td>Temperature edges, weed lines, canyon walls. Keep lures in the productive zone longest</td><td>Lures stay in the strike zone for the entire pass. Maximum time on structure.</td></tr>
+<tr><td>Perpendicular</td><td>Shelf break, canyon wall crossings, cross the depth change for reaction strikes</td><td>Lures transition from deep to shallow or vice versa, triggering strikes at the break.</td></tr>
+<tr><td>Angled / Corner</td><td>Where two features intersect: the corner of an eddy terminus, weed line on temp edge</td><td>Highest-value position. Lures work the compound structure, both features simultaneously.</td></tr>
+</tbody></table>
+<p><strong>Execution</strong></p>
+<ul><li>Set pass angle relative to the feature before beginning the first pass</li>
+<li><strong>Pass spacing:</strong> move laterally between passes to cover the width of the productive zone</li>
+<li><strong>Depth variation:</strong> same track, different speed or lure weight changes running depth, cover multiple depth zones on successive passes</li>
+<li><strong>S-turns:</strong> technique within the pass, not a separate approach. Creates speed variation and depth change.</li>
+<li><strong>Throttle surges:</strong> technique within the pass, causes lures to dart forward and then flutter back</li>
+<li>Mark productive passes on GPS, repeat the track that produces, eliminate the ones that don’t</li></ul>
+<aside data-kind="note"><p><strong>Approach Cross-References</strong></p><p><strong>OS100</strong></p><p><strong>OS200</strong></p><p><strong>OS300</strong></p><p><strong>OS600</strong></p><p><strong>OS700</strong></p></aside>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R200, R400, R401, R420, R500, R600, R800, R900, R1000, R1400, R1500, R1600, R1601, R1602, R1603, R1606, R1607, R2501, R2502, R2900, R2901</p>
+<h2 id="oa800d-approaching-breaking-fish">OA800d - Approaching Breaking Fish</h2>
+<p><strong>How to Fish the Approaching Breaking Fish</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS400.A.Troll.OA800d.Approaching.Breaking.Fish.jpg" alt="Illustration: Approaching Breaking Fish on Contour Lines (Depth Bands). Casting approach, top view."><figcaption>OA800d - Approaching Breaking Fish</figcaption></figure>
+<p><strong>OA800d Approaching Breaking Fish</strong></p>
+<p><strong>Method:</strong> Trolling Skill Level: Advanced</p>
+<p><strong>Overview</strong></p>
+<p>Fish are already on top and visibly feeding. The troll is an intercept tool, positioning lures in the path of a moving school without blowing through it and shutting it down. This is the most reactive of the five trolling approaches and the one where boat handling mistakes are most immediately punished. Angle of approach is everything.</p>
+<p><strong>The One Rule</strong></p>
+<p><strong>Approach Rule:</strong> Come from ahead and to the side. Never from behind. Never through the middle of the school. The school is moving: come from the direction it is heading, not from where it has been. A boat running through a feeding school from behind puts prop wash through the exact zone where fish are feeding.</p>
+<p><strong>Execution</strong></p>
+<ul><li>Read school direction and speed before committing to an intercept angle</li>
+<li>Position the boat ahead and to the side, lures will reach the school’s path as you close</li>
+<li><strong>Speed:</strong> hot enough to keep lures tracking, slow enough not to overtake the school</li>
+<li>Target the edge of the school with the lures, not the center</li>
+<li><strong>Strike:</strong> slow down immediately to fight without towing the school away from the area</li>
+<li><strong>School goes down:</strong> pull spread, mark GPS, transition to casting or jigging at last known position</li></ul>
+<p><strong>Cold-Water BFT vs. Warm-Water YFT</strong></p>
+<table>
+<tbody>
+<tr><td><strong>Cold-Water BFT: No Second Chance</strong> Extremely sensitive to a boat running through the school. Once spooked by a trolling approach that goes through the middle, BFT will not re-engage. The angle has to be correct on the first pass. If unsure, pull the spread and switch to casting.</td><td><strong>Warm-Water YFT: More Forgiving</strong> More tolerant of boat presence in and around the school. Will often re-engage after a boat passes. Still rewarded by a clean approach, but the penalty for a bad line is lower. More chances to adjust.</td></tr>
+</tbody></table>
+<p><strong>Scenarios</strong></p>
+<table>
+<thead><tr><th>What You See</th><th>What It Means</th><th>Your Move</th></tr></thead>
+<tbody>
+<tr><td>School moving steadily in one direction</td><td>Predictable intercept. Best case.</td><td>Position ahead and to the side. Match speed. Let lures reach the edge of the school.</td></tr>
+<tr><td>School direction changing rapidly</td><td>Bait driving the school: fish following food, not holding course</td><td>Prioritize being near the activity rather than the perfect intercept angle. Stay close without driving through.</td></tr>
+<tr><td>School goes down as you approach</td><td>Troll approach spooked them, or natural window closed</td><td>Mark GPS. Pull spread. Stay in the area: switch to jigging at the last known position.</td></tr>
+<tr><td>Strike occurs: fish on</td><td>Lure intercepted the school correctly</td><td>Slow immediately. Fight the fish without towing spread through the school center.</td></tr>
+<tr><td>Multiple boats competing for same school</td><td>Congested approach geometry</td><td>Back off. Find the unpressured side. A clean approach from an uncrowded angle beats a contested one from the primary approach.</td></tr>
+</tbody></table>
+<aside data-kind="note"><p><strong>Approach Cross-References</strong></p><p><strong>OS800</strong></p><p><strong>OS100</strong></p><p><strong>OS700</strong></p></aside>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R200, R400, R401, R420, R500, R600, R800, R900, R1000, R1400, R1500, R1600, R1601, R1602, R1603, R1606, R1607, R2501, R2502, R2900, R2901</p>
+<h2 id="oa800e-high-flyer-and-flotsam">OA800e - High Flyer and Flotsam Trolling</h2>
+<p><strong>How to Fish the High Flyer and Flotsam Trolling</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS500.A.Troll.OA800e.High.Flyer.jpg" alt="Illustration: one troll track around a high flyer. In from down-current with the spread close to the ring zone, loop up past the up-current side, pass the other side, then veer off if no fish. Bait shadow down-current; current and wind arrows. Top view."><figcaption>OA800e - High Flyer and Flotsam Trolling</figcaption></figure>
+<p><strong>OA800e High Flyer and Flotsam Trolling</strong></p>
+<p><strong>Method:</strong> Trolling Skill Level: Intermediate</p>
+<p><strong>Overview</strong></p>
+<p>The only trolling approach where you orbit a stationary object. Fixed point: the boat handling is entirely about orbit geometry. The productive zone is a teardrop extending downcurrent from the object, not a circle around it. Equal-distance loops at the same depth cover approximately 20% of the productive zone. Orbit sequence, depth variation, and the built-in casting transition are what distinguish this from every other trolling approach.</p>
+<p><strong>The Productive Zone</strong></p>
+<p>Bait does not stay in the shadow cone directly beneath the object. It drifts downcurrent. The productive zone is a teardrop: the cone beneath the object is the starting point, and the teardrop extends 50-200 yards downcurrent depending on current speed and how long the object has been there. Fish distribute through this teardrop, not in a circle.</p>
+<p><strong>Pass Sequence</strong></p>
+<table>
+<thead><tr><th>Pass #</th><th>Track</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>First pass</td><td>Upcurrent to downcurrent: directly across the shadow</td><td>Highest-percentage single pass. Lures cross the entire productive zone from cone to teardrop terminus.</td></tr>
+<tr><td>Second pass</td><td>Expanding arc off the downcurrent side</td><td>Works the teardrop extension where bait concentrates. The first pass tells you whether fish are shallow or deep.</td></tr>
+<tr><td>Third pass</td><td>Same track as first or second, different speed or lure weight</td><td>Depth variation. Fish directly beneath may be 40-60 feet deeper than perimeter fish. Change running depth.</td></tr>
+<tr><td>Additional passes</td><td>Alternate angles and depths</td><td>Systematically cover the full teardrop at multiple depths. Don’t repeat the same pass until others are exhausted.</td></tr>
+</tbody></table>
+<p><strong>High Flyer vs. Flotsam</strong></p>
+<table>
+<tbody>
+<tr><td><strong>High Flyer: Planned</strong> GPS-known. Plan your pass sequence before arriving. Check VHF for boat traffic already working it. Bait shadow has had time to develop, likely a full teardrop. Approach from downwind/downcurrent and begin first pass immediately.</td><td><strong>Flotsam: Opportunistic</strong> First pass is always recon. Unknown age, unknown pressure. Assess on the first pass whether any life is present before committing to a full orbit sequence. If mahi are visible at the surface, the object is productive. If no sign: quick second pass then move on.</td></tr>
+</tbody></table>
+<p><strong>The Built-In Casting Transition</strong></p>
+<p><strong>Unique to OA800e:</strong> This is the only trolling approach with a natural casting secondary at the same stop. Troll the orbit, something follows a lure or swirls at the object, pull the spread and switch to casting, no repositioning required. Have a casting rod rigged and ready before arriving at any high flyer or flotsam. The transition from troll to cast happens fast and fish don’t wait.</p>
+<p><strong>Scenarios</strong></p>
+<table>
+<thead><tr><th>What You See</th><th>What It Means</th><th>Your Move</th></tr></thead>
+<tbody>
+<tr><td>Mahi visible near surface around object</td><td>Object is productive: full shadow developed</td><td>Begin pass sequence. Mahi on surface confirms life beneath.</td></tr>
+<tr><td>No sign on first pass</td><td>Object may be new or unproductive</td><td>Second pass at different depth. If nothing on second pass, move on.</td></tr>
+<tr><td>Follow behind lure on orbit pass</td><td>Fish investigated but didn’t commit</td><td>Pull spread immediately. Switch to casting: the follow tells you fish are there and interested.</td></tr>
+<tr><td>Other boats circling the object</td><td>High flyer under pressure</td><td>Approach from the unpressured angle. Or wait for boats to clear. Pressured high flyers still hold fish, the approach matters.</td></tr>
+<tr><td>Object moving with current</td><td>Flotsam drifting: teardrop direction shifting</td><td>Read current direction to locate the downcurrent side. It changes as the object moves.</td></tr>
+</tbody></table>
+<aside data-kind="note"><p><strong>Approach Cross-References</strong></p><p><strong>OS500</strong></p><p><strong>OA400b</strong></p><p><strong>OA500</strong></p></aside>
+<p><strong>NEW APPROACHES: 2025 ADDITIONS</strong></p>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R200, R400, R401, R420, R500, R600, R800, R900, R1000, R1400, R1500, R1600, R1601, R1602, R1603, R1606, R1607, R2501, R2502, R2900, R2901</p>
+<h2 id="oa100b-walk-and-gun">OA100b - Walk and Gun</h2>
+<p><strong>How to Fish the Walk and Gun</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS100.A.Cast.OA100b.Walk.and.Gun.jpg" alt="Illustration: Walk and Gun on Temperature Edge / Color Change. Casting approach, top view."><figcaption>OA100b - Walk and Gun</figcaption></figure>
+<aside data-kind="note"><p><strong>OA100b - Walk and Gun</strong></p></aside>
+<p><strong>Method:</strong> Casting</p>
+<p><strong>Inserts after:</strong> OA100 (Classic Approach Breaking Fish)</p>
+<p><strong>Skill level:</strong> Intermediate</p>
+<p><strong>Primary trigger:</strong> Schools up intermittently. Fish scattered across a wide area. Classic approach would spook fish between feeds.</p>
+<p><strong>Inshore origin:</strong> B500b - Open Water Breaking Fish Approach • Bos Final S&amp;A</p>
+<h3 id="oa100b-1">Overview</h3>
+<p>You’re moving, slowly and constantly, while the fish are feeding intermittently. The feed pops up for 30 seconds, goes down, reappears somewhere else. Charging in on each feed (Run and Gun) blows it up and ruins the pattern. Sitting still (Classic Approach) doesn’t work because you can’t reach fish that are 400 yards in the other direction. Walk and Gun is the middle path: idle or slow planing speed, constant throttle, subtle steering to intercept, rod already in hand. The key is that the boat is already moving when opportunity arrives: no scramble, no throttle spike, no hull slap. You close the distance by redirecting the existing movement, not by accelerating toward the fish.</p>
+<h3 id="oa100b-2">When</h3>
+<ul><li><strong>• Schools are up intermittently.</strong> Fish showing for under a minute at irregular locations across a wide zone.</li>
+<li><strong>• Conditions are calm with skittish fish.</strong> Albies or pressured BFT that respond to any disturbance by going down immediately.</li>
+<li><strong>• Feeds collapse before you can Classic-Approach them.</strong> The window is too short for the standard 100-yard engine-off drift-in sequence.</li>
+<li><strong>• You need to cover water without blowing out bait.</strong> Scattered bait with no single concentration point that justifies anchoring an approach.</li></ul>
+<h3 id="oa100b-3">Execution</h3>
+<p><strong>• Cruise at idle or slow planing speed, approximately 8–12 knots.</strong> Constant speed. Do not change throttle when fish appear. The constant speed signature is less alarming to fish than acceleration.</p>
+<p><strong>• Close in without changing throttle.</strong> Use steering only to intercept. A subtle course change is less disturbing than any RPM change.</p>
+<p><strong>• Angler keeps eyes up and rod in hand.</strong> You are in pre-cast position at all times. When the feed appears: the cast happens immediately, not after rigging or picking up the rod.</p>
+<p><strong>• Blind casting is productive between feeds.</strong> Especially in calm scattered feeds. Cast toward areas where fish last showed or where birds are sitting. You are covering water on the drift even between visual cues.</p>
+<p><strong>• When in range: drift if possible.</strong> If the feed is close enough to reach by coasting, idle down quietly and let momentum carry you in.</p>
+<h3 id="oa100b-4">Why It Works</h3>
+<p>Fish and bait are less disturbed by a boat moving at constant slow speed than by a boat that accelerates toward them. The constant speed signature is predictable and less threatening. You are already in position when opportunity appears: no scrambling, no 10-second delay while the rod comes off the holder, no throttle spike that sends everything down. Keeps pressure low across the entire zone, which is particularly important in albie and pressured BFT scenarios.</p>
+<h3 id="oa100b-5">Distinction from OA100 (Classic Approach)</h3>
+<p><strong>OA100 is reactive:</strong> you see a sustained feed, you execute the full approach protocol (upwind position, engine off at 100 yards, drift in). Walk and Gun is proactive. You are moving through the zone continuously, intercepting brief feeds as they appear. OA100 requires a feed that lasts long enough to execute the approach. Walk and Gun works when feeds are too brief for OA100.</p>
+<h3 id="oa100b-6">Distinction from OA100c (Run and Gun)</h3>
+<p>Run and Gun requires a visible feed lasting long enough to justify full speed pursuit and a hard stop. Walk and Gun operates below the threshold where a direct run is warranted. When a feed appears in Walk and Gun, you redirect existing movement. When a feed appears in Run and Gun, you power toward it.</p>
+<table>
+<thead><tr><th>What You See</th><th>What It Means</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td><strong>Fish pop briefly 200 yards off</strong></td><td>Short window. Close enough to intercept by redirecting.</td><td>Steer toward without changing throttle. Cast when in range.</td></tr>
+<tr><td><strong>Fish pop and go down before you arrive</strong></td><td>Window too short even for Walk and Gun.</td><td>Mark the area. Fish that area on the next drift pass.</td></tr>
+<tr><td><strong>Fish stay up 45+ seconds</strong></td><td>Window long enough for Classic Approach.</td><td>Transition to OA100 protocol. Engine off. Drift in.</td></tr>
+<tr><td><strong>No surface sign but birds sitting</strong></td><td>Subsurface activity below the sitting birds.</td><td>Blind cast through the zone on the drift pass.</td></tr>
+<tr><td><strong>Fish spook as you approach</strong></td><td>Throttle or steering change too abrupt.</td><td>Slower speed. Less steering correction. More distance.</td></tr>
+</tbody></table>
+<p>Approach Cross-References: OA100 (Classic Approach, sustained feed), OA100c (Run and Gun, short-lived fast feed), OA300 (Long Tactical Drift, blind casting), Mode 4 (Scattered Fish)</p>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R200, R400, R401, R420, R500, R600, R800, R900, R1000, R1400, R1500, R1600, R1601, R1602, R1603, R1606, R1607, R2501, R2502, R2900, R2901</p>
+<h2 id="oa100c-run-and-gun">OA100c - Run and Gun</h2>
+<p><strong>How to Fish the Run and Gun</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS100.A.Cast.OA100c.Run.and.Gun.jpg" alt="Illustration: Run and Gun on Temperature Edge / Color Change. Casting approach, top view."><figcaption>OA100c - Run and Gun</figcaption></figure>
+<aside data-kind="note"><p><strong>OA100c - Run and Gun</strong></p></aside>
+<p><strong>Method:</strong> Casting</p>
+<p><strong>Inserts after:</strong> OA100b (Walk and Gun)</p>
+<p><strong>Skill level:</strong> Advanced</p>
+<p><strong>Primary trigger:</strong> Schools are short-lived (under 45 seconds). Fish scattered across a large area. No holding pattern. Feed visible and lasting long enough to reach.</p>
+<p><strong>Inshore origin:</strong> B500c - Open Water Breaking Fish Approach • Bos Final S&amp;A</p>
+<h3 id="oa100c-1">Overview</h3>
+<p>Feed appears. It won’t last. You run to it. This is the highest-commitment, highest-risk approach in the casting system. Executed correctly it reaches fish that no other method can. Executed poorly it blows up the feed, puts every fish in the zone down, and ruins the bite for the surrounding fleet. The entire execution window is the time between when the feed appears and when it goes down, typically 30 to 45 seconds. Everything in the approach must happen inside that window.</p>
+<h3 id="oa100c-2">When</h3>
+<ul><li><strong>• Schools are short-lived and disappear in under 45 seconds.</strong> Classic Approach and Walk and Gun cannot reach them in time.</li>
+<li><strong>• Fish are scattered across a large area.</strong> No single holding zone. Feed can appear anywhere in a half-mile radius.</li>
+<li><strong>• Open structureless water with no holding pattern.</strong> Fish are transient, not anchored. The only way to find them is to run toward each visible feed.</li>
+<li><strong>• The feed is visible and lasting long enough to reach.</strong> This is the critical gate. If the feed is already going down before you commit to the run, do not run. That fish is gone. Wait for the next one.</li></ul>
+<h3 id="oa100c-3">Execution</h3>
+<p><strong>• Only engage when the feed is visible and will last.</strong> The commitment decision happens at the moment the feed appears. If it’s already going down, do not run. Watch for the next one.</p>
+<p><strong>• Power upwind of the school, never directly at it.</strong> Come from the upwind side so your coast-in carries you toward the feed, not through it.</p>
+<p><strong>• Throttle down 100 yards out.</strong> Hard stop at 100 yards. Coast quietly from there. The final 100 yards are silent.</p>
+<p><strong>• Cast to the leading edge, not into the pack.</strong> Same rule as OA100. The strike comes at the outside edge of the feed, not the center.</p>
+<h3 id="oa100c-4">The Cautions</h3>
+<p>Hull slap, RPM changes, and prop wash kill momentum fast. The most common mistake is running too long and stopping too close, the throttle-down wake puts every fish in the immediate zone down. The second most common mistake is running toward a feed that is already dying. You arrive at empty water after blowing through fish that were between you and the original feed. The third mistake is overuse: a boat that runs at every feed across a crowded zone teaches every fish in the area to go down the moment any boat accelerates. Run and Gun works when it is used selectively.</p>
+<p><em>Keep it classy. Respect other boats, the feed, and the fish. Subtlety catches more fish and keeps the action going for the fleet.: Capt. Mike</em></p>
+<h3 id="oa100c-5">Distinction from OA100b (Walk and Gun)</h3>
+<p>Walk and Gun operates below the threshold where direct pursuit is warranted. Run and Gun commits fully to a specific visible feed. Walk and Gun intercepts by redirecting existing movement. Run and Gun powers directly toward the feed from a standing start. Use Walk and Gun as the default; use Run and Gun only when Walk and Gun cannot reach the feed.</p>
+<table>
+<thead><tr><th>What You See</th><th>What It Means</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td><strong>Feed appears, will last 30+ seconds</strong></td><td>Reachable. Run to it.</td><td>Power upwind. Throttle down 100 yds. Coast. Cast leading edge.</td></tr>
+<tr><td><strong>Feed appears and immediately goes down</strong></td><td>Already gone. Do not run.</td><td>Stay in place. Watch for next feed. Note the area.</td></tr>
+<tr><td><strong>Feed going down as you approach at speed</strong></td><td>Ran too late. Or feed too brief.</td><td>Back off throttle immediately. Do not push through. Stop.</td></tr>
+<tr><td><strong>Multiple feeds appearing simultaneously</strong></td><td>Fish are scattered and active across the zone.</td><td>Transition to Walk and Gun for the zone rather than running each feed.</td></tr>
+<tr><td><strong>Other boats already running toward the feed</strong></td><td>Traffic problem. Approach geometry constrained.</td><td>Find the unpressured angle. Come from the opposite side.</td></tr>
+</tbody></table>
+<p><strong>Lure Table: OA100c - Run and Gun</strong></p>
+<table>
+<thead><tr><th>Where and When</th><th>Hogy Lure, Size and Color</th><th>Capt. Mike</th></tr></thead>
+<tbody>
+<tr><td>Intermittent Pelagic (Bluefin / Mixed Surface Bait)</td><td>Tuna Slider, 7in, 4oz (6oz to count it down or get under birds)</td><td>Covers water and is one crank from a cast when it pops.</td></tr>
+<tr><td>Intermittent Pelagic (Bluefin / Mixed Surface Bait); for the quiet second cast into a dying show</td><td>Protail Paddle, 6.5in, 3 to 6oz</td><td></td></tr>
+<tr><td>Intermittent Pelagic (Bluefin / Mixed Surface Bait); when the windows are short and distance decides it</td><td>Tuna Epoxy Jig, 4oz</td><td></td></tr>
+</tbody></table>
+<p><strong>Approach Cross-References:</strong> <em>OA100 (Classic Approach, sustained feed), OA100b (Walk and Gun, intermittent feeds), Mode 3 (The Blitz), Mode 4 (Scattered Fish)</em></p>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R200, R400, R401, R420, R500, R600, R800, R900, R1000, R1400, R1500, R1600, R1601, R1602, R1603, R1606, R1607, R2501, R2502, R2900, R2901</p>
+<h2 id="oa700b-down-scan-search-and-drop">OA700b - Down Scan Search and Drop</h2>
+<p><strong>How to Fish the Down Scan Search and Drop</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS1000.A.Jig.OA700b.Down.Scan.Search.and.Drop.jpg" alt="Illustration: Down Scan Search and Drop on Thermocline Bait Layer. Jigging approach, top view."><figcaption>OA700b - Down Scan Search and Drop</figcaption></figure>
+<aside data-kind="note"><p><strong>OA700b - Down Scan Search and Drop</strong></p></aside>
+<p><strong>Method:</strong> Jigging</p>
+<p><strong>Inserts after:</strong> OA700 (Troll Scan → Stop and Drop)</p>
+<p><strong>Skill level:</strong> Advanced</p>
+<p><strong>Primary trigger:</strong> Fish confirmed subsurface on down-scan or live sonar. No troll spread in the water. Jig rod already in hand. Surgical strike on a specific mark.</p>
+<p><strong>Inshore origin:</strong> B1001 - Open Water Approach. Down Scan Search and Drop • Bos Final S&amp;A</p>
+<h3 id="oa700b-1">Overview</h3>
+<p>OA700 (Troll Scan) uses a spread in the water to search while the sonar is running. OA700b is different: no spread, jig rod already in hand, slow cruise at 4–6 knots with down-scan or live sonar active, drop the jig the moment a mark appears on the screen. Two anglers are ideal: one watching the screen, one with rod in hand ready to drop on the call. Every drop is deliberate and reactive to a real-time target. This is a surgical strike approach: you are not covering water, you are hunting specific confirmed marks and presenting directly to them.</p>
+<h3 id="oa700b-2">When</h3>
+<ul><li><strong>• Fish are holding subsurface and not feeding at the surface.</strong> Post-feed, high sun, slack tide. Sonar shows marks but nothing is breaking.</li>
+<li><strong>• No troll spread in the water.</strong> You are scanning with the intent to jig immediately, not to troll. The rod is in hand, not on the holder.</li>
+<li><strong>• Marks are specific and tight.</strong> Tight arcs stacked around bait, not scattered sporadic marks (that’s OA700 Troll Scan territory).</li>
+<li><strong>• Brief windows or pressured conditions.</strong> Every drop is to a confirmed mark. No wasted presentations on empty water.</li></ul>
+<h3 id="oa700b-3">Execution</h3>
+<p><strong>• Cruise at 4–6 knots.</strong> Slow enough for down-scan to paint a clear picture. Fast enough to cover a zone.</p>
+<p><strong>• Down-scan or live sonar deliberately.</strong> Focus on a narrow vertical cone to pinpoint tight bait balls, arcs, or bottom-hugging marks. Adjust gain and range for crisp returns.</p>
+<p><strong>• Cross-check screen with surface reads.</strong> Birds sitting, pushed water, small slicks. If the screen and the surface agree, green light.</p>
+<p><strong>• Position for the drop.</strong> Slow to neutral or idle as you approach the mark, positioned slightly uptide so the jig falls vertically through the target zone.</p>
+<p><strong>• Controlled free-spool.</strong> Drop at a moderated speed. Many strikes come mid-drop. A tight connection hooks more fish than a dumped line.</p>
+<p><strong>• Work the zone first.</strong> Four to five deliberate lifts before dropping again. Stay within the bait cloud or just above the predator arcs.</p>
+<p><strong>• Reposition quickly if the marks move.</strong> Small pods do not hold in one place for long. Efficiency is everything.</p>
+<h3 id="oa700b-4">Distinction from OA700 (Troll Scan → Stop and Drop)</h3>
+<p>OA700 has a trolling spread in the water throughout the search phase. The stop is triggered by a sonar mark while trolling. OA700b has no spread: the jig rod is in hand from the start. The drop happens immediately on the mark without a spread-retrieval sequence. OA700 is better for zone-level searching when fish position is unknown. OA700b is better for surgical work on a zone where fish are known to be present but subsurface.</p>
+<table>
+<thead><tr><th>What You See</th><th>What It Means</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td><strong>Tight arcs stacked around bait on down-scan</strong></td><td>Confirmed predators on specific marks</td><td>Slow to neutral. Position uptide. Drop immediately to mark depth.</td></tr>
+<tr><td><strong>Bait cloud, no predator arcs</strong></td><td>Bait present, predators not confirmed</td><td>Continue cruising. Clock running. OA700 troll spread is an option.</td></tr>
+<tr><td><strong>Strike mid-drop</strong></td><td>Fish hit on the fall</td><td>Set immediately. Free-spool strike requires fast reaction.</td></tr>
+<tr><td><strong>Marks move after two drops without a bite</strong></td><td>Fish repositioned</td><td>Reposition immediately. Follow the mark.</td></tr>
+<tr><td><strong>Screen goes clean after productive pass</strong></td><td>Fish have left or gone deeper</td><td>Resume cruise. OA700 troll spread or new zone.</td></tr>
+</tbody></table>
+<p><strong>Approach Cross-References:</strong> <em>OA700 (Troll Scan → Stop and Drop, spread in the water), OA600 (Tactical Drift, drift-based jigging), OA500 (Search and Drop: pre-planned stops), Mode 1 (Life No Fish), Mode 12 (Post-Feed Hold)</em></p>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R200, R400, R401, R420, R500, R600, R800, R900, R1000, R1400, R1500, R1600, R1601, R1602, R1603, R1606, R1607, R6200, R1802, R2501, R2502, R2700, R2900, R2901, R6400</p>
+<aside data-kind="note"><p><strong>Pogy School Jigging Sub-Approaches: OA500a / OA500b / OA500c</strong></p></aside>
+<p><em>These three sub-approaches extend OA500 (Search and Drop) for the specific scenario of a pogy school as the structure. They are relevant to the CCB giant BFT program and to any SMV scenario where a pogy school is confirmed. They insert below OA500 in the approach library. Each is a discrete technique within the same general drift/drop framework applied to a specific zone of the pogy school.</em></p>
+<h2 id="oa500a-search-and-drop-under-pod">OA500a - Search and Drop Under-Pod</h2>
+<p><strong>How to Fish the Search and Drop Under-Pod</strong></p>
+<p><strong>Method:</strong> Jigging</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS400.A.Jig.OA500a.Search.and.Drop.Under.Pod.jpg" alt="Illustration: Search and Drop Under-Pod on Contour Lines (Depth Bands). Jigging approach, top view."><figcaption>OA500a - Search and Drop Under-Pod</figcaption></figure>
+<p><strong>When:</strong> Sonar shows predators stacked 10–30 ft below the bait. Mid-morning to midday, especially calm or overcast with no surface feeds.</p>
+<p>Position the boat uptide of the pod and drift over it using down-scan. The moment the sonar shows the predator zone below the bait mass, drop the jig straight through the pod and into the predator layer. Let the jig fall past the bait before working it. Slow lift-drop cadence to mimic a stunned or sinking pogy. The bait is above. The predators are below. The jig falls through the bait on the way to the fish, the fall through the bait zone is the trigger, not the lift.</p>
+<p><strong>• Drop straight through the pod.</strong> Do not stop the jig in the bait. Let it fall all the way through to the predator zone below.</p>
+<p><strong>• Slow lift-drop.</strong> Mimic a stunned pogy sinking. Harness Jig 6–8 oz or Pro Tail Paddle in large profile. Bone or olive.</p>
+<p><strong>• Keep drifts short and direct.</strong> Avoid pushing the school down or away. One or two drops per drift pass.</p>
+<p><strong>Lure Table: OA500a - Search and Drop Under-Pod</strong></p>
+<table>
+<thead><tr><th>Where and When</th><th>Hogy Lure, Size and Color</th><th>Capt. Mike</th></tr></thead>
+<tbody>
+<tr><td>Subsurface Stage (Bluefin / Adult Herring); counted to the stage depth</td><td>Tuna Slider, 7in, 4oz (6oz to count it down or get under birds)</td><td></td></tr>
+<tr><td>Subsurface Stage (Bluefin / Adult Herring)</td><td>Harness Jig</td><td>Big profile at the depth the school holds.</td></tr>
+<tr><td>Subsurface Stage (Bluefin / Adult Herring); weighted to hold the layer and swim slow</td><td>Protail Paddle, 6.5in, 3 to 6oz</td><td></td></tr>
+<tr><td>Subsurface Stage (Bluefin / Pogies)</td><td>Tuna Slider, 7in, 4oz (6oz to count it down or get under birds)</td><td></td></tr>
+<tr><td>Subsurface Stage (Bluefin / Pogies); worked under the pod</td><td>Protail Paddle, 6.5in, 3 to 6oz</td><td></td></tr>
+<tr><td>Subsurface Stage (Bluefin / Pogies); for fish over 200 lbs</td><td>Pro Tail Harness Jig, 9in, 6oz</td><td></td></tr>
+</tbody></table>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R200, R400, R401, R420, R500, R900, R1400, R1500, R1600, R1603, R1606, R2900, R2901</p>
+<h2 id="oa500b-search-and-drop-perimeter-casts">OA500b - Search and Drop Perimeter Casts</h2>
+<p><strong>How to Fish the Search and Drop Perimeter Casts</strong></p>
+<p><strong>Method:</strong> Casting (technically, but uses Search and Drop logic for positioning)</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS400.A.Cast.OA500b.Search.and.Drop.Perimeter.Casts.v2.jpg" alt="Illustration: Search and Drop Perimeter Casts on Contour Lines (Depth Bands). Casting approach, top view."><figcaption>OA500b - Search and Drop Perimeter Casts</figcaption></figure>
+<p><strong>When:</strong> Low light or pre-feed windows with predators circling but not committing. Tightly balled pod before birds lock on.</p>
+<p>Approach quietly from the uptide side and cast just outside the school, never into it. The predators are on the perimeter, picking off stragglers. A cast into the center of the school lands in the bait and goes unnoticed. A cast 10 to 20 feet outside the edge of the school lands in the predator’s hunting lane. Twitch-pause retrieve to mimic a pogy trying to rejoin the group. Watch for subtle boils, swirls, or bait making sideways runs, those mark the predator’s current position.</p>
+<p><strong>• Cast just outside the edge.</strong> 10–20 feet outside the visible perimeter of the school. Not into it, not far from it.</p>
+<p><strong>• Twitch-pause retrieve.</strong> Injured pogy trying to regroup. Stickbait or large softbait. Slow and deliberate.</p>
+<p><strong>• Target subtle boils and sideways bait runs.</strong> These mark the predator. Cast to the disturbance immediately.</p>
+<p><strong>Lure Table: OA500b - Search and Drop Perimeter Casts</strong></p>
+<table>
+<thead><tr><th>Where and When</th><th>Hogy Lure, Size and Color</th><th>Capt. Mike</th></tr></thead>
+<tbody>
+<tr><td>Pogy School Hold (Bluefin / Pogies, subsurface); over the pod to draw the holders up</td><td>Tuna Chug Popper, 7in, 4oz</td><td></td></tr>
+<tr><td>Pogy School Hold (Bluefin / Pogies, subsurface); along the edge like a straggler</td><td>Tuna Slider, 7in, 4oz (6oz to count it down or get under birds)</td><td></td></tr>
+<tr><td>Pogy School Hold (Bluefin / Pogies, subsurface); weighted below the ball where the big fish shop</td><td>Pro Tail Harness Jig, 9in, 6oz</td><td></td></tr>
+</tbody></table>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R200, R400, R401, R420, R500, R900, R1400, R1500, R1600, R1603, R1606, R2900, R2901</p>
+<h2 id="oa500c-search-and-drop-down-current-slick">OA500c - Search and Drop Down-Current Slick</h2>
+<p><strong>How to Fish the Search and Drop Down-Current Slick</strong></p>
+<p><strong>Method:</strong> Jigging / Casting</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS400.A.Jig.OA500c.Search.and.Drop.Down.Current.Slick.jpg" alt="Illustration: Search and Drop Down-Current Slick on Contour Lines (Depth Bands). Jigging approach, top view."><figcaption>OA500c - Search and Drop Down-Current Slick</figcaption></figure>
+<p><strong>When:</strong> After a predator pass leaves scales, oil, and injured bait drifting in the slick. Cleanup zone feeding.</p>
+<p>Set up 50 to 100 yards down-current of the pod after a predator strike. Drift the slick with a shallow swimmer or large softbait on a light retrieve. The slick is a cleanup zone with less competition and easy feeding for opportunistic fish. The bait in the slick is real, injured pogies drifting with the current. Your presentation matches that profile. Minimal retrieve, natural drift, light twitches. Watch for rolling or tracking fish in the slick before making any cast.</p>
+<p><strong>• Set up 50–100 yards down-current of the pod.</strong> The slick drifts toward you. Position in the slick’s path.</p>
+<p><strong>• Minimal retrieve, natural drift.</strong> Match the stunned pogy profile. Large softbait or shallow swimmer.</p>
+<p><strong>• Watch for rolling or tracking fish before casting.</strong> The slick brings fish to you. Let them reveal themselves first.</p>
+<p><strong>Lure Table: OA500c - Search and Drop Down-Current Slick</strong></p>
+<table>
+<thead><tr><th>Where and When</th><th>Hogy Lure, Size and Color</th><th>Capt. Mike</th></tr></thead>
+<tbody>
+<tr><td>Post-Feed Hold (Bluefin / Sand Eel); on R500 - Dead Drift / Wreck</td><td>Harness Jig, 6 to 8oz</td><td>Dead-sticked at the mark depth, 6 to 8 oz. They are full and passive, so I go slow and heavy and wait.</td></tr>
+<tr><td>Post-Feed Hold (Bluefin / Sand Eel); on R1606 - Kerplunk</td><td>Slappy Swim Eel, 8in on a 3 or 4oz Deep Thumper head</td><td>The 8-inch on a 3 or 4 oz Deep Thumper head, cast into the slick of the feed that just ended. Watch the line on the fall. Fixed hook, good to 200 lb.</td></tr>
+<tr><td>Post-Feed Hold (Bluefin / Sand Eel); when they want a paddle profile</td><td>Pro Tail Harness Jig, 9in, 6oz; Bone or Olive</td><td>Harness hardware on a paddle tail, the 9-inch 6 oz in Bone or Olive, for fish over 200 lb.</td></tr>
+</tbody></table>
+<p><strong>Approach Cross-References:</strong> <em>OA500 (Search and Drop, parent approach), OA100 (Classic Approach, when school breaks), Mode 3 (The Blitz), CCB giant BFT pogy program</em></p>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R200, R400, R401, R420, R500, R900, R1400, R1500, R1600, R1603, R1606, R2900, R2901</p>
+<h2 id="oa050-diagnostic-drift">OA050 - Diagnostic Drift</h2>
+<p><strong>How to Fish the Diagnostic Drift</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS100.A.Cast.OA050.Diagnostic.Drift.v2.jpg" alt="Illustration: Diagnostic Drift on Temperature Edge / Color Change. Casting approach, top view."><figcaption>OA050 - Diagnostic Drift</figcaption></figure>
+<aside data-kind="note"><p><strong>OA050 - Diagnostic Drift</strong></p></aside>
+<p><strong>Method:</strong> Passive read, no lures in the water, no spread, engine off or near-idle</p>
+<p><strong>Inserts at:</strong> Before all other approach codes, the universal first move on arrival</p>
+<p><strong>Skill level:</strong> Beginner</p>
+<p><strong>Primary trigger:</strong> First arrival at any zone. First tide phase. Changing zones mid-session. Unfamiliar structure.</p>
+<p><strong>Inshore origin:</strong> B2950a - Drift Through (Recon Pass) • Bos Final S&amp;A, adapted for offshore</p>
+<h3 id="oa050-1">Overview</h3>
+<p>Before committing any gear, before pulling a spread, before rigging the jig rod, drift through the zone and read it. Engine off or near-idle. No lures in the water. Sonar running continuously. Eyes on the surface. One pass to answer the questions that determine which approach comes next. The difference between this and OA800a (Recon) is critical: Recon is active fishing. Diagnostic Drift is passive intelligence gathering. Nothing is fishing. Everything is observing.</p>
+<h3 id="oa050-2">When</h3>
+<ul><li><strong>• First arrival at any unfamiliar zone.</strong> Before committing gear on a new spot or a spot fished for the first time this season.</li>
+<li><strong>• First tide phase of the session.</strong> Even at a familiar spot, conditions change. One diagnostic pass tells you which mode you’re in today.</li>
+<li><strong>• Changing zones mid-session.</strong> Moved from The Claw to Coxes, or from the tuna spread to the groundfish program. One pass before committing the next approach.</li>
+<li><strong>• When the report doesn’t match what you’re seeing.</strong> Fish were here yesterday. You’re here now and nothing is happening. The diagnostic drift re-reads the zone before you run.</li></ul>
+<h3 id="oa050-3">Execution</h3>
+<p><strong>• Approach from uptide.</strong> Line up a clean drift track across the productive zone.</p>
+<p><strong>• Begin the first drift farther from the structure than feels necessary.</strong> Cover outer lanes first. Avoid pushing fish off the structure on the first pass.</p>
+<p><strong>• Engine off or near-idle.</strong> Let wind and current carry you through. The quieter the pass, the better the read.</p>
+<p><strong>• Sonar running continuously.</strong> Mark every significant return. Hard bottom spikes, bait clouds, arcs, bottom transitions. GPS mark any notable structure feature.</p>
+<p><strong>• Eyes on the surface.</strong> Birds, slicks, surface disturbance, water color change, weed. The pass is reading all four B.A.S.E. layers simultaneously.</p>
+<p><strong>• No casting unless fish are obviously present and the window will close.</strong> This is a read, not a fishing pass.</p>
+<p><strong>• Exit the zone cleanly.</strong> Do not run back over the zone. Circle wide before repositioning.</p>
+<h3 id="oa050-4">What You’re Answering</h3>
+<table>
+<thead><tr><th>Question</th><th>Signal to Watch</th><th>Answer Determines</th></tr></thead>
+<tbody>
+<tr><td><strong>Which mode am I in?</strong></td><td>Sonar character, surface life, bird behavior</td><td>Which approach comes next</td></tr>
+<tr><td><strong>Where is the productive structure?</strong></td><td>Hard bottom spikes, bottom transitions, bait clouds</td><td>Drift line for OA600 / OA650, stop positions for OA500</td></tr>
+<tr><td><strong>Where are the fish right now?</strong></td><td>Arches, mid-column marks, surface breaks</td><td>Approach code and lure selection</td></tr>
+<tr><td><strong>What is the current doing?</strong></td><td>Drift speed, drift direction, jig angle feel</td><td>How to position for the next pass</td></tr>
+<tr><td><strong>Is this the right zone today?</strong></td><td>If all layers blank after one clean pass, probably not</td><td>Run to next named destination or adjust zone</td></tr>
+</tbody></table>
+<h3 id="oa050-5">Distinction from OA800a (Recon)</h3>
+<p>OA800a Recon is active fishing, a trolling spread is in the water, the lures are covering water and triggering opportunistic strikes. Recon can produce fish. Diagnostic Drift is not designed to produce fish. It is designed to produce information. If a fish appears on the Diagnostic Drift, that is a bonus, not the objective. Use Diagnostic Drift first, then commit to the appropriate approach based on what the pass revealed.</p>
+<p><strong>Approach Cross-References:</strong> <em>OA800a (Recon, active search with spread), OA600 (Tactical Drift, jigging version once zone is confirmed), OA650 (Groundfish Live Bottom Jigging, when hard bottom confirmed), Mode 1 (Life No Fish, most common Diagnostic Drift result at pelagic spots)</em></p>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R200, R400, R401, R420, R500, R600, R800, R900, R1000, R1400, R1500, R1600, R1601, R1602, R1603, R1606, R1607, R2501, R2502, R2900, R2901</p>
+<h2 id="oa600a-tactical-drift-stem-jigging">OA600a - Tactical Drift Stem Jigging</h2>
+<p><strong>How to Fish the Tactical Drift Stem Jigging</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS400.A.Jig.OA600a.Tactical.Drift.Stem.Jigging.v2.jpg" alt="Illustration: Tactical Drift Stem Jigging on Contour Lines (Depth Bands). Jigging approach, top view."><figcaption>OA600a - Tactical Drift Stem Jigging</figcaption></figure>
+<aside data-kind="note"><p><strong>OA600a - Tactical Drift Stem Jigging</strong></p></aside>
+<p><strong>Method:</strong> Jigging</p>
+<p><strong>Inserts after:</strong> OA600 (Tactical Drift)</p>
+<p><strong>Skill level:</strong> Intermediate</p>
+<p><strong>Primary trigger:</strong> Defined current structure with a specific mark or holding zone. Hold position against the current and jig vertically rather than drifting through.</p>
+<p><strong>Inshore origin: B2300 - Rips Approach. Stem Jigging • Bos Final S&amp;A</strong></p>
+<h3 id="oa600a-1">Overview</h3>
+<p>The critical distinction from OA600 (Tactical Drift) is boat movement. In OA600 the boat drifts through the zone and the jig moves with it. In OA600a the boat is stationary, held in position against the current by the motor, and the jig fishes directly below the boat in a fixed zone. Use stem jigging when you have a specific confirmed mark and you want to keep your jig in that exact zone rather than drifting through and past it. The motor does the positioning work. The angler focuses entirely on the jig.</p>
+<h3 id="oa600a-2">When</h3>
+<ul><li><strong>• Specific confirmed mark that you want to stay on.</strong> GPS waypoint, a hard bottom transition, a sonar arch that keeps reappearing in the same position. OA600 drifts past it. OA600a stays on it.</li>
+<li><strong>• Current is strong enough to organize fish but manageable to hold against.</strong> If you can’t hold position comfortably, go heavier first, then consider OA600 (drift) instead.</li>
+<li><strong>• Structure requires working from one side.</strong> A ledge face, the uptide edge of a boulder pile, a current seam where fish are stacked in a narrow lane.</li>
+<li><strong>• Post-drift confirmation.</strong> OA600 drift located the fish. OA600a holds position on that location and works it out.</li></ul>
+<h3 id="oa600a-3">Execution</h3>
+<p><strong>• Position the bow uptide of the mark.</strong> Use motor to hold the bow into the current. The jig drops straight below.</p>
+<p><strong>• Engine running at idle to maintain position.</strong> Continuous light throttle against the current. Not anchoring: stemming. Adjustable.</p>
+<p><strong>• Jig drops vertically below the boat.</strong> This is the key advantage: zero lateral movement. The jig stays in the mark.</p>
+<p><strong>• Work the column: lift-drop, slow spiral, dead-stick.</strong> Same cadence choices as OA600. The difference is you are not moving past the fish.</p>
+<p><strong>• Adjust position if marks shift.</strong> Stem jigging is mobile. Ease downtide to follow fish that reposition. Do not anchor.</p>
+<p><strong>• When bite slows: slight position shift before abandoning.</strong> Move 20–30 feet laterally to present from a different angle before running.</p>
+<h3 id="oa600a-4">Distinction from OA600 (Tactical Drift)</h3>
+<p>Use OA600 when you want to cover a zone and probe multiple positions within it. Use OA600a when OA600 has located a specific mark and you want to commit to that position and work it thoroughly. OA600 is the search, OA600a is the commitment.</p>
+<table>
+<thead><tr><th>What You See</th><th>What It Means</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td><strong>Specific arch reappearing on same GPS position</strong></td><td>Fish holding a defined spot</td><td>OA600a. Stem the position. Jig directly below.</td></tr>
+<tr><td><strong>Arch appears then disappears after one pass</strong></td><td>Fish transient, not holding</td><td>OA600 (drift). Cover more of the zone.</td></tr>
+<tr><td><strong>Bite on stem position goes cold</strong></td><td>Fish moved or pressure killed it</td><td>Shift 20-30 ft laterally before abandoning.</td></tr>
+<tr><td><strong>Current too strong to hold comfortably</strong></td><td>Stemming not practical</td><td>Go to OA600 drift, heavier jig.</td></tr>
+</tbody></table>
+<p>Approach Cross-References: OA600 (Tactical Drift, moving version), OA500 (Search and Drop, pre-planned stops), OA650 (Groundfish Live Bottom Jigging, when target species are cod, sea bass, tautog)</p>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R200, R400, R401, R420, R900, R1400, R1500, R1600, R1606, R2501, R2704, R2900, R2901</p>
+<h2 id="oa650-groundfish-live-bottom-jigging">OA650 - Groundfish Live Bottom Jigging</h2>
+<p><strong>How to Fish the Groundfish Live Bottom Jigging</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/OS400.A.Jig.OA650.Groundfish.Live.Bottom.Jigging.jpg" alt="Illustration: Groundfish Live Bottom Jigging on Contour Lines (Depth Bands). Jigging approach, top view."><figcaption>OA650 - Groundfish Live Bottom Jigging</figcaption></figure>
+<aside data-kind="note"><p><strong>OA650 - Groundfish Live Bottom Jigging</strong></p></aside>
+<p><strong>Method:</strong> Jigging</p>
+<p><strong>Inserts after:</strong> OA600a (Stem Jigging)</p>
+<p><strong>Skill level:</strong> Intermediate</p>
+<p><strong>Primary trigger:</strong> Offshore live bottom structure confirmed on sonar: hard bottom spikes, shell substrate transitions, boulder edges. Primary target: cod, sea bass, tautog, pollock at Coxes Mountains, Cleveland Ledge, or equivalent.</p>
+<p><strong>Inshore origin:</strong> B2500 - Deep Boulders &amp; Wrecks Approach. Groundfish • Bos Final S&amp;A</p>
+<h3 id="oa650-1">Overview</h3>
+<p>Groundfish live bottom jigging is a primary program, not a Plan B. Cod and sea bass at Coxes Mountains, tautog at Cleveland Ledge, pollock on offshore humps, these are dedicated target species that reward a specific approach built for bottom contact on live structure. The execution differs fundamentally from OA600 (pelagic tuna jigging): the sonar reads bottom composition and relief rather than mid-column arches; the jig goes to the bottom and stays there; protecting the rig from snagging on live bottom is a constant consideration; and the cadence is slower, bottom-oriented, and structure-aware.</p>
+<h3 id="oa650-2">When</h3>
+<ul><li><strong>• Sonar shows hard bottom spikes and relief.</strong> Not flat bottom. The Mountains, ledge faces, boulder piles, shell transitions. The bottom itself is the tell.</li>
+<li><strong>• Bottom-hugging arcs on sonar.</strong> Cod and sea bass mark tight to the bottom. Not mid-column. Not above the bait. At the substrate.</li>
+<li><strong>• Pelagic program has failed or season is early / late.</strong> The groundfish fallback at any offshore spot with live bottom is not a consolation prize. It is a primary program when conditions are right.</li>
+<li><strong>• Water temperature below 62°F or above 70°F.</strong> Both temperature extremes push pelagic species down or out. Groundfish remain available across a much wider temperature window.</li></ul>
+<h3 id="oa650-3">Execution</h3>
+<p><strong>• Map the structure before the first drift.</strong> One slow diagnostic pass (OA050) over the zone to mark hard bottom transitions, peak relief, and boulder edges on GPS. The drift lane is chosen to cross the productive edge at the right angle.</p>
+<p><strong>• Set up 200–300 ft uptide of the structure.</strong> Position based on drift speed and depth. Drift passes along, not directly over, the productive edge.</p>
+<p><strong>• Drop to bottom contact immediately.</strong> Use enough jig weight to reach bottom quickly and maintain near-vertical contact. In strong current, go heavier rather than lighter.</p>
+<p><strong>• Work just off the bottom.</strong> Short lifts of 2–3 ft, let the jig settle back. The jig should tick the substrate periodically but not drag. Cod and sea bass key on lures working the bottom transition zone.</p>
+<p><strong>• Jig-Biki teaser rig for sea bass and mixed bottom.</strong> Short rod lifts animate the teaser flies above the main jig. Sea bass and scup key on the teaser as much as the jig body.</p>
+<p><strong>• Mark GPS on every fish.</strong> Bottom fish hold in specific positions relative to structure. The first fish tells you where to set up the next drift.</p>
+<p><strong>• Read bottom transitions on sonar.</strong> Hard to soft, boulder to sand, shell to gravel, these transitions concentrate groundfish. The edge of live bottom is often more productive than the center.</p>
+<p><strong>• Reset wide.</strong> Circle well clear of the zone before returning. Running back over productive live bottom pushes fish into structure and kills the bite.</p>
+<h3 id="oa650-4">Key Distinction from OA600 (Pelagic Tuna Jigging)</h3>
+<p>OA600 reads mid-column arches and works bait columns. OA650 reads bottom relief and works the substrate. OA600 uses fast erratic cadence for reactive tuna. OA650 uses slow methodical cadence for bottom-oriented groundfish. OA600 abandons a zone when sonar clears. OA650 stays on a zone when sonar shows hard bottom even if marks are not visible, cod and sea bass hold in structure and do not always appear as arches until they lift to eat.</p>
+<table>
+<thead><tr><th>What You See</th><th>What It Means</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td><strong>Hard bottom spikes and relief on sonar</strong></td><td>Live bottom: structure present</td><td>OA050 diagnostic drift to map it. Set drift lanes. Drop on the edges.</td></tr>
+<tr><td><strong>Bottom-hugging arcs tight to substrate</strong></td><td>Cod or sea bass on structure</td><td>Drop immediately to bottom. Short lift-drop cadence just off substrate.</td></tr>
+<tr><td><strong>Arcs mid-column above structure</strong></td><td>Pollock or feeding cod that have lifted</td><td>Adjust jig depth upward. Faster cadence. Pollock respond to speed.</td></tr>
+<tr><td><strong>Jig snagged on retrieve</strong></td><td>Too much bottom contact on live bottom</td><td>Go slightly lighter. Lift angle more aggressive. Less bottom tick.</td></tr>
+<tr><td><strong>Bite stops, sonar still shows hard bottom</strong></td><td>Fish have retreated into structure</td><td>Rest the zone 15 min. Reset from a new angle. Fish are still there.</td></tr>
+</tbody></table>
+<p><strong>Approach Cross-References:</strong> <em>OA050 (Diagnostic Drift, map the structure before first drop), OA600 (Tactical Drift, pelagic tuna version), OA600a (Stem Jigging, hold on a specific mark), OA500 (Search and Drop, pre-planned stops at known waypoints), Coxes Mountains (SMV.CL), Cleveland Ledge (BB.CL)</em></p>
+<p><strong><em>Offshore S&amp;A Additions:</em></strong> <em>2025 Update</em></p>
+<p><em>Capt. Mike Hogan • SaltyCape.com • Hogy Lures</em></p>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R400, R401, R420, R900, R1606, R2501, R2704, R2800, R2900, R2901</p>
+<h2 id="oa500d-search-and-drop-ledge-face-bluefin">OA500d - Search and Drop Ledge Face (Bluefin)</h2>
+<p><strong>How to Fish the Search and Drop Ledge Face (Bluefin)</strong></p>
+<p><strong>Method:</strong> Jigging</p>
+<figure><img src="https://ik.imagekit.io/hogylures/OS1300.A.Jig.OA500d.Search.and.Drop.Ledge.Face.Bluefin.jpg" alt="Diagram: OA500d - Search and Drop Ledge Face (Bluefin)"><figcaption>OA500d - Search and Drop Ledge Face (Bluefin)</figcaption></figure>
+<p><strong>Inserts after:</strong> OA500c (Search and Drop Down-Current Slick)</p>
+<p><strong>Skill level:</strong> Intermediate to Advanced</p>
+<p><strong>Primary trigger:</strong> Arches 20-40 ft above bait stacked on a ledge face</p>
+<p><strong>Structure:</strong> OS1300 - Offshore Ledges &amp; Humps (up-current and leeward faces)</p>
+<p><strong>Lures:</strong> HARN.P - Harness Jig, SE.P - Sand Eel Jig, PT.P - Protail Paddle</p>
+<h3 id="oa500d-1">Overview</h3>
+<p>The ledge version of Search and Drop. Bait stacks against the face where the current accelerates over the lip, and the tuna sit 20 to 40 feet above it. Find the arches on the face, stop, and drop to arch depth: above the bait, not in it. The faces are the program, not the flat top.</p>
+<h3 id="oa500d-2">When</h3>
+<ul><li><strong>• Arches over bait on the face.</strong> Tuna marks 20-40 ft above a bait concentration on the up-current face or the leeward face.</li>
+<li><strong>• The topwater window has closed.</strong> After sunrise the fish slide off the top to the face and the drop.</li>
+<li><strong>• A kite fleet anchored on the face.</strong> Fish confirmed. Work outside the 200+ yard spacing.</li>
+<li><strong>• Current moving.</strong> The set stacks the bait on the face. Read which face is leeward before you set up.</li></ul>
+<h3 id="oa500d-3">Execution</h3>
+<p><strong>• Read the set.</strong> The tide set decides which face is up-current and which is leeward. Bait stacks on the up-current face and lip; giants stage on the leeward face.</p>
+<p><strong>• Scan the face, not the top.</strong> Idle along the face watching down-imaging for bait with arches above it (the OA700b scan).</p>
+<p><strong>• Stop up-current of the marks.</strong> Let the drift carry the jig down onto the arches, not past them.</p>
+<p><strong>• Drop to arch depth.</strong> Meter the jig to the arch depth and work it there. Above the bait, not in it.</p>
+<p><strong>• Harness Jig first.</strong> The squid profile and the multiple hooks convert short strikes. Sand Eel Jig when sand eels are the bait; Protail Paddle on a slow drop.</p>
+<p><strong>• Short drifts, repeat the line.</strong> When the boat leaves the marks, reset up-current and run the same line.</p>
+<p><strong>• No bait, no tuna.</strong> If the face is blank, troll the lanes (OA800b) or switch to the groundfish program (OA650a).</p>
+<h3 id="oa500d-4">Key Distinction from OA500 (Search and Drop)</h3>
+<p>OA500 searches open water for marks at depth wherever they show. OA500d starts from a fixed coordinate: the ledge holds the bait, so the face is the address and the search is short.</p>
+<table>
+<thead><tr><th>What You See</th><th>What It Means</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td>Arches 20-40 ft above bait on the face</td><td>Tuna staged over compressed bait</td><td>Drop to arch depth, above the bait</td></tr>
+<tr><td>Bait on the face, no arches</td><td>Fish ranging off the ledge</td><td>Troll the faces (OA800b / OA800c) until they show</td></tr>
+<tr><td>Short strikes on single-hook baits</td><td>Fish nipping the tail</td><td>Harness Jig for multi-hook coverage</td></tr>
+<tr><td>Arches slide toward the bottom as the sun climbs</td><td>Fish moving to the drop</td><td>Follow them down the face with a heavier jig</td></tr>
+<tr><td>No bait on the ledge</td><td>No tuna</td><td>Groundfish program (OA650a) or move</td></tr>
+</tbody></table>
+<p><strong>Lure Table: OA500d - Search and Drop Ledge Face (Bluefin)</strong></p>
+<table>
+<thead><tr><th>Where and When</th><th>Hogy Lure, Size and Color</th><th>Capt. Mike</th></tr></thead>
+<tbody>
+<tr><td>Arches 20 to 40 feet above bait stacked on the face; stop up-current of the marks and drop to arch depth: above the bait, not in it</td><td>Harness Jig, 4, 6 or 8oz head, 8in tail</td><td>The squid profile and the multiple hooks convert short strikes.</td></tr>
+<tr><td>Arches over sand eels on the face; at arch depth when sand eels are the bait</td><td>Sand Eel Jig, 6.5 to 16oz</td><td></td></tr>
+<tr><td>Arches on the face, fish want it slow; on a slow drop to the arches</td><td>Protail Paddle, 6.5in, 3 to 6oz</td><td></td></tr>
+</tbody></table>
+<p><strong>Approach Cross-References:</strong> <em>OA500 (parent), OA700b (Down Scan Search and Drop, the scan), OA800b and OA800c (trolling the faces), OA600b (the first-light top), OA650a (the groundfish fallback).</em></p>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R1606, R2501, R2900, R2901</p>
+<h2 id="oa600b-tactical-drift-ledge-top-first-light-bluefin">OA600b - Tactical Drift Ledge Top First Light (Bluefin)</h2>
+<p><strong>How to Fish the Tactical Drift Ledge Top First Light (Bluefin)</strong></p>
+<p><strong>Method:</strong> Casting</p>
+<figure><img src="https://ik.imagekit.io/hogylures/OS1300.A.Cast.OA600b.Tactical.Drift.Ledge.Top.First.Light.Bluefin.jpg" alt="Diagram: OA600b - Tactical Drift Ledge Top First Light (Bluefin)"><figcaption>OA600b - Tactical Drift Ledge Top First Light (Bluefin)</figcaption></figure>
+<p><strong>Inserts after:</strong> OA600a (Stem Jigging)</p>
+<p><strong>Skill level:</strong> Intermediate</p>
+<p><strong>Primary trigger:</strong> Tuna feeding over the top or western edge of a ledge at first light</p>
+<p><strong>Structure:</strong> OS1300 - Offshore Ledges &amp; Humps (top or western edge)</p>
+<p><strong>Lures:</strong> TCHUG.P - Tuna Chug Popper, CS.P - Tuna Slider</p>
+<h3 id="oa600b-1">Overview</h3>
+<p>The ledge version of Tactical Drift. At first light the bait and the tuna ride up over the top and the western edge, and a drift across it with topwater covers them. Fish scatter on the top, so cover water. When the sun is up and the fish slide to the faces and the drop, switch to OA500d.</p>
+<h3 id="oa600b-2">When</h3>
+<ul><li><strong>• First light.</strong> The top or western edge is the first-light topwater zone (for example, Crab Ledge’s western edge).</li>
+<li><strong>• Fish or birds showing over the top.</strong> Swirls, busting fish or birds working over the shallow part of the ledge.</li>
+<li><strong>• A drift you can cast on.</strong> Wind and current let the boat cross the top at casting speed.</li></ul>
+<h3 id="oa600b-3">Execution</h3>
+<p><strong>• Set up up-current and upwind of the top.</strong> Plan the drift across the top or along the western edge, not over the fish.</p>
+<p><strong>• Cut the engine early.</strong> Coast into range. Cold-water bluefin need a big buffer (see OA100).</p>
+<p><strong>• Fan cast ahead of the drift.</strong> Fish scatter on the top, so cover its width.</p>
+<p><strong>• Tuna Chug Popper to call them up.</strong> Hard pops, then let it sit. The pause is where they commit.</p>
+<p><strong>• Tuna Slider for range and subsurface.</strong> Skip it fast, then let it dart and pause 2-3 ft down.</p>
+<p><strong>• Offset each drift.</strong> Reset wide and move the line over so each drift covers new water.</p>
+<p><strong>• When the top goes quiet, move down.</strong> The sun is up and the fish have slid to the faces. Switch to OA500d.</p>
+<h3 id="oa600b-4">Key Distinction from OA600 (Tactical Drift)</h3>
+<p>OA600 sets a drift across any productive lane. OA600b is timed and placed: first light, on the top or western edge of a ledge, and it ends when the fish slide off the top.</p>
+<table>
+<thead><tr><th>What You See</th><th>What It Means</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td>Busting fish over the top at first light</td><td>The topwater window is open</td><td>Tuna Chug Popper ahead of the drift</td></tr>
+<tr><td>Swirls and follows, no commits</td><td>Fish looking but not eating on top</td><td>Tuna Slider 2-3 ft down</td></tr>
+<tr><td>Fish showing, then gone as the sun rises</td><td>Fish sliding to the face</td><td>Switch to OA500d on the face</td></tr>
+<tr><td>Nothing on top at first light, bait on the face</td><td>Fish not riding up today</td><td>Start on the face with OA500d</td></tr>
+</tbody></table>
+<p><strong>Lure Table: OA600b - Tactical Drift Ledge Top First Light (Bluefin)</strong></p>
+<table>
+<thead><tr><th>Where and When</th><th>Hogy Lure, Size and Color</th><th>Capt. Mike</th></tr></thead>
+<tbody>
+<tr><td>Busting fish over the top at first light; fan cast ahead of the drift across the top or western edge; hard pops, then let it sit</td><td>Tuna Chug Popper, 7in, 4oz</td><td>The pause is where they commit.</td></tr>
+<tr><td>Swirls and follows on top, no commits; skip it fast, then let it dart and pause 2 to 3 feet down</td><td>Tuna Slider, 7in, 4oz</td><td></td></tr>
+</tbody></table>
+<p><strong>Approach Cross-References:</strong> <em>OA600 (parent), OA100 (the approach and buffer distance), OA500d (the face once the top closes), OA650a (the groundfish fallback).</em></p>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R200, R400, R1600</p>
+<h2 id="oa650a-groundfish-test-drift-campaign-cod-pollock">OA650a - Groundfish Test-Drift Campaign (Cod / Pollock)</h2>
+<p><strong>How to Fish the Groundfish Test-Drift Campaign (Cod / Pollock)</strong></p>
+<p><strong>Method:</strong> Jigging</p>
+<figure><img src="https://ik.imagekit.io/hogylures/OS1300.A.Jig.OA650a.Groundfish.Test.Drift.Campaign.Cod.Pollock.jpg" alt="Diagram: OA650a - Groundfish Test-Drift Campaign (Cod / Pollock)"><figcaption>OA650a - Groundfish Test-Drift Campaign (Cod / Pollock)</figcaption></figure>
+<p><strong>Inserts after:</strong> OA650 (Groundfish Live Bottom Jigging)</p>
+<p><strong>Skill level:</strong> Intermediate</p>
+<p><strong>Primary trigger:</strong> Groundfish on live bottom on a ledge, with no single hot spot</p>
+<p><strong>Structure:</strong> OS1300 - Offshore Ledges &amp; Humps (top, faces and base)</p>
+<p><strong>Inshore origin:</strong> B2700 - Ledges &amp; Humps, Groundfish Drift (Test-Drift Campaign)</p>
+<p><strong>Lures:</strong> SE.P - Sand Eel Jig, JBK.P - Jig Biki Teaser, DMR.P - Diesel Mack Rig</p>
+<h3 id="oa650a-1">Overview</h3>
+<p>Groundfish pick a level, but you need to find it with a series of test drifts. On an offshore ledge the faces are long and deep, so the campaign steps down the face from the top until one depth produces. Some days they want the top first, then the deep: the level moves with the light and the current, so run the campaign again when it goes quiet.</p>
+<h3 id="oa650a-2">When</h3>
+<ul><li><strong>• Orange-red furry return with marks tight to bottom.</strong> Live bottom with groundfish on it, but no single hot spot.</li>
+<li><strong>• The tuna program is off.</strong> No bait on the ledge, or the tuna window is closed. The groundfish are there year-round.</li>
+<li><strong>• October and November.</strong> The best cod months on the ledges.</li>
+<li><strong>• A drift that holds bottom.</strong> Current set so a jig you can fish still reaches and holds bottom.</li></ul>
+<h3 id="oa650a-3">Execution</h3>
+<p><strong>• Map it once.</strong> One slow diagnostic pass (OA050) over the top, the faces and the base. Waypoint the top, the break and the live bottom.</p>
+<p><strong>• Weight for the current.</strong> Pick the jig that holds bottom on this drift (for example, The Mountains on Coxes: 6 oz at slack, 8.5 in moderate current, 10.5-12.5 heavy, 16 at a full-moon peak).</p>
+<p><strong>• Test drift 1, the top.</strong> Set up up-current and drift across the top. Early, in low light or near slack, groundfish often ride up here.</p>
+<p><strong>• Test drift 2, the upper face.</strong> Reset and drift the leeward face just below the break.</p>
+<p><strong>• Step down.</strong> Each reset moves the line deeper down the face toward the base until one depth produces.</p>
+<p><strong>• Lock the level.</strong> Waypoint the strike and note the depth. Repeat that depth line; do not leave fish to find fish.</p>
+<p><strong>• Shallow first, then deep.</strong> As the light comes up and the current builds, the level slides down the face. When the top drift goes quiet, step down; don’t wait for three blanks.</p>
+<p><strong>• Re-run on the flip.</strong> When the tide flips the set, the leeward face changes and the level often moves with it.</p>
+<p><strong>• Teaser above the jig.</strong> Jig Biki Teaser above the Sand Eel Jig for doubles. Diesel Mack Rig for cod on the ledges, as on Coxes.</p>
+<h3 id="oa650a-4">Key Distinction from OA650 (Groundfish Live Bottom Jigging)</h3>
+<p>OA650 works live bottom wherever it shows. OA650a is the campaign for a ledge: the structure has a top, faces and a base, the groundfish hold one level on it, and stepped test drifts find that level faster than moving spots.</p>
+<table>
+<thead><tr><th>What You See</th><th>What It Means</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td>Bites on one test drift, nothing on the others</td><td>That depth is the level</td><td>Waypoint it and repeat the line</td></tr>
+<tr><td>Bites on the top early, then nothing</td><td>The level slid deeper</td><td>Restart one step down the face</td></tr>
+<tr><td>Jig scoping out behind the boat</td><td>Too light for the current</td><td>Step up the weight before you move</td></tr>
+<tr><td>Marks shift after the tide flips</td><td>The leeward face changed</td><td>Run the campaign on the new leeward side</td></tr>
+<tr><td>Doubles on the teaser</td><td>A loaded level</td><td>Stay on the line</td></tr>
+</tbody></table>
+<p><strong>Lure Table: OA650a - Groundfish Test-Drift Campaign (Cod / Pollock)</strong></p>
+<table>
+<thead><tr><th>Where and When</th><th>Hogy Lure, Size and Color</th><th>Capt. Mike</th></tr></thead>
+<tbody>
+<tr><td>Groundfish on live bottom (orange-red furry return), no single hot spot; stepped test drifts: the top first, then down the leeward face until one depth produces; lock the level</td><td>Sand Eel Jig, step up the weight before you move if it scopes out</td><td></td></tr>
+<tr><td>A loaded level; above the jig for doubles</td><td>Jig Biki Teaser, dropper above the Sand Eel Jig</td><td></td></tr>
+<tr><td>Cod on the ledges</td><td>Diesel Mack Rig, rides above the jig</td><td></td></tr>
+</tbody></table>
+<p><strong>Approach Cross-References:</strong> <em>OA650 (parent), OA050 (Diagnostic Drift, to map it), B2700 (the inshore campaign on S600), OA500d (the tuna program on the same face).</em></p>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R2501, R2704, R2800, R2900</p>
+</body>
+</html>

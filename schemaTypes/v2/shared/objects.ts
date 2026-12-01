@@ -1,7 +1,7 @@
 // Named object types used by several v2 document types.
 import {defineField, defineType} from 'sanity'
 
-import {ptField} from './portableText'
+import {portableTextObjectTypes, ptField} from './portableText.ts'
 
 /** An E or O factor code, pointing at its section of a long system article (D2). */
 export const factorRefType = defineType({
@@ -117,4 +117,10 @@ export const boatRampLinkType = defineType({
   },
 })
 
-export const objectTypes = [factorRefType, articleSectionType, monthDayType, boatRampLinkType]
+export const objectTypes = [
+  factorRefType,
+  articleSectionType,
+  monthDayType,
+  boatRampLinkType,
+  ...portableTextObjectTypes,
+]

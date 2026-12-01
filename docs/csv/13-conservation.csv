@@ -1,0 +1,90 @@
+id,code,name,slug
+CN100 - Hook One Platform,CN100,Hook One Platform,hook-one-platform
+CN120 - Barbs Crushed,CN120,Barbs Crushed,barbs-crushed
+CN140 - Dehooker,CN140,Dehooker,dehooker
+CN141 - Cut the Leader,CN141,Cut the Leader,cut-the-leader
+CN200 - Matched Tackle,CN200,Matched Tackle,matched-tackle
+CN201 - Short Fight,CN201,Short Fight,short-fight
+CN210 - Rubber / Knotless Net,CN210,Rubber / Knotless Net,rubber-knotless-net
+"CN211 - Boatside Release, No Lift",CN211,"Boatside Release, No Lift",boatside-release-no-lift
+CN310 - Two-Point Horizontal Hold,CN310,Two-Point Horizontal Hold,two-point-horizontal-hold
+CN320 - Air Exposure Limit,CN320,Air Exposure Limit,air-exposure-limit
+CN321 - Keep It Wet,CN321,Keep It Wet,keep-it-wet
+CN400 - Upright Revival Facing Current,CN400,Upright Revival Facing Current,upright-revival-facing-current
+CN401 - Livewell Inflow Recovery,CN401,Livewell Inflow Recovery,livewell-inflow-recovery
+CN410 - Release on Power,CN410,Release on Power,release-on-power
+CN500 - Research Tag,CN500,Research Tag,research-tag
+CN501 - Satellite / PSAT Tag,CN501,Satellite / PSAT Tag,satellite-psat-tag
+CN510 - Catch Data Logging,CN510,Catch Data Logging,catch-data-logging
+CN511 - GotOne App,CN511,GotOne App,gotone-app
+CN520 - MA DMF Striped Bass Citizen Science Project,CN520,MA DMF Striped Bass Citizen Science Project,ma-dmf-striped-bass-citizen-science-project
+CN521 - The Albie Project,CN521,The Albie Project,the-albie-project
+CN522 - Hogy Albie Survey,CN522,Hogy Albie Survey,hogy-albie-survey
+CN523 - Bluefin Post-Release Mortality Study,CN523,Bluefin Post-Release Mortality Study,bluefin-post-release-mortality-study
+CN600 - Warm Water Protocol,CN600,Warm Water Protocol,warm-water-protocol
+CN601 - Species Redirect,CN601,Species Redirect,species-redirect
+CN700 - Catch and Release,CN700,Catch and Release,catch-and-release
+CN701 - 100% Catch and Release Event,CN701,100% Catch and Release Event,100-catch-and-release-event
+CN710 - American Saltwater Guides Association,CN710,American Saltwater Guides Association,american-saltwater-guides-association
+CN711 - Reel Change,CN711,Reel Change,reel-change
+CN720 - Slot Limit Compliance,CN720,Slot Limit Compliance,slot-limit-compliance
+CN524 - GotOne Deep Water Species Survey,CN524,GotOne Deep Water Species Survey,gotone-deep-water-species-survey
+CN390 - Improper Handling,CN390,Improper Handling,improper-handling
+CN150 - Treble-Treble,CN150,Treble-Treble,treble-treble
+CN151 - Treble-Flag,CN151,Treble-Flag,treble-flag
+CN152 - Treble,CN152,Treble,treble
+CN153 - Inline Single,CN153,Inline Single,inline-single
+CN154 - Circle,CN154,Circle,circle
+CN155 - Assists,CN155,Assists,assists
+CN156 - Belly Single Only,CN156,Belly Single Only,belly-single-only
+CN157 - Rear Single Only,CN157,Rear Single Only,rear-single-only
+CN158 - Two Inline Singles,CN158,Two Inline Singles,two-inline-singles
+CN159 - None / Unrigged,CN159,None / Unrigged,none-unrigged
+CN160 - Belly Treble + Rear Single,CN160,Belly Treble + Rear Single,belly-treble-rear-single
+CN161 - Siwash,CN161,Siwash,siwash
+CN165 - Weighted Swimbait Hook,CN165,Weighted Swimbait Hook,weighted-swimbait-hook
+CN166 - Screw-Lock / Soft Circle,CN166,Screw-Lock / Soft Circle,screw-lock-soft-circle
+CN167 - Jig Head,CN167,Jig Head,jig-head
+CN168 - Unweighted Swimbait Hook,CN168,Unweighted Swimbait Hook,unweighted-swimbait-hook
+CN170 - Teaser / Dropper,CN170,Teaser / Dropper,teaser-dropper
+CN171 - In-Line Trolling Weight,CN171,In-Line Trolling Weight,in-line-trolling-weight
+CN172 - Wire Trace / Bite Leader,CN172,Wire Trace / Bite Leader,wire-trace-bite-leader
+CN131 - Come Tight on Circles,CN131,Come Tight on Circles,come-tight-on-circles
+CN173 - Straightening Hook,CN173,Straightening Hook,straightening-hook
+"CN174 - Keeper Trebles, Release Singles",CN174,"Keeper Trebles, Release Singles",keeper-trebles-release-singles
+CN202 - Steady Retrieve From Depth,CN202,Steady Retrieve From Depth,steady-retrieve-from-depth
+CN213 - Lip Gripper for Control,CN213,Lip Gripper for Control,lip-gripper-for-control
+CN220 - Seal Rule: 2 in 5,CN220,Seal Rule: 2 in 5,seal-rule-2-in-5
+CN221 - Reduce Break-Offs,CN221,Reduce Break-Offs,reduce-break-offs
+CN330 - Measure on a Wet Board,CN330,Measure on a Wet Board,measure-on-a-wet-board
+CN340 - Release in the Wash,CN340,Release in the Wash,release-in-the-wash
+CN420 - Barotrauma Check,CN420,Barotrauma Check,barotrauma-check
+CN421 - Descending Device,CN421,Descending Device,descending-device
+CN422 - No Venting Untrained,CN422,No Venting Untrained,no-venting-untrained
+CN430 - Headfirst Release,CN430,Headfirst Release,headfirst-release
+CN431 - Lip Gaff Swim Revival,CN431,Lip Gaff Swim Revival,lip-gaff-swim-revival
+CN512 - Report Tagged Fish,CN512,Report Tagged Fish,report-tagged-fish
+CN513 - Answer Dock Surveys,CN513,Answer Dock Surveys,answer-dock-surveys
+CN702 - Choose Catch-and-Release Tournaments,CN702,Choose Catch-and-Release Tournaments,choose-catch-and-release-tournaments
+CN730 - Take Your Line Home,CN730,Take Your Line Home,take-your-line-home
+"CN800 - Release a Striper, Eat a Sea Bass",CN800,"Release a Striper, Eat a Sea Bass",release-a-striper-eat-a-sea-bass
+CN801 - Decide Before You Lift,CN801,Decide Before You Lift,decide-before-you-lift
+CN802 - Keep What You Will Eat,CN802,Keep What You Will Eat,keep-what-you-will-eat
+CN803 - Keep the Floater,CN803,Keep the Floater,keep-the-floater
+CN810 - Bleed and Ice Slurry,CN810,Bleed and Ice Slurry,bleed-and-ice-slurry
+CN811 - Quick Dispatch,CN811,Quick Dispatch,quick-dispatch
+CN812 - No High-Grading,CN812,No High-Grading,no-high-grading
+CN820 - Use the Whole Fish,CN820,Use the Whole Fish,use-the-whole-fish
+CN175 - Artificials for Inshore Groundfish,CN175,Artificials for Inshore Groundfish,artificials-for-inshore-groundfish
+CN176 - Single Hooks on Groundfish Jigs,CN176,Single Hooks on Groundfish Jigs,single-hooks-on-groundfish-jigs
+CN177 - Appropriate Groundfish Hook Size,CN177,Appropriate Groundfish Hook Size,appropriate-groundfish-hook-size
+CN178 - Controlled Groundfish Jig Movements,CN178,Controlled Groundfish Jig Movements,controlled-groundfish-jig-movements
+CN203 - Rotate Anglers Before Fatigue,CN203,Rotate Anglers Before Fatigue,rotate-anglers-before-fatigue
+CN204 - Tuna 45 Minute Decision Point,CN204,Tuna 45 Minute Decision Point,tuna-45-minute-decision-point
+CN222 - Move When Shorts Exceed Half,CN222,Move When Shorts Exceed Half,move-when-shorts-exceed-half
+CN514 - HMS Catch Reporting,CN514,HMS Catch Reporting,hms-catch-reporting
+CN721 - Shark Identification and Release Rules,CN721,Shark Identification and Release Rules,shark-identification-and-release-rules
+CN722 - Shark Permit and Endorsement,CN722,Shark Permit and Endorsement,shark-permit-and-endorsement
+CN162 - J-Hook,CN162,J-Hook,j-hook
+CN163 - Belly Treble Only,CN163,Belly Treble Only,belly-treble-only
+CN164 - Unweighted Hook,CN164,Unweighted Hook,unweighted-hook

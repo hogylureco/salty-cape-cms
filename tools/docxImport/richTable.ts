@@ -48,18 +48,38 @@ export interface TableOptions {
   warn?: (message: string) => void
 }
 
+/** A header cell's text: a <br> inside it is a space, not nothing ("707.SMV.ms<br>Mackerel"). */
+function headerText(cell: Element): string {
+  const copy = cell.cloneNode(true) as Element
+  for (const br of Array.from(copy.querySelectorAll('br'))) br.replaceWith(' ')
+  return clean(copy.textContent)
+}
+
+/**
+ * Whether the first row is the column headers. HTML says so when it can: a <thead>, or a first
+ * row of <th> cells, is a header row; <th> down the first column instead (Peak | Aug 1 to Aug 31)
+ * means row labels and no header row. Otherwise (Word tables have no <th>): yes, unless it is a
+ * bold-label key/value table.
+ */
+function firstRowIsHeader(table: Element, grid: Element[][]): boolean {
+  if (grid.length < 2) return false // a header row needs at least one data row under it
+  const isTh = (c: Element | undefined) => c?.tagName === 'TH'
+  const thead = Array.from(table.children).some((c) => c.tagName === 'THEAD')
+  if (thead || grid[0].every(isTh)) return true
+  if (grid.every((r) => isTh(r[0]))) return false
+  return !isKeyValueTable(grid)
+}
+
 export function toRichTable(table: Element, opts: TableOptions): TypedObject {
   const grid = tableGrid(table)
-  const keyValue = isKeyValueTable(grid)
-  // a header row needs at least one data row under it
-  const hasColumnTitles = !keyValue && grid.length > 1
+  const hasColumnTitles = firstRowIsHeader(table, grid)
   const cell = (el: Element): CellValue => {
     if (el.querySelector('img')) opts.warn?.('A table cell contained an image; table cells only hold text, so it was left out.')
     return opts.cellToBlocks(el.innerHTML)
   }
   const value = toRichTableBlock(
     {
-      headers: hasColumnTitles ? grid[0].map((c) => clean(c.textContent)) : null,
+      headers: hasColumnTitles ? grid[0].map(headerText) : null,
       rows: (hasColumnTitles ? grid.slice(1) : grid).map((r) => r.map(cell)),
     },
     {hasColumnTitles, hasRowTitles: false},

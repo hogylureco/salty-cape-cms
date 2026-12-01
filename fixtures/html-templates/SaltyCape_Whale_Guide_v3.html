@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Whale Guide</title>
+<meta name="sc-id" content="BF-WG - Whale Guide">
+<meta name="sc-version" content="v3">
+<meta name="sc-source" content="SaltyCape_Whale_Guide_v1.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body>
+<figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/bait.x.x.x.x.x.x.x.matchtheha-044_lnKfGDb13.jpeg" alt="A sand eel beside a Hogy Epoxy Jig"></figure>
+<p><em>Capt. Mike Hogan • Salty Cape System • Offshore Guide</em></p>
+<p><strong><em>Reading whales as a bait sign:</em></strong> <em>and fishing them right.</em></p>
+<p>A feeding whale is the best bait-finder on the ocean. Humpbacks, fin whales, and minkes work the offshore banks for the exact forage the gamefish are after, sand eels, herring, and krill, and a whale lunging through a bait ball concentrates it better than any current or structure can. Read the whales right and you are on the bait, and the bluefin, bass, and birds that work the same forage are rarely far. This is how to read them, and how to fish them legally and safely, because that part is not optional.</p>
+<p><strong>The key idea is simple:</strong> the whale is not the target, the whale is the sign. It tells you the bait is real, where it is, and often what it is, and the fish feed on the edges of what the whale balls up. Your job is to read the behavior, match the bait, and work the adjacent water, all while giving the animal the room the law and good sense require.</p>
+<table>
+<thead><tr><th><strong>TRIVIA</strong> <em>A humpback's bubble net is a hunting tool: the whale dives, circles below a bait school blowing a rising ring of bubbles that traps it, then lunges up through the middle with its mouth open. The bait that scatters off the edges is disoriented and easy, which is exactly why bluefin and bass stage on the perimeter of the net, not the center. The whale does the work; the gamefish, and the angler who reads it, take the edges.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<h2 id="s1">Why whales are a bait sign</h2>
+<p>Whales and gamefish eat the same things. On the Cape banks, humpbacks and minkes feed on sand lance, the sand eels that bluefin grub and stripers slurp, on herring, and on krill. When a whale is feeding, the bait is concentrated and real, not a maybe. That is why a feeding whale outranks almost every other sign out there, and why a whale working with birds over it is the single most reliable thing you can find offshore.</p><figure data-kind="action"><img src="https://ik.imagekit.io/hogylures/gear.x.x.x.x.x.x.x.rods-011_xqdAeGN9Q.jpg" alt="Bluefin Tuna, boat"></figure>
+<h2 id="s2">The whales you will see</h2>
+<p>Five baleen whales work Cape waters, and they sort neatly into the ones that show you bait and the one you simply stay away from.</p>
+<ul><li><strong>Humpback:</strong> The marquee, about fifty feet, and the one that puts on a show, breaching, slapping, and bubble-net feeding. Acrobatic and tolerant of boats, with a pattern on the underside of the tail unique to each animal. They feed on sand lance and herring, the same forage the gamefish want, from April into November, peaking June through August, then migrate to the Caribbean to breed. The best bait sign on the water.</li>
+<li><strong>Fin whale:</strong> The second-largest animal on earth at up to eighty feet, fast, sleek, and shy, with a tall spout and a curved dorsal fin. Hard to approach because they move and do not linger. They feed on sand lance, herring, mackerel, and krill, April into November. A feeding fin marks real bait, but you will rarely get a close look.</li>
+<li><strong>Minke:</strong> The smallest baleen whale here, often just fifteen to thirty feet, fast and usually alone, with white bands on the flippers. Curious, and sometimes in shallower water than the others. They feed on sand lance and small schooling fish, April into October. A good, common bait sign close to the Cape.</li>
+<li><strong>North Atlantic right whale:</strong> The one to know and avoid. Critically endangered, only a few hundred left, stocky and black with no dorsal fin, a V-shaped blow, and rough white callosities on the head. They skim copepods, tiny zooplankton, not fish, so they are not a gamefish sign, and they carry a strict five-hundred-yard federal no-approach. Most of the world's population winters and springs in Cape Cod Bay. Learn the look and give them a wide berth.</li></ul>
+<p>Sei whales pass through less often, and offshore on the shelf edge you may find long-finned pilot whales, the toothed, squid-eating whales that sometimes mass-strand on the Cape.</p>
+<h2 id="s3">The dolphins and porpoises</h2>
+<p>Three small cetaceans are common, and they are bait signs in their own right, often working the same schools as the birds and the gamefish.</p>
+<ul><li><strong>Atlantic white-sided dolphin:</strong> A cold-water dolphin in big pods, fifty to several hundred, with a white-and-yellow flank stripe. They run Stellwagen, the banks, and Cape Cod Bay, heaviest July into December, and feed on herring, sand lance, squid, and mackerel. A pod tearing up bait is worth a look.</li>
+<li><strong>Short-beaked common dolphin:</strong> An offshore and shelf dolphin in large, fast groups with an hourglass side pattern. They feed on schooling fish and squid, and they are most numerous to the east and south and through the colder months. Active, bow-riding, and usually on bait.</li>
+<li><strong>Harbor porpoise:</strong> Small, dark, and shy, about five feet, with no flashy jumps, just a small roll and a puff. They favor cool, coastal water, bays, channels, and the colder months, and feed on herring, sand eels, and squid. Easy to miss, but they mark small bait close to shore.</li></ul>
+<p>Bottlenose dolphins turn up in the warmer water south of the Cape, and on the shelf edge you may see striped or Risso's dolphins.</p>
+<table>
+<thead><tr><th><strong>Species</strong></th><th><strong>What you see</strong></th><th><strong>Feeds on</strong></th><th><strong>Season</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Humpback</strong></td><td>Big, acrobatic, bubble-nets</td><td>Sand eels, herring</td><td>Apr–Nov (peak summer)</td></tr>
+<tr><td><strong>Fin whale</strong></td><td>Huge, fast, tall spout</td><td>Sand eels, herring, krill</td><td>Apr–Nov</td></tr>
+<tr><td><strong>Minke</strong></td><td>Small, fast, solo</td><td>Sand eels, small fish</td><td>Apr–Oct</td></tr>
+<tr><td><strong>Right whale</strong></td><td>Black, no fin, callosities</td><td>Copepods (not fish)</td><td>Winter–spring (CCB)</td></tr>
+<tr><td><strong>White-sided dolphin</strong></td><td>Big pods, flank stripe</td><td>Herring, sand eels, squid</td><td>Jul–Dec</td></tr>
+<tr><td><strong>Common dolphin</strong></td><td>Large fast groups, offshore</td><td>Schooling fish, squid</td><td>Cooler months, E &amp; S</td></tr>
+<tr><td><strong>Harbor porpoise</strong></td><td>Small, dark, shy</td><td>Herring, sand eels, squid</td><td>Cold months, inshore</td></tr>
+</tbody></table>
+<h2 id="s4">Migration and the three grounds</h2>
+<p>Whales arrive on the Cape in March and stay into late fall, but who you see, and when, depends a lot on where you are fishing. Three grounds tell the story.</p>
+<ul><li><strong>Cape Cod Bay:</strong> The right whale ground first and foremost: most of the world's population gathers here in late winter and spring, February into May, skimming copepods, which is why the Bay carries the tightest seasonal speed and approach rules. Then the feeding crew moves in, humpbacks, fins, and minkes on sand lance from spring into fall, with white-sided dolphins through summer into December and harbor porpoise in the cold months. Food-rich, protected, and the classic Cape whale water.</li>
+<li><strong>East of Chatham:</strong> Open Atlantic with big current and bait, off Chatham and Monomoy. Humpbacks, fins, and minkes feed here on sand lance and herring in season, with white-sided and common dolphins working the rips, and right whales passing through on their travels rather than gathering. A moving, open-water feeding lane, the same water that holds the bluefin, and the seal colony nearby draws white sharks, so stay aware.</li>
+<li><strong>South of Martha's Vineyard:</strong> Warmer, more offshore water toward the shelf edge and the canyons. The mix shifts to dolphins, common and bottlenose in the warm water, with pilot, striped, and Risso's dolphins out deep, and fewer of the Bay-style baleen feeding aggregations. This is the warm-water and offshore end, the albie and tuna grounds, where a pod of dolphins or a shelf-edge pilot pod is the more likely sign.</li></ul>
+<p>The porpoise and dolphin picture follows temperature: harbor porpoise and the cold-water white-sided dolphins favor the Bay and the cooler months, common dolphins push the eastern and southern shelf, and bottlenose lean to the warm water south of the Cape. Match the ground and the season to the animal, and the animal to the bait it is on.</p>
+<h2 id="s5">Read the behavior</h2>
+<p>Not every whale is a fishing signal. A feeding whale is gold; a traveling or resting one is not. Read what the whale is doing:</p>
+<ul><li><strong>Bubble-net and lunge feeding (humpback):</strong> The peak sign. A rising ring of bubbles, then the whale surfacing mouth-open inside it, means bait is balled and disoriented. The gamefish hit the edges of the net, not the center. Set up on the periphery and fish just outside the disturbed water.</li>
+<li><strong>Surface feeding (lunges, side-rolls, mouth-open):</strong> High bait density below, or the whale would not bother. Get on the sonar, identify the bait, and match it. The gamefish are often staged below or to the side, so fish near the activity at a legal distance.</li>
+<li><strong>Whales and birds together:</strong> The strongest sign there is. Two predators confirming the same bait, whale below and gannets and shearwaters above, means a major concentration and gamefish almost certainly close. Stay and work it, multiple drifts, find the depth.</li>
+<li><strong>Whales traveling in transit:</strong> Spouts moving on a steady bearing, no feeding. They are headed somewhere, often toward bait. Note the bearing and consider following it, their destination may be yours, but they are not a bite right now.</li>
+<li><strong>Whales logging at the surface:</strong> Resting, not feeding, body visible and barely moving. Not a fishing signal. Give them room and look elsewhere.</li>
+<li><strong>Birds low on krill:</strong> Birds hovering and dipping without hard dives can mean krill or tiny bait, more a striper sign than a tuna one. Subtle, usually not tuna-grade, but worth a look.</li></ul>
+<h2 id="s6">Match what the whale is eating</h2>
+<p>Once a whale shows you the bait is there, the sonar and the surface tell you what it is, and you match it like any other bait:</p>
+<ul><li><strong>Sand eels:</strong> An olive sand-eel jig or slim profile, fished to the depth the marks show. The classic bank bait the whales and the bluefin both grub.</li>
+<li><strong>Herring or pogy:</strong> A big swimbait, slider, or paddle for the bigger silver bait. Match the size and the silver flash.</li>
+<li><strong>Krill or tiny bait:</strong> Downsize hard, or move on. Tuna locked on krill are tough; a small profile or a different spot is the answer.</li></ul>
+<p>The whale tells you the bait is real; the bait guides tell you how to fish it. Read the hatch off the whale, then match it.</p>
+<h2 id="s7">Fish them right | the rules</h2>
+<p>This part is not optional. Whales are protected, some critically, and the same care that keeps you legal keeps the fish biting, because a disturbed whale stops feeding and shuts the whole show down. The rules:</p>
+<ul><li><strong>Stay 100 yards off the big whales:</strong> Keep at least a football field, 100 yards, from humpbacks, fins, and minkes. That is the standing NOAA distance, and pushing closer can count as harassment, which is illegal under the Marine Mammal Protection Act.</li>
+<li><strong>Stay 500 yards off North Atlantic right whales:</strong> Federal law, no exceptions: it is illegal to approach or remain within 500 yards, about five football fields, of a right whale. If you find yourself inside that, leave immediately at a slow, safe speed. They are among the most endangered whales on earth and boat strikes kill them, so learn to recognize one and give it a wide berth.</li>
+<li><strong>Never chase, cut off, or crowd:</strong> Do not pursue, encircle, leapfrog, or run head-on at a whale, and never get between a whale and a calf. Approach or leave parallel or from behind, and slow to no-wake near them.</li>
+<li><strong>Stay clear of the bubble patches:</strong> Those light-green patches of rising bubbles are a humpback about to surface and lunge right there. Stay off them, both so you do not crowd the whale and so it does not come up under your boat.</li>
+<li><strong>Fish the adjacent water:</strong> Work the periphery, the down-current slick, and the edges where the scattered bait and the gamefish are, never the whale itself. Let the bait and the fish come to the edges; the eat is on the perimeter, not in the middle of the whale's business.</li></ul>
+<p>Regulations and Right Whale Slow Zones change through the season, so check current NOAA guidance before you run offshore. Fishing a whale right is part skill and part respect, and the boats that get both find more fish.</p>
+<table>
+<thead><tr><th><strong>CAPT. MIKE</strong> <em>A feeding whale is the best thing you can see offshore, but the whale is the sign, not the spot. Set up on the edge, match what it is eating, and let the bait scatter to you. Crowd it and you break the law and kill the bite at the same time. Give it room and the whale keeps feeding and keeps showing you exactly where the fish are.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<h2 id="s8">Quick reference</h2>
+<p>Read the whale, then make the call.</p>
+<table>
+<thead><tr><th><strong>Whale behavior</strong></th><th><strong>What it means</strong></th><th><strong>Your move</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Bubble-net / lunge feed</strong></td><td>Bait balled, peak opportunity</td><td>Fish the periphery, just outside the net</td></tr>
+<tr><td><strong>Surface feeding</strong></td><td>High bait density below</td><td>Sonar, match the bait, fish the edges</td></tr>
+<tr><td><strong>Whales + birds</strong></td><td>Strongest sign, fish near</td><td>Stay and work it, find the depth</td></tr>
+<tr><td><strong>Traveling / in transit</strong></td><td>Headed toward bait, not feeding now</td><td>Note the bearing, maybe follow</td></tr>
+<tr><td><strong>Logging / resting</strong></td><td>Not a signal</td><td>Give room, move on</td></tr>
+<tr><td><strong>Birds low on krill</strong></td><td>Tiny bait, subtle</td><td>Downsize or keep looking</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>Whale</strong></th><th><strong>Distance</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Humpback · fin · minke</strong></td><td>100 yards (a football field), the NOAA guideline</td></tr>
+<tr><td><strong>North Atlantic right whale</strong></td><td>500 yards (five football fields): federal law, no exceptions</td></tr>
+<tr><td><strong>Every whale</strong></td><td>Never chase, crowd, or harass: illegal under the MMPA</td></tr>
+</tbody></table>
+<p><strong>Canonical tags:</strong> OS.OF700 - Bait Concentrator - Bubble Feeding Humpback · OS.OF710 - Bait Indicator - Whale Surface Feeding (Generic) · OS.OF740 - Multi-Species Feeding Event (Whales + Birds) · OS.OF720 - Whale Pod in Transit - Directional Movement · OS.OF730 - Whale Inactive - Logging at Surface · OS.OF170 - Birds Working Low - Krill Indicator · OS1100 - Bubble Feed · OA500b - Search and Drop Perimeter Casts · OA100c - Run and Gun</p>
+</body>
+</html>

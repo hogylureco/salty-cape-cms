@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Troubleshooting Albies Bonito</title>
+<meta name="sc-id" content="BA-TS - Troubleshooting Albies Bonito">
+<meta name="sc-version" content="v1_7">
+<meta name="sc-source" content="SC_Troubleshooting_Albies_Bonito_IB_v1_6_CONTENT_REVISED.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body>
+<figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/ALB.SP.Vs.Bonito.vs.Albies.jpg" alt="Illustration: Bonito vs Albies: Same Water, Different Rhythms. Species stack plate, X vs Y comparison. Down-lane speed, pressure tolerance, surface personality, when they disappear, approach adjustment; mixed schools default to albie sensitivity."></figure>
+<p><strong>SALTY CAPE × HOGY LURES: TROUBLESHOOTING: ALBIES &amp; BONITO, INSHORE BOAT</strong></p>
+<p><strong><em>Title tag:</em></strong> <em>The Ultimate Guide to Troubleshooting Albies | Salty Cape · Slug: /troubleshooting-albies · Meta: Albies following but not eating, feed won't stay up, too many boats, fish moved. 30 symptom-first fixes from Capt. Mike, each ending in the one Hogy lure that solves it.</em></p>
+<p><em>Cape Cod Inshore Boat · The Salty Cape Universal Challenges, Rendered by Symptom, Capt. Mike, saltycape.com</em></p>
+<p><strong>The Albie Selection Guide is plan-forward:</strong> what to tie on and why. This guide is failure-forward. You are on the water, fish are showing, and you are not hooking up. Enter by symptom, then make one controlled change at a time. First decide whether you have an access problem or a true refusal: if the fish stay out of range or the feed collapses on approach, fix boat and delivery; if a quiet, well-placed cast draws a follow, swipe, or inspection, the approach passed and the presentation becomes the problem. Every entry resolves to the Universal Challenges DB and ends in one practical first lure from the Hogy albie crate.</p>
+<h2 id="s1">Contents</h2>
+<table>
+<thead><tr><th><strong>Situational Category 1: I Can See Them and Cannot Catch Them (Refusals and Selective Feeding)</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>AB-01</strong></td><td>Albies Following Your Lure But Not Eating? Read the Follow Before You Change the Lure</td><td><em>CH-FNE - Following but Not Eating</em></td></tr>
+<tr><td><strong>AB-02</strong></td><td>Albies on Micro Bait: Why Everything in Your Box Is Too Big</td><td><em>CH-MIC - Micro-Bait Lock</em></td></tr>
+<tr><td><strong>AB-03</strong></td><td>Hyper-Selective Albies: Right Size, Wrong Silhouette or Behavior</td><td><em>CH-HSL - Hyper-Selective on Tiny Bait</em></td></tr>
+<tr><td><strong>AB-04</strong></td><td>Too Much Bait: Why Your Lure Vanishes in the Albie Blitz</td><td><em>CH-TMB - Too Much Bait / Decision Paralysis</em></td></tr>
+<tr><td><strong>AB-05</strong></td><td>Right Size, Wrong Tone: When the Color Is the Refusal</td><td><em>CH-PKD - Predator Keyed on Different Bait Than Visible</em></td></tr>
+<tr><td><strong>AB-06</strong></td><td>Short Strikes and Missed Hits: Albies Swatting But Not Connecting</td><td><em>CH-SSK - Short Strikes / Missed Hits (proposed code)</em></td></tr>
+<tr><td><strong>AB-07</strong></td><td>Krill Lock: When Everything Is Feeding and Nothing Will Eat</td><td><em>CH-KRL - Krill Lock (Multi-Species)</em></td></tr>
+<tr><td><strong>Situational Category 2: Always Behind Them (Position and Lane)</strong></td></tr>
+<tr><td><strong>AB-08</strong></td><td>Always Late to the Blitz? Stop Chasing the Last Splash</td><td><em>CH-AOR - Activity Just Out of Range</em></td></tr>
+<tr><td><strong>AB-09</strong></td><td>One Good Pass Then Nothing? Your Drift Is Crossing the Lane</td><td><em>No Universal Challenge code yet</em></td></tr>
+<tr><td><strong>AB-10</strong></td><td>Ones and Twos: Sparse, Pressured Albies With No Rhythm</td><td><em>CH-GHC - Ghost Pops / One or Two Random Shows (proposed code)</em></td></tr>
+<tr><td><strong>Situational Category 3: The Feed Will Not Stay Up</strong></td></tr>
+<tr><td><strong>AB-11</strong></td><td>Albies Blowing Up Once and Gone? They Are Feeding Under the Surface</td><td><em>CH-DPS - Depth System / Surface-Empty</em></td></tr>
+<tr><td><strong>AB-12</strong></td><td>Surface Collapsed, Birds Still Hanging Around? Ghost Cycling</td><td><em>CH-GHC - Ghost Pops / One or Two Random Shows (proposed code)</em></td></tr>
+<tr><td><strong>AB-13</strong></td><td>Feeds Getting Shorter: Is the System Tightening or Dissolving?</td><td><em>CH-TVD - System Tightening vs Dissolving (proposed code)</em></td></tr>
+<tr><td><strong>AB-14</strong></td><td>Great First Hour, Dead Now: The Tide Moved On Without You</td><td><em>CH-SLK - Slack Tide / No Movement</em></td></tr>
+<tr><td><strong>AB-15</strong></td><td>Scattered Pods, Never Twice in the Same Place</td><td><em>CH-SCP - Scattered Pods / No Concentration</em></td></tr>
+<tr><td><strong>AB-16</strong></td><td>High Sun and a Quiet Surface: The Midday Lull</td><td><em>CH-RNA - Right Spot, Right Tide, No Action</em></td></tr>
+<tr><td><strong>Situational Category 4: They Moved</strong></td></tr>
+<tr><td><strong>AB-17</strong></td><td>Lost the Feed? Reacquire by Tide First, Then Wind</td><td><em>CH-RAQ - Reacquiring a Lost Feed (Tide, Wind, Structure) (proposed code)</em></td></tr>
+<tr><td><strong>AB-18</strong></td><td>Wind Shifted and the Feed Disappeared: What a Direction Change Does to the Lane</td><td><em>CH-WDC - Wind Direction Change Re-aims the Lane (proposed code)</em></td></tr>
+<tr><td><strong>AB-19</strong></td><td>Wind Against Tide: The Lane Is Standing Up and the Fish Went Down</td><td><em>CH-WAT - Wind Against Tide</em></td></tr>
+<tr><td><strong>AB-20</strong></td><td>Bonito Gone, Albies Still Showing? That Is Normal</td><td><em>No Universal Challenge code yet</em></td></tr>
+<tr><td><strong>Situational Category 5: Too Many Boats</strong></td></tr>
+<tr><td><strong>AB-21</strong></td><td>Fleet Pressure: Too Many Boats and the Albies Went Out of Reach</td><td><em>CH-BPS - Boat Pressure Shutdown</em></td></tr>
+<tr><td><strong>AB-22</strong></td><td>Spooking Them Yourself: Greasy Calm and a Loud Boat</td><td><em>CH-SPK - Spooking the Feed in Calm Water</em></td></tr>
+<tr><td><strong>AB-23</strong></td><td>Walk-and-Gun Creeping Into Run-and-Gun: You Are the Pressure</td><td><em>No Universal Challenge code yet</em></td></tr>
+<tr><td><strong>Situational Category 6: Delivery (The Last Six Inches of the Approach)</strong></td></tr>
+<tr><td><strong>AB-24</strong></td><td>Getting There But the Fish Are Gone Before You Cast: Rod Not Loaded on Arrival</td><td><em>No Universal Challenge code yet</em></td></tr>
+<tr><td><strong>AB-25</strong></td><td>Cannot Reach Them in the Wind: The Distance Lane</td><td><em>CH-AOR - Activity Just Out of Range</em></td></tr>
+<tr><td><strong>Situational Category 7: Birds, Blues, and the Boat-Side Fails</strong></td></tr>
+<tr><td><strong>AB-26</strong></td><td>Birds Everywhere, No Albies: Reading Wrong-System Birds</td><td><em>CH-WSB - Wrong-System Birds (Birds But No Fish)</em></td></tr>
+<tr><td><strong>AB-27</strong></td><td>I Can't Tell the Difference Between Albies and Bluefish Feeding Frenzies</td><td><em>CH-CWS - Catching Wrong Species</em></td></tr>
+<tr><td><strong>AB-28</strong></td><td>Hooked Up and Lost at the Boat: Stop Donating Albies</td><td><em>CH-LAB - Lost at the Boat / Fight Management (proposed code)</em></td></tr>
+<tr><td><strong>AB-29</strong></td><td>Post-Front Albies: They Are Here, They Are Just Disciplined</td><td><em>CH-LJW - Lock Jaw / Post-Frontal</em></td></tr>
+<tr><td><strong>AB-30</strong></td><td>Fog: Long Tactical Drifts in Known Water, or Go Home</td><td><em>CH-LCF - Layer Conflict (B.A.S.E. Disagreement)</em></td></tr>
+</tbody></table><figure data-kind="action"><img src="https://ik.imagekit.io/hogylures/albie.Casting.x.ib.x.x.x.x.albiesbone-092_nShu2h-qh.jpg" alt="False Albacore, casting, boat"></figure>
+<h2 id="s2">Start Here: Seven Reads in Ten Minutes</h2>
+<p><em>Condensed from Bonito &amp; Albies | Ten Minutes On Scene. The standalone doc is the full treatment; this is the console card.</em></p>
+<p>Albie fishing is a surface game with a five-minute attention span, and the system that builds a feed is wind, tide, and bait before it is fish. Run the seven reads before the first cast. Tear this out, laminate it, stick it in the console. The sequence does not change; the answers change every day.</p>
+<table>
+<thead><tr><th><strong>#</strong></th><th><strong>Read</strong></th><th><strong>Question</strong></th><th><strong>Output</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>1</strong></td><td>Dominant Force</td><td>Is wind or tide driving the surface layer?</td><td>Lane angle and dominant builder.</td></tr>
+<tr><td><strong>2</strong></td><td>Wind Character</td><td>Which wind level am I in? Steady or oscillating?</td><td>Finesse-to-aggression dial. Lane stability.</td></tr>
+<tr><td><strong>3</strong></td><td>Current Phase</td><td>Where in the tide cycle? Building, peaking, or dissolving?</td><td>Timing window and structure state.</td></tr>
+<tr><td><strong>4</strong></td><td>Bait Behavior</td><td>Sliding, stacking, suspending, or flushing?</td><td>Structure type: lane, pinning, injection, or nothing.</td></tr>
+<tr><td><strong>5</strong></td><td>Bird Confirmation</td><td>Pacing, hovering, searching, sitting, or absent? See decoder.</td><td>System active, loading, or not yet organized.</td></tr>
+<tr><td><strong>6</strong></td><td>First Feed Cycle</td><td>Direction? Duration? Spacing? Watch the whole cycle before reacting.</td><td>Lane confirmed. Interception geometry.</td></tr>
+<tr><td><strong>7</strong></td><td>Name It</td><td>What system is this and what approach does it call for?</td><td>Structure named. Approach chosen. Go.</td></tr>
+</tbody></table>
+<h3 id="s2-1">Bird decoder for albies</h3>
+<table>
+<thead><tr><th><strong>Bird behavior</strong></th><th><strong>What it confirms and what you do</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Terns low and fast, repeated shallow dips along a narrow moving band</strong></td><td>Small bait is near the surface and traveling. Treat the bearing as a lane, watch two cycles, set ahead of it, and confirm the predator with a fish, spray, or mark before naming the species.</td></tr>
+<tr><td><strong>Terns hovering or milling high with few dives</strong></td><td>Bait is below the film or the system is loading. Make a quiet drift, watch sonar, and use a calibrated countdown instead of chasing the birds.</td></tr>
+<tr><td><strong>Terns pecking broadly with no defined direction</strong></td><td>Forage is scattered. This may be micro bait, krill, or a dissolving feed. Look for individual bait sprays versus diffuse dust before choosing the entry.</td></tr>
+<tr><td><strong>Gulls stacked, diving hard, and fighting over scraps in one stationary pile</strong></td><td>Dense or larger bait and mixed predators are likely, but this is not species proof. Read the strike layer and sonar before assuming bass, blues, bonito, or albies.</td></tr>
+<tr><td><strong>Gulls sitting tightly and staring down</strong></td><td>Bait remains below during a pre-feed or post-feed pause. Mark the spot, make one quiet drift, and be ready for a cycle rather than running through the raft.</td></tr>
+<tr><td><strong>Gannets or shearwaters making repeated deeper plunges</strong></td><td>The food chain is broader and often deeper than a classic inshore tern lane. Search the water column and do not assume it is an albie feed.</td></tr>
+<tr><td><strong>Birds commuting steadily in one direction without feeding</strong></td><td>This is a bearing to the next concentration, not a cast target. Follow at a respectful distance and keep scanning for the point where they slow, mill, or dive.</td></tr>
+<tr><td><strong>No birds</strong></td><td>Not a verdict. Albies and bonito can travel or feed below the surface with little bird help. Use bait, sonar, current, and repeatable surface texture.</td></tr>
+</tbody></table>
+<h3 id="s2-2">The dynamic loop</h3>
+<table>
+<thead><tr><th><strong>Feeds shorten, direction holds</strong></th><th>System tightening, not dying. Adjust presentation and position, not location.</th></tr></thead>
+<tbody>
+<tr><td><strong>Direction breaks, bait remains</strong></td><td>The force building the lane changed. Back to Read 1.</td></tr>
+<tr><td><strong>Bait disperses</strong></td><td>Structure dissolved. Wait the next current phase or relocate to the backup zone.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>The best albie anglers are not the ones who find fish first. They are the ones who understand what is building the system and reposition when it rebuilds somewhere else.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<table>
+<thead><tr><th><strong>THE 60-SECOND RULE</strong> <em>Albie fishing is a surface game with a five-minute attention span. The window opens fast and closes faster, and most mistakes happen in the first sixty seconds: wrong approach angle, wrong retrieve speed, chasing the last splash instead of the next one. Read the feeding mode before you cast. Everything else follows from that.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<table>
+<thead><tr><th><strong>THE FIRST FORK: ACCESS OR REFUSAL</strong> <em>If the fish stay out of range, move away from the boat, or disappear before a clean cast, diagnose access first: throttle, wake, closing angle, drift, rod readiness, entry splash. If the boat is quiet, the cast lands beyond the lane, and a fish follows, swipes, or turns away, the approach has already passed; diagnose presentation: profile, behavior, leader, speed, then color. Delivery sits between the two. Do not change lures to solve an approach problem, and do not keep blaming the boat after a fish has inspected the lure.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<table>
+<thead><tr><th><strong>THE ALBIE REFUSAL CHECKLIST</strong> <em>Use this only after a quiet, correctly placed cast produces a follow, swipe, boil, or inspection. Change one dial per clean presentation. (1) PROFILE AND BEHAVIOR: micro bait is tiny individual baitfish; hyper-selective fish reject a close match; krill is a diffuse cloud and a separate low-percentage problem. (2) LEADER: lengthen or lighten only when the fish is inspecting in clear water. (3) SPEED: test a real separation, faster or slower, while holding lane and lure constant. (4) COLOR: make it the last controlled test; hold size, depth, angle, and retrieve constant, then compare the same lure in the opposite tone family. (5) LANE AND DEPTH: outside, ahead, or below the bait, never automatically through the middle. A countdown is a repeatable reference, not feet; calibrate the chosen lure beside the boat in comparable current and recheck after changing weight, line, or drift angle.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<h2 id="s3">Match the Hatch: The Albie Quick Reference</h2>
+<p>One row per forage. Read left to right the way you would work a refusal: identify the bait, match the profile, grab the first lure, start with the listed color. The signature problem column tells you which entry this bait usually drags you into.</p>
+<table>
+<thead><tr><th><strong>Bait (ID)</strong></th><th><strong>Profile</strong></th><th><strong>Season</strong></th><th><strong>First lure off the shelf</strong></th><th><strong>Colors, natural to loud</strong></th><th><strong>The signature problem</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>BAIT-ANC - Bay Anchovies</strong></td><td>Short + Skinny. An inch or two, reddish warm tint. The smallest albie bait.</td><td>Late Aug to Oct, peak Sept.</td><td>EPO.P - Epoxy Jig 3/8 oz. Small and slim is everything. Step down to PTFLY.P - Protail Fly behind a popper when the jig is still too big.</td><td>Amber, Shrimp, Olive; then Pink as the standout.</td><td>Micro-bait lock. Even your smallest jig is oversized. Go outside the pod and go slower or faster, never the same speed.</td></tr>
+<tr><td><strong>BAIT-SS - Silversides</strong></td><td>Short + Skinny. Two to four inches, cool silver stripe, see-through.</td><td>Aug to Oct, the albie default.</td><td>EPO.P - Epoxy Jig 5/8 oz fished high and fast. BJH.P - Peanut Jig 5/8 oz in Silverside for the finesse lane.</td><td>Silver, Glow Bone, Olive. Stay cool-toned and metallic.</td><td>Clean lane, fish traveling, refusals. You are late to the lane or throwing warm tones into a cool bait.</td></tr>
+<tr><td><strong>BAIT-SE - Sand Eels</strong></td><td>Long + Skinny. Pencil-thin, four to eight inches, earth-toned, no flash.</td><td>Year-round, albies on them Sept to Oct.</td><td>SEP.P - Sand Eel Peanut 1.25 oz in Olive Glow. CGSPL.P - Surface Eraser 4" when they push eels to the top.</td><td>Olive, Amber/Peanut, then Albie Crack.</td><td>Marks but no surface. Eels have not been lifted yet. Count down and wait for the conditions to lift them.</td></tr>
+<tr><td><strong>BAIT-PNT - Peanut Bunker</strong></td><td>Short + Fat. Silver-dollar deep body, two to four inches. A baby pogy.</td><td>Late Aug through Oct, fall run.</td><td>BJH.P - Peanut Jig 5/8 oz in Peanut Bunker, burned off the edge. HM.P - Heavy Minnow 1.25 oz to reach the far edge.</td><td>Peanut Bunker, Olive, Silver, then Pink.</td><td>Peanut overload. Your lure vanishes in the mass. Fish the perimeter, never the ball.</td></tr>
+<tr><td><strong>BAIT-SQD - Squid (small)</strong></td><td>Short + Fat. Soft-bodied, wider than any baitfish, darts then drifts.</td><td>Late summer into fall, sporadic.</td><td>CGCHUG.P - Micro Chug Popper 3.5" in Amber, worked fast. CGSPL.P - Surface Eraser 4" in Pink when they want width.</td><td>Amber, Pink, Bone Bubble. Widest color latitude of any albie bait.</td><td>Short strikes. You are retrieving too slow and too slim. Squid days want speed and width.</td></tr>
+</tbody></table>
+<p><em>Every row routes to its full playbook post, the bait troubleshooting series, one post per forage.</em></p>
+<h2 id="s4">Situational Category 1: I Can See Them and Cannot Catch Them (Refusals and Selective Feeding)</h2>
+<h3 id="s4-1">AB-01 · Albies Following Your Lure But Not Eating? Read the Follow Before You Change the Lure</h3>
+<p>A follow is useful only when you read where and how it ended. A turn at the boat points to distance or leader; a long track without closing points to speed or behavior; a boil or swipe points to angle, profile, or hook exposure. Change one dial on the next clean cast.</p>
+<p><em>Salty Cape Universal Challenge · CH-FNE - Following but Not Eating</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: B500a - Open Water Breaking Fish, Classic Approach · Gear: a mid-size epoxy · Retrieve: the same steady burn every cast</em></p>
+<p><strong>The tell:</strong> A fish tracks the lure long enough to inspect it, then turns, boils, swipes, or follows to the boat. The response happened after a quiet approach and a clean cast; this is presentation feedback, not proof that every problem is speed.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li><strong>Read the end of the follow.</strong> A fish that turns at the hull saw the boat or leader; add separation before changing the lure.</li>
+<li>If it tracks in open water but never closes, hold size and lane constant and test one real speed separation: decisively faster, then decisively slower.</li>
+<li>If it boils or swipes without tracking, change cast angle or profile one step. If you felt weight and lost it, check the point, drag, and hook exposure instead of the retrieve.</li></ul>
+<p><strong>Why it works:</strong> A follow proves the fish accepted the general lane and noticed the offering, but it does not prove every other variable is right. The place where the fish leaves tells you which variable to test next. Controlled changes turn a follow into information; random lure changes erase it.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>Staying with the cast.</em></strong> B500a - Open Water Breaking Fish, Classic Approach. Same setup, longer cast, speed change on the next throw.</p>
+<p><strong><em>Backing off.</em></strong> B2401 - Open Water, Tactical Drifting Active Schools (Cast). Slide the drift wider and let the fish come into range instead of closing on them.</p>
+<p><strong><em>The control test.</em></strong> Repeat the same quiet cast and change only distance, speed, leader, or profile. Do not change two dials and call the result a diagnosis.</p>
+<p><strong>Adjustments by Baitfish:</strong></p>
+<p><strong>Silversides:</strong> cool tones, Silver or Glow Bone. Warm tones into silversides draw follows and nothing else.</p>
+<p><strong>Anchovies:</strong> Amber or Shrimp and slower. Anchovies pulse, they do not sprint.</p>
+<p><strong>The out:</strong> If three speeds, two sizes, and a lighter leader all draw the same follow, change lure category entirely: metal to soft plastic, or metal to popper-and-fly. Do not keep changing epoxy colors.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: ST.P - Slow Tail</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>3.5" / 3/4 oz</td></tr>
+<tr><td><strong>Color</strong></td><td>Albie Crack</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R620 - Slow Tail Glide</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The follow-converter. A straight slow retrieve with a tail pulse that looks alive but barely. When the burn draws follows, the Slow Tail is the opposite speed that closes them.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Read where the follow ends. Distance, speed, leader, profile: one clean test at a time.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<table>
+<thead><tr><th><strong>BONITO VS ALBIE</strong> <em>A following bonito commits on acceleration more readily than an albie. Burn past a bonito follow; slow down on an albie follow.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-01 | CH-FNE | B500a,B2401 | R620 | ST.P | |</p>
+<h3 id="s4-2">AB-02 · Albies on Micro Bait: Why Everything in Your Box Is Too Big</h3>
+<p>Micro-bait lock means you can see individual baitfish, but they are plainly smaller or thinner than a normal spinning lure. Match the silhouette, fish the edge or just below it, and use the popper-and-fly only when the tiny baitfish, not a krill cloud, are confirmed.</p>
+<p><em>Salty Cape Universal Challenge · CH-MIC - Micro-Bait Lock</em></p>
+<h4 id="s4-2-1">Capt. Mike: How I Fish It, Casting to Feeds, No Bites</h4>
+<p><strong>Challenge:</strong> Busting everywhere, getting good casts but they will not even look at it.</p>
+<p><strong>Salty Cape System Questions to Ask</strong></p>
+<p>• <strong>Observational Factor:</strong> How much bait is there? Are they feeding in a small, defined pod or spread over a wide area?</p>
+<p>• <strong>Observational Factor:</strong> How would you describe their feeding behavior? Are they crashing, spraying, sipping, or just swirling?</p>
+<p>• <strong>Gear Factor:</strong> Am I truly matching the hatch? Am I using the right size, color, and profile for the bait they are on?</p>
+<p><strong>What's Likely Going On</strong></p>
+<p>In this common and frustrating scenario, several factors are usually happening at once, and the last one is often your lure choice. Albies are visual, selective, and highly sensitive to pressure. When they are up and not eating, it is almost always a combination of the following:</p>
+<p><strong>a. True Micro Baitfish</strong></p>
+<p>The forage is made of individual anchovies, silversides, glass minnows, or juvenile sand eels that you can see flash, spray, or separate from the school. The problem is physical scale and silhouette.</p>
+<p><strong>b. Density Can Compound It</strong></p>
+<p>A dense cloud of tiny bait can also hide the lure, but density is a second problem. When the bait is wall-to-wall, borrow the edge and exit-lane logic from Too Much Bait rather than calling the whole scene micro bait.</p>
+<p><strong>c. Krill Is a Different Problem</strong></p>
+<p>Krill does not show as individual baitfish. Look for diffuse fine specks or a rust-to-pink cast, multi-species sipping, and birds pecking rather than chasing sprays. That is AB-07, not this entry.</p>
+<p><strong>Actions You Can Take</strong></p>
+<p>1. <strong>Downsize your leader and go as long as possible.</strong></p>
+<p>Sometimes I will even fish an entire spool of fluoro or mono hybrid. I have always preferred Yo-Zuri Hybrid 12 lb for this because it casts the best. This is a largemouth bass pro move and it's amazing for albies. I am not sure if they see the knot or the running line, but either way I know it works. You lose casting distance, but in this context, who cares.</p>
+<p>2. <strong>Cast adjacent to the school and look for albies that have lost their way from the feed.</strong></p>
+<p><strong>Two ways to go here:</strong></p>
+<p>a) Match the hatch with the tiniest lures like the 0.5 oz Hogy Heavy Minnow, 3/8 oz Epoxy Jig, or 3/8 oz Peanut Jig and focus on one singling you out as an easy "leftover" meal.</p>
+<p>b) Go big with a 1.25 oz Epoxy Jig or Surface Eraser to get noticed and stand out for a reaction strike.</p>
+<p>3. <strong>Fish under the feed.</strong> Same idea as above. Sometimes a second set of fish will stay under, feeding on the aftermath of injured bait.</p>
+<p>4. <strong>Blind cast noisy lures like the Hogy Micro Chug Popper or Hogy Surface Eraser and look for stragglers.</strong></p>
+<p>Even after the main feed fades, single fish often hang in the same area waiting for leftovers.</p>
+<p><strong>Capt. Mike's Note</strong></p>
+<p><em>When albies will not eat, it almost always comes down to understanding their rhythm, not forcing yours. They are not ignoring you out of stubbornness, they are just locked into a system of bait, current, and light that you have not quite matched yet. Every adjustment you make, whether it is a smaller lure, a quieter approach, or a longer leader, moves you closer to that rhythm.</em></p>
+<p><em>It is easy to chase chaos and feel like you are missing the bite, but most of the time the answer is patience and observation. Watch the direction of the feed, how the bait moves, and how the fish interact with it. The goal is not to make them eat, it is to become part of the pattern they already trust. When you do, even the toughest albie feeds open up.</em></p>
+<p><strong><em>Related entries:</em></strong> <em>entries 2, 4, and 5.</em></p>
+<h4 id="s4-2-2">The Salty Cape System Fix</h4>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: B500a - Open Water Breaking Fish, Classic Approach · Gear: EPO.P - Epoxy Jig 5/8 oz · Retrieve: burn through the feed</em></p>
+<p><strong>The tell:</strong> Individual baitfish are visible, but they are under roughly two inches or much thinner than the smallest normal offering. You see pin sprays, tiny flashes, or distinct minnows, not diffuse rust-colored dust and broad multi-species sipping. If the lure is close in size and fish inspect it, use Hyper-Selective; if the lure disappears in a wall of bait, use Too Much Bait.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li><strong>Match silhouette first:</strong> the slimmest practical lure or fly that still reaches the lane. Do not confuse lighter with smaller.</li>
+<li>Fish the outside edge, down-current exit, or a few feet below the bait where separated individuals fall out.</li>
+<li><strong>Use the popper-and-fly only as a controlled tiny-bait test.</strong> If the water shows diffuse krill signs rather than individual baitfish, stop forcing this entry and move to Krill Lock.</li></ul>
+<p><strong>Why it works:</strong> The lure is physically oversized, so the best spinning-gear advantage is not a perfect match; it is a believable silhouette placed where a predator expects an isolated bait. Micro bait is a size problem. Too much bait is a density problem. Krill is a different forage regime.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>Staying with the cast.</em></strong> B500a - Open Water Breaking Fish, Classic Approach, smallest epoxy, slow, just under the film, outside the cloud.</p>
+<p><strong><em>The real match.</em></strong> CGP.P - Classic Popper 3.5" with PTFLY.P - Protail Fly trailing eighteen inches behind. The popper brings them in, the fly is the only true imitation of a one-inch anchovy on spinning gear.</p>
+<p><strong><em>Dropping to them.</em></strong> B2402 - Open Water, Tactical Drifting Active Schools (Jig). Same small jig counted down under the cloud where the pickers hold.</p>
+<p><strong>Adjustments by Baitfish:</strong></p>
+<p><strong>Bay anchovies:</strong> Amber and Shrimp. A small Surface Eraser slid under the film when the jig is refused. The bite comes after the chaos, not during it.</p>
+<p><strong>Juvenile silversides:</strong> Silver and Glow Bone, slim, smooth, no rod work.</p>
+<p><strong>The out:</strong> If a true tiny-bait match, the edge, and the layer below all fail, check the diagnostic again. Diffuse sipping and fine rust-colored material means krill; a close-sized lure drawing inspections means hyper-selective fish; a wall of visible bait means density.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: CGP.P - Classic Popper 3.5" + PTFLY.P - Protail Fly</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>3.5" popper, fly 18" behind</td></tr>
+<tr><td><strong>Color</strong></td><td>Bone popper, anchovy or silverside fly</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R1500 - Pop-Fly</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The one rig in the crate that actually matches a one-inch bait. Pop softly, pause, let the fly hang. The eat is on the hang.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Micro bait is tiny fish you can see. Krill is a cloud you cannot truly match. Too much bait is a density problem.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<table>
+<thead><tr><th><strong>BONITO VS ALBIE</strong> <em>Bonito tolerate a slightly larger profile on micro bait than albies. If a bonito is in the mix, the 3/8 epoxy may still get eaten when the albies have refused it.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-02 | CH-MIC | B500a,B2402 | R1500 | CGP.P | | AB-02,AB-04,AB-05</p>
+<h3 id="s4-3">AB-03 · Hyper-Selective Albies: Right Size, Wrong Silhouette or Behavior</h3>
+<p>Hyper-selective fish are already looking at a close-sized lure. Refine the silhouette, leader, entry, or behavior instead of simply shrinking again; the goal is a bait that matches the school, then falls out of formation.</p>
+<p><em>Salty Cape Universal Challenge · CH-HSL - Hyper-Selective on Tiny Bait</em></p>
+<h4 id="s4-3-1">Capt. Mike: How I Fish It, Small Pods Within Range but Won't Eat</h4>
+<p><strong>Challenge:</strong> You're finding small, reachable pods, sometimes singles, doubles, or tight clusters, popping up just long enough for a shot. You're making good casts, you're in range, but they either ignore the lure or sound instantly after it lands.</p>
+<p><strong>Salty Cape System Questions to Ask</strong></p>
+<p>• <strong>Observational Factor:</strong> How big are the pods, and how long are they staying up? Are they holding direction or popping sporadically?</p>
+<p>• <strong>Observational Factor:</strong> What's the bait size and density? Are they on scattered anchovies, tight silverside balls, or micro glass minnows?</p>
+<p>• <strong>Approach Factor:</strong> How are you positioning the boat? Are you drifting into the feed, or are you sliding too close under power?</p>
+<p>• <strong>Gear Factor:</strong> Are you truly matching the hatch, both in size and behavior, or are your lures too aggressive for calm, isolated fish?</p>
+<p><strong>What's Likely Going On</strong></p>
+<p>In this setup, the fish are usually <strong>highly visual, lightly pressured, and not competing.</strong> They can see everything, your line, your cast, your boat, and even your retrieve rhythm. Unlike big frenzies where chaos hides mistakes, small pods give them time to study and react.</p>
+<p><strong>a. Low Competition Feeding</strong></p>
+<p>In small pods, there's no urgency. Each fish is picking through bait casually, not racing others for food. They'll swipe and ignore nine out of ten baits.</p>
+<p><strong>b. Tiny or Clear Bait</strong></p>
+<p>They're often on glass minnows, bay anchovies, or micro rain bait that looks like glints of light more than fish. Anything larger stands out as wrong.</p>
+<p><strong>c. Boat Pressure and Presentation Angle</strong></p>
+<p>Even a slow approach or small wake can turn a cooperative pod into ghosts. Albies hate prop noise and surface slap, especially in calm water.</p>
+<p><strong>Actions You Can Take</strong></p>
+<p>1. <strong>Go Stealth Mode</strong></p>
+<p>Approach from upwind or uptide, throttle back early, and let the boat glide. Kill the motor 200 feet out if possible and drift into range. Every ripple and RPM matters in calm water.</p>
+<p>2. Refine the Match</p>
+<p>Keep the lure in the same size neighborhood and refine what the fish can inspect: slimmer profile, less hardware, longer or lighter leader, quieter entry, and less exaggerated action. If your offering is plainly larger than the bait, that is Micro-Bait Lock, not hyper-selectivity.</p>
+<p>3. <strong>Change Your Retrieve</strong></p>
+<p>Aggressive lures in this scenario often spook fish. Try a <strong>slow twitch-pause</strong> retrieve or a <strong>steady, thin-line swing</strong> across the bait lane. Let the lure act like a single wounded bait, not a fleeing one.</p>
+<p>4. <strong>Cast Ahead, Not At</strong></p>
+<p>Don't throw into the pod. Lead them 20--30 feet in the direction they're traveling, and let the lure enter their strike zone naturally. Albies rarely turn to chase in this mood, you need to intercept their glide path.</p>
+<p>5. <strong>Stay Put and Let Them Cycle</strong></p>
+<p>These pods often rotate through the same water every few minutes. Resist the urge to chase. Stay quiet, drift the lane, and be ready. The second pass is often your best shot.</p>
+<p>6. <strong>Try a Subsurface Fallback</strong></p>
+<p>If surface bites refuse, drop a lure just under the action. Countdown a <strong>Peanut Jig</strong> or <strong>Heavy Minnow</strong> five to ten seconds and swim it through where they were feeding. Albies often slide just below the visible pod once pressured.</p>
+<p>7. <strong>If All Else Fails, Fish the Edges After They Leave</strong></p>
+<p>Once they sound, wait 60 seconds and cast wide where the slick fades. Singles and doubles often hang just outside the pod feeding on injured bait or loose scales.</p>
+<p><strong>Capt. Mike's Note</strong></p>
+<p><em>Small pods are the hardest, not because they're impossible, but because every mistake is visible. These are sight-feeding albies working in calm, clear conditions, where your timing, angle, and subtlety matter more than lure type. The goal is to</em> <strong><em>fish quieter, not harder.</em></strong></p>
+<p><em>When I'm in this situation, I remind myself to slow everything down, retrieve, movement, decision-making. Albies reward patience. If you stay in their lane and think like the bait, they will eventually make the mistake.</em></p>
+<p><strong><em>Related entries:</em></strong> <em>entries 3 and 22.</em></p>
+<h4 id="s4-3-2">The Salty Cape System Fix</h4>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: B500a - Open Water Breaking Fish, Classic Approach · Gear: a 3 to 5 inch profile · Retrieve: standard speed, getting refused</em></p>
+<p><strong>The tell:</strong> The offered size is already close to the visible bait, but fish repeatedly inspect, track, or turn away. The failure is silhouette, hardware, leader, entry, or behavior. If the lure is obviously oversized, use Micro-Bait Lock; if it disappears in a dense mass, use Too Much Bait.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li><strong>Refine before shrinking:</strong> go slimmer, reduce hardware flash, and make the entry quieter while keeping enough weight to reach the lane.</li>
+<li>Lengthen or lighten the leader only when clear water and repeated inspection make it a real variable.</li>
+<li>Match the school, then fall out of formation: a controlled glide, brief sink, or one speed change after the lure enters the lane.</li></ul>
+<p><strong>Why it works:</strong> These fish are not filtering an impossible-size food cloud. They are comparing a believable offering with hundreds of nearly identical baits. The conversion comes from removing the one detail that breaks the pattern, then presenting the lure as the weak individual.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>Staying with the cast.</em></strong> B500a - Open Water Breaking Fish, Classic Approach. Skinny match delivered just outside the school.</p>
+<p><strong><em>Finesse from distance.</em></strong> B2401 - Open Water, Tactical Drifting Active Schools (Cast). The drift gets you close without the motor.</p>
+<p><strong>Adjustments by Baitfish:</strong></p>
+<p><strong>Silversides:</strong> downsize profile before weight. Slightly oversized is fully invisible.</p>
+<p><strong>Small squid:</strong> the exception. Go wider, not slimmer, and run the color ladder Amber to Pink.</p>
+<p><strong>The out:</strong> If the lure is close in size and three controlled behavior tests, a cleaner entry, and a reasonable leader change produce no inspection or contact, reassess the lane or bait. Do not keep shrinking until the lure no longer reaches the fish.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: H7.P - Hogy Original 7"</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>7", unweighted on a 4/0 Soft Circle</td></tr>
+<tr><td><strong>Color</strong></td><td>Bone</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R1601 - Twitch and Quiver</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The finesse step-down that does not look like a jig. Light rig, long cast, glide below the school with barely a twitch. The soft-bodied straggler when every metal has been inspected and refused.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Close size, cleaner silhouette, quieter entry, one behavior change at a time.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-03 | CH-HSL | B500a,B2401 | R1601 | H7.P | | AB-03,AB-22</p>
+<h3 id="s4-4">AB-04 · Too Much Bait: Why Your Lure Vanishes in the Albie Blitz</h3>
+<p>Too much bait is a density problem, not automatically a small-bait problem. Work the perimeter, down-current exit, or layer below the mass, and make your lure the separated bait rather than one more item in the middle.</p>
+<p><em>Salty Cape Universal Challenge · CH-TMB - Too Much Bait / Decision Paralysis</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: B500c - Open Water Breaking Fish, Run and Gun · Gear: topwater or epoxy cast into the center · Retrieve: same speed as the healthy bait</em></p>
+<p><strong>The tell:</strong> A dense bait mass fills the lane and your lure disappears in it. The bait can be tiny or large; the defining clue is volume. You get little or no inspection in the core because the fish are feeding on the mass, not comparing one offering.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li>Start on the outside edge or leading corner where predators peel off to isolate bait; do not make the center your automatic first cast.</li>
+<li>Run the down-current exit where stunned or separated bait leaves the mass.</li>
+<li>If the surface edge is blank, make a calibrated drop below the school and fish the falling leftovers before changing lure categories.</li></ul>
+<p><strong>Why it works:</strong> In the core, your lure competes with thousands of real baits. On an edge, exit, or lower layer it becomes the one separated target the fish is already trying to isolate. Position solves the density problem before color or leader does.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>Staying with the cast.</em></strong> B500a - Open Water Breaking Fish, Classic Approach. Cast long, bring the lure across the edge of the ball.</p>
+<p><strong><em>The contrast play.</em></strong> When you cannot match size, stand out slightly. CGSPL.P - Surface Eraser 4" in Pink across the perimeter.</p>
+<p><strong><em>Dropping to them.</em></strong> B2402 - Open Water, Tactical Drifting Active Schools (Jig). The epoxy under the ball where the pickers hold.</p>
+<p><strong>Adjustments by Baitfish:</strong></p>
+<p><strong>Peanut bunker:</strong> BJH.P - Peanut Jig 5/8 oz burned just off the edge. Tight profile, tight lane.</p>
+<p><strong>Silversides:</strong> long casts, soft landings, edges only. The landing matters more than the color.</p>
+<p><strong>The out:</strong> After two clean edge angles and one layer-below pass with confirmed fish still present, reassess whether this is actually density, micro bait, or a lane problem. Do not leave solely because the center did not convert.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: BJH.P - Peanut Jig</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>5/8 oz</td></tr>
+<tr><td><strong>Color</strong></td><td>Peanut Bunker</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R401 - Surface Burn</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The edge lure. Short, flat, wide body that flutters hard on the drop and sinks slower than anything its weight. Burn it off the perimeter, kill it as it exits the cloud. Crushed on the drop as often as on the retrieve.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>If you are chasing the bait you are chasing the fish. Get to the edge and hold your ground.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<table>
+<thead><tr><th><strong>BONITO VS ALBIE</strong> <em>Bonito work the edges of a ball by nature. If you are getting bonito on the perimeter and no albies, you are in the right place; the albies will come out to you.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-04 | CH-TMB | B500c,B500a,B2402 | R401 | BJH.P | |</p>
+<h3 id="s4-5">AB-05 · Right Size, Wrong Tone: When the Color Is the Refusal</h3>
+<p>Use color only after profile, depth, lane, leader, and retrieve are already producing clean inspections. Hold every other variable constant for two presentations, then compare the same lure in the opposite tone family.</p>
+<p><em>Salty Cape Universal Challenge · CH-PKD - Predator Keyed on Different Bait Than Visible</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: B500a - Open Water Breaking Fish, Classic Approach · Gear: right profile, wrong color family · Retrieve: correct</em></p>
+<p><strong>The tell:</strong> The same correctly sized lure reaches the same lane at the same depth and speed, and fish repeatedly inspect or turn away. Only then is tone a useful controlled variable. A follow that changes with angle or speed is not a color diagnosis.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li><strong>Lock the test:</strong> same lure, same size, same cast angle, same depth, same retrieve, two clean presentations.</li>
+<li>Change only the tone family, warm/amber/pink versus cool/silver/olive/bone, and repeat the same presentation.</li>
+<li><strong>If neither tone changes the response, stop changing colors.</strong> Reopen profile, behavior, leader, or the possibility of hidden bait.</li></ul>
+<p><strong>Why it works:</strong> Color can matter, but it is easy to blame because it is easy to change. A controlled A/B test makes color useful evidence instead of another lure-box guess.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>Read it first.</em></strong> Birds working low with head-down dips mean the small bait is the real one. Confirm before you change anything.</p>
+<p><strong><em>Staying with the cast.</em></strong> B500a - Open Water Breaking Fish, Classic Approach. Same lure, opposite tone family.</p>
+<p><strong>Adjustments by Baitfish:</strong></p>
+<p><strong>Sand eels:</strong> Olive, tan, sand. Sand eels do not flash; they blend.</p>
+<p><strong>Small squid:</strong> the widest latitude of any bait: Amber, Pink, Bone Bubble. Squid days forgive color, they punish slow.</p>
+<p><strong>The out:</strong> If both tone families are refused at the right profile, color was never the problem. Go back to the Refusal Checklist at leader.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: EPO.P - Epoxy Jig</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>3/8 oz</td></tr>
+<tr><td><strong>Color</strong></td><td>Amber (warm bait) or Olive (cool bait)</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R900 - Steady Wobble</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The same jig in two tone families is the fastest color test in the crate. One cast each, one variable changed.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Color is the last controlled test: same lure, same lane, opposite tone family.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-05 | CH-PKD | B500a | R900 | EPO.P | |</p>
+<h3 id="s4-6">AB-06 · Short Strikes and Missed Hits: Albies Swatting But Not Connecting</h3>
+<p>A miss is not one diagnosis. A boil behind the lure, a tail tap, a brief load, and a crossing swipe each call for a different change. Keep the retrieve alive until the rod loads, then alter only speed, angle, profile, or hook exposure based on what you saw.</p>
+<p><em>Salty Cape Universal Challenge · CH-SSK - Short Strikes / Missed Hits (proposed code)</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: B500a - Open Water Breaking Fish, Classic Approach · Gear: a slim metal on a small inline single · Retrieve: moderate</em></p>
+<p><strong>The tell:</strong> You are getting attention without a sustained load: a boil behind the lure, a swipe across it, a tail tap, or brief weight that vanishes. Separate a presentation miss from a hook or drag failure before changing speed.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li><strong>Boil or tracking miss:</strong> keep the lure moving and test one speed change while holding angle and profile constant.</li>
+<li>Crossing swipe or repeated miss from the side: align the retrieve more closely with the travel lane or change the cast angle.</li>
+<li>Tail taps call for one size step down or better rear-hook exposure; brief weight followed by loss calls for a sharp-point and drag check, not a faster retrieve.</li></ul>
+<p><strong>Why it works:</strong> Albies can miss because the lure is moving at the wrong relative speed, crossing the lane awkwardly, presenting too much tail behind the hook, or failing after contact. Reading the geometry prevents one generic fix from making the wrong problem worse.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>Staying with the cast.</em></strong> B500a - Open Water Breaking Fish, Classic Approach. Lead the lane, retrieve with the travel direction.</p>
+<p><strong><em>The rigging.</em></strong> Use a sticky-sharp rear inline single with clean exposure. Keep fishing through the boil and drive nothing until the rod loads.</p>
+<p><strong>Adjustments by Baitfish:</strong></p>
+<p><strong>Small squid:</strong> reaction retrieves, faster than you think. Squid dart. Go wider and faster.</p>
+<p><strong>The out:</strong> If angle, one speed test, and one profile step all produce the same clean miss, inspect hook point and leader, then reassess whether the fish are on micro bait. Do not keep accelerating on assumption alone.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: CGCHUG.P - Micro Chug Popper</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>3.5"</td></tr>
+<tr><td><strong>Color</strong></td><td>Amber</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R200 - Slow and Low / Chug, worked fast</td></tr>
+<tr><td><strong>Why this one</strong></td><td>A small popper worked fast gives a short-striking fish a target it can commit to: noise, a wake to track, and a trailing flag on the single. The squid-day closer.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Read the miss. Keep it moving, wait for weight, then change one dial.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<table>
+<thead><tr><th><strong>BONITO VS ALBIE</strong> <em>Bonito short-strike less than albies. If every swat is an albie, speed up. If bonito are swatting too, the size is wrong.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-06 | CH-SSK | B500a | R200 | CGCHUG.P | |</p>
+<h3 id="s4-7">AB-07 · Krill Lock: When Everything Is Feeding and Nothing Will Eat</h3>
+<p>Krill lock is a diffuse, low-percentage spinning situation, not simply very small bait. Confirm fine rust-to-pink material, broad multi-species sipping, and birds pecking without individual bait sprays; make two or three controlled fly-scale attempts, then wait for the feed to change or leave it.</p>
+<p><em>Salty Cape Universal Challenge · CH-KRL - Krill Lock (Multi-Species)</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: rotating the box through a krill bloom · Gear: everything tried · Retrieve: everything refused</em></p>
+<p><strong>The tell:</strong> Diffuse fine specks or a rust-to-pink cast in the water, broad multi-species sipping, and birds pecking or dipping without chasing individual bait sprays. You cannot identify separate minnows. Visible anchovies, silversides, or glass minnows belong in Micro-Bait Lock instead.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li>Confirm the forage before surrendering the box: diffuse material and sipping, not pin sprays or individual flashes.</li>
+<li>Make two or three controlled attempts with the smallest fly-scale presentation through a lane between feeding pods, not repeated blind casts into the middle.</li>
+<li><strong>With no inspection or contact, stop forcing it.</strong> Fish the edge where normal bait may mix in, wait for the feed to change, or switch programs.</li></ul>
+<p><strong>Why it works:</strong> Krill can be far smaller and less fishlike than anything practical on conventional spinning gear. The useful skill is recognizing the regime early, making a disciplined low-percentage test, and protecting the rest of the tide from an endless lure rotation.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>The real match.</em></strong> CGP.P - Classic Popper 3.5" and PTFLY.P - Protail Fly. The trailing fly is the closest fly-scale spinning presentation in the crate, but it remains a low-percentage krill test.</p>
+<p><strong><em>The patience play.</em></strong> Fish the edges of the bloom where normal bait still gets eaten. Document where, when, and water temp.</p>
+<p><strong>The out:</strong> After two or three clean fly-scale drifts with no response, treat the spinning opportunity as closed until normal bait enters the system. Move to another concentration, a fly rod, or a different target.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: CGP.P - Classic Popper 3.5" + PTFLY.P - Protail Fly</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>3.5" popper, fly 18" behind</td></tr>
+<tr><td><strong>Color</strong></td><td>Pink popper, pink or shrimp fly</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R1500 - Pop-Fly</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The closest fly-scale spinning presentation in the crate. Pop, pause, and let the fly drift through the bloom edge; treat it as a low-percentage test, then change programs when it gets no inspection.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Confirm krill, make a few real fly-scale attempts, then protect the tide and move on.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-07 | CH-KRL | | R1500 | CGP.P | |</p>
+<h2 id="s5">Situational Category 2: Always Behind Them (Position and Lane)</h2>
+<h3 id="s5-1">AB-08 · Always Late to the Blitz? Stop Chasing the Last Splash</h3>
+<p>Chasing the last splash keeps you behind the fish. Watch two cycles, slide ahead of the direction, shut down, and reach the lane with a 2 oz Heavy Minnow.</p>
+<p><em>Salty Cape Universal Challenge · CH-AOR - Activity Just Out of Range</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: B500c - Open Water Breaking Fish, Run and Gun · Gear: whatever was tied on · Retrieve: none, you never get a cast off</em></p>
+<p><strong>The tell:</strong> Fish up, you run to them, they are down before you arrive. Repeat. Horizontal slashes reappearing down-lane. Birds pacing with direction. You cast to where the fish were and arrive as they reset.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li><strong>Watch two complete feed cycles without moving.</strong> Drop a waypoint on the first show and another on the second.</li>
+<li>If the two points continue the same bearing, set ahead by roughly the distance between shows and shut down outside the lane.</li>
+<li>Make the first cast across the predicted arrival line before the fish appear. If two more cycles fail to repeat the bearing, stop calling it directional and move to Scattered Pods.</li></ul>
+<p><strong>Why it works:</strong> Directional Ram: bait is traveling in a lane and albies pace through it from behind, slash, reset down-current, repeat. If you are casting to where the fish are you are always behind them. Cast to where they will be.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>The intercept.</em></strong> B500 - Open Water Breaking Fish, Classic Intercept. Use the waypoint bearing to set ahead, then drift parallel to the line. If the boat crosses the line, reset outside it rather than curving back through the feed.</p>
+<p><strong><em>The reach.</em></strong> When the lane is 80 to 100 yards off and you cannot close without spooking, throw distance. HM.P - Heavy Minnow 2 oz reaches the lane from outside the pressure zone.</p>
+<p><strong><em>The discipline.</em></strong> Do not restart the engine between cycles. The cycle is alive; hold your position.</p>
+<p><strong>Adjustments by Baitfish:</strong></p>
+<p><strong>Sand eel corridors:</strong> travel fast and far. Set up 80 to 150 yards ahead, not 40.</p>
+<p><strong>Anchovy cycles:</strong> are tight. Cast to where they will be in five seconds, not where they are.</p>
+<p><strong>The out:</strong> If you cannot establish a direction after two cycles, the feed is scattered, not directional. Go to Scattered Pods.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: HM.P - Heavy Minnow</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>2 oz</td></tr>
+<tr><td><strong>Color</strong></td><td>Silver</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R900 - Steady Wobble</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The distance lure. Casts a mile, swims on a steady wobble, and lets you fish the lane from far enough away that the boat is not part of the problem. When being ahead of the fish means being far from the fish, this is the reach.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Watch two cycles. Get ahead. Shut down. The fish come to the boat that is already there.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<table>
+<thead><tr><th><strong>BONITO VS ALBIE</strong> <em>Bonito lanes are tighter and more repeatable than albie lanes. A bonito feed that keeps resetting at the same corner is a set-up-and-wait, not a chase.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-08 | CH-AOR | B500c,B500 | R900 | HM.P | |</p>
+<h3 id="s5-2">AB-09 · One Good Pass Then Nothing? Your Drift Is Crossing the Lane</h3>
+<p>One good pass then silence means your drift is crossing the lane, not riding it. Reset up-drift, correct the angle to parallel, and call fish with a Micro Chug Popper until the drift is right.</p>
+<p><em>Salty Cape Universal Challenge · No Universal Challenge code yet</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: B2401 - Open Water, Tactical Drifting Active Schools (Cast) · Gear: correct · Retrieve: correct</em></p>
+<p><strong>The tell:</strong> Eats early in the drift, then silence. The feed is still going, just not where you are. Your drift angle is cutting across the lane: the first pass intercepts, then you are outside it.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li>Mark the first bite or clean intercept, then compare the fish lane with the boat track on the plotter.</li>
+<li>Reset well up-drift and shift the starting point sideways until the projected boat track runs parallel to the lane instead of crossing it.</li>
+<li><strong>Make one full no-correction drift.</strong> If you leave the lane, reset outside it; do not arc back through the bait with throttle.</li></ul>
+<p><strong>Why it works:</strong> A lane is a line. A drift that crosses it at an angle spends a few seconds inside and the rest of the pass outside. A drift that rides it stays in the strike zone the whole way.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>The long drift.</em></strong> B2401 - Open Water, Tactical Drifting Active Schools (Cast). 150 to 300 yards of setup to get the angle right. Lowest impact, highest patience.</p>
+<p><strong><em>The short drift.</em></strong> When the lane is pinned to structure, a shorter drift with a tighter start position. Reset and repeat; the lane does not move.</p>
+<p><strong>The out:</strong> If two truly parallel drifts no longer intersect fish or bait, the lane shifted. Re-mark the current bait position before repeating the old track.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: CGCHUG.P - Micro Chug Popper</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>3.5"</td></tr>
+<tr><td><strong>Color</strong></td><td>Bone</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R200 - Slow and Low / Chug</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The lane-caller. When your drift is slightly off the line, a small popper pulls fish across to you and tells you which side of the lane you are on. Fix the drift, then switch to the match.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Parallel, not across. Reset from farther out than feels necessary.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-09 | none | B2401 | R200 | CGCHUG.P | |</p>
+<h3 id="s5-3">AB-10 · Ones and Twos: Sparse, Pressured Albies With No Rhythm</h3>
+<p>Ones and twos is sparse, pressured picking with no rhythm. Sit with the direction, downsize, blind-cast a 1.25 oz Heavy Minnow, and do not run and gun.</p>
+<p><em>Salty Cape Universal Challenge · CH-GHC - Ghost Pops / One or Two Random Shows (proposed code)</em></p>
+<h4 id="s5-3-1">Capt. Mike: How I Fish It, Rolling Singles and Intermittent Shows</h4>
+<p><strong>Challenge:</strong> Albies are rolling in singles and pairs across a wide area, showing every few seconds but not breaking hard. They look relaxed, spread out, and feed sporadically. You can reach them easily, but they will not commit to the lure.</p>
+<p><strong>Salty Cape System Questions to Ask</strong></p>
+<p>• <strong>Observational Factor:</strong> How big are the pods, and how long are they staying up? Are they holding a lane, or popping randomly across the surface?</p>
+<p>• <strong>Observational Factor:</strong> What is the bait situation? Is it concentrated or loose? Can you identify the forage type and size?</p>
+<p>• <strong>Environmental Factor:</strong> What is the current doing, and how does it interact with the wind? Is it just starting to move or slowing to slack? Is wind-with-current or crosswind changing how bait and slicks line up?</p>
+<p>• <strong>Gear Factor:</strong> Am I matching the hatch and fishing subtle enough for calm, clear conditions?</p>
+<p><strong>What's Likely Going On</strong></p>
+<p>This is the <strong>tide transition window</strong>, the moment before current picks up or just after it slows. The bait relaxes, the water flattens, and the fish lose their urgency. Albies are still around, but they're no longer in competitive feeding mode.</p>
+<p><strong>a. Low Current and Dispersed Bait</strong></p>
+<p>Without strong flow, bait spreads out and loses the tight structure that drives blitzes. The fish are still present but are cruising loosely, picking here and there.</p>
+<p><strong>b. Neutral Feeding Behavior</strong></p>
+<p>The fish are rolling, not striking. They are digesting, repositioning, or casually picking at micro bait while waiting for the next current pulse.</p>
+<p><strong>c. Clear, Calm Conditions</strong></p>
+<p>Flat water and high visibility make albies extremely wary. They can see the boat, your line, and even the surface disturbance from a cast.</p>
+<p><strong>Actions You Can Take</strong></p>
+<p>1. <strong>Settle In and Wait for the Tide</strong></p>
+<p>You are in the right zone, it is just the wrong rhythm. Stay put and watch. When the current starts to build again, these same fish often erupt in the same lanes.</p>
+<p>2. <strong>Switch to a Slow, Subtle Presentation</strong></p>
+<p>Use soft, quiet baits and slow retrieves. Cast <strong>Hogy Slow Tails</strong>, <strong>3/8 oz Epoxy Jigs</strong>, or <strong>Peanut Jigs</strong> and swim them just under the surface. Keep the action minimal and steady.</p>
+<p>3. <strong>Fish the Slicks and Subtle Seams</strong></p>
+<p>Even during slack, there are faint slicks and light seams that act as travel lanes. Drift across these and cast ahead of rolling fish. Subtle positioning often outperforms chasing.</p>
+<p>4. <strong>Lighten and Lengthen Your Leader</strong></p>
+<p>Drop to <strong>12--15 lb fluorocarbon</strong>, as long as you can comfortably cast. In clear water, leader visibility can make or break the bite.</p>
+<p>5. <strong>Blind Cast with Large, Noisy Lures</strong></p>
+<p>When the surface goes glassy and the fish are just showing, throw something that makes them notice. Blind cast <strong>Hogy Surface Erasers</strong>, <strong>Micro Chugs</strong>, or <strong>Classic Popper</strong> along the slick edges and open lanes. The sound and commotion can pull curious albies up from below or trigger a reaction strike from fish that are simply cruising. Make wide, quartering casts and cover water, sometimes a single noisy cast changes the mood of a quiet flat.</p>
+<p>6. <strong>Avoid Running and Gunning</strong></p>
+<p>You cannot chase rollers. Glide into the zone quietly and drift. Singles and pairs often circle back through the same patch of water every few minutes if not spooked.</p>
+<p>7. <strong>Try the Subsurface Layer</strong></p>
+<p>Countdown a <strong>Heavy Minnow</strong> or <strong>Slow Tail</strong> for a few seconds before retrieving. Many rollers are cruising just beneath the surface, picking off loose bait.</p>
+<p>8. <strong>Capitalize on the First Push of Tide</strong></p>
+<p>As soon as the water starts to move again, be ready with a faster lure like a <strong>1 oz Epoxy Jig</strong> or <strong>Surface Eraser</strong>. That first burst of current is often the ignition moment that changes everything.</p>
+<p><strong>Capt. Mike's Note</strong></p>
+<p><em>Rolling albies are the calm before the storm. It feels like nothing is happening, but the stage is being set for the next feed. The key is to slow down, observe, and stay connected to the zone. The biggest mistake anglers make is leaving early or chasing random swirls.</em></p>
+<p><em>When the tide and wind realign, these same singles will group up and start chewing again. Your job is to already be there, quiet, ready, and in rhythm with the water.</em></p>
+<p><strong><em>Related entries:</em></strong> <em>entries 10, 11, and 14.</em></p>
+<h4 id="s5-3-2">The Salty Cape System Fix</h4>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: B500c - Open Water Breaking Fish, Run and Gun · Gear: correct · Retrieve: correct, you just never get set</em></p>
+<p><strong>The tell:</strong> One or two fish pop, then sink immediately. Wide gaps between feeds. No repetition you can set up on. You chase each blowup, burn fuel, and catch nothing.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li><strong>Mark every show for several minutes.</strong> Three or more points forming a line give you a drift; points clustering without a line give you a center to hold quietly.</li>
+<li>If the marks show no line, stop chasing individual rollers. Fan-cast the cluster from one long drift.</li>
+<li>Downsize only after the boat is settled and the lane or cluster is defined; otherwise you are changing lure to solve a positioning problem.</li></ul>
+<p><strong>Why it works:</strong> Ones and twos can be sparse feeding, pressure, or a tide transition. The waypoint pattern tells you whether there is a hidden travel line or only a loose concentration. Position follows that evidence; patience replaces throttle.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>The sit.</em></strong> B2401 - Open Water, Tactical Drifting Active Schools (Cast). Long drift through the zone where the pops have been, motor off.</p>
+<p><strong><em>The reach.</em></strong> HM.P - Heavy Minnow 1.25 oz for the pop that shows 70 yards off. Long cast, let it sink a count, steady retrieve back through.</p>
+<p><strong><em>The patience play.</em></strong> Blind cast the lane between pops. A sparse fish that has not shown is still there.</p>
+<p><strong>The out:</strong> If forty minutes of sitting produces two pops and no eats, the fish are spread too thin. Move to a structural anchor (a point, an outflow, a contour) where sparse fish concentrate.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: HM.P - Heavy Minnow</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>1.25 oz</td></tr>
+<tr><td><strong>Color</strong></td><td>Olive</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R800 - Reel-Reel-Reel-Pause</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The blind-cast lure. Reaches the pop that shows far off, and the pause sells a single baitfish falling behind between picks. When there is no feed to match, this is what you throw at nothing and get bit.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Ones and twos is a sitting game. The boat that moves the least catches the most.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-10 | CH-GHC | B500c,B2401 | R800 | HM.P | | AB-10,AB-11,AB-14</p>
+<h2 id="s6">Situational Category 3: The Feed Will Not Stay Up</h2>
+<h3 id="s6-1">AB-11 · Albies Blowing Up Once and Gone? They Are Feeding Under the Surface</h3>
+<p>A subtle roll or one brief blowup can be the top of a subsurface feed. Use sonar and a calibrated countdown to the marked layer, then swim the 5/8 Epoxy Jig through the lane instead of waiting for a bigger surface show.</p>
+<p><em>Salty Cape Universal Challenge · CH-DPS - Depth System / Surface-Empty</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: B500a - Open Water Breaking Fish, Classic Approach · Gear: topwater or surface burn · Retrieve: high and fast</em></p>
+<p><strong>The tell:</strong> Subtle pushes, an occasional roll, or one brief eruption with bait and marks still below. Birds may hover or dip without a sustained surface chase. The key is evidence of a working layer beneath the film, not a fixed three-to-eight-foot assumption.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li><strong>Drop immediately.</strong> Do not wait for surface confirmation.</li>
+<li><strong>Use a calibrated count to the marked layer.</strong> Drop the chosen lure beside the boat in comparable current first; the count is a repeatable reference for that lure, line, and drift angle, not literal feet.</li>
+<li><strong>Subsurface presentation:</strong> slim epoxy, small metal, or a lightly weighted Surface Eraser swum under the film.</li></ul>
+<p><strong>Why it works:</strong> When bait and predators remain in a marked subsurface layer, the occasional roll can be only the top of the system. Sonar and a calibrated count confirm that story; without those marks, a single blowup is not proof of a hidden feed.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>Dropping to them.</em></strong> B2402 - Open Water, Tactical Drifting Active Schools (Jig). Count down through the marks.</p>
+<p><strong><em>Staying with the cast.</em></strong> B500a - Open Water Breaking Fish, Classic Approach with a countdown. Same cast, same lure, start the retrieve eight feet down.</p>
+<p><strong><em>The deep lane. CGSW.P - Swim Plug (Deep Diver) 5" when repeated marks remain ten to fifteen feet below the bait and the call-up test fails.</em></strong></p>
+<p><strong>Adjustments by Baitfish:</strong></p>
+<p><strong>Sand eels:</strong> marked but not up: the eels have not been lifted yet. Count down and wait for wind or current to lift them.</p>
+<p><strong>Silversides:</strong> nervous water, birds pacing, no feeds: the lane is real and the fish are two to four feet under it.</p>
+<p><strong>The out:</strong> If a calibrated countdown through repeatable marks produces no response, test one deeper track or alternate angle, then move. Do not infer the fish dropped below every lure merely because one drift failed.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: EPO.P - Epoxy Jig</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>5/8 oz</td></tr>
+<tr><td><strong>Color</strong></td><td>Olive</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R2900 - Hit on Drop / Search Drop</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The count-down lure. Sinks clean, flutters on the drop, and the 5/8 reaches the mid-column lane without racing past it. Count to five, then swim it.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Birds hovering means fish feeding. Drop and count. Stop waiting for the explosion.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-11 | CH-DPS | B500a,B2402 | R2900 | EPO.P | |</p>
+<h3 id="s6-2">AB-12 · Surface Collapsed, Birds Still Hanging Around? Ghost Cycling</h3>
+<p>Lingering birds, slick structure, bait, or suspended marks after a surface collapse can mean fish are staged below, but they can also mean the system dispersed. Confirm one subsurface drift before deciding to stay or leave.</p>
+<p><em>Salty Cape Universal Challenge · CH-GHC - Ghost Pops / One or Two Random Shows (proposed code)</em></p>
+<h4 id="s6-2-1">Capt. Mike: How I Fish It, Arriving as the Feed Dies</h4>
+<p><strong>Challenge:</strong> You finally reach the feed just as it collapses. The water is slick, a few birds are hovering, and you see scattered flashes or quick swirls, but the chaos is over. It feels like you missed it, but this is actually one of the best small windows to connect if you react correctly.</p>
+<p><strong>Salty Cape System Questions to Ask</strong></p>
+<p>• <strong>Observational Factor:</strong> How long has the feed been down? Are there still flickers, oil slicks, or drifting bait scales?</p>
+<p>• <strong>Observational Factor:</strong> What did the feed look like before it ended? Were fish spraying bait, or just rolling through it?</p>
+<p>• <strong>Environmental Factor:</strong> Is it calm, wind-with-current, or crosswind? How is that affecting how bait and slicks are drifting?</p>
+<p>• <strong>Gear Factor:</strong> Do I have the right combination of surface and subsurface lures to match this short "aftermath" window?</p>
+<p><strong>What's Likely Going On</strong></p>
+<p>The most useful working theory is that some bait and predators may remain in or near the lane at a different depth. The screen, slick, bird posture, and one controlled subsurface drift have to confirm it; a quiet surface by itself proves nothing.</p>
+<p><strong>a. Feeding momentum may remain</strong></p>
+<p>Some fish may keep picking under or beside the slick after the school breaks shape. Others may move immediately with the bait, which is why the first drift is a test rather than a promise.</p>
+<p><strong>b. Disoriented Bait</strong></p>
+<p>Small bait is stunned and drifting just below the surface, creating the perfect target for slower presentations.</p>
+<p><strong>c. Visual Calm but Subsurface Life</strong></p>
+<p>It looks over, but sonar or water texture often shows continued life under the slick. That's your real strike zone.</p>
+<p><strong>Actions You Can Take</strong></p>
+<p>1. Confirm Ground Zero First</p>
+<p>Make one quiet presentation through the last reliable lane and compare it with sonar. A popper or pop-and-fly can be a brief call-up test only when birds, bait, or marks still support the area.</p>
+<p>2. Test Subsurface Immediately</p>
+<p>Put a compact jig or Slow Tail through the marked depth with a calibrated count. Light taps or a controlled swim can imitate injured bait, but the presentation must intersect actual remaining sign.</p>
+<p>3. <strong>Use the Surface Eraser to Reconnect</strong></p>
+<p>If the feed moves slightly or starts reforming downwind, grab a <strong>Hogy Surface Eraser</strong> and get there fast. Its range and speed let you reach new flickers quickly without spooking the bait. It's perfect for chasing short-lived reformations when the fish are repositioning.</p>
+<p>4. <strong>Read the Wind and Slick</strong></p>
+<p>If it's calm, fish the Slow Tail or Epoxy Jig vertically under the boat as you drift over the slick. If there's wind, position upwind and cast down-slick so the lure tracks naturally with the flow. Wind-with-current extends the bite; crosswind shortens it. Adjust presentation angle accordingly.</p>
+<p>5. Stay Only While the Evidence Stays</p>
+<p>Do not throttle away on the first quiet second, but do not assume the school must reform. Hold one full controlled drift while birds, slick, bait, or marks remain; leave when those layers disappear.</p>
+<p><strong>Capt. Mike's Note</strong></p>
+<p><em>This “just missed it” window is worth a disciplined test because many boats leave before the remnant layer is evaluated. I stay long enough to fish the sign that remains, not because every collapsed feed still holds tuna.</em></p>
+<p><em>When I arrive late, I slow down, mark the last reliable lane, and let one surface or subsurface presentation answer the question. Sometimes the fish are still picking; sometimes the clean answer is to move.</em></p>
+<p><strong><em>Related entries:</em></strong> <em>entries 12 and 14.</em></p>
+<h4 id="s6-2-2">The Salty Cape System Fix</h4>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: B500a - Open Water Breaking Fish, Classic Approach · Gear: topwater · Retrieve: waiting for the feed to come back</em></p>
+<p><strong>The tell:</strong> The surface system has collapsed, but birds remain attentive, bait or slick structure remains, and sonar may show suspended marks. Do not assume the fish stayed; confirm the remaining layer before committing a full drift.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li>Hold the last reliable lane long enough to confirm it with birds, slick, bait, or sonar; do not relocate on the first quiet second.</li>
+<li>Use a calibrated subsurface count through the remaining layer and make one full controlled drift.</li>
+<li><strong>Stay only while sign remains.</strong> Empty sonar and disappearing bait end the ghost-cycling hypothesis.</li></ul>
+<p><strong>Why it works:</strong> A collapsed feed often leaves bait and predators in the same general lane at a different depth or phase, but sometimes the system truly disperses. One calibrated subsurface drift plus sonar separates those stories without chasing the next splash.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>Use a calibrated count to the marked layer. Drop the chosen lure beside the boat in comparable current first; the count is a repeatable reference for that lure, line, and drift angle, not literal feet.</em></strong></p>
+<p><strong><em>The reset zone.</em></strong> Start at the last reliable lane and follow the actual slick, bait, and marks. Twenty to fifty yards down-current is a useful first search, not a guaranteed reset point.</p>
+<p><strong>The out:</strong> If sonar shows the bait gone, move. If bait is still on the screen, you are not done.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: EPO.P - Epoxy Jig</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>1.25 oz</td></tr>
+<tr><td><strong>Color</strong></td><td>Glow Bone</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R2900 - Hit on Drop / Search Drop</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The ghost-cycle lure. Heavy enough to get down to staged fish fast, Glow Bone holds visibility in the deeper column. Count to ten, slow lift, let it fall. The staged fish eat on the drop.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Birds lingering over a quiet surface after a feed is one of my favorite setups. Most boats leave. I stay and go subsurface.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-12 | CH-GHC | B500a,B2402 | R2900 | EPO.P | | AB-12,AB-14</p>
+<h3 id="s6-3">AB-13 · Feeds Getting Shorter: Is the System Tightening or Dissolving?</h3>
+<p>Feeds getting shorter is either tightening or dissolving. If direction holds, stay and make the first cast count with a Surface Eraser; if direction breaks, troll to find where it reorganized.</p>
+<p><em>Salty Cape Universal Challenge · CH-TVD - System Tightening vs Dissolving (proposed code)</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: any · Gear: correct · Retrieve: correct, the windows are just shrinking</em></p>
+<p><strong>The tell:</strong> Feeds that were lasting a minute now last ten seconds. Two possibilities with opposite answers. Tightening: direction still holds, feeds shorter but repeating in the lane. Dissolving: direction breaking, feeds random, birds losing organization.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li><strong>Run a two-cycle test.</strong> Mark each show and note direction, spacing, bird organization, and sonar bait.</li>
+<li><strong>Tightening:</strong> direction and spacing repeat even though each show is shorter. Hold position, shorten the lead, and make the first cast count.</li>
+<li><strong>Dissolving:</strong> headings fan out, spacing loses pattern, birds spread, and bait marks fade. Re-read wind, current, and structure before relocating.</li></ul>
+<p><strong>Why it works:</strong> Shorter feeds are not a diagnosis by themselves. Repeating geometry means the organizing force remains and the opportunity is becoming more precise. Broken geometry means the force or bait concentration is failing. Two marked cycles make that distinction visible.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>Tightening.</em></strong> B2401 - Open Water, Tactical Drifting Active Schools (Cast). Tighter lane discipline, longer lead.</p>
+<p><strong><em>Dissolving.</em></strong> B2600 - Open Water, Trolling Recon Pattern. Cover ground to find where the system reorganized.</p>
+<p><strong>The out:</strong> If direction is gone and sonar is empty, the system dissolved and the bait moved. Go to Reacquiring a Lost Feed.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: CGSPL.P - Surface Eraser</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>4"</td></tr>
+<tr><td><strong>Color</strong></td><td>Bone Bubble</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R230 - Surface Eraser Cadence</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The one-cast lure. When the window is ten seconds, you need a lure that casts far, lands quiet, and is fishing the instant it hits. Skip it across the top of a shortened feed and it gets hit before the fish go down.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Shorter feeds with direction is a tightening system. Do not leave a tightening system.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-13 | CH-TVD | B2401,B2600 | R230 | CGSPL.P | |</p>
+<h3 id="s6-4">AB-14 · Great First Hour, Dead Now: The Tide Moved On Without You</h3>
+<p>When a first-hour feed fades without a wind or pressure change, the tide phase is a strong first hypothesis. Follow the actual bait and current, using a modest down-tide search band, not a fixed 100-to-300-yard relocation, as the starting test.</p>
+<p><em>Salty Cape Universal Challenge · CH-SLK - Slack Tide / No Movement</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: the setup that worked an hour ago · Gear: correct · Retrieve: correct</em></p>
+<p><strong>The tell:</strong> Feeds were repeating, suddenly stopped. No wind change, no fleet arrival. The current phase advanced: working velocity shifted to peak, or peak fell off to declining, and the lane softened.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li><strong>Compare current speed and direction with the productive phase.</strong> Mark the last bait and fish contact before moving.</li>
+<li>Search down-current along the same contour in measured steps; 100 to 300 yards can be a starting band, not a rule.</li>
+<li>If current is slack or changing, stay near the best sign and be ready for the restart. If sonar and bait disappear, rotate rather than waiting on faith.</li></ul>
+<p><strong>Why it works:</strong> Tide phase can tighten, widen, deepen, or relocate a lane, but it can also end a concentration. Following actual current, bait, and marks tests the phase-change theory without claiming the fish necessarily stayed nearby.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>The slide. B2401 - Open Water, Tactical Drifting Active Schools (Cast), restarted in measured down-current steps along the same contour and adjusted from new bait or fish contacts.</em></strong></p>
+<p><strong><em>Post-feed tracking.</em></strong> Post-feed fish are tracking, not chasing. Slow down. ST.P - Slow Tail through the softened lane.</p>
+<p><strong><em>The slack wait.</em></strong> B2600 - Open Water, Trolling Recon Pattern through slack to be in position for the first push.</p>
+<p><strong>The out:</strong> If down-tide and subsurface both fail and you are mid-tide, the tide was not the change. Go to Feeds Getting Shorter and read for dissolution.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: ST.P - Slow Tail</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>3.5" / 3/4 oz</td></tr>
+<tr><td><strong>Color</strong></td><td>Bone</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R620 - Slow Tail Glide</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The post-feed option built to stay available at a walking pace. It glides through a softening lane without demanding the hard chase that the same fish just stopped making.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Great early, dead now is the tide, not you. Slide down-tide and slow down.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<table>
+<thead><tr><th><strong>BONITO VS ALBIE</strong> <em>Bonito often fade from a mixed feed before albies, but there is no fixed countdown. Use bait, marks, water quality, and the next clean presentation to decide whether an albie window remains.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-14 | CH-SLK | B2401,B2600 | R620 | ST.P | |</p>
+<h3 id="s6-5">AB-15 · Scattered Pods, Never Twice in the Same Place</h3>
+<p>Scattered pods often reflect scattered bait, weak organization, or pressure, not a rule that pods can never concentrate at slack. Mark the pattern, commit to the best structural or flow clue, and let a quiet drift cover the water between shows.</p>
+<p><em>Salty Cape Universal Challenge · CH-SCP - Scattered Pods / No Concentration</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: B500c - Open Water Breaking Fish, Run and Gun · Gear: correct · Retrieve: correct</em></p>
+<p><strong>The tell:</strong> Small pods popping across a wide area, no pattern, no repetition. Albies present but not concentrated. Every run to a pod pushes the next one down.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li><strong>Stop running.</strong> Pick a pod near structure or subtle flow and commit to it.</li>
+<li><strong>Drift quietly and let the situation develop.</strong> Albies patrol scattered feeds; if you are set up, calm, and casting efficiently, you get your window.</li>
+<li><strong>Blind cast the zone between pops.</strong> Scattered fish are still moving through it.</li></ul>
+<p><strong>Why it works:</strong> When bait and predators are spread, every throttle can erase the next opportunity. A committed drift around the best structure or subtle flow gives the fish time to cross your water; if the points form a lane, follow the lane instead of treating the whole area as random.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>The commit.</em></strong> B2401 - Open Water, Tactical Drifting Active Schools (Cast) on the pod nearest a structural anchor.</p>
+<p><strong><em>The search.</em></strong> B1000 - Open Water, Side Scan Search and Cast. Let the electronics find the concentration while you drift, not the motor.</p>
+<p><strong>Adjustments by Baitfish:</strong></p>
+<p><strong>Anchovies:</strong> scattered pods are the default. Pick one, drift, wait. Patience beats horsepower here more than anywhere.</p>
+<p><strong>The out:</strong> If thirty minutes on a committed pod produces nothing, the bait is too thin. Move to a structural anchor where scattered bait concentrates: an outflow, a point, a contour break.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: BJH.P - Peanut Jig</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>1 oz</td></tr>
+<tr><td><strong>Color</strong></td><td>Silverside</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R900 - Steady Wobble</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The blind-cast finesse lure. 45-degree rod angle, slow steady wobble, natural action without rod work. Cast it adjacent to where the last pod showed and let a patrolling fish find it.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Pick one pod. Commit. The boat that stops moving is the boat that gets bit.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-15 | CH-SCP | B500c,B2401,B1000 | R900 | BJH.P | |</p>
+<h3 id="s6-6">AB-16 · High Sun and a Quiet Surface: The Midday Lull</h3>
+<p>High sun, glare, clear water, or a smoother surface can push the same bait and fish a few feet down. When bait or marks remain, use a calibrated count in the morning lane before deciding the fish left.</p>
+<p><em>Salty Cape Universal Challenge · CH-RNA - Right Spot, Right Tide, No Action</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: the dawn setup · Gear: correct · Retrieve: correct</em></p>
+<p><strong>The tell:</strong> Higher sun angle, increased glare or clear water, and shorter surface activity while bait or fish marks remain in the same lane. This is a condition read, not a ten-o’clock rule; cloud, season, and sea texture can move the timing.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li><strong>Re-run the morning lane on sonar before relocating.</strong> If bait or marks remain, assume a depth or visibility change first.</li>
+<li>Use a calibrated short count with the same lure and line, then add depth in repeatable steps until the presentation intersects the marks.</li>
+<li>Change boat angle to the glare and use the shaded or textured side of the lane when possible; better visibility can restore accurate casting without a lure change.</li></ul>
+<p><strong>Why it works:</strong> High light can change how bait holds, how fish approach, and how well the angler sees the lane. When the screen still shows life, the useful move is to test depth and angle before declaring the bite over.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>The countdown.</em></strong> B2402 - Open Water, Tactical Drifting Active Schools (Jig). Drift the morning lane, count down, slow retrieve.</p>
+<p><strong><em>The tide wait.</em></strong> B2600 - Open Water, Trolling Recon Pattern through the lull, eyes on the sonar, ready for the turn.</p>
+<p><strong>The out:</strong> If the afternoon tide change does not bring them back up, the bait moved with the sun. Go to Reacquiring a Lost Feed.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: CGSW.P - Swim Plug (Deep Diver)</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>5", 10 to 15 ft</td></tr>
+<tr><td><strong>Color</strong></td><td>Silverside</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R6200 - Swim Plug Troll</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The lull lure. Trolled through the morning lane at the depth the bait dropped to, it finds the fish that went down and keeps you on the water for the tide change.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Do not assume they left or stayed. Confirm the remnant layer, make one clean drift, and follow the evidence.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-16 | CH-RNA | B2402,B2600 | R6200 | CGSW.P | |</p>
+<h2 id="s7">Situational Category 4: They Moved</h2>
+<h3 id="s7-1">AB-17 · Lost the Feed? Reacquire by Tide First, Then Wind</h3>
+<p>A lost feed is a search problem. Start at the last reliable waypoint, follow the actual current and contour first, then use wind and structure to predict where the bait was carried; do not search by yesterday's compass rule.</p>
+<p><em>Salty Cape Universal Challenge · CH-RAQ - Reacquiring a Lost Feed (Tide, Wind, Structure) (proposed code)</em></p>
+<h4 id="s7-1-1">Capt. Mike: How I Fish It, They Were Here Yesterday... Now They're Not</h4>
+<p><strong>Challenge:</strong> The bite was hot yesterday. Same spot, same setup, now it's dead. No birds, no flashes, no signs of life. Did the fish move on, or did the conditions shift?</p>
+<p><strong>Salty Cape System Historical Questions to Ask</strong></p>
+<p>• <strong>Is the bait still here?</strong></p>
+<p>If yes, move to the next questions below.</p>
+<p>If no, skip to "Is Bait Still Here? -- No."</p>
+<p>• <strong>Was there a wind direction change?</strong></p>
+<p>If so, what was it, and how might that alter the drift of the bait or the position of the feed?</p>
+<p>• <strong>Am I at the same tide stage as yesterday's action?</strong></p>
+<p>Tide and current windows usually shift later from day to day, but local current delay and weather matter more than a simple clock offset. Compare the actual current phase with yesterday rather than assuming the same time means the same water.</p>
+<p>You'll use the answers to these questions next.</p>
+<p><strong>Is Bait Still Here? -- Yes</strong></p>
+<p><strong>Actions You Can Take</strong></p>
+<p>1. Give the Current Window a Fair Test</p>
+<p>If bait remains and the water still looks right, stay through one reasonable local-current offset while you run a deliberate search. Mark each bait or fish contact; do not wait forty-five minutes merely because the number sounds familiar.</p>
+<p>If it stays quiet, start a recon loop. Run 10 minutes in one direction following the tide, then loop 20 minutes back the other way. You'll hit the hot zone twice and scout the perimeter efficiently.</p>
+<p>2. <strong>If There Was a Wind Direction Change</strong></p>
+<p>Follow the wind. Wind shifts often move surface bait or concentrate it along a new edge. Work the downwind seams and crosswind slicks.</p>
+<p>3. <strong>If You're on a Different Tide Stage</strong></p>
+<p>Follow the tide. The fish may have moved with the current line. Check down-current from yesterday's location or wherever the bait would naturally flow with this stage.</p>
+<p><strong>Is Bait Still Here? -- No</strong></p>
+<p><strong>Actions You Can Take</strong></p>
+<p>1. <strong>Are You at the Same Time of Day?</strong></p>
+<p>If yes, stay a short while to check for subtle signs like terns sitting, flickers, or slicks. If there's no life, expand your search. Run closer to land, then deeper offshore.</p>
+<p>Remember that tides shift later each day. If it's the same clock time, you may simply be early. Consider riding it out.</p>
+<p>2. <strong>If There Was a Wind Direction Change</strong></p>
+<p>Following the wind is often the right move. Wind-driven surface currents can push bait into new zones even if subsurface tide direction hasn't changed.</p>
+<p>3. <strong>If Conditions Are the Same for Two Days and It's Dead</strong></p>
+<p>When wind and current disagree, use the evidence at the boat. Current often controls the deeper carry while sustained wind reshapes the surface slick and boat drift; there is no universal 12-knot handoff.</p>
+<p><strong>Are You at the Same Time of Day? -- No</strong></p>
+<p><strong>Evaluate Wind and Current Together:</strong></p>
+<p>If you're fishing more than a couple hours off yesterday's window, you're likely on the opposite tide. Focus on what the current is doing now. The previous tide pushed bait in one direction for several hours. Start by running that same direction. The fish may still be loosely following that pattern.</p>
+<p>If a new, stronger wind is blowing, you'll have to decide whether to favor wind or current. Generally, current rules unless the wind is powerful enough to reshape the slick lines or bait drift.</p>
+<p><strong>Capt. Mike's Note</strong></p>
+<p><em>When yesterday’s bite disappears, I start with timing, current, wind, bait, and the receiving structure. The fish may have shifted, dispersed, or left the immediate system; the job is to make short moves that discriminate among those possibilities.</em></p>
+<p><em>The key is not to run aimlessly. Make short, deliberate moves, log what repeats, and let current, bait, and sonar narrow the search. Conditions are clues, not guarantees.</em></p>
+<p><strong><em>Related entries:</em></strong> <em>entries 17, 18, and 20.</em></p>
+<h4 id="s7-1-2">The Salty Cape System Fix</h4>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: sitting where the fish were · Gear: correct · Retrieve: none, there is nothing to cast at</em></p>
+<p><strong>The tell:</strong> The feed was here. It is not here now. No boats, no obvious spook. The system relocated and you have to find where.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li>Return to the last reliable waypoint and run one quiet sonar pass along the same contour or current line.</li>
+<li>Search first in the direction the actual current is carrying bait. Use wind next to predict drift and surface stacking, not as a universal compass rule.</li>
+<li><strong>Mark the first new bait or fish contact.</strong> A second contact on the same bearing creates the new lane; without a repeat, keep searching rather than anchoring on one mark.</li></ul>
+<p><strong>Why it works:</strong> Albie feeds are carried, not anchored. Tide is the primary carry; wind is the secondary. Open water carries bait laterally along contour with no edge to stop it. Shoreline bends and pinch points funnel it. Outflows accelerate it. Read the carry type and you can predict the relocation instead of searching for it.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>The slide.</em></strong> B2401 - Open Water, Tactical Drifting Active Schools (Cast), restarted down-tide on the same contour.</p>
+<p><strong><em>The search.</em></strong> B2600 - Open Water, Trolling Recon Pattern. Wide loops, not tight circles, eyes on the sonar as much as the surface. Recon is a means to an end; troll to find direction, then shut down and cast.</p>
+<p><strong><em>The pinned bet.</em></strong> When wind has been sustained onto a shoreline or point for hours, go straight to the pin. Feeds resetting near the same corner is the tell you are right.</p>
+<p><strong>The out:</strong> If the contour, current-carry direction, and adjacent lee all show empty sonar and no bait, treat the feed as moved, not merely hidden, and rotate to the next receiving structure.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: CGSW.P - Swim Plug (Shallow Swimmer)</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>5", 1 to 3 ft</td></tr>
+<tr><td><strong>Color</strong></td><td>Silverside</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R6200 - Swim Plug Troll</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The search lure. A shallow swimmer on a recon troll covers the contour down-tide at albie depth while you read the water and the screen. When you find them, shut down and switch to the cast.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Tide first, then wind, then structure. In that order. The fish went where the bait got carried.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-17 | CH-RAQ | B2401,B2600 | R6200 | CGSW.P | | AB-17,AB-18,AB-20</p>
+<h3 id="s7-2">AB-18 · Wind Shifted and the Feed Disappeared: What a Direction Change Does to the Lane</h3>
+<p>A wind shift changes drift, surface texture, and where bait meets current. Re-mark the bait and compare the new boat track with the old lane; the feed may have re-aimed, moved to a lee, or dropped below the rougher side.</p>
+<p><em>Salty Cape Universal Challenge · CH-WDC - Wind Direction Change Re-aims the Lane (proposed code)</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: the lane that was working under the old wind · Gear: correct · Retrieve: correct</em></p>
+<p><strong>The tell:</strong> The wind clocked: SW went W, or NW filled in behind a front, or a sea breeze built at midday. The lane that was organized an hour ago is gone. Bait texture changed from directional bands to scattered, or from scattered to pinned against a shoreline you were not watching.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li>Compare the new wind with current and the old boat track. Decide whether it changed drift angle, surface readability, bait packing, or all three.</li>
+<li>Search the receiving side or first clean lee with one sonar pass, then mark any bait contact and build a new drift from that evidence.</li>
+<li>If two cycles or passes show no repeat direction, stop forcing the old lane; the system may be scattered or below the surface rather than simply shifted sideways.</li></ul>
+<p><strong>Why it works:</strong> Wind does not move every feed in the same compass direction. It changes the relationship among boat, surface, current, and bait. Rebuilding the lane from actual bait and track data is more dependable than a fixed rule about a particular wind.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>The new pin.</em></strong> B2401 - Open Water, Tactical Drifting Active Schools (Cast) set up ahead of the structure the new wind is feeding.</p>
+<p><strong><em>The reorganization wait.</em></strong> B2600 - Open Water, Trolling Recon Pattern for the first twenty minutes after the shift while lanes reform.</p>
+<p><strong>The out:</strong> If a major wind event dirtied or reorganized the water, lower confidence until bait and sonar rebuild a lane. The first stable window can be productive, but there is no fixed three- or four-day shutdown.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: EPO.P - Epoxy Jig</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>1.25 oz</td></tr>
+<tr><td><strong>Color</strong></td><td>Olive</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R401 - Surface Burn</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The chop lure. When a wind shift roughs up the surface, the 1.25 oz casts into it, holds the lane through it, and burns clean where the 5/8 gets blown off line. Same jig, same color, more weight.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>New wind, new structure. Ask what it is pushing bait into and go there before the fish do.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<table>
+<thead><tr><th><strong>BONITO VS ALBIE</strong> <em>Bonito can react differently to a wind shift than albies, but neither response is guaranteed. Rebuild the bait lane and confirm the species that remains before committing.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-18 | CH-WDC | B2401,B2600 | R401 | EPO.P | |</p>
+<h3 id="s7-3">AB-19 · Wind Against Tide: The Lane Is Standing Up and the Fish Went Down</h3>
+<p>Wind against tide can make the surface lane harder to read and the lure harder to control without ending the feed below. Fish the marked layer or a cleaner lee, and time the next move from the actual local current turn, not a fixed clock.</p>
+<p><em>Salty Cape Universal Challenge · CH-WAT - Wind Against Tide</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: B500a - Open Water Breaking Fish, Classic Approach · Gear: light epoxy · Retrieve: surface</em></p>
+<p><strong>The tell:</strong> Wind and current oppose enough to steepen chop, crab the boat, shorten the readable surface lane, or scope the lure away from the marked layer. Fish may still feed below or on a cleaner edge; the condition is a control problem before it is a shutdown.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li>Check whether the boat can make a repeatable pass and the lure can hold the marked layer. If not, change angle, weight, or move to the lee.</li>
+<li>Use sonar and a calibrated count below the rough surface rather than assuming the fish will not feed in chop.</li>
+<li>Use the actual local current prediction and what the water is doing at the boat to time the easing phase; do not rely on a fixed two-hour reversal.</li></ul>
+<p><strong>Why it works:</strong> Opposing wind and current can hide the feed and ruin presentation even while bait and fish remain. Restoring a controllable lane is the fix; a blanket claim that albies will not feed in surface slop is not.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>Dropping to them.</em></strong> B2402 - Open Water, Tactical Drifting Active Schools (Jig). Heavy jig counted down under the chop.</p>
+<p><strong><em>The lee.</em></strong> Move to the sheltered side of the nearest point or bend. Same tide, wind with it or across it, surface system intact.</p>
+<p><strong>The out:</strong> If the heavier subsurface presentation and the clean lee both fail, use the actual local current turn and boat response to decide whether to wait or relocate. Do not promise a two-hour reversal.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: HM.P - Heavy Minnow</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>2 oz</td></tr>
+<tr><td><strong>Color</strong></td><td>Green</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R2900 - Hit on Drop / Search Drop</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The dense chop option. It casts through a standing sea, gets beneath the broken surface, and keeps a repeatable swimming track where lighter lures lose control.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Wind against tide: go under it or go around it. Do not sit in it.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-19 | CH-WAT | B500a,B2402 | R2900 | HM.P | |</p>
+<h3 id="s7-4">AB-20 · Bonito Gone, Albies Still Showing? That Is Normal</h3>
+<p>Bonito often leave a mixed feed before albies, but not on a guaranteed schedule. Let bait, marks, water quality, and the next clean presentation tell you whether an albie window remains.</p>
+<p><em>Salty Cape Universal Challenge · No Universal Challenge code yet</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: any · Gear: bonito-sized · Retrieve: bonito speed</em></p>
+<p><strong>The tell:</strong> Bonito contacts fade while albies still show, or the species mix changes as water, bait, current, or pressure shifts. Treat bonito-first departure as a common local tendency to test, not a guaranteed sequence or countdown.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li>Treat bonito-first departure as a common tendency, not a guarantee. Confirm what species remains with visible fish, clean strikes, or marks.</li>
+<li>Check whether the remaining fish and bait shifted depth; use a calibrated count only when the screen supports it.</li>
+<li>Adjust leader or profile from actual inspections and species response, not from a fixed hierarchy about which fish is always more leader-shy.</li></ul>
+<p><strong>Why it works:</strong> Bonito and albies often react differently to temperature, pressure, bait, and current, so a mixed feed can separate. The remaining marks and bait, not the clock, tell you whether another species window is still active.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>Staying with the cast.</em></strong> B500a - Open Water Breaking Fish, Classic Approach, same setup, slightly deeper start.</p>
+<p><strong>The out:</strong> If the remaining surface activity and sonar fade together, the mixed system ended. If bait and albie-shaped streaks remain, keep fishing the albie layer without waiting for a fixed fifteen-minute promise.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: EPO.P - Epoxy Jig</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>5/8 oz</td></tr>
+<tr><td><strong>Color</strong></td><td>Glow Bone</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R401 - Surface Burn</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The albie default. When the bonito leave, the 5/8 Glow Bone is the lure the albies were eating the whole time.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Bonito fading first is a clue, not a timer. Confirm bait and albie sign, then fish the remaining layer while the evidence holds.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-20 | none | B500a | R401 | EPO.P | |</p>
+<h2 id="s8">Situational Category 5: Too Many Boats</h2>
+<h3 id="s8-1">AB-21 · Fleet Pressure: Too Many Boats and the Albies Went Out of Reach</h3>
+<p>Fleet pressure usually changes depth, direction, or the quiet edge before it ends feeding altogether. Watch which way bait and fish leave the traffic, set outside that exit, and let the quiet drift, not another chase, make the next presentation.</p>
+<p><em>Salty Cape Universal Challenge · CH-BPS - Boat Pressure Shutdown</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: B500c - Open Water Breaking Fish, Run and Gun with twenty other boats · Gear: correct · Retrieve: correct</em></p>
+<p><strong>The tell:</strong> Repeated engine approaches from the fleet pack the bait and shift the fish to evasive, non-committal behavior. Unlike bass, which go deep and quit, albies keep feeding, just out of range. Shorter surface windows, faster resets, fish reappearing farther down-current where there is less pressure.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li><strong>Stop chasing the last splash.</strong> It is already gone and there are six boats on it.</li>
+<li>Set up where the bait wants to go: current seams, exits, corners, structure edges down-current of the fleet. Position 100 to 300 yards ahead of the travel direction and let the feed come to you.</li>
+<li><strong>Minimize engine time.</strong> Every throttle bump near the feed resets the clock for you and everyone else.</li></ul>
+<p><strong>Why it works:</strong> Pressure does not stop albies from feeding, it moves where they feed. The fleet is on the fish; the fish are leaving the fleet. Be down-current of the pressure and the fish come to you on their own.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>The exit.</em></strong> B2401 - Open Water, Tactical Drifting Active Schools (Cast), set up on the down-current exit of the pressured zone.</p>
+<p><strong><em>The finesse.</em></strong> Pressured fish inspect longer. H7.P - Hogy Original 7" on a light rig, long cast, glide below the chaos.</p>
+<p><strong><em>Be early.</em></strong> The first boat on the structure with the quietest approach gets the best window. Tomorrow, be that boat.</p>
+<p><strong>The out:</strong> If the fleet follows you to the exit, leave the zone entirely. Fish the next structure down-current that nobody has found yet. Use engine-off only when the boat can remain controlled; in current, traffic, or chop, the quietest controlled idle or neutral glide is better than surrendering steerage.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: H7.P - Hogy Original 7"</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>7" on a 4/0 Soft Circle</td></tr>
+<tr><td><strong>Color</strong></td><td>Amber</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R1601 - Twitch and Quiver</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The pressured-fish lure. Soft, quiet, long cast, no flash. When twenty boats have thrown metal at the same fish all morning, the soft stickbait glided from distance is the one thing they have not seen.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Be early, be quiet, be down-current. The fleet finds the fish. You catch them.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-21 | CH-BPS | B500c,B2401 | R1601 | H7.P | |</p>
+<h3 id="s8-2">AB-22 · Spooking Them Yourself: Greasy Calm and a Loud Boat</h3>
+<p>In greasy calm, a feed that consistently moves away from your boat is an access problem. Cut earlier, approach from the quiet side, preserve steerage when needed, and let distance create the cast.</p>
+<p><em>Salty Cape Universal Challenge · CH-SPK - Spooking the Feed in Calm Water</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: B500a - Open Water Breaking Fish, Classic Approach at normal distance · Gear: correct · Retrieve: correct</em></p>
+<p><strong>The tell:</strong> Greasy calm. Birds and fish were popping. You eased in. The whole feed shut down before you got a cast off. Or the feed consistently moves away from your boat and only yours.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li><strong>Cut throttle 50 yards earlier than you think.</strong> Coast the last 50 to 75 yards.</li>
+<li>Set up upwind for the better cast, but never over the top of the fish and never across the school's path. Angle in on the edge, not the center, and lead the fish with an intercept cast.</li>
+<li><strong>Quiet entry:</strong> long cast, soft landing, minimal rod work. In glass, a lure that lands like a brick ends the feed.</li></ul>
+<p><strong>Why it works:</strong> In flat calm the boat is the loudest thing in the scene. Hull slap, prop wash, and shadow reach the fish long before the lure does. Albies in greasy calm are hypersensitive and so is the bait; if you are close enough to reach the feed easily you are already part of the problem.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>The drift.</em></strong> B2401 - Open Water, Tactical Drifting Active Schools (Cast). Start 150 yards out and let the drift deliver you. Lowest-impact approach in the system.</p>
+<p><strong><em>The re-entry.</em></strong> If you burned the spot, rest it fully and come back wide on the quiet side.</p>
+<p><strong>The out:</strong> If the quiet approach and long casts still shut it down, the school is alerted to any hull. Wait twenty minutes for them to relax, then re-approach from a different direction. Use engine-off only when the boat can remain controlled; in current, traffic, or chop, the quietest controlled idle or neutral glide is better than surrendering steerage.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: CGSPL.P - Surface Eraser</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>4" unweighted</td></tr>
+<tr><td><strong>Color</strong></td><td>Amber</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R230 - Surface Eraser Cadence</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The quiet-entry lure. It lands softly, swims on or just under the film, and carries enough distance to preserve a wider, lower-pressure setup in greasy calm water.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Kill the motor sooner. Cast farther. In glass, distance is the whole game.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<table>
+<thead><tr><th><strong>BONITO VS ALBIE</strong> <em>This is a bonito problem before it is an albie problem. Bonito spook on a boat that albies will tolerate. If the calm-water fish are blowing out on approach, they may be bonito.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-22 | CH-SPK | B500a,B2401 | R230 | CGSPL.P | |</p>
+<h3 id="s8-3">AB-23 · Walk-and-Gun Creeping Into Run-and-Gun: You Are the Pressure</h3>
+<p>Walk-and-gun becomes run-and-gun when each new show makes the throttle creep. Check the tach and track: true idle or a drift, parallel to the lane, with the far pods allowed to go.</p>
+<p><em>Salty Cape Universal Challenge · No Universal Challenge code yet</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: B500b - Open Water Breaking Fish, Walk and Gun, or so you think · Gear: correct · Retrieve: correct</em></p>
+<p><strong>The tell:</strong> Feeds shorten as your setups become more aggressive. RPMs have crept up, the boat is cutting across the lane, or each new pod triggers another acceleration. The pattern, not a single short feed, shows that Walk-and-Gun has turned into Run-and-Gun.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li><strong>Check the tach and the track.</strong> If the boat is accelerating at each appearance or crossing the lane, reset before blaming the fish.</li>
+<li>Return to a true idle, neutral glide, or controlled drift and move parallel to the travel line rather than through it.</li>
+<li><strong>Let distant pods go.</strong> Take only the fish that enter the lane you can reach without another throttle event.</li></ul>
+<p><strong>Why it works:</strong> Walk-and-Gun works because it moves with the fish at the fish's speed. Run-and-Gun is a last resort that degrades every feed around you, and excitement turns one into the other without the angler noticing. The fix is discipline, not a lure.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>The reset.</em></strong> B500b - Open Water Breaking Fish, Walk and Gun at true idle. Parallel to the lane.</p>
+<p><strong><em>The downgrade.</em></strong> When you catch yourself, default to B2401 - Open Water, Tactical Drifting Active Schools (Cast). Lowest impact, highest patience. Adjust from there.</p>
+<p><strong>The out:</strong> If you cannot hold idle, shut the motor off. A drift you did not plan beats a run you did. Use engine-off only when the boat can remain controlled; in current, traffic, or chop, the quietest controlled idle or neutral glide is better than surrendering steerage.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: EPO.P - Epoxy Jig</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>5/8 oz</td></tr>
+<tr><td><strong>Color</strong></td><td>Olive</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R401 - Surface Burn</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The walk-and-gun lure, because this entry is not a lure problem. Once the boat is fixed the standard albie default is all you need.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>If you are above fast idle you are running and gunning. Check the tach, not the lure.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-23 | none | B500b,B2401 | R401 | EPO.P | |</p>
+<h2 id="s9">Situational Category 6: Delivery (The Last Six Inches of the Approach)</h2>
+<h3 id="s9-1">AB-24 · Getting There But the Fish Are Gone Before You Cast: Rod Not Loaded on Arrival</h3>
+<p>If the fish are gone before the first cast, the approach was never finished. Load the rod and clear the line before the final glide, land beyond the lane, and use the quietest controlled boat state that still preserves steerage.</p><figure data-kind="action"><img src="https://ik.imagekit.io/hogylures/albie.Casting.x.ib.x.x.x.x.albiesbone-074_vS9tds3Gg.jpg" alt="Atlantic Bonito, casting, boat"></figure>
+<p><em>Salty Cape Universal Challenge · No Universal Challenge code yet</em></p>
+<h4 id="s9-1-1">Capt. Mike: How I Fish It, Other People Are Catching, But I'm Not</h4>
+<p><strong>Challenge:</strong> You're in the same zone, fish are feeding, other boats are hooking up, but you can't buy a bite. This is where small details matter.</p>
+<p><strong>Salty Cape System Questions to Ask</strong></p>
+<p>1. <strong>Gear:</strong> What are the fish feeding on, and do I have the right size and color lure?</p>
+<p>2. <strong>Gear:</strong> What pound test is my leader, and how long is it?</p>
+<p>3. <strong>Gear:</strong> Am I using any terminal tackle like snaps or swivels?</p>
+<p>4. <strong>Technique:</strong> How am I retrieving the lure?</p>
+<p>5. <strong>Approach:</strong> How am I approaching the fish?</p>
+<p>You'll use the answers to these questions next.</p>
+<p><strong>Actions You Can Take</strong></p>
+<p><strong>Gear -- Match the Hatch</strong></p>
+<p>If you can match the bait, do it. If not, stand out with attractor colors. Go subtle with Olive or Bone when bait is clear, or go bright with Pink or Albie Crack when visibility is low or the water is stirred up.</p>
+<p><strong>Gear -- Light, Long Leader</strong></p>
+<p>Drop to the lightest leader you can get away with, 12 to 15 lb fluoro for clear water. Go as long as possible to reduce visibility and improve presentation.</p>
+<p><strong>Gear -- No Terminal Hardware</strong></p>
+<p>Remove snaps, swivels, or clips. Tie direct with a loop knot to maximize action and eliminate flash. Albies notice everything, especially in bright or calm conditions.</p>
+<p><strong>Technique -- Vary Retrieve Speed</strong></p>
+<p>Try multiple speeds until you get a response. Run through this sequence: <strong>super fast, fast, medium, slow, dead slow.</strong>Albies can change feeding pace by the minute. Sometimes a slow, steady swing through the zone works when fast retrieves fail.</p>
+<p><strong>Approach -- Lead the School, Don't Chase It</strong></p>
+<p>Set up ahead of the travel line when direction is clear. Throttle back early, finish loading the rod before the glide, and let the fish enter the cast. When direction is unclear, establish it before committing the boat.</p>
+<p><strong>Capt. Mike's Note</strong></p>
+<p><em>When everyone else is hooking up, it usually comes down to</em> <strong><em>small details</em></strong><em>, the clarity of your leader, the accuracy of your cast, the smoothness of your drift. Albies reward precision.</em></p>
+<p><em>Watch the anglers who are catching. Look at their cast angles, their retrieve speed, even how their line enters the water. The best fix is often a micro-adjustment, not a new spot or a new lure. Keep refining until your setup matches what the fish want, not what you want to throw.</em></p>
+<p><strong><em>Related entries:</em></strong> <em>entries 1, 9, and 24.</em></p>
+<h4 id="s9-1-2">The Salty Cape System Fix</h4>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: B500b - Open Water Breaking Fish, Walk and Gun · Gear: correct · Retrieve: you never got to it</em></p>
+<p><strong>The tell:</strong> You arrive in range, reach for the rod, strip line, and the fish are down. Or the first cast lands on top of the fish, or lands short, or lands with a splash that ends the cycle.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li>Rod loaded, line clear, and cast plan agreed before the helm begins the final glide. The angler does not start getting ready after the boat stops.</li>
+<li>Land beyond or ahead of the lane and retrieve through it; do not drop the lure on the fish.</li>
+<li><strong>Use the quietest controlled boat state that preserves steerage.</strong> Entry splash and readiness matter, but an uncontrolled drift is not a successful approach.</li></ul>
+<p><strong>Why it works:</strong> The cast is the last six inches of the approach. A perfect setup wasted by a slow cast is the most common albie failure there is, and it has nothing to do with the lure. Delivery is a boat-handling and readiness problem first.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>The cut.</em></strong> Cut throttle 50 yards earlier. Coast farther. The extra ten seconds of coast is the ten seconds you need to be ready.</p>
+<p><strong><em>The landing.</em></strong> Cast long, land past the feed, bring the lure back through the edge. Every approach, every cast.</p>
+<p><strong>The out:</strong> If you are consistently late even with the rod ready, the approach is closing too late. Go back to Boat: cut earlier, coast longer. Use engine-off only when the boat can remain controlled; in current, traffic, or chop, the quietest controlled idle or neutral glide is better than surrendering steerage.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: BJH.P - Peanut Jig</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>3/8 oz</td></tr>
+<tr><td><strong>Color</strong></td><td>Silverside</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R900 - Steady Wobble</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The soft-landing lure. Small, aerodynamic, enters the water quiet and starts fishing on the first turn of the handle. When delivery is the problem, the lure that forgives a rushed cast is the right one.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Be ready before you get there. The cast is part of the approach, not what happens after it.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-24 | none | B500b | R900 | BJH.P | | AB-01,AB-09,AB-24</p>
+<h3 id="s9-2">AB-25 · Cannot Reach Them in the Wind: The Distance Lane</h3>
+<p>Wind is a delivery problem when it takes away the distance needed to keep the boat outside the lane. Add compact weight, change the casting angle, and lead the travel line without forcing a close approach.</p>
+<p><em>Salty Cape Universal Challenge · CH-AOR - Activity Just Out of Range</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: B500a - Open Water Breaking Fish, Classic Approach · Gear: a light epoxy · Retrieve: correct, the cast just does not get there</em></p>
+<p><strong>The tell:</strong> Fish working 70 to 100 yards off, crosswind or headwind, and the 5/8 epoxy lands halfway. Closing the distance means spooking them.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li><strong>Weight up before you close.</strong> EPO.P - Epoxy Jig 1.25 oz or HM.P - Heavy Minnow 2 oz reaches the lane from where you are.</li>
+<li>Cast across the wind, not into it, and lead the lane by more than you think.</li>
+<li>Position upwind of the lane when you can so the wind carries the cast, not fights it.</li></ul>
+<p><strong>Why it works:</strong> Distance is the answer to almost every albie problem, and wind takes it away. A heavier, denser lure buys the distance back without changing the profile the fish want.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>The reach.</em></strong> B500a - Open Water Breaking Fish, Classic Approach from outside the pressure zone with the heavy lure.</p>
+<p><strong><em>The setup.</em></strong> B2401 - Open Water, Tactical Drifting Active Schools (Cast), started upwind so the drift and the cast both work with the wind.</p>
+<p><strong>The out:</strong> If 2 oz will not reach, set up ahead of the direction of travel and let the lane come to you. You do not need to reach them if they are coming.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: HM.P - Heavy Minnow</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>2 oz</td></tr>
+<tr><td><strong>Color</strong></td><td>Silver</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R900 - Steady Wobble</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The wind lure. The densest, longest-casting profile in the albie crate. Reaches the outside edge of a feed in a crosswind and swims true on a steady retrieve.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>When you cannot reach them, throw heavier. When you cannot throw heavier, get ahead of them.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-25 | CH-AOR | B500a,B2401 | R900 | HM.P | |</p>
+<h2 id="s10">Situational Category 7: Birds, Blues, and the Boat-Side Fails</h2>
+<h3 id="s10-1">AB-26 · Birds Everywhere, No Albies: Reading Wrong-System Birds</h3>
+<p>Birds identify bait geometry better than predator species. Read species, height, direction, dive style, and whether the flock is stationary or traveling; then confirm albies with fish, spray, or sonar before committing.</p>
+<p><em>Salty Cape Universal Challenge · CH-WSB - Wrong-System Birds (Birds But No Fish)</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: B500c - Open Water Breaking Fish, Run and Gun to the birds · Gear: correct · Retrieve: correct</em></p>
+<p><strong>The tell:</strong> Working birds are present but the predator underneath is unconfirmed, absent, or not the target. The key evidence is the whole pattern (bird species, height, direction, dive style, bait reaction, and sonar) not a single vertical-versus-lateral rule.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li>Terns low and traveling usually mark small bait and a moving lane; terns hovering or milling with few dives often mark bait below or a loading system.</li>
+<li>Gulls stacked and fighting over one stationary pile usually mark dense bait, scraps, or mixed predators. Sitting gulls staring down mark a pause worth one quiet drift, not proof that the feed is dead.</li>
+<li>Gannets or shearwaters plunging point to a broader or deeper food chain. In every case, confirm the predator with a fish, spray, strike layer, or sonar before naming the system.</li></ul>
+<p><strong>Why it works:</strong> Birds report forage location, movement, and depth more reliably than they report predator identity. The same flock can form over bass, blues, bonito, albies, mammals, or a feed that has already ended. Geometry narrows the question; fish or electronics answer it.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>The read.</em></strong> Watch one full cycle before committing. Geometry tells you the species before the first splash does.</p>
+<p><strong><em>The drift-through.</em></strong> B2401 - Open Water, Tactical Drifting Active Schools (Cast) through idle birds over bait. Low cost, occasional payoff.</p>
+<p><strong>The out:</strong> If one full bird cycle and one sonar pass show bait but no target fish, treat the birds as a bait clue and keep searching. Do not burn fuel repeatedly because the flock looks dramatic.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: CGSPL.P - Surface Eraser</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>4"</td></tr>
+<tr><td><strong>Color</strong></td><td>Olive</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R230 - Surface Eraser Cadence</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The test lure. Skip it through the edge of a bird pile and the species answers in one cast: an albie slashes it, a blue chops it, a bass boils on it. Then you know what you are fishing.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Birds tell you where and how bait is moving. Fish or sonar tells you what is eating it.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-26 | CH-WSB | B500c,B2401 | R230 | CGSPL.P | |</p>
+<h3 id="s10-2">AB-27 · I Can't Tell the Difference Between Albies and Bluefish Feeding Frenzies</h3>
+<p>The quickest read is duration and direction. Bluefish usually make prolonged, noisy splashing that churns one patch of water. Albies usually make brief, directional slices that disappear and reappear farther along the same lane. Watch two or three complete feed cycles before naming the fish.</p>
+<p><em>Salty Cape Universal Challenge · CH-CWS - Catching Wrong Species</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: B500a - Open Water Breaking Fish, Classic Approach · Gear: one compact single-hook metal ready · Retrieve: not chosen until the feed is identified</em></p>
+<p><strong>The tell:</strong> Do not identify the fish from one splash. A bluefish-style feed leaves broad whitewater, repeated crashes, and bait spraying in several directions around roughly the same footprint. An albie-style feed is a narrow slash, low wake, or tight bait spray that lasts a second or two; the water cleans up and the next break appears farther along the same bearing.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li><strong>Watch what happens next.</strong> Splash, continued churn, and another splash in the same patch point toward bluefish. Slice, clean water, and another slice farther ahead point toward albies or bonito.</li>
+<li><strong>Use the birds as confirmation, not proof.</strong> Larger gulls stacked over one sustained pile favor a concentrated bluefish or bass feed. Low terns pacing laterally and relocating with tight sprays favor speedsters moving on small bait.</li>
+<li><strong>Read the aftermath and first contact.</strong> Bluefish often leave wounded bait, scattered boils, cutoffs, or slashed plastics. Albies usually leave little behind and make a sustained first run. At long range, call it a bluefish-style churn or a speedster-style slice until the fish confirm it.</li></ul>
+<p><strong>Why it works:</strong> Feed geometry is more reliable than one distant splash. Bluefish commonly stay with and recirculate through a bait concentration; albies commonly cut through, move on, and reappear along a travel lane. Mixed feeds can show both at once: prolonged churning in the center with brief directional slices on the leading edge, outside edge, or down-current exit.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>The perimeter.</em></strong> B500a - Open Water Breaking Fish, Classic Approach. Stay outside the cast line and watch a full cycle before you commit. Do not drive toward the last splash.</p>
+<p><strong><em>The albie lane.</em></strong> R401 - Surface Burn with compact single-hook metal. Lead the moving edge or cast to the outside or down-current exit; do not throw into the prolonged center churn.</p>
+<p><strong>The out:</strong> If every clean presentation produces bluefish signs and no directional speedster lane appears, stop trying to turn a bluefish frenzy into an albie feed. Fish the blues or leave for the next moving pod.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: EPO.P - Epoxy Jig</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>5/8 oz</td></tr>
+<tr><td><strong>Color</strong></td><td>Silver</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R401 - Surface Burn</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The albie-selector. Burned flat out with no pause on the outside edge, it outruns the blues and gets to the albies circling the perimeter.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Bluefish churn a patch. Albies slice through a lane. Watch two or three cycles before you cast.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-27 | CH-CWS | B500a | R401 | EPO.P | |</p>
+<h3 id="s10-3">AB-28 · Hooked Up and Lost at the Boat: Stop Donating Albies</h3>
+<p>Boat-side losses are usually tension, hook-point, leader, or line-angle failures. Set drag for the small hook and leader, use low side pressure, keep the line clear of the lower unit, and inspect the hook and leader after a loss.</p>
+<p><em>Salty Cape Universal Challenge · CH-LAB - Lost at the Boat / Fight Management (proposed code)</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: any · Gear: correct · Retrieve: correct, the fight is the problem</em></p>
+<p><strong>The tell:</strong> Solid hookups, fish lost on the first run, or at the boat, or on the turn under the hull. Pulled hooks, parted leaders, rubbed-through braid.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li>Set drag for the small hook and leader before the bite; let the first run happen without locking down.</li>
+<li>Use low side pressure during boat-side circles and keep the line clear of the prop and lower unit. Do not high-stick.</li>
+<li>After a lost fish, check the hook point and inspect the leader for clouding, nicks, or abrasion. Replace what is damaged, not automatically everything.</li></ul>
+<p><strong>Why it works:</strong> Most boat-side losses come from sudden tension changes, a dull point, abrasion, or a bad line angle around the hull. The fix is controlled pressure and an immediate inspection, not a wholesale tackle change.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>The rigging.</em></strong> Inline single, rear-mounted, tied direct to the leader. No snaps, no swivels in the lure connection.</p>
+<p><strong><em>The boat.</em></strong> Keep the helm aware of the line and use only the boat movement needed to keep the fish clear. Do not make motor-off a universal fight rule.</p>
+<p><strong>The out:</strong> Repeated pull-outs at an appropriate drag call for a hook-point and hook-exposure check; repeated part-offs call for leader and hull-contact diagnosis.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: EPO.P - Epoxy Jig</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>5/8 oz</td></tr>
+<tr><td><strong>Color</strong></td><td>Olive</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R401 - Surface Burn</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The standard rig, on a sticky-sharp inline single, tied direct. This entry is about the fight, not the lure, and the default albie lure rigged right is the answer.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Light drag, low rod, fresh leader. The hook that got the bite is the hook that pulls if you horse it.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-28 | CH-LAB | | R401 | EPO.P | |</p>
+<h3 id="s10-4">AB-29 · Post-Front Albies: They Are Here, They Are Just Disciplined</h3>
+<p><strong>Post-front water has two phases:</strong> unstable conditions while the front is still organizing the bait, and a settled period when a clean lee and repeatable lane can restart the normal program. Diagnose which one you have before downsizing everything.</p>
+<p><em>Salty Cape Universal Challenge · CH-LJW - Lock Jaw / Post-Frontal</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: the setup from before the front · Gear: pre-front sizes · Retrieve: pre-front speed</em></p>
+<p><strong>The tell:</strong> Decide which phase you are in. Immediate post-front water still has shifting wind, broken bait, abrupt temperature or clarity change, and short unstable windows. Settled post-front water has a stable wind, a clean lee, re-formed bait, and repeatable marks.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li><strong>Immediate phase:</strong> work the first clean protected edge, use quiet precision, and expect short opportunities while bait reorganizes.</li>
+<li><strong>Settled phase:</strong> return to the normal lane-building program. If bait and marks repeat, do not keep fishing permanently downsized just because a front passed.</li>
+<li>In either phase, let the current, bait organization, and first controlled response decide depth and profile; avoid a blanket post-front formula.</li></ul>
+<p><strong>Why it works:</strong> A front is an event, not one permanent fish mood. During passage, bait and boat control may be unstable. After the water settles, a lee can rebuild and the ordinary program may return. Naming the phase prevents unnecessary finesse or premature departure.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>The drift.</em></strong> B2401 - Open Water, Tactical Drifting Active Schools (Cast). Long drift, tight lane, no throttle.</p>
+<p><strong><em>The sheltered edge.</em></strong> Follow the front's wind to the first lee with clean water. Bonito slide there first; albies follow.</p>
+<p><strong>The out:</strong> If protected edges remain empty through a meaningful current change, the system moved or has not reorganized yet. Rotate rather than waiting on a fixed two-hour rule.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: EPO.P - Epoxy Jig</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>3/8 oz</td></tr>
+<tr><td><strong>Color</strong></td><td>Shrimp</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R900 - Steady Wobble</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The post-front lure. Slimmest profile, quietest entry, slowest wobble in the metal family. Inspecting fish get nothing to object to.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE</strong> <em>Post-front albies are not gone. They are picky. Slim down and make the first cast count.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<table>
+<thead><tr><th><strong>BONITO VS ALBIE</strong> <em>Bonito are more front-sensitive. The first sheltered clean-water edge after a front is a bonito spot before it is an albie spot.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-29 | CH-LJW | B2401 | R900 | EPO.P | |</p>
+<h3 id="s10-5">AB-30 · Fog: Long Tactical Drifts in Known Water, or Go Home</h3>
+<p>Fog ends the run-and-gun game. If you are already in a known, open, traffic-clear area, the only fishable option is a long tactical drift through the plotted lane with blind casts kept inside that box. If you cannot account for the water, traffic, and drift, stop fishing and return when safe, or wait for the fog to lift.</p>
+<p><em>Salty Cape Universal Challenge · CH-LCF - Layer Conflict (B.A.S.E. Disagreement)</em></p>
+<p><strong>Starting Assumptions.</strong> <em>Method: Casting · Approach: long tactical drifts through a known, previously confirmed lane · Gear: correct · Retrieve: correct, visual tracking lost to fog</em></p>
+<p><strong>The tell:</strong> Fog closes over an area you already know and have safely plotted. The fish may still be there, but birds, splashes, and other boats disappear from view. This is not permission to chase sound or explore unknown water.</p>
+<p><strong>Initial First Steps:</strong></p>
+<ul><li><strong>Safety first:</strong> stop running and gunning. Confirm position, depth, current, traffic, and the full drift path on the electronics; keep a dedicated lookout and maintain whatever boat control the conditions require.</li>
+<li><strong>Set one long tactical drift between known waypoints.</strong> Blind-cast only along or across that plotted lane, with every cast kept inside water you can account for.</li>
+<li>Use sonar, bait marks, and repeatable sound only to confirm the lane. Do not turn toward an isolated splash, bird call, or engine you cannot see.</li></ul>
+<p><strong>Why it works:</strong> Fog removes the visual chase but not the current line, structure, or bait corridor. A long controlled drift keeps the boat predictable and lets repeated blind casts sample the only water you actually know.</p>
+<p><strong>Structure and Approach:</strong></p>
+<p><strong><em>The long drift.</em></strong> B2401 - Open Water, Tactical Drifting Active Schools (Cast). Start outside the lane, drift through it, and reset only when the route and traffic picture remain clear.</p>
+<p><strong><em>The known box.</em></strong> B1000 - Open Water, Side Scan Search and Cast. Use sonar and the plotter to hold the lane; navigation electronics confirm safe water, not permission to chase an unseen feed.</p>
+<p><strong>The out:</strong> The moment you lose the safe box (unknown traffic, uncertain position, shoaling water, a drift you cannot control, or no reliable return route) stop fishing. Wait in safe water for visibility or go home when the run can be made safely.</p>
+<table>
+<thead><tr><th><strong>THE VERDICT LURE: CGCHUG.P - Micro Chug Popper</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>3.5"</td></tr>
+<tr><td><strong>Color</strong></td><td>Pink</td></tr>
+<tr><td><strong>Retrieve</strong></td><td>R200 - Slow and Low / Chug</td></tr>
+<tr><td><strong>Why this one</strong></td><td>The audible, trackable blind-cast option for a known fog lane. It helps the angler follow the lure through a plotted drift; it is not a reason to chase unseen fish or cast toward sound.</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>CAPT. MIKE'S BOTTOM LINE Fog rule: known water, long tactical drifts, blind casts inside the lane, or go home.</strong></th></tr></thead>
+<tbody>
+</tbody></table>
+<p>ID | CH | Approach | Retrieve | Lure | Bait | Related</p>
+<p>AB-30 | CH-LCF | B2401,B1000 | R200 | CGCHUG.P | |</p>
+<h2 id="s11">Appendix A, Lure Index: Every Lure in the Albie Crate and the Entry It Fixes</h2>
+<table>
+<thead><tr><th><strong>Lure (L.Parent, full code-name)</strong></th><th><strong>Verdict lure for</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>EPO.P - Epoxy Jig 3/8 oz</strong></td><td>Right Size Wrong Tone · Post-Front</td></tr>
+<tr><td><strong>EPO.P - Epoxy Jig 5/8 oz</strong></td><td>Feeding Under the Surface · Bonito Gone · Walk-and-Gun Creep · Albies vs Bluefish Feed ID · Lost at the Boat</td></tr>
+<tr><td><strong>EPO.P - Epoxy Jig 1.25 oz</strong></td><td>Ghost Cycling · Wind Shift</td></tr>
+<tr><td><strong>CGSPL.P - Surface Eraser 4"</strong></td><td>Feeds Getting Shorter · Greasy Calm · Wrong-System Birds</td></tr>
+<tr><td><strong>HM.P - Heavy Minnow 1.25 oz</strong></td><td>Ones and Twos</td></tr>
+<tr><td><strong>HM.P - Heavy Minnow 2 oz</strong></td><td>Always Late · Wind Against Tide · Cannot Reach in Wind</td></tr>
+<tr><td><strong>BJH.P - Peanut Jig 3/8 / 5/8 / 1 oz</strong></td><td>Too Much Bait · Scattered Pods · Rod Not Loaded</td></tr>
+<tr><td><strong>SEP.P - Sand Eel Peanut 1.25 oz</strong></td><td>Hatch table, sand eels (flag: may belong to SE.P per loadout README)</td></tr>
+<tr><td><strong>H7.P - Hogy Original 7"</strong></td><td>Hyper-Selective · Fleet Pressure</td></tr>
+<tr><td><strong>ST.P - Slow Tail 3.5"</strong></td><td>Following Not Eating · Great Early Dead Now</td></tr>
+<tr><td><strong>CGCHUG.P - Micro Chug Popper 3.5"</strong></td><td>Short Strikes · Drift Crossing the Lane · Fog / Low Visibility</td></tr>
+<tr><td><strong>CGP.P - Classic Popper 3.5" + PTFLY.P - Protail Fly</strong></td><td>Micro Bait · Krill Lock</td></tr>
+<tr><td><strong>CGSW.P - Swim Plug (Shallow Swimmer)</strong></td><td>Reacquire by Tide then Wind</td></tr>
+<tr><td><strong>CGSW.P - Swim Plug (Deep Diver)</strong></td><td>Feeding Under the Surface (deep lane) · High-Sun Lull</td></tr>
+</tbody></table>
+</body>
+</html>

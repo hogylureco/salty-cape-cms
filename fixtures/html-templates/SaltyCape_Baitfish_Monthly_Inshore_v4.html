@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Baitfish Monthly Inshore</title>
+<meta name="sc-id" content="BF-CAL-IN - Baitfish Monthly Inshore">
+<meta name="sc-version" content="v4">
+<meta name="sc-source" content="SaltyCape_Baitfish_Monthly_Inshore_v2.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body>
+<figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/bait.x.x.x.x.x.x.x.matchtheha-044_lnKfGDb13.jpeg" alt="A sand eel beside a Hogy Epoxy Jig"></figure>
+<p><em>Capt. Mike Hogan • Salty Cape System • Bait Guide</em></p>
+<p><em>What the bait is doing every month, region by region, across the six inshore waters.</em></p>
+<p>The bait drives the bite. Each month, each region, read in three beats: what is wrapping up, what is in full swing, and what is coming next. That tells you what the fish are on right now and what to tie on, not just what swims by. Six waters here: Buzzards Bay, Cape Cod Bay, Nantucket Sound, Vineyard Sound with the Elizabeth Islands, Monomoy, and the Outer Cape from Race Point to Nauset. The offshore zones, the tuna and the offshore groundfish, are a separate calendar.</p>
+<table>
+<thead><tr><th><strong>HOW TO READ IT</strong> <em>Wrapping up is the bite on its way out, fish it now or lose it. Full swing is today's money, what to commit to. Next is what to start watching for. Timing slides a week or two with the water temperature, earlier in a warm spring, later in a cold one. Read it as the pattern, not the promise.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<h2 id="s1">January</h2>
+<p><em>The off-season. Striped bass are wintering to the south, the migratory bait is gone, and the inshore fishery rests. What remains is the year-round forage and the odd cold-water holdover, much the same in every region, so January runs short.</em></p><figure data-kind="action"><img src="https://ik.imagekit.io/hogylures/albie.Casting.x.ib.x.x.x.x.albiesbone-092_nShu2h-qh.jpg" alt="False Albacore, casting, boat"></figure>
+<h2 id="s2">Buzzards Bay</h2>
+<p>Quiet at the head of the bay.</p>
+<p><strong>Full swing</strong> Off-season. In a mild winter a few holdover schoolies hang in the warm estuary pockets up the bay on resident silversides and grass shrimp.</p>
+<p><strong>Next</strong> Nothing until the thaw. Watch the water temperature for the first stirrings.</p>
+<h2 id="s3">Cape Cod Bay</h2>
+<p>Resting.</p>
+<p><strong>Full swing</strong> Holdover schoolies in the Canal-area and estuary warm-water pockets, on grass shrimp and silversides, are the only game.</p>
+<p><strong>Next</strong> The spring herring are months out. Tie gear and wait.</p>
+<h2 id="s4">Nantucket Sound</h2>
+<p>Dead quiet inshore.</p>
+<p><strong>Full swing</strong> Sand-bottom forage on the bottom, nothing chasing it. Nothing is running offshore either until the spring haddock.</p>
+<p><strong>Next</strong> Spring squid is the first thing to come, but not for a while.</p>
+<h2 id="s5">Vineyard Sound (+ Elizabeth Islands)</h2>
+<p>The rips run empty.</p>
+<p><strong>Full swing</strong> Year-round crab and mussel on the bottom of the holes; no bait, no bass on the rips.</p>
+<p><strong>Next</strong> Wait for the thaw and the first squid.</p>
+<h2 id="s6">Monomoy</h2>
+<p>Empty and cold.</p>
+<p><strong>Full swing</strong> Off-season. The shoals and rips are cold, rough and empty: no bait, no bass.</p>
+<p><strong>Next</strong> Nothing until late May. Monomoy is one of the last waters on the Cape to wake up.</p>
+<h2 id="s7">Outer Cape</h2>
+<p>Off the water.</p>
+<p><strong>Full swing</strong> Closed. The backside is cold and rough, and the bait and the bass are gone.</p>
+<p><strong>Next</strong> The first migrating bass on the sand eels at the Race in May.</p>
+<h2 id="s8">January at a glance</h2>
+<table>
+<thead><tr><th><strong>Region</strong></th><th><strong>Wrapping up</strong></th><th><strong>Full swing</strong></th><th><strong>Next</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Buzzards Bay</strong></td><td>n/a</td><td>Holdover schoolies (mild winters)</td><td>Wait for thaw</td></tr>
+<tr><td><strong>Cape Cod Bay</strong></td><td>n/a</td><td>Canal / estuary holdovers</td><td>Spring herring (months out)</td></tr>
+<tr><td><strong>Nantucket Sound</strong></td><td>n/a</td><td>Bottom forage only</td><td>Spring squid (later)</td></tr>
+<tr><td><strong>Vineyard Sound (+EI)</strong></td><td>n/a</td><td>Year-round bottom forage</td><td>Wait for thaw</td></tr>
+<tr><td><strong>Monomoy</strong></td><td>n/a</td><td>Closed</td><td>Late spring (May)</td></tr>
+<tr><td><strong>Outer Cape</strong></td><td>n/a</td><td>Closed</td><td>Bass on sand eels (May)</td></tr>
+</tbody></table>
+<h2 id="s9">February</h2>
+<p><em>Still the deep off-season, and the coldest water of the year. Cape Cod Bay fills with North Atlantic right whales skimming copepods, a reminder to slow down out there, but the inshore bait and bass picture is unchanged from January.</em></p>
+<h2 id="s10">Buzzards Bay</h2>
+<p>Frozen out.</p>
+<p><strong>Full swing</strong> The quietest stretch. Year-round crab and mussel on the bottom; the rare mild-winter holdover schoolie in the warmest estuary water.</p>
+<p><strong>Next</strong> Late in the month the first hint of warming, but nothing real yet.</p>
+<h2 id="s11">Cape Cod Bay</h2>
+<p>Cold and still.</p>
+<p><strong>Full swing</strong> Canal and estuary holdovers only, in the warmest water you can find. Right whales are on the copepods out in the Bay, so run slow and aware.</p>
+<p><strong>Next</strong> Herring begin staging off the river mouths toward month's end in a warm year.</p>
+<h2 id="s12">Nantucket Sound</h2>
+<p>Dead quiet.</p>
+<p><strong>Full swing</strong> Inshore is dead. Sand-bottom forage holds, and offshore is closed down too.</p>
+<p><strong>Next</strong> Squid is still a month or more away.</p>
+<h2 id="s13">Vineyard Sound (+ Elizabeth Islands)</h2>
+<p>Empty rips.</p>
+<p><strong>Full swing</strong> Bottom forage in the holes, no bait moving through.</p>
+<p><strong>Next</strong> Watch for the first water-temperature climb.</p>
+<h2 id="s14">Monomoy</h2>
+<p>Winter on the shoals.</p>
+<p><strong>Full swing</strong> Closed. Nothing moves through the rips.</p>
+<p><strong>Next</strong> Still months away; the Bay and the Sounds wake up first.</p>
+<h2 id="s15">Outer Cape</h2>
+<p>Winter.</p>
+<p><strong>Full swing</strong> Closed. Nothing inshore on the backside.</p>
+<p><strong>Next</strong> Still months away.</p>
+<h2 id="s16">February at a glance</h2>
+<table>
+<thead><tr><th><strong>Region</strong></th><th><strong>Wrapping up</strong></th><th><strong>Full swing</strong></th><th><strong>Next</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Buzzards Bay</strong></td><td>n/a</td><td>Bottom forage, rare holdover</td><td>First warming (late)</td></tr>
+<tr><td><strong>Cape Cod Bay</strong></td><td>n/a</td><td>Canal / estuary holdovers</td><td>Herring staging (warm years)</td></tr>
+<tr><td><strong>Nantucket Sound</strong></td><td>n/a</td><td>Bottom forage only</td><td>Squid (later)</td></tr>
+<tr><td><strong>Vineyard Sound (+EI)</strong></td><td>n/a</td><td>Bottom forage only</td><td>Wait</td></tr>
+<tr><td><strong>Monomoy</strong></td><td>n/a</td><td>Closed</td><td>Late spring (May)</td></tr>
+<tr><td><strong>Outer Cape</strong></td><td>n/a</td><td>Closed</td><td>Wait</td></tr>
+</tbody></table>
+<h2 id="s17">March</h2>
+<p><em>The pre-season. Water is still cold but climbing, and the first life stirs. Herring start staging at the river mouths, the earliest holdover bass wake up in the warm pockets, and the spring tautog opener is a few weeks off. The thaw is on.</em></p>
+<h2 id="s18">Buzzards Bay</h2>
+<p>First stirrings up the bay.</p>
+<p><strong>Full swing</strong> Holdover schoolies feed harder in the warming estuary pockets on silversides and grass shrimp.</p>
+<p><strong>Next</strong> Herring stage off the river mouths, getting ready to run; the spring tautog bite opens on the crab.</p>
+<h2 id="s19">Cape Cod Bay</h2>
+<p>Waking up.</p>
+<p><strong>Full swing</strong> Estuary and Canal holdovers active in the warming water.</p>
+<p><strong>Next</strong> Herring stage at the Bay's rivers; mackerel are still weeks off the outer Bay.</p>
+<h2 id="s20">Nantucket Sound</h2>
+<p>Pre-squid.</p>
+<p><strong>Full swing</strong> Still quiet inshore; sand-bottom forage on the bottom.</p>
+<p><strong>Next</strong> Tautog spring season and the first scup are coming; squid still weeks away.</p>
+<h2 id="s21">Vineyard Sound (+ Elizabeth Islands)</h2>
+<p>Cold rips.</p>
+<p><strong>Full swing</strong> Bottom forage only; the rips have no bait yet.</p>
+<p><strong>Next</strong> Spring tautog on the crab opens the season on the structure.</p>
+<h2 id="s22">Monomoy</h2>
+<p>Still asleep.</p>
+<p><strong>Full swing</strong> Closed. The water here lags the rest of the Cape and there is no bait in the rips.</p>
+<p><strong>Next</strong> The first passing bass won't show until late May.</p>
+<h2 id="s23">Outer Cape</h2>
+<p>Pre-season.</p>
+<p><strong>Full swing</strong> Closed. The Atlantic side is slow to warm, and the bars are empty.</p>
+<p><strong>Next</strong> A few winter flounder in the Nauset and Pleasant Bay harbors in April.</p>
+<h2 id="s24">March at a glance</h2>
+<table>
+<thead><tr><th><strong>Region</strong></th><th><strong>Wrapping up</strong></th><th><strong>Full swing</strong></th><th><strong>Next</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Buzzards Bay</strong></td><td>n/a</td><td>Holdover schoolies warming up</td><td>Herring staging, spring tog</td></tr>
+<tr><td><strong>Cape Cod Bay</strong></td><td>n/a</td><td>Estuary / Canal holdovers</td><td>Herring staging, mackerel (later)</td></tr>
+<tr><td><strong>Nantucket Sound</strong></td><td>n/a</td><td>Bottom forage</td><td>Spring tog, scup (later)</td></tr>
+<tr><td><strong>Vineyard Sound (+EI)</strong></td><td>n/a</td><td>Bottom forage</td><td>Spring tog opening</td></tr>
+<tr><td><strong>Monomoy</strong></td><td>n/a</td><td>Closed</td><td>Sand eels (late May)</td></tr>
+<tr><td><strong>Outer Cape</strong></td><td>n/a</td><td>Closed</td><td>Winter flounder (April)</td></tr>
+</tbody></table>
+<h2 id="s25">April</h2>
+<p><em>Spring opens. The river-herring spawn run floods the estuaries, the first real striped bass arrive on it, and the spring tautog bite is on the crab. Cape Cod Bay gets its first mackerel. This is the start of the season.</em></p>
+<h2 id="s26">Buzzards Bay</h2>
+<p>The bay comes alive on herring.</p>
+<p><strong>Wrapping up</strong> The deep-winter quiet.</p>
+<p><strong>Full swing</strong> Adult herring run the rivers, Buzzards Bay is the marquee spring run, and the first bass key on them at the river mouths and estuary edges around Marion and Mattapoisett. Fish a herring-profile swimbait. Spring tautog are on green crab on the rocks off Bird Island and Ram Island.</p>
+<p><strong>Next</strong> Squid and the pogy push are weeks out; silversides and worms come with the May warmth.</p>
+<p><strong>The move: Work the herring at the river mouths off Marion and Mattapoisett on a herring swimbait at first light, or anchor the Bird Island rocks with green crab for spring tog.</strong></p>
+<h2 id="s27">Cape Cod Bay</h2>
+<p>Mackerel arrive, herring stage.</p>
+<p><strong>Wrapping up</strong> Winter holdovers fading as fish spread.</p>
+<p><strong>Full swing</strong> The first mackerel show in the outer Bay off Billingsgate, and herring stage and run the rivers with the early bass behind them. A small swimbait or a mackerel troll gets the first fish. Spring tautog on the crab.</p>
+<p><strong>Next</strong> Sand eels and the spring striper push build into May; bluefin are still cold-water months from Stellwagen.</p>
+<p><strong>The move: Run to Billingsgate Shoal for the first mackerel, then jig the bass that follow them in.</strong></p>
+<h2 id="s28">Nantucket Sound</h2>
+<p>The first thaw bite.</p>
+<p><strong>Wrapping up</strong> The dead of winter.</p>
+<p><strong>Full swing</strong> Spring tautog open on green crab on the structure around Bishop and Clerks, and the first scup trickle in. Bait is still thin inshore.</p>
+<p><strong>Next</strong> Squid is the next big arrival, building toward May.</p>
+<p><strong>The move: Anchor up on Bishop and Clerks rocks with green crab for spring tog; it is the only real bite going.</strong></p>
+<h2 id="s29">Vineyard Sound (+ Elizabeth Islands)</h2>
+<p>Tog on the structure.</p>
+<p><strong>Wrapping up</strong> The empty cold rips.</p>
+<p><strong>Full swing</strong> Spring tautog are the bite, worked on green crab around the island structure and the rocks of Quick's Hole and Robinson's Hole. The first scup arrive.</p>
+<p><strong>Next</strong> Squid and the spring rip bass bite come with May.</p>
+<p><strong>The move: Crab the rocks at the holes for spring tog; the rip bass are still a few weeks off.</strong></p>
+<h2 id="s30">Monomoy</h2>
+<p>Not in play yet.</p>
+<p><strong>Wrapping up</strong> The winter dormancy.</p>
+<p><strong>Full swing</strong> Bearses, Handkerchief, Great Rip and Pollock Rip are still too cold, too rough and too empty of bait to hold bass.</p>
+<p><strong>Next</strong> Sand eels and the first passing bass in late May.</p>
+<p><strong>The move: Skip it. Fish the herring in Buzzards Bay or the mackerel off Billingsgate, and come back in late May.</strong></p>
+<h2 id="s31">Outer Cape</h2>
+<p>Recon month.</p>
+<p><strong>Wrapping up</strong> The winter.</p>
+<p><strong>Full swing</strong> Limited. A few winter flounder in the Nauset and Pleasant Bay harbors on the Chatham side; the backside bars are still cold and empty. There's no protected estuary program here like the Bay or Buzzards Bay.</p>
+<p><strong>Next</strong> The first migrating bass on sand eels and squid at the Race in May.</p>
+<p><strong>The move: Use April for recon. Study the Race Point and Peaked Hill Bar structure on the chart and plan the May runs.</strong></p>
+<h2 id="s32">April at a glance</h2>
+<table>
+<thead><tr><th><strong>Region</strong></th><th><strong>Wrapping up</strong></th><th><strong>Full swing</strong></th><th><strong>Next</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Buzzards Bay</strong></td><td>Winter quiet</td><td>Herring run (Marion/Mattapoisett), spring tog (Bird Island)</td><td>Squid, pogy, worms</td></tr>
+<tr><td><strong>Cape Cod Bay</strong></td><td>Holdovers fading</td><td>First mackerel (Billingsgate), herring, spring tog</td><td>Sand eel, spring bass</td></tr>
+<tr><td><strong>Nantucket Sound</strong></td><td>Winter</td><td>Spring tog (Bishop &amp; Clerks), first scup</td><td>Squid building</td></tr>
+<tr><td><strong>Vineyard Sound (+EI)</strong></td><td>Cold rips</td><td>Spring tog on the holes' rocks</td><td>Squid, rip bass</td></tr>
+<tr><td><strong>Monomoy</strong></td><td>Winter quiet</td><td>Closed</td><td>Sand eel, passing bass (late May)</td></tr>
+<tr><td><strong>Outer Cape</strong></td><td>Winter</td><td>Recon; a few winter flounder (Nauset)</td><td>Sand eel, squid, first bass (May)</td></tr>
+</tbody></table>
+<h2 id="s33">May</h2>
+<p><em>Full spring, and the bait floods in. Squid pour into the Sounds to spawn, mackerel and pogy push, sand eels make their run, the cinder-worm hatch fires on the late-month moon, and scup and sea bass open. The striped bass spread Cape-wide. The fishery is fully on.</em></p>
+<h2 id="s34">Buzzards Bay</h2>
+<p>Bunker, worms, and spreading bass.</p>
+<p><strong>Wrapping up</strong> The herring run tapering off.</p>
+<p><strong>Full swing</strong> Pogy push in and the bass get on them, the start of the marquee Buzzards Bay bunker bite, around Cleveland Ledge, Dry Ledge, and the Marion and Mattapoisett shorelines, fished with a big swimbait or slider on the schools. Sand eels run, and the cinder-worm hatch fires on the late-May full moon, a night game on a small dark worm profile around the harbor edges like Bird Island and the Weweantic. Scup and sea bass open off the West End of the Canal and Mashnee.</p>
+<p><strong>Next</strong> June brings the peak of the bunker and squid, and the summer bottom bite.</p>
+<p><strong>The move: Find the bunker pods off Cleveland Ledge or Dry Ledge, idle in, and put a slider on the school's edge, leading the pod, at first and last light. On a late-month moon night, hit the worm hatch in the harbors.</strong></p>
+<h2 id="s35">Cape Cod Bay</h2>
+<p>Mackerel, sand eels, and the spring push.</p>
+<p><strong>Wrapping up</strong> The first early-season herring.</p>
+<p><strong>Full swing</strong> Mackerel hold in the cold Bay water off Billingsgate and sand eels run the Brewster Flats and the Billingsgate edge, with the big spring striped bass push on both. Match the sand eel with an olive jig on the flats; fish a mackerel profile under the macks off Billingsgate. Scup and sea bass open.</p>
+<p><strong>Next</strong> Offshore it is haddock on the Stellwagen live bottom; the bluefin are June at the earliest, and only in random pushes. Squid are second-tier here.</p>
+<p><strong>The move: Fish a mackerel profile under the macks off Billingsgate Shoal for the bass, or stalk the Brewster Flats on the incoming with a sand-eel profile. The tide change on the flats is the window.</strong></p>
+<h2 id="s36">Nantucket Sound</h2>
+<p>Squid floods the Sound.</p>
+<p><strong>Wrapping up</strong> The pre-season quiet.</p>
+<p><strong>Full swing</strong> Squid pour in to spawn, the Sound is the epicenter, thick around Horseshoe Shoal, Bishop and Clerks, and Hedge Fence, with scup and sea bass on the bottom behind them and fluke arriving on the sand. Fish a squid profile up high, a bottom rig down low.</p>
+<p><strong>Next</strong> June holds the squid; bonito and the warm-water fish are a couple of months out.</p>
+<p><strong>The move: Drift Horseshoe Shoal or Hedge Fence with a squid profile on moving water; the bass and the early bottom fish are right under it.</strong></p>
+<h2 id="s37">Vineyard Sound (+ Elizabeth Islands)</h2>
+<p>Squid and the rips light up.</p>
+<p><strong>Wrapping up</strong> The cold-water lull.</p>
+<p><strong>Full swing</strong> Squid spawn in the Sound and the Elizabeth Islands rips, and bass stack on the rips eating squid and sand eels, on the seams of Quick's Hole at North Rock, Robinson's Hole at South Rock, and Middle Ground. Scup and sea bass open on the structure.</p>
+<p><strong>Next</strong> The summer rip bite and fluke build; albies and bonito are months out.</p>
+<p><strong>The move: Swing a sand-eel or squid profile through the seam at Quick's or Robinson's Hole on the dropping tide; the harder the current, the better the bite.</strong></p>
+<h2 id="s38">Monomoy</h2>
+<p>Sand eels and passing fish.</p>
+<p><strong>Wrapping up</strong> The dead spring.</p>
+<p><strong>Full swing</strong> Sand eels are the first real bait, with a little early herring, and bass pass through on the down-current shoal edges and drop-offs without settling. Bait is thin until late in the month. Around Memorial Day the first school bass set up, and the first squid may show.</p>
+<p><strong>Next</strong> June brings the squid, and the rips start firing.</p>
+<p><strong>The move: Wait for the late-May window, then work a sand-eel jig on the down-current edges of Bearses and Handkerchief on the building tide. Don't burn fuel on it early in the month.</strong></p>
+<h2 id="s39">Outer Cape</h2>
+<p>First bass on the sand eels.</p>
+<p><strong>Wrapping up</strong> The cold-water quiet.</p>
+<p><strong>Full swing</strong> The first migrating bass come through on sand eels and squid, working the Race Point rip at dawn, and scup show on the outer bars and ledges. Bluefish are light.</p>
+<p><strong>Next</strong> June is the Race's best early month: sand eels driving daily passes and the full multi-species window.</p>
+<p><strong>The move: Dawn at the Race on the building current with a walker or popper on the rip seam. Set up outside the heaviest flow and cast into it.</strong></p>
+<h2 id="s40">May at a glance</h2>
+<table>
+<thead><tr><th><strong>Region</strong></th><th><strong>Wrapping up</strong></th><th><strong>Full swing</strong></th><th><strong>Next</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Buzzards Bay</strong></td><td>Herring tapering</td><td>Pogy (Cleveland/Dry Ledge), sand eel, worm hatch, scup</td><td>Bunker &amp; squid peak</td></tr>
+<tr><td><strong>Cape Cod Bay</strong></td><td>Early herring</td><td>Mackerel (Billingsgate), sand eel (Brewster), spring bass</td><td>Bluefin offshore</td></tr>
+<tr><td><strong>Nantucket Sound</strong></td><td>Pre-season</td><td>Squid (Horseshoe/Hedge Fence), scup, sea bass, fluke</td><td>Squid holds, bonito later</td></tr>
+<tr><td><strong>Vineyard Sound (+EI)</strong></td><td>Cold lull</td><td>Squid + bass on the holes &amp; Middle Ground</td><td>Summer rips, fluke</td></tr>
+<tr><td><strong>Monomoy</strong></td><td>Spring quiet</td><td>Sand eel, early herring, passing bass</td><td>Squid, rips firing</td></tr>
+<tr><td><strong>Outer Cape</strong></td><td>Cold quiet</td><td>Sand eel, squid; first bass at the Race, scup</td><td>Sand eel peak, multi-species (June)</td></tr>
+</tbody></table>
+<h2 id="s41">June</h2>
+<p><em>The heart of spring and the richest bait window of the year. Bunker and squid drive the show, sand eels and mackerel hold, the worm hatch finishes, and the summer bottom bite settles in. Read it region by region.</em></p>
+<h2 id="s42">Buzzards Bay</h2>
+<p>Bunker and squid drive the show.</p>
+<p><strong>Wrapping up</strong> The herring run and the last cinder-worm full-moon nights.</p>
+<p><strong>Full swing</strong> Pogy are stacked and the bass are on them, the marquee June bunker bite around Cleveland Ledge, Dry Ledge, and the Marion and Mattapoisett shorelines, fished with a big swimbait or slider, leading the pod. Squid spawn and sand eels run the spring push, with scup and sea bass on the bottom off the West End and Mashnee.</p>
+<p><strong>Next</strong> Silversides build toward summer, and the summer scup and sea bass bite settles onto the structure.</p>
+<p><strong>The move: Bunker pods on Cleveland or Dry Ledge, slider on the edge, lead the pod, low light. It is the best bass bite in the bay right now.</strong></p>
+<h2 id="s43">Cape Cod Bay</h2>
+<p>Sand eels and mackerel with strong spring bass.</p>
+<p><strong>Wrapping up</strong> The earliest spring herring, and the first big striper push easing toward the summer pattern.</p>
+<p><strong>Full swing</strong> Sand eels on the Brewster Flats and Billingsgate and mackerel in the cold Bay water off Billingsgate, their peak, with bass on both. Olive jig for the sand eel on the flats and the shoal, a troll or big profile for the mackerel.</p>
+<p><strong>Next</strong> The summer sand-eel banks, with the bluefin building on Stellwagen through July for the offshore crowd.</p>
+<p><strong>The move: Billingsgate for mackerel and bass, or stalk the Brewster Flats on the tide change with a sand-eel jig. Both are loaded in June.</strong></p>
+<h2 id="s44">Nantucket Sound</h2>
+<p>Squid time, bottom bite filling in.</p>
+<p><strong>Wrapping up</strong> The front of the squid spawn thinning, spring scup settling.</p>
+<p><strong>Full swing</strong> Squid are the story, the Sound the epicenter, thick on Horseshoe Shoal, Bishop and Clerks, and Hedge Fence, with scup, sea bass, and fluke on the sand bottom. Squid profile up high, bottom rig down low.</p>
+<p><strong>Next</strong> The warm-water fish are weeks out, bonito first in late July; summer fluke and scup hold.</p>
+<p><strong>The move: Drift Horseshoe Shoal with a squid profile, work the bottom for scup and sea bass underneath. Moving water on the shoal is the trigger.</strong></p>
+<h2 id="s45">Vineyard Sound (+ Elizabeth Islands)</h2>
+<p>The Elizabeth Islands rips light up.</p>
+<p><strong>Wrapping up</strong> The earliest squid-spawn front, and the spring scup.</p>
+<p><strong>Full swing</strong> Squid in the Sound and the island rips, with bass stacked on the rips eating squid and sand eels on the seams of Quick's Hole, Robinson's Hole, and Middle Ground. Scup and sea bass on the bottom.</p>
+<p><strong>Next</strong> The summer rip bite, fluke, and the late-summer albies and bonito building toward August.</p>
+<p><strong>The move: Swing the seam at Robinson's or Quick's Hole on the dropping tide with a sand-eel or squid profile; the bass stack on the down-current edge.</strong></p>
+<h2 id="s46">Monomoy</h2>
+<p>Monomoy becomes Monomoy.</p>
+<p><strong>Wrapping up</strong> The thin, hit-or-miss May pattern.</p>
+<p><strong>Full swing</strong> Squid are established and they set the timing, with sand eels on the shoals and slopes and mixed bait swept through the rips. It's the peak topwater month: Handkerchief, Bearses, Great Rip and Pollock Rip light up and the bass chase fast. Pink and amber on the squid.</p>
+<p><strong>Next</strong> July holds the squid and the rip bite, and bonito start to filter in.</p>
+<p><strong>The move: Run a fast topwater across the Handkerchief squid run on the building tide and commit to speed. When they sound, drop a sand-eel jig on the down-current edge.</strong></p>
+<h2 id="s47">Outer Cape</h2>
+<p>Sand eels drive it.</p>
+<p><strong>Wrapping up</strong> The first passing bass.</p>
+<p><strong>Full swing</strong> Sand eels drive daily passes at the Race and along Peaked Hill Bar with prime bass on them, and sea bass and scup work the deeper outer structure. School bluefin are in reach off the tip for tuna-capable boats.</p>
+<p><strong>Next</strong> July goes bluefish on top, and the bass go nocturnal and deep.</p>
+<p><strong>The move: Pin a sand-eel jig to the Race and Peaked Hill Bar rips at first light, then work the downstream slick slowly with a surface plug for the biggest fish.</strong></p>
+<h2 id="s48">June at a glance</h2>
+<table>
+<thead><tr><th><strong>Region</strong></th><th><strong>Wrapping up</strong></th><th><strong>Full swing</strong></th><th><strong>Next</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Buzzards Bay</strong></td><td>Herring, cinder worm</td><td>Pogy (Cleveland/Dry Ledge), squid, sand eel</td><td>Silversides, summer bottom</td></tr>
+<tr><td><strong>Cape Cod Bay</strong></td><td>Earliest herring</td><td>Sand eel (Brewster), mackerel (Billingsgate), spring bass</td><td>Bluefin offshore, summer banks</td></tr>
+<tr><td><strong>Nantucket Sound</strong></td><td>Squid front</td><td>Squid (Horseshoe/Hedge Fence), scup, sea bass, fluke</td><td>Bonito (late Jul), summer bottom</td></tr>
+<tr><td><strong>Vineyard Sound (+EI)</strong></td><td>Squid front</td><td>Squid + sand eel on the holes &amp; Middle Ground, bass</td><td>Summer rips, albie / bonito</td></tr>
+<tr><td><strong>Monomoy</strong></td><td>May's thin bite</td><td>Squid, sand eel, mixed bait; peak topwater</td><td>Squid holds, bonito (July)</td></tr>
+<tr><td><strong>Outer Cape</strong></td><td>Early passers</td><td>Sand eel; bass at the Race and Peaked Hill, sea bass</td><td>Bluefish on top, bass deep</td></tr>
+</tbody></table>
+<h2 id="s49">July</h2>
+<p><em>Summer settles in. Silversides are everywhere, sand eels hold, eels feed hard at night, and the bottom bite is at full strength. The squid taper, the rip bass bite is on, and the first bonito show in the Sounds late in the month. Warm water starts to set the table.</em></p>
+<h2 id="s50">Buzzards Bay</h2>
+<p>Summer forage and a bottom bite.</p>
+<p><strong>Wrapping up</strong> The spring bunker push winding down as fish settle.</p>
+<p><strong>Full swing</strong> Silversides and sand eels feed the bass and blues along the shorelines off Marion and Bird Island, scup and sea bass are thick on the West End and Mashnee structure, and eels work the Cleveland Ledge rocks at night. Topwater at first light, a jig or a black soft-stick eel after dark.</p>
+<p><strong>Next</strong> Peanut bunker and the fall players are a month-plus out; the bottom bite holds through summer.</p>
+<p><strong>The move: Topwater the Marion and Bird Island shorelines at first light, then work a black soft-stick eel on the Cleveland Ledge rocks after dark for the bigger bass.</strong></p>
+<h2 id="s51">Cape Cod Bay</h2>
+<p>Sand eels and a settled summer.</p>
+<p><strong>Wrapping up</strong> The mackerel pushing out as the water warms.</p>
+<p><strong>Full swing</strong> Sand eels hold on Billingsgate and the Brewster Flats with bass on them, fished tight with an olive jig, and scup and sea bass are on the structure. A black soft-stick eel after dark for the bigger bass off the banks.</p>
+<p><strong>Next</strong> Bluefin are on Stellwagen for the offshore crowd; inshore stays a sand-eel and bottom game.</p>
+<p><strong>The move: Pin a sand-eel jig to Billingsgate at the tide change, or work a black soft-stick eel on the banks after dark for the better fish.</strong></p>
+<h2 id="s52">Nantucket Sound</h2>
+<p>Bonito arrive late, fluke and scup peak.</p>
+<p><strong>Wrapping up</strong> The squid spawn tailing off.</p>
+<p><strong>Full swing</strong> Scup, sea bass, and fluke are at full summer strength on the sand bottom around Horseshoe and Eldridge, and the first bonito show late in the month on Bonito Bar on silversides and sand eels, fished fast with a small metal or epoxy. Silversides everywhere.</p>
+<p><strong>Next</strong> August brings the albies in behind the bonito, the start of the funny-fish season.</p>
+<p><strong>The move: Drift Horseshoe or Eldridge for fluke and sea bass, and keep a fast rod ready for the first bonito on Bonito Bar late in the month.</strong></p>
+<h2 id="s53">Vineyard Sound (+ Elizabeth Islands)</h2>
+<p>Rip bass and the first funny fish.</p>
+<p><strong>Wrapping up</strong> The squid thinning out of the Sound.</p>
+<p><strong>Full swing</strong> Bass work the Elizabeth Islands rips on sand eels and silversides at Middle Ground and the holes, and the first bonito show in the Sound and off Gay Head late in the month, fished fast and small. Fluke and scup on the bottom.</p>
+<p><strong>Next</strong> Albies arrive in August, and the warm-water blitz builds.</p>
+<p><strong>The move: Swing the Middle Ground rips for bass, and watch Gay Head and the Sound for the first fast, tight-lipped bonito blitzes late month.</strong></p>
+<h2 id="s54">Monomoy</h2>
+<p>Rip-first, peak month.</p>
+<p><strong>Wrapping up</strong> June's squid-timed feeds, as the squid start to fade.</p>
+<p><strong>Full swing</strong> Squid are still in the rips, sand eels hold on the shoals and slopes, and mixed bait sweeps through. Late in the month a few pogies show and pull the bigger bass. While other waters quiet down, Monomoy keeps firing, and the first bonito filter in.</p>
+<p><strong>Next</strong> August goes deeper: sand eels on the slopes, and the first albies late in the month.</p>
+<p><strong>The move: Be on the right edge at the right stage of the tide. Topwater when they're up, a sand-eel jig on the down-current face when they drop.</strong></p>
+<h2 id="s55">Outer Cape</h2>
+<p>Bluefish on top, bass go deep.</p>
+<p><strong>Wrapping up</strong> The June sand-eel blitz settling down.</p>
+<p><strong>Full swing</strong> Bluefish take over the surface, and the bass go nocturnal and subsurface on the sand eels. Mackerel hold off the tip. Sea bass and scup are on the bars and ledges for the bottom program.</p>
+<p><strong>Next</strong> August holds the summer pattern; the fall run stages at the Race in September.</p>
+<p><strong>The move: A popper for the bluefish at first light, a sand-eel jig deep for the bass, or a black soft-stick eel after dark.</strong></p>
+<h2 id="s56">July at a glance</h2>
+<table>
+<thead><tr><th><strong>Region</strong></th><th><strong>Wrapping up</strong></th><th><strong>Full swing</strong></th><th><strong>Next</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Buzzards Bay</strong></td><td>Spring bunker easing</td><td>Silversides, sand eel, scup, sea bass, night eels (Cleveland)</td><td>Peanut bunker (later)</td></tr>
+<tr><td><strong>Cape Cod Bay</strong></td><td>Mackerel pushing out</td><td>Sand eel (Billingsgate/Brewster), night eels</td><td>Bluefin offshore</td></tr>
+<tr><td><strong>Nantucket Sound</strong></td><td>Squid tailing off</td><td>Scup, sea bass, fluke, first bonito (Bonito Bar)</td><td>Albies (August)</td></tr>
+<tr><td><strong>Vineyard Sound (+EI)</strong></td><td>Squid thinning</td><td>Rip bass (Middle Ground), first bonito (Gay Head)</td><td>Albies, warm-water blitz</td></tr>
+<tr><td><strong>Monomoy</strong></td><td>Squid thinning</td><td>Squid, sand eel, mixed bait, late pogies; first bonito</td><td>Deep sand-eel game, first albies</td></tr>
+<tr><td><strong>Outer Cape</strong></td><td>June sand-eel blitz</td><td>Bluefish on top, bass deep on sand eels, mackerel</td><td>Summer holds, fall staging (Sep)</td></tr>
+</tbody></table>
+<h2 id="s57">August</h2>
+<p><em>Late summer, and the warm-water season peaks. Bonito and the first false albacore light up the Sounds and the Vineyard, silversides are at their height, eels feed hard at night, and the first peanut bunker and bay anchovy push into the estuaries. The fall run is loading.</em></p>
+<h2 id="s58">Buzzards Bay</h2>
+<p>Forage peaks, funny fish edging in.</p>
+<p><strong>Full swing</strong> Silversides at their peak, sand eels holding, and night eels on the Cleveland Ledge rocks for the big bass. Scup and sea bass thick. Bonito and the first albies edge into the bay's mouth and the Mattapoisett bonito corridor on the small bait.</p>
+<p><strong>Next</strong> Peanut bunker and bay anchovy are flooding in, and September's fall blitz is right behind.</p>
+<p><strong>The move: Work a black soft-stick eel on the Cleveland rocks after dark for size, and run the Mattapoisett bonito corridor with a fast small epoxy when the funny fish show in the bay mouth.</strong></p>
+<h2 id="s59">Cape Cod Bay</h2>
+<p>Sand eels and night bass.</p>
+<p><strong>Full swing</strong> A sand-eel game by day and an eel-profile game after dark, bass tight to Billingsgate and the banks and the rocks after dark. Scup and sea bass on the structure.</p>
+<p><strong>Next</strong> The fall sand-eel push and the bass migration build into September and October; bluefin stay on Stellwagen.</p>
+<p><strong>The move: Stay on the sand-eel program at Billingsgate and the flats; work a black soft-stick eel on the banks after dark for the better bass while the summer holds.</strong></p>
+<h2 id="s60">Nantucket Sound</h2>
+<p>Albies and bonito light up.</p>
+<p><strong>Full swing</strong> Bonito and false albacore are the show, blitzing silversides and bay anchovy across Bonito Bar, Horseshoe, and the shoals, fished fast with a small epoxy or metal, leading the fish. Fluke, scup, and sea bass on the bottom. Peanut bunker building.</p>
+<p><strong>Next</strong> September is the funny-fish peak and the start of the full fall run.</p>
+<p><strong>The move: Run and gun the shoals, Bonito Bar and Horseshoe, with a fast small epoxy; lead the blitz, do not cast into the back of it.</strong></p>
+<h2 id="s61">Vineyard Sound (+ Elizabeth Islands)</h2>
+<p>The Vineyard funny-fish show.</p>
+<p><strong>Full swing</strong> Albies and bonito blitz the Sound, Gay Head, Middle Ground, and the island rips on silversides and bay anchovy, the marquee late-summer bite, fished fast and small. Bass still on the rips; fluke and scup on the bottom.</p>
+<p><strong>Next</strong> The albie peak and the mullet and peanut-bunker flood arrive in September.</p>
+<p><strong>The move: Chase the albie blitzes off Gay Head and across the Middle Ground with a small epoxy or metal, fast; get ahead of the school and let them come to it.</strong></p>
+<h2 id="s62">Monomoy</h2>
+<p>Deep and timing-driven.</p>
+<p><strong>Full swing</strong> Sand eels on the deeper slopes are the driver, with mixed bait in the rips, residual squid, and the odd pogy school drawing the biggest bass. Surface feeds are short and mostly at first light; the bass feed below. Bonito are here for real, and albies start showing late in the month, often before the bass.</p>
+<p><strong>Next</strong> September cools the nights, gets the bait moving again, and brings the albies to their peak.</p>
+<p><strong>The move: First light on the rips with a small surface plug, then a sand-eel jig on the down-current slopes for the rest of the morning.</strong></p>
+<h2 id="s63">Outer Cape</h2>
+<p>The summer pattern holds.</p>
+<p><strong>Full swing</strong> Bluefish on top, bass deep and nocturnal on the sand eels, and sea bass and scup on the bars. Mackerel off the tip.</p>
+<p><strong>Next</strong> September brings the best bass casting of the year at the Race as the big migration fish stage on the rip.</p>
+<p><strong>The move: Dawn and dusk on the rips, a sand-eel jig down deep through the middle of the day.</strong></p>
+<h2 id="s64">August at a glance</h2>
+<table>
+<thead><tr><th><strong>Region</strong></th><th><strong>Wrapping up</strong></th><th><strong>Full swing</strong></th><th><strong>Next</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Buzzards Bay</strong></td><td>n/a</td><td>Silversides, night eels (Cleveland), first bonito/albies (Mattapoisett)</td><td>Peanut bunker, fall blitz</td></tr>
+<tr><td><strong>Cape Cod Bay</strong></td><td>n/a</td><td>Sand eel (Billingsgate), night bass, bottom</td><td>Fall push, bluefin on Stellwagen</td></tr>
+<tr><td><strong>Nantucket Sound</strong></td><td>n/a</td><td>Bonito, albies (Bonito Bar/Horseshoe), fluke, scup</td><td>Funny-fish peak (Sept)</td></tr>
+<tr><td><strong>Vineyard Sound (+EI)</strong></td><td>n/a</td><td>Albies, bonito (Gay Head/Middle Ground), bass</td><td>Albie peak, mullet, peanuts</td></tr>
+<tr><td><strong>Monomoy</strong></td><td>n/a</td><td>Sand eel (deep), mixed bait; bonito, first albies</td><td>Albies peak, fall bait moving</td></tr>
+<tr><td><strong>Outer Cape</strong></td><td>n/a</td><td>Bluefish, deep bass on sand eels, bottom fish</td><td>Fall staging at the Race (Sep)</td></tr>
+</tbody></table>
+<h2 id="s65">September</h2>
+<p><em>The fall run begins, and the fishing turns on hard. Peanut bunker and bay anchovy flood the estuaries and beaches, the mullet run fires on the south side, pogy and herring make their fall push, and the albie and bonito blitz peaks. Bass and blues are everywhere bait is. The best stretch of the year is starting.</em></p>
+<h2 id="s66">Buzzards Bay</h2>
+<p>The fall blitz loads.</p>
+<p><strong>Wrapping up</strong> Summer silversides giving way to the fall flood.</p>
+<p><strong>Full swing</strong> Peanut bunker and bay anchovy flood the estuary mouths off Marion, Mattapoisett, and the Weweantic, and bass and blues blitz them, fished with a small swimbait or a popper into the chaos. Pogy make their fall push around Cleveland Ledge, and albies push into the bay's mouth on the small bait.</p>
+<p><strong>Next</strong> October is the peak, with the sand-eel fall push joining and the bass migration building.</p>
+<p><strong>The move: Work the estuary mouths at Marion and the Weweantic on the outgoing for the peanut-bunker blitz, and keep a fast rod for the albies in the bay mouth.</strong></p>
+<h2 id="s67">Cape Cod Bay</h2>
+<p>The fall push builds.</p>
+<p><strong>Wrapping up</strong> The summer sand-eel-only pattern broadening.</p>
+<p><strong>Full swing</strong> Peanut bunker and the fall pogy push bring the bass up on the Brewster Flats and along Sandy Neck at Barnstable Harbor, with sand eels rejoining toward month's end. Blitzes on the flats and the beaches. Small swimbaits and metal into the bait.</p>
+<p><strong>Next</strong> October is the prime sand-eel fall push and the heart of the run; bluefin stay on Stellwagen.</p>
+<p><strong>The move: Walk Sandy Neck or work the Brewster Flats edge on the dropping tide; the peanut-bunker and pogy blitzes set up on the moving water.</strong></p>
+<h2 id="s68">Nantucket Sound</h2>
+<p>Funny-fish peak and the fall flood.</p>
+<p><strong>Wrapping up</strong> The bottom bite (scup, sea bass) staying steady underneath.</p>
+<p><strong>Full swing</strong> Albies and bonito are at their peak, blitzing bay anchovy and silversides across Bonito Bar, Horseshoe, and Bishop and Clerks, fished fast and small. Mullet run the south-facing beaches, and peanut bunker flood the estuaries with bass and blues on them.</p>
+<p><strong>Next</strong> The albies hold into October; the bait flood and the bass push peak next month.</p>
+<p><strong>The move: Run the shoals, Bonito Bar to Horseshoe, for the albie peak; lead the blitz with a small epoxy and keep moving until you find the eating fish.</strong></p>
+<h2 id="s69">Vineyard Sound (+ Elizabeth Islands)</h2>
+<p>Albies, mullet, and the run.</p>
+<p><strong>Wrapping up</strong> The summer rip-only pattern broadening into the blitz.</p>
+<p><strong>Full swing</strong> Albies and bonito peak across the Sound, Gay Head, Middle Ground, and the rips, and the mullet run fires on the south side, with peanut bunker and bay anchovy feeding bass and blues. Fast and small for the funny fish, a mullet profile for the bass.</p>
+<p><strong>Next</strong> October is the peak of the whole run, the bait and the bass both.</p>
+<p><strong>The move: Chase the albie peak off Gay Head and Middle Ground, and work a mullet profile on the south-side beaches at first light for the bass.</strong></p>
+<h2 id="s70">Monomoy</h2>
+<p>Fall wakes up.</p>
+<p><strong>Wrapping up</strong> August's quiet, deep sand-eel pattern.</p>
+<p><strong>Full swing</strong> Sand eels come back up on the shoals and slopes, mixed bait moves through the rips, and the early fall bait starts to show. Surface feeds return. Albies build to their peak around the outer rips mid-to-late month, with bonito steady.</p>
+<p><strong>Next</strong> October brings the migration and the densest, most varied bait of the year.</p>
+<p><strong>The move: Carry albie gear and bass gear. A small epoxy for the albies around the outer rips, a heavier sand-eel jig for the bass holding just off the main rip.</strong></p>
+<h2 id="s71">Outer Cape</h2>
+<p>The Race's best month.</p>
+<p><strong>Wrapping up</strong> The summer bluefish pattern.</p>
+<p><strong>Full swing</strong> Big migration bass stage on the Race Point rip, the best casting of the year from September 1 to mid-October. Sand eels, mackerel and peanut bunker move along the backside, and albies and bonito show in the open water off the tip. Sea bass hold on the bars.</p>
+<p><strong>Next</strong> October holds the migration, with the last push late in the month.</p>
+<p><strong>The move: Work the rip seam on the building current with a popper or a swing cast, and run side-scan in the open water south and east for bait balls and breaking albies.</strong></p>
+<h2 id="s72">September at a glance</h2>
+<table>
+<thead><tr><th><strong>Region</strong></th><th><strong>Wrapping up</strong></th><th><strong>Full swing</strong></th><th><strong>Next</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Buzzards Bay</strong></td><td>Summer silversides easing</td><td>Peanut bunker (estuary mouths), bay anchovy, pogy, albies</td><td>Sand eel push, peak (Oct)</td></tr>
+<tr><td><strong>Cape Cod Bay</strong></td><td>Summer sand-eel pattern</td><td>Peanut bunker, fall pogy (Brewster/Sandy Neck), sand eel</td><td>Sand-eel push peak, bluefin on Stellwagen</td></tr>
+<tr><td><strong>Nantucket Sound</strong></td><td>Steady bottom bite</td><td>Albies, bonito (Bonito Bar/Horseshoe), mullet, peanut bunker</td><td>Peak run (Oct)</td></tr>
+<tr><td><strong>Vineyard Sound (+EI)</strong></td><td>Summer rips</td><td>Albies, bonito (Gay Head/Middle Ground), mullet, peanuts</td><td>Peak run (Oct)</td></tr>
+<tr><td><strong>Monomoy</strong></td><td>Deep summer pattern</td><td>Sand eel, mixed bait; albies peak, bonito</td><td>Fall migration, dense bait</td></tr>
+<tr><td><strong>Outer Cape</strong></td><td>Summer bluefish</td><td>Migration bass at the Race; sand eel, mackerel, peanuts; albies</td><td>Migration holds, last push</td></tr>
+</tbody></table>
+<h2 id="s73">October</h2>
+<p><em>The peak of the fall run, and the best month of the year. The sand-eel fall push fires the prime striped bass bite, peanut bunker and bay anchovy still flood, the last albies blitz, the mullet run finishes, and the tautog fall bite turns on. Everything funnels out, and the fish gorge for the migration. Fish hard.</em></p>
+<h2 id="s74">Buzzards Bay</h2>
+<p>Peak fall run.</p>
+<p><strong>Wrapping up</strong> The last albies of the season fading by month's end.</p>
+<p><strong>Full swing</strong> Sand eels make their fall push and the bass are on them hard around Cleveland Ledge and the bay's structure, the prime October bite, fished tight with an olive jig or a slim swimbait. Peanut bunker and bay anchovy still flood the estuary mouths, with bass and blues blitzing. Tautog fire up on green crab on the Bird Island and Ram Island rocks.</p>
+<p><strong>Next</strong> November holds the tail of the run and the last big push before the bass leave; tautog peak.</p>
+<p><strong>The move: Pin the sand eels on the bay structure off Cleveland with an olive jig for the prime bass, and anchor the Bird Island rocks with green crab for the tog that just switched on.</strong></p>
+<h2 id="s75">Cape Cod Bay</h2>
+<p>The big sand-eel push.</p>
+<p><strong>Wrapping up</strong> Peanut bunker thinning toward month's end.</p>
+<p><strong>Full swing</strong> The prime sand-eel fall push, with the biggest bass of the fall on Billingsgate and the Brewster Flats, fished tight with an olive jig. Blitzes along Sandy Neck; tautog on the crab on the structure.</p>
+<p><strong>Next</strong> The sand eels and the last bass linger into November; offshore, the butterfish bluefin start over the deep corridor late in the month.</p>
+<p><strong>The move: This is the month on the Bay: olive sand-eel jig on Billingsgate and the Brewster banks for the biggest bass of the fall, on the moving tide.</strong></p>
+<h2 id="s76">Nantucket Sound</h2>
+<p>The run finishes strong.</p>
+<p><strong>Wrapping up</strong> The last albies and bonito of the year.</p>
+<p><strong>Full swing</strong> Peanut bunker and bay anchovy flood the Sound with bass and blues blitzing, and the last funny fish blitz the bait early in the month around Horseshoe and Bonito Bar. Sand eels push through. Tautog fire on green crab on the Bishop and Clerks rocks.</p>
+<p><strong>Next</strong> November is the tautog peak and the tail of the bass run before they leave.</p>
+<p><strong>The move: Chase the early-month blitzes on the shoals, then switch to green crab on the Bishop and Clerks rocks as the tog turn on hard.</strong></p>
+<h2 id="s77">Vineyard Sound (+ Elizabeth Islands)</h2>
+<p>The last blitz and the tog turn-on.</p>
+<p><strong>Wrapping up</strong> The last albies and the mullet run finishing.</p>
+<p><strong>Full swing</strong> Peanut bunker and bay anchovy flood the Sound and the rips, with bass and blues blitzing, and sand eels push through Middle Ground and the holes. Tautog turn on hard on green crab around the island rocks and the holes' structure.</p>
+<p><strong>Next</strong> November holds the tog peak and the last bass before they pull out.</p>
+<p><strong>The move: Work the blitzes on the Middle Ground and the rips, and crab the island rocks at Quick's and Robinson's for the tog that just fired up.</strong></p>
+<h2 id="s78">Monomoy</h2>
+<p>Peak migration, full system.</p>
+<p><strong>Wrapping up</strong> The last squid early in the month, and the bonito and albies after the first hard front.</p>
+<p><strong>Full swing</strong> Sand eels are the main bait, mixed baitfish pour through the rips, and larger bait mixes in. Migrating bass stack on the shoals and rips and feed hard; this is Monomoy at its most reliable. Bluefish push the surface early in the month.</p>
+<p><strong>Next</strong> November thins to the last migration pulses.</p>
+<p><strong>The move: Surface plugs in natural baitfish colors when the migration feeds are up, a sand-eel jig to fill the gaps. Stay on the down-current rip faces as the tide builds.</strong></p>
+<h2 id="s79">Outer Cape</h2>
+<p>Migration through, best bottom month.</p>
+<p><strong>Wrapping up</strong> The albies and bonito, gone after the first hard front.</p>
+<p><strong>Full swing</strong> Migrating bass stage and move through on sand eels, mackerel and peanut bunker, with the last big push late in the month. On the bottom it's the Outer Cape's best inshore month: sea bass on the outer structure and tog on the deeper ledges and the Race structure.</p>
+<p><strong>Next</strong> November turns toward the offshore programs as the bass leave.</p>
+<p><strong>The move: Watch the Race. When big bass show consistently at the tip the run is here; when it goes quiet, the fish have left the system.</strong></p>
+<h2 id="s80">October at a glance</h2>
+<table>
+<thead><tr><th><strong>Region</strong></th><th><strong>Wrapping up</strong></th><th><strong>Full swing</strong></th><th><strong>Next</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Buzzards Bay</strong></td><td>Last albies</td><td>Sand-eel push (Cleveland), peanut bunker, blitzes, fall tog (Bird Island)</td><td>Run tail, tog peak (Nov)</td></tr>
+<tr><td><strong>Cape Cod Bay</strong></td><td>Peanut bunker thinning</td><td>Sand-eel push, big bass (Billingsgate/Brewster), fall tog</td><td>Sand eel &amp; bass linger; butterfish bluefin offshore (late)</td></tr>
+<tr><td><strong>Nantucket Sound</strong></td><td>Last funny fish</td><td>Peanut bunker, bay anchovy, sand eel, tog (Bishop &amp; Clerks)</td><td>Tog peak, run tail (Nov)</td></tr>
+<tr><td><strong>Vineyard Sound (+EI)</strong></td><td>Last albies, mullet</td><td>Peanut bunker, sand eel (Middle Ground), blitzes, tog (the holes)</td><td>Tog peak, last bass (Nov)</td></tr>
+<tr><td><strong>Monomoy</strong></td><td>Squid; hardtails after fronts</td><td>Sand eel, mixed bait, larger bait; migrating bass</td><td>Last pulses (November)</td></tr>
+<tr><td><strong>Outer Cape</strong></td><td>Hardtails after fronts</td><td>Migration bass; sand eel, mackerel, peanuts; sea bass, tog</td><td>Last push, then offshore</td></tr>
+</tbody></table>
+<h2 id="s81">November</h2>
+<p><em>The tail of the run. Sand eels and peanut bunker linger, the last big bass push and pull out for the migration, and the tautog bite peaks on the crab. The bait thins and the water cools, and by month's end the inshore season is mostly over. Offshore, the bluefin are on the butterfish in the outer Bay.</em></p>
+<h2 id="s82">Buzzards Bay</h2>
+<p>The last push.</p>
+<p><strong>Wrapping up</strong> The peanut-bunker and sand-eel flood thinning out.</p>
+<p><strong>Full swing</strong> The last bass push through on the lingering sand eels and peanut bunker around Cleveland Ledge before they leave, fished tight and worked hard while they last. Tautog peak on green crab on the Bird Island and Ram Island rocks, the best tog bite of the year.</p>
+<p><strong>Next</strong> By month's end the bass are gone and the season closes down to tautog and the off-season.</p>
+<p><strong>The move: Catch the last bass on the lingering bait off Cleveland early, then commit to green crab on the Bird Island rocks for the peak tog bite.</strong></p>
+<h2 id="s83">Cape Cod Bay</h2>
+<p>Sand eels and the migration out.</p>
+<p><strong>Wrapping up</strong> The fall blitz winding down.</p>
+<p><strong>Full swing</strong> Sand eels linger on Billingsgate and the banks with the last bass on them, the final push before the migration. Tautog peak on the crab on the structure.</p>
+<p><strong>Next</strong> The bass pull out by month's end; offshore, the bluefin hold on the butterfish over the Shipping Lanes and Wildcat Knoll, the late game.</p>
+<p><strong>The move: Work the last sand-eel bass on Billingsgate while they hold, and crab the deep structure for the peak tog as the bass thin.</strong></p>
+<h2 id="s84">Nantucket Sound</h2>
+<p>Tautog and the last fish.</p>
+<p><strong>Wrapping up</strong> The bass and bait thinning fast.</p>
+<p><strong>Full swing</strong> The fall run is nearly done; the last bass pick at lingering sand eels and peanuts, and tautog are at their peak on green crab on the Bishop and Clerks and Eldridge rocks.</p>
+<p><strong>Next</strong> December closes the inshore season down to the last tautog.</p>
+<p><strong>The move: It is a tog game now: green crab on the Bishop and Clerks rocks for the peak November blackfish bite.</strong></p>
+<h2 id="s85">Vineyard Sound (+ Elizabeth Islands)</h2>
+<p>The tog finish and the last bass.</p>
+<p><strong>Wrapping up</strong> The fall blitz ending.</p>
+<p><strong>Full swing</strong> Tautog are at peak on green crab around the island rocks and the holes, the marquee November bite, and the last bass pick at the thinning bait on the rips before they leave.</p>
+<p><strong>Next</strong> The season winds down to tautog and then the winter rest.</p>
+<p><strong>The move: Crab the island rocks and the holes' structure for the peak tog, and keep a rod ready for the last rip bass on the lingering bait.</strong></p>
+<h2 id="s86">Monomoy</h2>
+<p>The last act.</p>
+<p><strong>Wrapping up</strong> The October migration peak.</p>
+<p><strong>Full swing</strong> Sand eels and small mixed bait, with the last migration pulses sliding through the outer rips and shoal edges. Brief, localized, and almost all subsurface.</p>
+<p><strong>Next</strong> By late November Monomoy empties out for the winter.</p>
+<p><strong>The move: Short trips on stable weather. Fish a sand-eel jig deep on the outer rip edges and don't count on a surface bite.</strong></p>
+<h2 id="s87">Outer Cape</h2>
+<p>Turning toward offshore.</p>
+<p><strong>Wrapping up</strong> The fall migration.</p>
+<p><strong>Full swing</strong> The last bass slide past with the migration, sea bass thin out, and a few tog hold on the outer ledges and the Race structure. Offshore, the bluefin are on the butterfish in the outer Bay.</p>
+<p><strong>Next</strong> December closes the inshore season.</p>
+<p><strong>The move: Stable-weather days only: a crab-tipped Biki Jig on the Race structure for the last tog, or follow the bass and blues down the Cape.</strong></p>
+<h2 id="s88">November at a glance</h2>
+<table>
+<thead><tr><th><strong>Region</strong></th><th><strong>Wrapping up</strong></th><th><strong>Full swing</strong></th><th><strong>Next</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Buzzards Bay</strong></td><td>Peanut bunker, sand eel thinning</td><td>Last bass (Cleveland), peak tautog (Bird Island)</td><td>Season closing</td></tr>
+<tr><td><strong>Cape Cod Bay</strong></td><td>Fall blitz winding down</td><td>Sand eel (Billingsgate), last bass, peak tautog</td><td>Bass leave, bluefin on Stellwagen</td></tr>
+<tr><td><strong>Nantucket Sound</strong></td><td>Bass &amp; bait thinning</td><td>Last bass, peak tautog (Bishop &amp; Clerks)</td><td>Season closing (Dec)</td></tr>
+<tr><td><strong>Vineyard Sound (+EI)</strong></td><td>Fall blitz ending</td><td>Peak tautog (the holes), last rip bass</td><td>Winter rest</td></tr>
+<tr><td><strong>Monomoy</strong></td><td>Migration peak</td><td>Sand eel, small bait; last bass pulses</td><td>Empty (winter)</td></tr>
+<tr><td><strong>Outer Cape</strong></td><td>Migration</td><td>Last bass; tog (Race structure)</td><td>Closed (winter)</td></tr>
+</tbody></table>
+<h2 id="s89">December</h2>
+<p><em>The season winds down to its close. The last migrating bass and holdovers thin out, the tautog bite finishes on the deep structure, and the inshore fishery goes quiet for the winter. Offshore, the butterfish bluefin closed out with November's weather.</em></p>
+<h2 id="s90">Buzzards Bay</h2>
+<p>Closing down.</p>
+<p><strong>Wrapping up</strong> The last tautog of the season on the deep structure.</p>
+<p><strong>Full swing</strong> The fishery is nearly closed. A rare holdover schoolie in the warmest estuary water on resident silversides; otherwise the year-round bottom forage.</p>
+<p><strong>Next</strong> The winter off-season, until the thaw and the spring herring.</p>
+<h2 id="s91">Cape Cod Bay</h2>
+<p>The last of it.</p>
+<p><strong>Wrapping up</strong> The final tautog on the deep wrecks.</p>
+<p><strong>Full swing</strong> Inshore is shutting down to holdovers in the Canal and estuary warm water. Offshore is closed for the year.</p>
+<p><strong>Next</strong> The deep off-season sets in for January and February.</p>
+<h2 id="s92">Nantucket Sound</h2>
+<p>Quiet.</p>
+<p><strong>Wrapping up</strong> The last tautog finishing.</p>
+<p><strong>Full swing</strong> The inshore season is over; sand-bottom forage on the bottom, and offshore is closed too.</p>
+<p><strong>Next</strong> The winter rest, then spring squid far ahead.</p>
+<h2 id="s93">Vineyard Sound (+ Elizabeth Islands)</h2>
+<p>Done for the year.</p>
+<p><strong>Wrapping up</strong> The last tautog of the fall.</p>
+<p><strong>Full swing</strong> The rips run empty again, year-round bottom forage only, and the season is closed down.</p>
+<p><strong>Next</strong> The winter off-season until the spring thaw.</p>
+<h2 id="s94">Monomoy</h2>
+<p>Empty.</p>
+<p><strong>Wrapping up</strong> The tail of the migration.</p>
+<p><strong>Full swing</strong> Closed for the winter. The bass are gone south and the rips run empty.</p>
+<p><strong>Next</strong> Nothing until late May.</p>
+<h2 id="s95">Outer Cape</h2>
+<p>Closed.</p>
+<p><strong>Wrapping up</strong> The last tog and the tail of the migration.</p>
+<p><strong>Full swing</strong> Closed for the winter. The bass are gone south and the bottom program is done.</p>
+<p><strong>Next</strong> The first passing bass on the sand eels in May.</p>
+<h2 id="s96">December at a glance</h2>
+<table>
+<thead><tr><th><strong>Region</strong></th><th><strong>Wrapping up</strong></th><th><strong>Full swing</strong></th><th><strong>Next</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Buzzards Bay</strong></td><td>Last tautog</td><td>Holdovers, bottom forage</td><td>Winter off-season</td></tr>
+<tr><td><strong>Cape Cod Bay</strong></td><td>Last tautog</td><td>Holdovers; offshore closed</td><td>Deep off-season</td></tr>
+<tr><td><strong>Nantucket Sound</strong></td><td>Last tautog</td><td>Bottom forage, offshore cod</td><td>Winter rest</td></tr>
+<tr><td><strong>Vineyard Sound (+EI)</strong></td><td>Last tautog</td><td>Year-round bottom forage</td><td>Winter off-season</td></tr>
+<tr><td><strong>Monomoy</strong></td><td>Last migrants</td><td>Closed</td><td>Sand eels (late May)</td></tr>
+<tr><td><strong>Outer Cape</strong></td><td>Last tog</td><td>Closed</td><td>Bass on sand eels (May)</td></tr>
+</tbody></table>
+<p><strong><em>Companion:</em></strong> <em>the offshore calendar covers South of Martha's Vineyard, East of Chatham, Cape Cod Bay and the Canyons: the tuna, the offshore bait and the offshore groundfish. For any bait's look and presentation, see its guide; for color, A Color Guide; for whales as an offshore bait sign, A Whale Guide.</em></p>
+</body>
+</html>

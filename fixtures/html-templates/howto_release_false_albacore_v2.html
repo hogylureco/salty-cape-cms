@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How to Release a False Albacore Boatside</title>
+<meta name="sc-id" content="GoN9BLmVWzU">
+<meta name="sc-version" content="v2">
+<meta name="sc-source" content="howto_release_false_albacore.html">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body><figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/albie.Casting.epoxy-jig.ib.x.x.x.x.albiesbone-epoxy-240_gfSYkkCrN.jpg" alt="A false albacore swimming off boatside after release"></figure>
+<p>I don't spike albies back in. I swim them alongside the boat until the fins come up.</p>
+<iframe src="https://www.youtube.com/embed/GoN9BLmVWzU" title="How to Release a False Albacore Boatside"></iframe>
+<p>A lot of guys spike albies, throwing them headfirst back into the water. In the clip I unhook the fish quick, get it back in the water and swim it alongside the boat until the pectoral and dorsal fins start spiking. That's the end of the release. The plan starts earlier, with the hook on the jig, pliers in reach and a clear spot for whoever is handling the fish. The same plan works for bonito.</p>
+<p><em>Salty Cape TV: an albie from the unhook to the release in about half a minute.</em></p>
+<h2 id="s1">My seven-step release plan</h2>
+<ol><li><strong>Rig for quick unhooking.</strong> An appropriately sized inline single on a casting jig keeps the hook simple to manage. If you swap one on, compare its gap, wire, weight and reach with the original, close the split ring fully and swing the hook through its range. The point should clear the body without binding. Check the jig in the water before you fish it. Our Epoxy Jig comes in an in-line hook version, in <a href="https://hogylures.com/products/5-8oz-3inch-epoxy-jig-in-line-hook">5/8 oz</a> and <a href="https://hogylures.com/products/7-8oz-3-5inch-epoxy-jig-in-line-hook">7/8 oz</a>.</li><li><strong>Keep the fight short.</strong> Use tackle that can land the fish promptly, keep steady pressure and gain line when you can. Their speed is part of the fun, but stretching the fight on purpose adds time before the release. If the angler stops making progress, look at line angle, boat position and fatigue, and change something. Check the leader and knot after each fish.</li><li><strong>Keep it wet and support the body.</strong> Wet hands. Keep the fish off dry decks, sand and towels, and don't let it bounce around the boat.</li><li><strong>Tail grip for control, other hand under the body.</strong> Keep the fish horizontal. Don't hang it by the tail or hold its weight from the jaw.</li><li><strong>Have the camera ready or skip the photograph.</strong> One quick shot with the fish supported, then back in the water. Passing an albie around the boat adds handling and does nothing for the release. Better still, unhook it in the water when the hook position and conditions allow.</li><li><strong>Swim it alongside and let it go on power.</strong> If it can't swim out of your hands, give it forward water flow until it recovers. Don't move it backward and forward. Swimming a fish beside a boat at idle takes careful boat control, an experienced crew and clear space from the propeller. When the pectoral and dorsal fins start spiking, it's ready.</li><li><strong>Write it down after it's gone.</strong> Hook location, visible bleeding and release condition are worth noting, after the fish is back in the water, so the notes never add handling time.</li></ol>
+<h2 id="s2">After the release</h2>
+<p>Look for the part that caused delay. If the same problem repeats, change the rig, where the tools live or who does which job. The fish's condition comes ahead of a photograph or a complete-looking log entry.</p>
+<p>What I can see from the boat is how the fish left. Confirming it survived is a different question. Tagging and repeated detections add information nobody has at the moment of release.</p>
+<h2 id="s3">On deck before the bite</h2>
+<ol><li>Inline single on the jig, split ring fully closed</li><li>Pliers within reach</li><li>A clear, wet spot for the handler</li><li>Camera ready, or no photo</li><li>Someone on the helm for the swim alongside, people clear of the prop</li></ol>
+<h2 id="s4">Regulations</h2>
+<p>Rules can change. Check the current Massachusetts DMF regulations before you keep any fish.</p>
+<h2 id="s5">Quick Reference</h2>
+<table><thead><tr><th>Item</th><th>Setting</th></tr></thead><tbody><tr><td>Species</td><td>False albacore, bonito</td></tr><tr><td>Stage</td><td>Unhook, swim, release</td></tr><tr><td>Tools</td><td>Pliers, tail grip</td></tr><tr><td>Out of the water</td><td>Briefly, if at all</td></tr><tr><td>Unhook</td><td>CN140 Dehooker</td></tr><tr><td>Handle</td><td>CN211 Boatside Release, No Lift</td></tr><tr><td>Revive</td><td>CN400 Upright Revival Facing Current</td></tr><tr><td>Release</td><td>CN410 Release on Power</td></tr></tbody></table>
+<aside data-kind="takeaway"><p><strong>Bottom Line</strong></p><p>Rig for a quick unhook, keep the fight short and swim them alongside until the fins come up. Write it down after the fish is gone, never before.</p></aside>
+<aside data-kind="sources"><ul><li>Salty Cape TV: How To: False Albacore Release (GoN9BLmVWzU)</li><li><a href="https://neaq.org/tagging-false-albacore-in-nantucket-sound/">New England Aquarium: Tagging False Albacore in Nantucket Sound</a></li><li>Salty Cape Conservation DB v1.8 drafts: A04; C03</li></ul></aside>
+</body>
+</html>

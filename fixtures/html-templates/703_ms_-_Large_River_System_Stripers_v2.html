@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Large River System Stripers</title>
+<meta name="sc-id" content="703.ms - Large River System Stripers">
+<meta name="sc-version" content="v2">
+<meta name="sc-source" content="703_ms_-_Large_River_System_Stripers.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body>
+<figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/Still%202025-06-10%20115544_1.88.1.jpg" alt="Striped Bass, casting from a boat"></figure>
+<p><em>703.ms · The first fresh migratory bass at the river mouths, region by region</em></p>
+<p>The first fresh migratory bass of the year show up at the river mouths with sea lice still on them. They come in behind the herring runs and the first juvenile pogies, and they wait where the outgoing carries the river and the estuary into open water.</p>
+<p>Two regions carry this code. Buzzards Bay comes first, in the first week of May, at the upper bay harbor mouths and the West End of the Canal. Boston Harbor runs about two weeks later, from mid May, below the Mystic River and Charles River dams.</p>
+<p>On Buzzards Bay it is the boat side of the herring run: the harbor entrance and the seam outside it, a short window and a quiet approach. In Boston Harbor it is the seam below the dams, fished by boat or from the shore. Light tackle only. Check the current regulations before you keep a fish; they change.</p>
+<h2 id="land">Where river system stripers live: lay of the land</h2>
+<p>River mouths and harbor entrances where the outgoing meets open water: the seam is the structure. The fresh fish wait on the outside of it in the top ten feet, and the bait comes to them on the ebb.</p><figure data-kind="action"><img src="https://ik.imagekit.io/hogylures/Still%202025-06-10%20115544_1.30.1.jpg" alt="Striped Bass, casting, boat"></figure>
+<ul><li><strong>Buzzards Bay:</strong> the Marion and Mattapoisett harbor seams and the West End of the Canal</li>
+<li><strong>Boston Harbor:</strong> the Mystic River Spillway and the Charles River Locks, the seams below the dams</li></ul>
+<table>
+<thead><tr><th><strong>Region</strong></th><th><strong>Water</strong></th><th><strong>Window</strong></th><th><strong>The read</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Buzzards Bay</strong></td><td>The Marion and Mattapoisett harbors, the West End of the Canal</td><td>May 1 to May 20</td><td>The seam outside the harbor mouths; the West End bird program</td></tr>
+<tr><td><strong>Boston Harbor</strong></td><td>The Mystic River Spillway, the Charles River Locks</td><td>May 15 to Jun 10</td><td>About two weeks behind; the outflow seams as the herring drop back</td></tr>
+</tbody></table>
+<h2 id="s1">When river system stripers happen</h2>
+<p>May 1 to June 10 across the two regions. Buzzards Bay runs May 1 to May 20, peak May 5 to May 15. Boston Harbor runs May 15 to June 10, peak May 19 to May 29, about two weeks later.</p>
+<p>The herring runs and the first juvenile pogies are the trigger. The window is short, about three weeks in each region, and it hands off to the pogy bass and the herring push as the fresh fish spread out.</p>
+<ul><li><strong>Early May:</strong> the first lice-covered fish at the Buzzards Bay mouths</li>
+<li><strong>Mid May:</strong> Boston Harbor comes on</li>
+<li><strong>Late May into June:</strong> the fish spread and the pogy bass take over</li></ul>
+<table>
+<thead><tr><th><strong>Region</strong></th><th><strong>Window</strong></th><th><strong>Peak</strong></th><th><strong>What's going on</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Buzzards Bay</strong></td><td>May 1 to May 20</td><td>May 5 to May 15</td><td>First lice-covered fish at the seams behind the herring</td></tr>
+<tr><td><strong>Boston Harbor</strong></td><td>May 15 to Jun 10</td><td>May 19 to May 29</td><td>Boston Harbor spring bass run about two weeks later than the Cape: Hull Gut, Deer Island and Spectacle Island from mid May</td></tr>
+</tbody></table>
+<h2 id="read">How to read a river mouth for fresh bass</h2>
+<p><strong>The seam is the read:</strong> where the outgoing leaves the harbor and meets open water, the fresh fish sit on the outside of it. Herring dropping back out of the run and pogies dimpling at the entrance say the bait is there; bass charging them say the fish are. Lice on the first fish say they are new.</p>
+<table>
+<thead><tr><th><strong>What you see</strong></th><th><strong>What it means</strong></th><th><strong>What to do</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>The outgoing seam outside a harbor mouth</strong></td><td>Fresh fish waiting on the outside</td><td>100 yards uptide, bow quartered, cast to the boundary</td></tr>
+<tr><td><strong>Herring dropping out of the run</strong></td><td>The trigger</td><td>The seam below the run</td></tr>
+<tr><td><strong>Pogies dimpling at the entrance</strong></td><td>Bait staged</td><td>Wait for the charge; do not run through</td></tr>
+<tr><td><strong>Fish popping in open water</strong></td><td>A school up</td><td>Upwind, drift down, Originals on the glide</td></tr>
+<tr><td><strong>Sea lice on the fish</strong></td><td>Fresh from the coast</td><td>Expect more behind them</td></tr>
+</tbody></table>
+<h2 id="fish">How to fish the river mouths for fresh bass</h2>
+<p>Cut the main engine 150 yards from any harbor entrance and coast or trolling-motor in. Set up 100 yards uptide of the seam, bow quartered into the outgoing, and make the first cast to the seam boundary before the boat moves.</p><figure data-kind="action"><img src="https://ik.imagekit.io/hogylures/Still%202025-06-10%20115544_1.19.1.jpg" alt="Striped Bass, casting, boat"></figure>
+<p>Then a 7-inch swimmer or an unweighted 10-inch Original on the glide: twitch, twitch, pause. In open water, make a series of upwind drifts on a popping school; never charge it.</p>
+<ul><li>Engine off at 150 yards; a motor inside the mouth is half an hour lost</li>
+<li>A swimmer or an Original, herring profile, on the glide</li>
+<li><strong>Open water:</strong> upwind, drift, never charge</li></ul>
+<table>
+<thead><tr><th><strong>Layer</strong></th><th><strong>Codes</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Structure</strong></td><td>S801d - Estuary: Tributary Mouth / Secondary Drain · S705 - Deep Channel · S200 - Open Water</td></tr>
+<tr><td><strong>Approach</strong></td><td>B2401 - Open Water: Tactical Drifting Active Schools (Cast) · B500 - Open Water Breaking Fish, Classic Intercept · B701 - Channels, Tactical Drifts Along Channel Edges</td></tr>
+<tr><td><strong>Retrieves</strong></td><td>R100 - Twitch-Pause · R600 - Swimbait · R110 - Walk-the-Dog Surface</td></tr>
+<tr><td><strong>Skill</strong></td><td>3 · Some reading required</td></tr>
+</tbody></table>
+<h2 id="crate">Capt. Mike's Mesh Crate for river system stripers</h2>
+<p>A swimmer, the two Originals, a paddle tail and a dog walker, all herring size.</p>
+<table>
+<thead><tr><th><strong>Mode</strong></th><th><strong>Lure</strong></th><th><strong>Where</strong></th><th><strong>Notes</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Casting</strong></td><td>OGSBNE-7 - Hogy Charter Grade: 7" OG Swimmer: White 1.75oz</td><td>The seams</td><td>Herring profile on the outgoing</td></tr>
+<tr><td><strong>Casting</strong></td><td>H10BNE - Original 10" (4pk) Bone</td><td>Open water, the mouths</td><td>Unweighted; twitch, twitch, pause</td></tr>
+<tr><td><strong>Casting</strong></td><td>H7BNE6 - Original 7" (5pk) Bone</td><td>Smaller bait at the mouth</td><td>Unweighted on the glide</td></tr>
+<tr><td><strong>Casting</strong></td><td>PT61P-BNE - Protail: 6.5" Paddle Bone 2oz</td><td>Under the seam</td><td>The top ten feet</td></tr>
+<tr><td><strong>Casting</strong></td><td>CGDWBNE - Hogy Charter Grade: Dog Walker: 1.75oz - 6inch Bone</td><td>Calm mornings at the mouth</td><td>Call them up</td></tr>
+</tbody></table>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/OGSBNE-7.jpg" alt="OGSBNE-7 - Hogy Charter Grade: 7&quot; OG Swimmer: White 1.75oz"><figcaption>OGSBNE-7</figcaption></figure>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/H8BNE.jpg" alt="H10BNE - Original 10&quot; (4pk) Bone"><figcaption>H10BNE, size or style shown may differ</figcaption></figure>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/PT31GP-BNE.jpg" alt="PT61P-BNE - Protail: 6.5&quot; Paddle Bone 2oz"><figcaption>PT61P-BNE, size or style shown may differ</figcaption></figure>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/CGDWBNE-flag.jpg" alt="CGDWBNE - Hogy Charter Grade: Dog Walker: 1.75oz - 6inch Bone"><figcaption>CGDWBNE</figcaption></figure>
+<h2 id="regions">Large river system stripers: the regions</h2>
+<p>Two region pages carry this code. Buzzards Bay was the single page; it is the first region page now.</p>
+<table>
+<thead><tr><th><strong>Page</strong></th><th><strong>Featured spots</strong></th><th><strong>Spot approaches</strong></th><th><strong>Videos</strong></th><th><strong>Status</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>703.BB.ms Buzzards Bay</strong></td><td>2</td><td>2</td><td>1</td><td>Built</td></tr>
+<tr><td><strong>703.MB-BH.ms Boston Harbor</strong></td><td>2</td><td>4</td><td>0</td><td>Built</td></tr>
+</tbody></table>
+<h2 id="faq">Questions people ask about the first fresh bass</h2>
+<p>Short answers.</p>
+<table>
+<thead><tr><th><strong>Question</strong></th><th><strong>Answer</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>When do they show?</strong></td><td>The first week of May in Buzzards Bay, peaking May 5 to May 15; mid May in Boston Harbor, about two weeks later.</td></tr>
+<tr><td><strong>Where?</strong></td><td>Buzzards Bay: outside the harbor mouths, on the seam the outgoing makes. Boston Harbor: the seams below the Mystic River and Charles River dams, by boat or from the shore.</td></tr>
+<tr><td><strong>What do I throw?</strong></td><td>A 7-inch swimmer or an unweighted 10-inch Original. Twitch, twitch, pause; they take it on the glide.</td></tr>
+<tr><td><strong>What's the one rule?</strong></td><td>Engine off 150 yards from the mouth. A motor inside the entrance scatters them for half an hour.</td></tr>
+<tr><td><strong>How do I know they are fresh?</strong></td><td>Sea lice. The lice drop off after about a week inshore, so lice means a new fish.</td></tr>
+<tr><td><strong>Can I keep one?</strong></td><td>Check the current regulations before you keep a fish; they change.</td></tr>
+</tbody></table>
+<h2 id="s2">Sources</h2>
+<p>Ground facts on this page come from these reads, kept as facts and written in our words.</p>
+<ul><li><strong>Buzzards Bay:</strong> our 703.BB.ms page, the playbook</li>
+<li><strong>Boston Harbor window:</strong> Orvis Fishing Reports, the Boston Harbor and Cape guide pages (2024, 2026); confirmed by Capt. Mike (2026-11-12)</li>
+<li><strong>Spot notes:</strong> our Cape spot guide and our Northeast spot guide</li></ul>
+</body>
+</html>

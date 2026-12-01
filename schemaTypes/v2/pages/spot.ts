@@ -121,6 +121,10 @@ export const spotType = defineType({
 
     // Body
     ptField('spotCard', 'Spot Card', {group: 'body'}),
+    defineField({
+      ...ptField('intro', 'Intro', {group: 'body'}),
+      description: 'What the page shows before its first section: the hero image, the map or a video.',
+    }),
     // The seven narrative sections. Names match production and NARRATIVE_FIELDS in
     // tools/docxImport/splitSections.ts, which the Word and HTML importers fill by H2 heading.
     ptField('captMikeNotes', "Capt. Mike's Notes", {group: 'body'}),
@@ -130,6 +134,15 @@ export const spotType = defineType({
     ptField('structureApproach', 'Part 4 - Structure & Approach', {group: 'body'}),
     ptField('gearTechnique', 'Part 5 - Gear & Technique', {group: 'body'}),
     ptField('QAcaptMike', 'Q&A with Capt. Mike', {group: 'body'}),
+    defineField({
+      name: 'sections',
+      title: 'Other Sections',
+      type: 'array',
+      group: 'body',
+      description:
+        'Sections that are not one of the seven parts, in page order, each with its anchor: Safety & Access, and the sections of Loop pages.',
+      of: [{type: 'articleSection'}],
+    }),
   ],
   preview: {...pagePreview, select: {...pagePreview.select, media: 'featuredImage'}},
 })

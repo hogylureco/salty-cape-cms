@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Part 3 Observational Factors (Boat): Look Out the Window</title>
+<meta name="sc-id" content="P3-BOAT - Part 3 Observational Factors (Boat): Look Out the Window">
+<meta name="sc-version" content="v1_7">
+<meta name="sc-source" content="3_SCS_Part3_Observational_Factors_Boat_Mega_v1_5.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body><figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/System/SC.System.Five.Steps.png" alt="Illustration: The Salty Cape System in five steps: Step 1 History (micro seasons) nominates, Step 2 Conditions (the four dials) edits, Step 3 On Scene (B.A.S.E. read) decides, Step 4 Structure (method and approach) positions, Step 5 The Mode (execution) executes; with a May morning in Buzzards Bay as the worked example."></figure>
+<h2 id="s0-part-3-intro">Part 3 Intro: Look Out the Window</h2>
+<p><strong>Observational Factors: What the Water Is Showing You Right Now</strong></p>
+<p><em>What birds are doing above the water. What bait is doing in it. What fish are doing to both. What the screen is telling you that your eyes cannot see. Read it, interpret it, act on it.</em></p>
+<p>This is the universal observational factors document. Environmental factors built your plan before you left the dock, or before you walked to the jetty. Observational factors tell you whether that plan is right, partially right, or completely wrong the moment you arrive on scene. The E factors predicted what should be happening. The O factors confirm or override that prediction with what is actually happening. The angler who can read observational data accurately converts a good plan into fish. The angler who cannot read it is fishing blind, regardless of how good the plan was.</p>
+<p>The Salty Cape System structures observation through B.A.S.E.: four layers, evaluated in order, each answering a different question about the fishing situation in front of you. The layers are not separate assessments. They interact. What the birds tell you changes meaning depending on what the screen shows. What the screen shows changes meaning depending on what structure you are on and what the current is doing. B.A.S.E. is a cascade, not a checklist. Each answer narrows or redirects the next question until the situation resolves into a clear picture that drives every decision downstream.</p>
+<p>These principles do not change when you change species, change coastlines, or change hemispheres. Birds behave the same way over bait in the Gulf of Mexico as they do in the North Atlantic. Sonar marks mean the same thing in Portuguese waters as they do in New England. Bait under stress behaves the same way everywhere. The regional tells live in the regional documents. The species-specific predator reads and the named surface-feeding pattern vocabulary live in this document, because they are the working tactical library every Cape Cod angler needs at hand. This is the foundation both the broader system and the regional library build on.</p>
+<aside data-kind="note"><p><strong>What this Mega edition adds</strong></p><p>Three tactical libraries from the older Final_3 document are restored here, integrated into the Trifecta framework: (1) the named surface-feeding pattern vocabulary (Random Crashes, Multiple Boils, Bucket Feeding, Spraying, Clear Feeding Lanes, and more) as tagged entries under the Activity cascade; (2) species-specific predator sonar reads for Striped Bass, Bluefish, and Bonito/Albies with the full What-You-Will-See tables; (3) species-specific bait identification (topwater signature, sonar signature, match-the-hatch) for the seven Cape-relevant forage species, nested under the universal archetype framework. The Trifecta framework stays as the organizing spine; the Final_3 tactical library is integrated into it, not parallel to it.</p></aside>
+<aside data-kind="note"><p><strong>Dual-platform document: boat, shore, kayak</strong></p><p>Every section of this document applies to all three platforms. Birds, bait behavior, activity patterns, structure reads, and mode assembly are all platform-agnostic, a spraying peanut bunker school looks the same from a deck, a jetty, or a wade. Where shore and kayak discipline diverges meaningfully from boat discipline, the section flags it explicitly: echoes (no screen, eyes do the work), structure reading (the angler moves to find structure rather than positioning over it), approach and method (casting with shore-specific subsets), lure weight (distance demands different gear), and the 10-minute verdict (pre-walk scouting replaces the diagnostic sonar pass). Everywhere else, the read is the same regardless of where you are standing.</p></aside>
+<h3 id="s0-1">Canonical OF Reference Index</h3>
+<p><em>All 48 canonical Inshore OF codes, indexed to the section in this doc where each is taught. Cross-references match SC_O_Factors_Master_DB v3.3 (Inshore) and the modes DB OF Tell Stack column.</em></p>
+<table>
+<thead><tr><th>Code</th><th>Name</th><th>Layer</th><th>Section in This Doc</th></tr></thead>
+<tbody>
+<tr><td>OF100</td><td>Terns Diving Tight (Concentrated)</td><td>Birds</td><td><a href="#s1-1">§1.1 B, Birds</a></td></tr>
+<tr><td>OF101</td><td>Terns Hovering Low (Not Diving)</td><td>Birds</td><td><a href="#s1-1">§1.1 B, Birds</a></td></tr>
+<tr><td>OF102</td><td>Terns Sitting / Rafting</td><td>Birds</td><td><a href="#s1-1">§1.1 B, Birds</a>; <a href="#s1-2">§1.1b Persistence</a></td></tr>
+<tr><td>OF110</td><td>Gulls Circling at Altitude</td><td>Birds</td><td><a href="#s1-1">§1.1 B, Birds</a></td></tr>
+<tr><td>OF120</td><td>Laughing Gulls Active With Terns</td><td>Birds</td><td><a href="#s1-1">§1.1 B, Birds</a></td></tr>
+<tr><td>OF130</td><td>Gannets Diving Deep</td><td>Birds</td><td><a href="#s1-1">§1.1 B, Birds</a></td></tr>
+<tr><td>OF140</td><td>Cormorants Diving on Structure</td><td>Birds</td><td><a href="#s1-1">§1.1 B, Birds</a></td></tr>
+<tr><td>OF150</td><td>Scattered Birds: Wide-Zone Sporadic Diving</td><td>Birds</td><td><a href="#s1-1">§1.1 B, Birds</a></td></tr>
+<tr><td>OF160</td><td>No Birds Anywhere</td><td>Birds</td><td><a href="#s7-1">§1.6 Negative Signals</a></td></tr>
+<tr><td>OF200</td><td>Bait Spraying</td><td>Bait</td><td><a href="#s2-1">§1.2 B, Bait</a>; Behavior States</td></tr>
+<tr><td>OF201</td><td>Nervous Water</td><td>Bait</td><td><a href="#s2-1">§1.2 B, Bait Behavior States</a></td></tr>
+<tr><td>OF202</td><td>Bait Balled Tight</td><td>Bait</td><td><a href="#s2-1">§1.2 B, Bait</a>; <a href="#s2-2">§1.2b Spatial Control</a></td></tr>
+<tr><td>OF205</td><td>Soft Bait Push (Subsurface)</td><td>Bait</td><td><a href="#s2-1">§1.2 B, Bait Behavior States</a></td></tr>
+<tr><td>OF210</td><td>Bait Dimples (Anchovies/Silversides)</td><td>Bait</td><td><a href="#s2-1">§1.2 B, Bait</a>; Short+Skinny archetype</td></tr>
+<tr><td>OF230</td><td>Slick on the Surface</td><td>Bait</td><td><a href="#s2-1">§1.2 B, Bait</a>; <a href="#s5-1">§1.5 E, Echoes</a></td></tr>
+<tr><td>OF501</td><td>Bait Cloud at Bottom (Tautog/Groundfish)</td><td>Bait</td><td><a href="#s2-1">§1.2 Bait</a>; <a href="#s5-1">§1.5 E, Echoes</a></td></tr>
+<tr><td>OF300</td><td>Blitz / Multi-Crash: Chaotic Surface</td><td>Activity</td><td><a href="#s3-1">§1.3 A, Activity</a>; ACT-MULTI-CRASH</td></tr>
+<tr><td>OF301</td><td>Multi-Boil: Subsurface Commitment</td><td>Activity</td><td><a href="#s3-1">§1.3 A, Activity</a>; ACT-MULTI-BOIL</td></tr>
+<tr><td>OF302</td><td>Crater Feeds (Bass)</td><td>Activity</td><td><a href="#s3-1">§1.3 A, Activity</a>; Striper Patterns</td></tr>
+<tr><td>OF303</td><td>Big Slashes: Albie Surface Attack</td><td>Activity</td><td><a href="#s3-1">§1.3 A, Activity</a>; ACT-BIG-SLASH</td></tr>
+<tr><td>OF304</td><td>Albie Boils: Subsurface Albie Feed</td><td>Activity</td><td><a href="#s3-1">§1.3 A, Activity</a>; ACT-ALBIE-BOIL</td></tr>
+<tr><td>OF305</td><td>Clear Feeding Lanes: Organized Albie Travel</td><td>Activity</td><td><a href="#s3-1">§1.3 A, Activity</a>; ACT-CLEAR-LANE</td></tr>
+<tr><td>OF306</td><td>Random Crashes: Scattered Opportunistic</td><td>Activity</td><td><a href="#s3-1">§1.3 A, Activity</a>; ACT-RANDOM-CRASH</td></tr>
+<tr><td>OF307</td><td>Random Boils: Isolated Subsurface</td><td>Activity</td><td><a href="#s3-1">§1.3 A, Activity</a>; ACT-RANDOM-BOIL</td></tr>
+<tr><td>OF311</td><td>Lazy Rolls / Single Pops</td><td>Activity</td><td><a href="#s3-1">§1.3 A, Activity</a>; ACT-SUBTLE-SURFACE</td></tr>
+<tr><td>OF312</td><td>Ram / Bucket Feed: Open-Mouth Gulping</td><td>Activity</td><td><a href="#s3-1">§1.3 A, Activity</a>; ACT-BUCKET-FEED</td></tr>
+<tr><td>OF313</td><td>Flashing Bodies: Subsurface Visual</td><td>Activity</td><td><a href="#s3-1">§1.3 A, Activity</a>; ACT-FLASHING-BODIES</td></tr>
+<tr><td>OF314</td><td>Visibly Cruising Fish: Sight Hunt</td><td>Activity</td><td><a href="#s3-1">§1.3 A, Activity</a>; ACT-CRUISERS</td></tr>
+<tr><td>OF330</td><td>Sparse Surface Pops Across Wide Zone</td><td>Activity</td><td><a href="#s3-1">§1.3 A, Activity</a></td></tr>
+<tr><td>OF350</td><td>No Surface Activity</td><td>Activity</td><td><a href="#s7-1">§1.6 Negative Signals</a></td></tr>
+<tr><td>OF400</td><td>Fish Tight to Structure</td><td>Structure</td><td><a href="#s4-1">§1.4 S, Structure</a>; Positioning States</td></tr>
+<tr><td>OF401</td><td>Fish Tight to Structure (Night Variant)</td><td>Structure</td><td><a href="#s4-1">§1.4 S, Structure</a></td></tr>
+<tr><td>OF410</td><td>Predator Holding to Floating Object / Edge</td><td>Structure</td><td><a href="#s4-1">§1.4 S, Structure</a></td></tr>
+<tr><td>OF420</td><td>Fish on the Seam</td><td>Structure</td><td><a href="#s4-1">§1.4 S, Structure</a>; Positioning States</td></tr>
+<tr><td>OF430</td><td>Fish on the Contour</td><td>Structure</td><td><a href="#s4-1">§1.4 S, Structure</a></td></tr>
+<tr><td>OF440</td><td>Fish Suspended Away From Structure</td><td>Structure</td><td><a href="#s4-1">§1.4 S, Structure</a>; <a href="#s4-2">§1.4b Failure Modes</a></td></tr>
+<tr><td>OF500</td><td>Pool-Noodle Bait Cloud (Squid)</td><td>Echoes</td><td><a href="#s6-the-echo-pattern-library">§1.5a Echo Library, ECHO-SQUID</a></td></tr>
+<tr><td>OF505</td><td>Mackerel Pods: Tight Moving (Sonar)</td><td>Echoes</td><td><a href="#s6-the-echo-pattern-library">§1.5a Echo Library, ECHO-MACK</a></td></tr>
+<tr><td>OF510</td><td>Scattered Dots</td><td>Echoes</td><td><a href="#s5-1">§1.5 E, Echoes</a>; Screen Read</td></tr>
+<tr><td>OF515</td><td>Herring / Bunker: Tight Ball Compressed</td><td>Echoes</td><td><a href="#s6-the-echo-pattern-library">§1.5a Echo Library, ECHO-HERRING</a></td></tr>
+<tr><td>OF530</td><td>Arches (Predator Marks)</td><td>Echoes</td><td><a href="#s5-1">§1.5 Mark Shape Glossary</a>; ECHO-STRIPER</td></tr>
+<tr><td>OF535</td><td>Albie Streaking: Diagonal/Horizontal Cuts</td><td>Echoes</td><td><a href="#s6-the-echo-pattern-library">§1.5a Echo Library, ECHO-ALBIE</a></td></tr>
+<tr><td>OF540</td><td>False Bottom (Dense Baitfish)</td><td>Echoes</td><td><a href="#s6-the-echo-pattern-library">§1.5a Echo Library, ECHO-SE</a></td></tr>
+<tr><td>OF550</td><td>Stacked Marks at Structure</td><td>Echoes</td><td><a href="#s5-1">§1.5 E, Echoes</a></td></tr>
+<tr><td>OF570</td><td>Marks Spread Through Column</td><td>Echoes</td><td><a href="#s6-the-echo-pattern-library">§1.5a Interaction Patterns</a></td></tr>
+<tr><td>OF580</td><td>Marks Tight to Bottom</td><td>Echoes</td><td><a href="#s5-1">§1.5 E, Echoes</a></td></tr>
+<tr><td>OF590</td><td>Subsurface Predator Marks Below Surface Tells</td><td>Echoes</td><td><a href="#s5-1">§1.5 Mark Shape Glossary</a></td></tr>
+<tr><td>OF595</td><td>Marks at Thermocline Ceiling</td><td>Echoes</td><td><a href="#s5-1">§1.5 E, Echoes</a></td></tr>
+</tbody></table>
+<h3 id="s0-2">The B.A.S.E. Cascade: Reading the Water in Four Layers</h3>
+<p>B.A.S.E. stands for Birds and Bait, Activity, Structure reads, and Echoes (electronics). The order is the order you encounter them. Birds are visible from the farthest distance, often before you reach the spot. Bait confirms what the birds are telling you as you close in. Activity tells you how aggressively predators are responding. Structure reads anchor the picture in three dimensions. And electronics confirm everything with precision your eyes cannot match. The cascade runs in sequence: each layer narrows the picture until the situation resolves.</p>
+<p>The natural sequence works because it mirrors how information reaches you on the water. You see birds a mile out. You read bait behavior at a few hundred yards. You assess surface activity as you approach. You contextualize it against the structure you are fishing. And you validate the whole picture with a sonar pass once you are on station. Each layer either confirms what the previous layers suggested or redirects you. By the time you have processed all four, you know what is happening and you are ready to act.</p>
+<h2 id="s1-birds">Birds: Your First Data at Distance</h2>
+<h3 id="s1-1">B, Birds: Your First Data at Distance</h3>
+<p>Birds are the first observation layer because they are visible from the farthest distance. You see them before you see bait, before you see fish, often before you are close enough to read the screen. Birds are bait indicators, not fish indicators. They tell you where bait is and roughly what kind. They do not tell you what is eating it from below, or whether anything is eating it at all. A flock of diving birds confirms bait is present at the surface. It does not confirm predators are feeding. That requires the other three layers to validate.</p><figure data-kind="action"><img src="https://ik.imagekit.io/hogylures/x.x.x.ob.x.x.x.x.ofactor-gulls-rip-001_bE5qGWRKY.png" alt="X, boat"></figure>
+<p>Bird behavior matters more than bird presence. The same species sitting, circling, diving, or hovering tells you four completely different stories. The pattern applies globally: seabirds everywhere behave the same way relative to bait. The specific species differ by region, but the behavioral vocabulary is universal.</p>
+<h4 id="s1-1-1">Bird Types and What They Indicate</h4>
+<p>On Cape Cod and across the Northeast, three bird families carry most of the diagnostic weight. Each indicates a different bait size and depth. Recognizing which family is working, not just that birds are present, resolves half the identification problem before you ever close in.</p>
+<p><strong>BIRD-TERN</strong>: <strong>Terns and Small Diving Birds, Small Bait Near Surface</strong></p>
+<p><strong>What they look like:</strong> Small, agile, forked tails, sharp wings. Plunge from 10–20 feet. Quick, surgical dives, back up fast.</p>
+<p><strong>What they indicate:</strong> Small bait in the upper water column: sand eels, silversides, bay anchovies, juvenile herring, juvenile sand eels, peanut bunker when young.</p>
+<p><strong>Depth cue:</strong> Shallow. Surface to 10 feet. If terns are working, your lure needs to be in the top third of the column.</p>
+<p><strong>Presentation direction:</strong> Small profiles. Slim silhouettes. Fast or twitchy retrieves. This is epoxy-jig and slim-softbait territory.</p>
+<p><strong>BIRD-GULL</strong>: <strong>Gulls and Large Scavengers, Bigger Bait or Post-Feed Scraps</strong></p>
+<p><strong>What they look like:</strong> Larger, heavier flight. Circle rather than plunge. Pick at the surface rather than dive deep. Often arrive after terns on a building feed.</p>
+<p><strong>What they indicate:</strong> Larger bait (adult bunker, herring, mackerel, squid), OR scraps from a recent feed. The scavenger read is critical, gulls alone without terns often means the feed already ended.</p>
+<p><strong>Depth cue:</strong> Mixed. Large bait can sit anywhere in the column. Confirm with sonar before committing to a depth.</p>
+<p><strong>Presentation direction:</strong> Bigger profiles. Full-size plugs, large soft plastics, tubes. If the feed is fresh, match the bigger forage. If the feed is over, subsurface slow-pick can still produce.</p>
+<p><strong>BIRD-GANNET</strong>: <strong>Gannets and High-Altitude Plunge Divers, Deep Bait Schools</strong></p>
+<p><strong>What they look like:</strong> Large white bodies, black wingtips. Soar at 60–100 feet. Commit to vertical power dives, folding wings completely, hitting the water hard. Most dramatic dive behavior in the region.</p>
+<p><strong>What they indicate:</strong> Dense bait schools at depth. Gannet plunges are deep, routinely 20+ feet below the surface. Serious forage concentration.</p>
+<p><strong>Depth cue:</strong> Deep. Mid-column to bottom. If gannets are working a spot, surface presentations will miss. Go vertical.</p>
+<p><strong>Presentation direction:</strong> Heavy jigs, deep-diving plugs, weighted soft plastics. Let presentations sink. Rip them up through the column. Gannet water is often late-fall tuna and striper water, not topwater water.</p>
+<p><strong>BIRD-CORMORANT</strong>: <strong>Cormorants, Subsurface Bait Indicator and Structure Confirmation</strong></p>
+<p><strong>What they look like:</strong> Dark, long-necked birds that dive from the surface rather than from the air. Swim underwater pursuing bait, then surface and often sit with wings spread to dry. Frequently roost on jetties, navigation markers, rocky points, and channel markers.</p>
+<p><strong>What they indicate: two distinct reads:</strong> Reading 1, feeding: active cormorants diving and surfacing mean baitfish are present at depth, often schooled near bottom. Most often sand eels, juvenile herring, or other small schooling bait holding sub-surface rather than at the top. Reading 2, structure: cormorants roosting on a piece of structure or flushing off it as you approach confirm the structure is a known bait-holding location, independent of whether they are feeding right now.</p>
+<p><strong>Depth cue:</strong> Subsurface to bottom. Cormorants are the clearest bird signal that the bait is below the surface, not on top. If cormorants are working without terns, the bait is not up in the column.</p>
+<p><strong>Presentation direction:</strong> Sub-surface or vertical. Soft plastics on weighted heads, deep-running plugs, slow jigs. If terns are also working, the bait column is layered and surface presentations may still produce, cormorants only means stay subsurface.</p>
+<p><strong>Boat-specific use:</strong> Cormorants flushing off a ledge, boulder, jetty corner, or channel marker on your approach often confirm the structure is loaded before your sonar pass does. Treat it as a pre-sonar confirmation, slow down, set up the diagnostic pass, and expect marks. This is one of the most reliable "before you get the screen up" confirmations in the system.</p>
+<h4 id="s1-1-2">Bird Behavior Insights: What the Same Bird Tells You in Different Postures</h4>
+<p>Bird species identifies the bait size. Bird behavior identifies the state of the feed. Two birds of the same species can be telling you opposite stories depending on whether they are cruising, circling, diving, or sitting. Read posture, not just presence.</p>
+<p><strong>BIRD-CRUISING</strong>: <strong>Cruising Birds, Scouting or Transit</strong></p>
+<p><strong>What you see:</strong> Birds moving purposefully in one direction, not diving, not circling. Singles or small groups, covering ground.</p>
+<p><strong>What it means:</strong> Bait may be expected or was recently present somewhere along their line of travel. Scouting mode. The feed has not formed here yet, or already left.</p>
+<p><strong>Routing output:</strong> Follow their direction. Scan ahead with sonar. Be ready but do not commit. Cruising birds are a lead, not a destination.</p>
+<p><strong>BIRD-CIRCLING</strong>: <strong>Tight Circling Without Diving, Pre-Feed Tension</strong></p>
+<p><strong>What you see:</strong> Birds working a tight airspace over one spot. Not diving yet. Holding pattern building.</p>
+<p><strong>What it means:</strong> Bait is staging below. Predators may be moving in. The feed has not triggered but the assembly is happening. Classic early-warning pattern.</p>
+<p><strong>Routing output:</strong> Position now, not later. Rig the right profile before the feed starts. Cast to the edges of the circle, not into it. When the dive starts, the window is short.</p>
+<p><strong>BIRD-VORTEXING</strong>: <strong>Vortexing Birds, Active Feed in Progress</strong></p>
+<p><strong>What you see:</strong> Tight spiral, multiple birds, active diving into the same zone. The vortex rotates around the feed. Often multiple species mixed.</p>
+<p><strong>What it means:</strong> Predators are actively pushing bait to the surface right now. This is the peak of the feed. Bait size is cued by which birds dominate the vortex.</p>
+<p><strong>Routing output:</strong> Approach quietly from the upwind or up-current side. Cast to the edges of the vortex, not into the center. Match lure size to what the birds are eating. Fast presentations. The feed can last minutes or an hour, fish hard while it runs.</p>
+<p><strong>BIRD-LOW</strong>: <strong>Birds Working Low, Hovering and Dipping</strong></p>
+<p><strong>What you see:</strong> Birds hovering inches above the water, picking at the surface, not committing to dives. Can look almost lazy compared to a blitz.</p>
+<p><strong>What it means:</strong> Microbait. Krill, larvae, juvenile anchovies so small they barely register. The birds are not diving because the bait is at the surface skin, not below it.</p>
+<p><strong>Routing output:</strong> Downsize drastically. Smallest profiles in the box. Finesse. Stealth. This is pop-and-fly, smallest epoxy, tiny soft-plastic territory. If the bait is too small to match, sometimes an attention-grabbing disrupter works, but rarely.</p>
+<p><strong>BIRD-SITTING-HOT</strong>: <strong>Sitting Birds, Will Not Flush, Post-Feed Hold</strong></p>
+<p><strong>What you see:</strong> Birds on the water, not circling, but reluctant to leave when approached. Heavy from a recent feed.</p>
+<p><strong>What it means:</strong> Recent feed. Predators may still be working bait below, but the surface sign is gone. Scraps and injured bait are holding the birds in place.</p>
+<p><strong>Routing output:</strong> Drift through slowly. Sonar pass to confirm marks below. Subsurface presentations, weighted soft plastics, count-down plugs, jigs. This is often a sleeper mode, especially on trailing-edge-of-feed situations.</p>
+<p><strong>BIRD-SITTING-COLD</strong>: <strong>Sitting Birds, Flush Easily, Dead Zone</strong></p>
+<p><strong>What you see:</strong> Birds on the water, flush immediately when you approach. Not heavy, not committed to the zone.</p>
+<p><strong>What it means:</strong> Nothing left here. The birds are resting, not holding over bait. Feed is long over or never formed.</p>
+<p><strong>Routing output:</strong> Move. Check downwind and down-tide for where the activity relocated. Cruising birds leaving this zone may lead you to the new feed.</p>
+<p><strong>BIRD-LATERAL</strong>: <strong>Fast Lateral Movement, Traveling Feed</strong></p>
+<p><strong>What you see:</strong> Birds moving fast, direction changes, group reforming in new spots. The cluster moves laterally rather than holding over one zone.</p>
+<p><strong>What it means:</strong> Predators pushing bait along a travel line. The feed is mobile, not anchored. Fast-moving surface predators, often blues, albies, or bass running bait.</p>
+<p><strong>Routing output:</strong> Intercept ahead of the travel direction. Do not chase the last splash. Cast into the predicted path and let the feed come to you. Fast retrieves. Stay engine-off as long as possible between moves.</p>
+<h4 id="s1-1-3">Birds: Quick-Reference Behavior Table</h4>
+<table>
+<thead><tr><th>Bird Behavior</th><th>What It Tells You</th><th>Your Response</th></tr></thead>
+<tbody>
+<tr><td>Diving repeatedly in clusters</td><td>Small bait near surface. Active bait presence confirmed.</td><td>Match the bait size with small profiles. Cast into or near the dive zone.</td></tr>
+<tr><td>Hovering or pecking at surface, not diving deep</td><td>Larger bait near top, or scavenging on scraps.</td><td>Larger surface lures. Slow retrieve. Check if predators are below or if it is just cleanup.</td></tr>
+<tr><td>Plunging from high altitude (gannets)</td><td>Dense bait schools deep. Significant forage concentration.</td><td>Deep presentations. Heavy jigs or deep-running lures. Let them sink before working.</td></tr>
+<tr><td>Cormorants diving and surfacing</td><td>Bait subsurface, not on top. Often sand eels or juvenile bait schooled near bottom.</td><td>Sub-surface presentations. If only cormorants are working, skip topwater entirely.</td></tr>
+<tr><td>Cormorants flushing off structure on approach</td><td>Structure is loaded with bait. Pre-sonar confirmation.</td><td>Slow down, set up the diagnostic pass, expect marks on the screen.</td></tr>
+<tr><td>Tight vortex, multiple species diving</td><td>Active predator feed in progress directly below.</td><td>Approach carefully. Cast to edges. Match lure to bait size. Fast presentations.</td></tr>
+<tr><td>Cruising in groups, not diving</td><td>Bait was here recently or is expected. Scouting.</td><td>Follow their direction. Scan with sonar. Be ready but do not cast blindly.</td></tr>
+<tr><td>Sitting on water, will not leave when approached</td><td>Post-feed. Bait and predators may still be underneath.</td><td>Drift through slowly. Check sonar for marks. Subsurface presentations.</td></tr>
+<tr><td>Sitting, flush easily and leave</td><td>Zone is dead. No bait, no activity below.</td><td>Move on. Check downwind or down-tide for relocated activity.</td></tr>
+<tr><td>Fast lateral movement, direction changes</td><td>Fast-moving predators pushing bait. The feed is traveling.</td><td>Intercept ahead of the travel direction. Do not chase the last splash.</td></tr>
+<tr><td>Hovering low, dipping without diving</td><td>Microbait. Krill, larvae, or very small juveniles.</td><td>Downsize drastically. Smallest profiles. Finesse. Stealth.</td></tr>
+</tbody></table>
+<aside data-kind="takeaway"><p><strong>Takeaway</strong> Birds can influence everything from how you position your boat to which rod you grab. Topwater? Subsurface? Cast or drop? Bird behavior cues all of it. But birds are the first layer, not the last. Never commit to an approach based on birds alone. The cascade continues: bait confirms, activity calibrates, structure anchors, echoes validate.</p></aside>
+<h3 id="s1-2">Bird Signal Persistence: Temporal Durability</h3>
+<p>v1.0's bird section is best-in-class on behavior states, species differentiation, and routing output. v1.1 adds the temporal dimension: how LONG the pattern is holding. Same behavior at 30 seconds and at 20 minutes are completely different opportunities. The Coach should ask not just what the birds are doing but how durable that signal is.</p>
+<p>This is the difference between INTERCEPTING a transient event and ANCHORING a sustained pattern. Both can be productive, but they call for different approaches.</p>
+<h4 id="s1-2-1">Persistence Categories</h4>
+<ul><li><strong>Flash signal (under 60 seconds):</strong> Brief disturbance. Single boil, momentary vortex, isolated dive. Low commitment value. INTERCEPT mode if reachable; otherwise IGNORE.</li>
+<li><strong>Building signal (1-5 minutes):</strong> Pattern forming. Birds congregating, behavior intensifying. WORTH POSITIONING for. Move toward, prepare gear, expect commitment.</li>
+<li><strong>Sustained signal (5-20 minutes):</strong> Anchor pattern. Active feed in stable location. COMMIT to the spot. Multiple drift passes warranted.</li>
+<li><strong>Persistent signal (20+ minutes):</strong> Major event. The system is loaded and committed. Set up properly and exploit. This is the day-maker.</li>
+<li><strong>Decaying signal:</strong> Pattern was sustained but now thinning. Birds dispersing, intensity dropping. PREPARE TO MOVE. Window closing.</li></ul>
+<table>
+<thead><tr><th>Pattern Type</th><th>Persistence Window</th><th>Value</th><th>Approach</th></tr></thead>
+<tbody>
+<tr><td>Vortex (tight bird circle)</td><td>Under 60 sec → flash</td><td>Low: likely fleeing</td><td>Intercept only if very close</td></tr>
+<tr><td>Vortex sustained</td><td>5-20 min</td><td>HIGH: anchor pattern</td><td>Commit. Multiple drifts.</td></tr>
+<tr><td>Vortex 20+ min</td><td>Persistent</td><td>PEAK</td><td>Major feed. Set up properly. Day-maker.</td></tr>
+<tr><td>Dive-bomb (gannet)</td><td>Single dives, intermittent</td><td>Variable</td><td>Read RATE. 3+/min sustained = sustained signal.</td></tr>
+<tr><td>Tight low loop</td><td>5-15 min sustained</td><td>HIGH: predator-pushed bait</td><td>Commit; expect aggressive predators.</td></tr>
+<tr><td>High circling</td><td>Variable</td><td>Information only</td><td>Don't commit: wait for behavior change.</td></tr>
+<tr><td>Birds following boat</td><td>Persistent passive</td><td>Low: birds expecting bait</td><td>No fishing value. Move on.</td></tr>
+<tr><td>Sudden dispersal mid-feed</td><td>Decaying signal</td><td>Window closed</td><td>Pop or boat noise spooked. Move 200 yd, reset.</td></tr>
+</tbody></table>
+<h4 id="s1-2-2">How the Coach Tracks Persistence</h4>
+<p>The Coach App can prompt the angler to log signal start time, then track elapsed time and behavior changes. This converts the angler's gut feel into structured pattern data:</p>
+<ul><li><strong>"I see a vortex" → Coach starts the timer.</strong> After 5 min: "Vortex sustained, commit recommended."</li>
+<li><strong>"Birds dispersing" → Coach calculates duration.</strong> If sustained 15+ min then decaying: "Window closing. 5-min final attempt then move."</li>
+<li><strong>"Same vortex 25 min" → Coach signals peak persistence.</strong> "This is a day-maker. Set up upwind, multiple controlled drifts."</li></ul>
+<aside data-kind="output"><p><strong>COACH OUTPUT: Persistence Examples</strong></p><p><strong>Example 1:</strong> "Vortex you logged 8 minutes ago is still active. This has crossed from building into sustained, anchor pattern confirmed. Commit. Set up 100 yd upwind, drift through, reset, repeat. 3-5 controlled drifts."</p><p><strong>Example 2:</strong> "Brief boil 800 yd out, then quiet for 90 sec. Flash signal, fish were chasing transit bait, won't be there in 5 minutes. Don't run. Stay on your active drift unless boil repeats within 3 min."</p></aside>
+<h2 id="s2-bait">Bait: What It Is and What It's Doing</h2>
+<h3 id="s2-1">B, Bait: Identification and Behavior</h3>
+<p>Birds told you something is happening. Now you close in and identify what they are working on. Bait identification is the highest-leverage observational skill in the system because it resolves four lure decisions simultaneously: the size of forage sets your lure profile, the shape sets your silhouette, the color sets your color path, and the behavior sets your presentation style. One identification, four answers.</p><figure data-kind="action"><img src="https://ik.imagekit.io/hogylures/lure.x.x.x.x.x.x.x.genericlur-103_yeCv6NAMQ.jpg" alt="X, boat"></figure>
+<p><strong>You identify bait through three channels:</strong> visual surface signature (what it looks like from above), sonar signature (what it looks like on the screen), and direct observation (netting a sample, seeing dead or injured bait floating, or watching what birds are carrying). The surface signature is fastest but least precise. Sonar is most reliable for density and depth. Direct observation is definitive but requires proximity.</p>
+<h4 id="s2-1-1">Bait Archetypes: Shape Drives the Show</h4>
+<p>Bait species are diverse, but from a fishing perspective they collapse into four archetypes based on body shape. The archetype determines how predators eat them and how you should present a lure. This is universal: the same four shapes apply to bait species in every saltwater fishery on the planet.</p>
+<table>
+<thead><tr><th>Bait Archetype</th><th>Body Profile</th><th>Predator Response</th><th>Presentation Direction</th></tr></thead>
+<tbody>
+<tr><td>Short + Skinny</td><td>Small, darting, high-flash. Tight nervous schools in upper column.</td><td>Precision feeding. Tunnel vision. Slash-and-grab.</td><td>Match the hatch tightly. Small profiles. Fast, erratic. Burn or twitch.</td></tr>
+<tr><td>Short + Fat</td><td>Rounded, bunched. Scatter when pushed. Ping-pong ball schools.</td><td>Brute force. Fast passes through the ball. Disruption feeding.</td><td>Stand out from the school. Disrupt. Flash. Burn-pause-burn.</td></tr>
+<tr><td>Big + Fat</td><td>Heavy-bodied. Slow-moving. High-value individual targets.</td><td>Ambush strikes. Positioning and silhouette matter more than speed.</td><td>Big profiles. Confident presentations. Do not finesse. Be seen.</td></tr>
+<tr><td>Long + Skinny</td><td>Elongated, undulating. Mid-column or bottom-oriented.</td><td>Match-the-hatch required. Water column placement critical.</td><td>Slim profiles. Match depth precisely. Swing, drift, or slow swim.</td></tr>
+</tbody></table>
+<h4 id="s2-1-2">Cape Cod Bait Species Nested Under the Archetypes</h4>
+<p>The four archetypes are universal. The species below are the Cape-relevant forage base. Each species inherits its archetype behavior; the species-specific detail below resolves the last layer of identification, what a silverside flash looks like versus a peanut bunker spray, what sand eels look like on sonar versus bay anchovies, what matches each when predators are dialed in.</p>
+<p><strong>Short + Skinny archetype: Cape species</strong></p>
+<p><strong>BAIT-SANDEEL</strong>: <strong>Sand Eels, Most Reliable Bait in the System</strong></p>
+<p><strong>Archetype:</strong> Long + Skinny (can also read as Short + Skinny when juveniles are present). The go-to Long + Skinny profile in the Northeast.</p>
+<p><strong>Topwater signature:</strong> Dimpling on the water, resembling raindrops, as they move just below or break the surface. Terns picking at the surface without deep dives are the classic tell. Sometimes visible as narrow silver streaks in clean water.</p>
+<p><strong>Sonar signature:</strong> Cloud-like or blob-shaped signatures in dense schools. Appearance varies from elongated clouds to compact blobs depending on density and movement. Often stack tight to bottom on clean sand, can look like false bottom on first pass.</p>
+<p><strong>Match the hatch:</strong> Slim soft plastics, slim metal jigs. Twitching or jigging action mimics a sand eel darting out of the school. Olive and sand patterns. Silverside imitations (silver, light green) cross over when small sand eels are in the mix.</p>
+<p><strong>Predator signal:</strong> Sand eels are the most reliable Cape bait. When nothing else is producing, find the sand eels. Monomoy, Race Point, Cape Cod Bay contour lines, the Canal, the Elizabeth Islands all carry them through most of the season.</p>
+<p><strong>BAIT-SILVERSIDE</strong>: <strong>Silversides, Calm-Water Finesse Bait</strong></p>
+<p><strong>Archetype:</strong> Short + Skinny. Tight nervous schools in upper column with high flash.</p>
+<p><strong>Topwater signature:</strong> Quick flashes of light or ripples as they evade predators. Silversides form very tight ball-shaped schools when threatened, creating a bulging effect on the surface as the school moves collectively.</p>
+<p><strong>Sonar signature:</strong> Similar to sand eels, dense cloud-like blobs in upper column. Typically shallower than sand eels and more surface-oriented.</p>
+<p><strong>Match the hatch:</strong> Small slim silver and glow jigs. Juvenile silversides are tiny and scatter at the surface in abundance, which can make match-the-hatch nearly useless. A small pop-and-fly presentation can sometimes crack this code when fish are dialed in on the smallest profile.</p>
+<p><strong>Predator signal:</strong> Calm-water bait. Heavy wind scatters them out of estuary shallows. Protected shorelines, inside estuary edges, and calm coves are where silversides hold. First light and low light are primary windows.</p>
+<p><strong>BAIT-ANCHOVY</strong>: <strong>Bay Anchovies, Micro Profile, Finesse Required</strong></p>
+<p><strong>Archetype:</strong> Short + Skinny. Smallest Cape-relevant profile. Anchovies are often the micro-bait that kills match-the-hatch strategy because the real bait is smaller than most anglers' smallest lure.</p>
+<p><strong>Topwater signature:</strong> Fine surface dimpling, almost like light rain. Schools often visible as narrow dark lines moving through clear water. Microbait bird behavior (hovering, dipping, not diving) is the classic anchovy signal.</p>
+<p><strong>Sonar signature:</strong> Small scattered returns, often dispersed more widely than sand eels. Can be hard to mark individually, density shows as a slight haze in the column.</p>
+<p><strong>Match the hatch:</strong> Smallest epoxy jigs. Tiny soft plastics. Pop-and-fly. The smallest profile in the box. When anchovies are the forage, the competing lure is often a disrupter, something that stands out rather than matches.</p>
+<p><strong>Predator signal:</strong> Prime late-summer and fall albie and bonito bait, especially at Monomoy, the Elizabeths, and mid-Sound. When albies refuse larger epoxies, anchovies are often the reason.</p>
+<p><strong>Short + Fat archetype: Cape species</strong></p>
+<p><strong>BAIT-PEANUT</strong>: <strong>Peanut Bunker, The Fall Driver</strong></p>
+<p><strong>Archetype:</strong> Short + Fat. Rounded, scatters when pushed. Ping-pong ball school behavior is the signature.</p>
+<p><strong>Topwater signature:</strong> Tight rounded school with visible bulge. Under pressure, bait scatters in spray jumps that look like popcorn. Often visible as a dark patch on the surface before the feed starts. Peanut bunker schools can be large and visible from considerable distance.</p>
+<p><strong>Sonar signature:</strong> Dense round or oval clouds. Tighter and more compact than sand eel clouds. Often hold mid-column over structure.</p>
+<p><strong>Match the hatch:</strong> Medium paddletails, compact swimbaits, 4–5 inch profiles. Silver, white, peanut patterns. Can also use disrupter profiles to stand out from the school, a larger white swimbait through a peanut ball often outfishes a matching profile.</p>
+<p><strong>Predator signal:</strong> The fall fishery driver. Peanut arrival changes the whole game from mid-August through October. Structure edges, estuary mouths, flats, the Canal, peanuts drive all of them when present.</p>
+<p><strong>BAIT-POGY</strong>: <strong>Adult Pogies (Menhaden), Big-Fish Catalyst</strong></p>
+<p><strong>Archetype:</strong> Big + Fat. Heavy-bodied, slow-moving, high-value individual target.</p>
+<p><strong>Topwater signature:</strong> Large visible pods on the surface, often with oil slicks and occasional flips. Pods can cover acres. Pogies are often the most visible bait signature on the Cape, you can see a big pod from half a mile away on a calm morning.</p>
+<p><strong>Sonar signature:</strong> Large dense returns, often wide and deep. Pogy pods mark as substantial columnar blocks rather than clouds.</p>
+<p><strong>Match the hatch:</strong> XL Dogwalker, large swimbaits, Protail paddletails in pogy patterns. When bunker are present and bass are under them, big-profile presentations dominate. This is confident-presentation territory, do not finesse.</p>
+<p><strong>Predator signal:</strong> Big-fish catalyst. Big bass follow big bunker. June and July Buzzards Bay bunker pods, West End Canal bunker runs, and Cape Cod Bay pogy clouds are historically the trophy striper windows.</p>
+<p><strong>Big + Fat archetype: Cape species</strong></p>
+<p><strong>BAIT-HERRING</strong>: <strong>Herring, Spring River-Run Bait</strong></p>
+<p><strong>Archetype:</strong> Big + Fat (adult), Short + Fat (juvenile fall). Mostly Big + Fat when river runs are active.</p>
+<p><strong>Topwater signature:</strong> Large flashes, visible silver sides when rolling near surface. Herring typically run below the surface and are more visible on sonar than above. Spring herring runs from tidal rivers and estuary mouths are the signature.</p>
+<p><strong>Sonar signature:</strong> Large individual returns or dense schools. Often stage deeper (25–35 ft) than most surface bait. Look for them in the water column below sand eels on spring rips and points.</p>
+<p><strong>Match the hatch:</strong> Large Protail, heavy swimbait, big soft plastic in herring patterns. Tube and worm, deep diver in herring pattern when trolling. This is the biggest profile in the box.</p>
+<p><strong>Predator signal:</strong> Spring run is the main event, April–May. Peak herring run = peak fishing at river mouths and nearby structure. Bass that ignore everything else eat herring. Secondary juvenile herring run in fall (Oct–Nov) pulls smaller fish.</p>
+<p><strong>BAIT-MACKEREL</strong>: <strong>Mackerel, Mid-Size Visual Forage</strong></p>
+<p><strong>Archetype:</strong> Big + Fat (small end). Mid-size, heavy-bodied relative to most inshore bait.</p>
+<p><strong>Topwater signature:</strong> Visible silver flashes, sometimes extensive surface churn when feeding aggressively on smaller bait. Often seen on outer Cape Cod Bay, Stellwagen edge, and Canal east entrance.</p>
+<p><strong>Sonar signature:</strong> Dense schools mid-column. Often mark as consistent blocks or bands. Can be jigged up directly for livelining.</p>
+<p><strong>Match the hatch:</strong> Heavy metals, large Protail cast up-current, deep diver in mackerel pattern for trolling. Mackerel-pattern swimming plugs work well when bass are keyed on macks.</p>
+<p><strong>Predator signal:</strong> Cape Cod Bay summer driver. When mackerel are thick and bass are on them, the Bay fires. East entrance to the Canal and outer CCB are the primary zones. Visual feeders, mackerel are more active and visible than most Cape forage.</p>
+<p><strong>Long + Skinny archetype: Cape species</strong></p>
+<p><strong>BAIT-SQUID</strong>: <strong>Squid, Night and Moon Driver</strong></p>
+<p><strong>Archetype:</strong> Long + Skinny (functionally). Undulating, mid-column, variable depth.</p>
+<p><strong>Topwater signature:</strong> Difficult to see directly. Squid flashes visible in clear water, often at dusk or in the Canal under lights. "Boils" on the surface at night are often squid-driven. Flying-dart-style spraying during spring rip feeds is diagnostic.</p>
+<p><strong>Sonar signature:</strong> Mid-column returns, often suspended. Can rise into bait column unexpectedly on strong tide. Squid are vertical migrators, they can appear suddenly.</p>
+<p><strong>Match the hatch:</strong> Topwater in amber/pink at dusk. Soft plastic on heavy jig head. Squinnow slow-pitch in pink/white. Slow-trolled swimmer in pink/amber. Squid colors: amber, pink, white, glow. Moon-driven bite.</p>
+<p><strong>Predator signal:</strong> Spring and early-summer driver on outer rips (Middle Ground, Nantucket Shoals, Block Island). Night bite anywhere with light (Canal, harbor lights). Full-moon and dusk windows. When bass spray squid across a rip, it is one of the most visual topwater bites in the system.</p>
+<h4 id="s2-1-3">Bait Behavior States: What the Bait Is Doing Matters as Much as What It Is</h4>
+<p>Bait behavior tells you as much as bait identity. The same bait species behaves differently depending on predator pressure, current, and structure interaction. Reading behavior state helps you decide not just what to throw but how aggressively to work it.</p>
+<table>
+<thead><tr><th>Bait State</th><th>What It Looks Like</th><th>What It Means</th><th>Presentation Response</th></tr></thead>
+<tbody>
+<tr><td>Comfortable, dispersed</td><td>Loose schools. No urgency. Natural movement patterns.</td><td>No immediate predator pressure. Fish may be nearby but not feeding.</td><td>Search mode. Cover water. Attractors and noise may call fish in.</td></tr>
+<tr><td>Nervous, concentrating</td><td>Schools tightening. Dimpling surface. Direction changes.</td><td>Predators nearby or approaching. Pressure building.</td><td>Get ready. Rig the right profile. Position for the approach. This is the early warning.</td></tr>
+<tr><td>Pinned, balled</td><td>Tight ball against structure or surface. Not moving laterally.</td><td>Active predator pressure. Fish are working the bait right now.</td><td>Fish the edges of the ball, not the center. Your lure disappears inside the ball.</td></tr>
+<tr><td>Fleeing, spraying</td><td>Bait jumping clear of water. Spray visible. Chaotic surface.</td><td>Active feeding in progress. Predators attacking from below or behind.</td><td>Cast beyond the spray and retrieve through the edge. Fast, reactive presentations.</td></tr>
+<tr><td>Scattered, post-feed</td><td>Broken remnants. Dead or injured bait floating. Slicks and oil.</td><td>Feed just ended. Predators may still be present below.</td><td>Subsurface presentations. Slow. The fish are there but not actively chasing. Check sonar.</td></tr>
+</tbody></table>
+<h3 id="s2-2">Bait Spatial Control: Position Relative to Structure</h3>
+<p>v1.0 documents bait archetypes, behavior states, and species. v1.1 adds the spatial dimension: WHERE bait sits relative to structure and current. Predators don't just respond to bait presence, they respond to bait predictability. Pinned bait is high-efficiency feeding; drifting bait is low-efficiency. Same bait species can produce dramatically different action depending on whether it's being held in place or just moving through.</p>
+<h4 id="s2-2-1">Five Spatial Bait States</h4>
+<ul><li><strong>PINNED: bait pressed against structure:</strong> Bait cannot escape easily, wind, current, or predators are holding it tight to a wall, edge, or bottom. HIGH-EFFICIENCY feeding. Predators fully committed. Best fishing scenario for that bait + structure combination.</li>
+<li><strong>TIGHT-TO-EDGE: bait pressed to structure edge:</strong> Bait holding within 10-20 ft of structure for shelter. Predators picking off the edges. CONSISTENT productive scenario.</li>
+<li><strong>SUSPENDED OFF EDGE: bait holding in column near structure:</strong> Bait staged but not pinned. Mid-column near structure. MODERATE efficiency. Predators staging below.</li>
+<li><strong>DRIFTING THROUGH: bait passing structure:</strong> Bait moving with current, structure as transit point only. LOW efficiency. Predators take what they can but bait won't stay.</li>
+<li><strong>OPEN WATER (no structure relation):</strong> Bait dispersed, no structure connection. LOWEST efficiency unless predators are open-water travel-feeding (mackerel pattern).</li></ul>
+<table>
+<thead><tr><th>Spatial State</th><th>Predator Response</th><th>Feeding Efficiency</th><th>Fishing Approach</th></tr></thead>
+<tbody>
+<tr><td>Pinned (against structure)</td><td>Full commitment, sustained feed</td><td>PEAK</td><td>Heavy lures, swing through pin point, multiple drifts</td></tr>
+<tr><td>Tight-to-edge</td><td>Edge picking, consistent</td><td>HIGH</td><td>Cast parallel to edge, work seam</td></tr>
+<tr><td>Suspended off edge</td><td>Mid-column staging, opportunistic</td><td>MODERATE</td><td>Vertical jig, count-down to bait depth</td></tr>
+<tr><td>Drifting through</td><td>Brief opportunistic strikes</td><td>LOW</td><td>Match drift, intercept, don't stay long</td></tr>
+<tr><td>Open water (no structure)</td><td>Travel-feed pattern only</td><td>VARIES</td><td>Mobile pursuit, don't anchor on spot</td></tr>
+</tbody></table>
+<h4 id="s2-2-2">How Spatial State Is Set</h4>
+<p>Bait spatial state is determined by environmental forces, wind, current direction, current velocity, structure orientation. The Coach can predict the state from these inputs:</p>
+<ul><li><strong>Pinning forces:</strong> Strong current + wind WITH current + structure perpendicular to flow. Or wind AGAINST current creating a compression seam.</li>
+<li><strong>Tight-to-edge forces:</strong> Moderate current + structure providing shelter from primary flow.</li>
+<li><strong>Suspended forces:</strong> Light current + thermocline or mid-column food source.</li>
+<li><strong>Drifting state:</strong> Moderate to strong current + bait passing rather than being held.</li>
+<li><strong>Open water state:</strong> Light current + no proximate structure.</li></ul>
+<aside data-kind="output"><p><strong>COACH OUTPUT: Spatial Control Examples</strong></p><p><strong>Example 1:</strong> "Bait ball you're seeing is PINNED against the boulder field by wind + ebb current alignment. This is peak efficiency, predators are fully committed. Heavy lure, swing through the pin point. Multiple drifts justified."</p><p><strong>Example 2:</strong> "Bait visible but DRIFTING through your structure, current is moving the bait past, not holding it. Low-efficiency scenario. Don't anchor here. Check upstream for the next pinning point and intercept there."</p></aside>
+<h2 id="s3-activity">Activity: The Aggression Gauge</h2>
+<h3 id="s3-1">A, Activity: The Aggression Gauge</h3>
+<p>Birds told you where. Bait told you what. Now Activity tells you how. Activity is how the fish are feeding, not whether they are present. Presence was suggested by birds and bait. Activity tells you the intensity, which directly sets your presentation speed and aggression level. A blitzing feed demands fast retrieves, noisy lures, and competitive presentations. A subtle boil demands subsurface work, slow cadence, and finesse. A quiet scene with no visible sign demands patience, depth control, and structure-tight presentations. Activity is the aggression gauge that calibrates your technique before you make the first cast.</p>
+<p>The universal activity spectrum runs from maximum aggression to zero visible sign. Every point on the spectrum has a presentation response. The most important skill is not recognizing the aggressive end, which is obvious, but reading the subtle end: the nervous water, the occasional push, the single boil that does not repeat. Those quiet signals often indicate the largest fish and the best opportunities, precisely because most anglers sail past them looking for the blitz.</p>
+<h4 id="s3-1-1">Activity Level: Quick-Reference Aggression Gauge</h4>
+<table>
+<thead><tr><th>Activity Level</th><th>Surface Signature</th><th>What It Means</th><th>Presentation Response</th></tr></thead>
+<tbody>
+<tr><td>Blitzing, crashing</td><td>Explosive surface. Spray. Birds diving. Chaos.</td><td>Full commitment, competitive feeding. Fish are reckless.</td><td>Fast. Noisy. Match the chaos. Topwater, metals, speed burns. Do not finesse a blitz.</td></tr>
+<tr><td>Boiling, swirling</td><td>Subsurface disturbance visible. Water humps or rolls. No full breaks.</td><td>Fish feeding just below the surface. Interested but not fully committed.</td><td>Subsurface presentations. Swimmers, sliders, soft plastics. Moderate speed with pauses.</td></tr>
+<tr><td>Following but not eating</td><td>Fish visible behind or below the lure. Tracking without committing.</td><td>Interested but something is wrong. Size, speed, color, or depth is off.</td><td>Slow down. Downsize. Change color. Add longer pauses. The fish is telling you 'almost.'</td></tr>
+<tr><td>Scattered, sporadic</td><td>Brief, widely spaced surface events. No sustained pattern.</td><td>Fish present but spread out. Feeds are short and opportunistic.</td><td>Cover water fast. Distance tools. Fan-cast and move. Do not camp on one spot.</td></tr>
+<tr><td>Lazy rolling, subtle pushes</td><td>Gentle surface disturbance. Occasional roll or push. No spray.</td><td>Fish feeding steadily below. Surface rolls are glimpses of subsurface activity.</td><td>Drop below the surface immediately. Count down 3 to 8 feet. Slim profiles. Slow.</td></tr>
+<tr><td>Nervous water, no visible fish</td><td>Surface texture changes. Ripples without wind cause. Bait behavior shifts.</td><td>Predators nearby or moving through. Pressure building but no feed yet.</td><td>Be ready. Position for the intercept. This may fire in the next few minutes.</td></tr>
+<tr><td>Nothing visible, marks on sonar</td><td>Clean surface. No birds. No bait movement. But the screen shows life.</td><td>Fish present but not surface-feeding. Holding at depth or on structure.</td><td>Vertical presentations. Jigs, weighted soft plastics, trolling. Trust the screen, not your eyes.</td></tr>
+<tr><td>Nothing visible, nothing on sonar</td><td>Empty. No biological sign of any kind.</td><td>Nobody home. Structure is not active under these conditions. 30-minute clock.</td><td>Move. If nothing develops in 30 minutes, rotate to the next spot.</td></tr>
+</tbody></table>
+<h4 id="s3-1-2">Named Surface Feeding Patterns: The Working Vocabulary</h4>
+<p>The quick-reference table above gives you the aggression spectrum. The entries below resolve the specific patterns inside that spectrum. Each pattern has a name, a recognizable surface signature, and a standard response. Use the names, they are how the Fishing Coach references the pattern, and they are what regulars actually call these when radioing a buddy to the spot.</p>
+<p><strong>Striper and bluefish surface patterns</strong></p>
+<p><strong>ACT-RANDOM-CRASH</strong>: <strong>Random Crashes, Scattered Opportunistic Feed</strong></p>
+<p><strong>What you see:</strong> Brief, widely spaced surface crashes with no sustained pattern. Often one or two crashes then nothing for minutes.</p>
+<p><strong>What it means:</strong> Fish present but spread out. Not organized into a concentrated school. Feeds are short, opportunistic, often triggered by a single bait pod.</p>
+<p><strong>Routing output:</strong> Cover water fast. Distance tools. Fan-cast and move. Do not camp on one crash, by the time you reach it, the fish have moved. React to each event and keep searching.</p>
+<p><strong>ACT-MULTI-CRASH</strong>: <strong>Multiple Crashes at Once, Active Competitive Feed</strong></p>
+<p><strong>What you see:</strong> Explosive crashes in several spots simultaneously. Multiple fish showing surface commitment at the same time.</p>
+<p><strong>What it means:</strong> Organized, aggressive feed. Fish are competing, not cautious. Usually blues or bass working bait that has been pinned to the surface or trapped against structure.</p>
+<p><strong>Routing output:</strong> Match the chaos. Topwater, metals, speed-burn retrieves. Cast to any crash and work the retrieve past the rest. Do not finesse. A blitz rewards aggression.</p>
+<p><strong>ACT-MULTI-BOIL</strong>: <strong>Multiple Boils at Once, Subsurface Commitment Feed</strong></p>
+<p><strong>What you see:</strong> Several subsurface boils in the same zone. Water humping or rolling but not breaking fully. Repeated in the same 20-yard patch.</p>
+<p><strong>What it means:</strong> Fish feeding just below the surface in a concentrated zone. Committed but not hysterical. Classic ambush feed on structure or a loaded current seam.</p>
+<p><strong>Routing output:</strong> Subsurface presentations. Slower than a crashing feed. Swimmers, sliders, soft plastics. Count down to the feed depth and swing through the zone. Repeat the drift if the boils repeat.</p>
+<p><strong>ACT-RANDOM-BOIL</strong>: <strong>Random Boils, Isolated Subsurface Events</strong></p>
+<p><strong>What you see:</strong> Single boils, not repeating, scattered. Lazy surface disturbance. Often missed by anglers looking for the blitz.</p>
+<p><strong>What it means:</strong> Often the best sign of big fish. A single boil that does not repeat is frequently a large bass making a deliberate feed. The fish are there but feeding quietly.</p>
+<p><strong>Routing output:</strong> Slow down. Drop below the surface. Count down 3–8 feet. Slim profiles. Long pauses. This is finesse territory. Bigger fish reward patience here more than anywhere else on the spectrum.</p>
+<p><strong>ACT-CRUISERS</strong>: <strong>Visibly Cruising Fish, Sight Hunt on the Surface</strong></p>
+<p><strong>What you see:</strong> Fish visible on or near the surface, moving deliberately, not feeding. Wakes, pushes, or shadows against light bottom.</p>
+<p><strong>What it means:</strong> Fish are hunting, not ambushing. Patrolling a travel route. Common on flats, protected shorelines, and calm-morning boulder fields.</p>
+<p><strong>Routing output:</strong> Intercept, do not chase. Cast ahead and lead the fish. Match retrieve speed and direction to the cruise. Natural presentations, do not disrupt. Sight-fishing discipline.</p>
+<p><strong>ACT-SUBTLE-SURFACE</strong>: <strong>Subtle Surface Disturbances, Nervous Water</strong></p>
+<p><strong>What you see:</strong> Surface texture changes. Ripples without wind cause. Subtle V-wakes. Slight bulges. Bait behavior shifts even though you cannot see the bait.</p>
+<p><strong>What it means:</strong> Predators moving through or pressure building. The feed has not triggered but the assembly is underway. Classic early-warning signature.</p>
+<p><strong>Routing output:</strong> Position now. Rig the right profile. Cast into the direction of movement and be ready. Often fires within minutes. This is one of the most underread signals by newer anglers.</p>
+<p><strong>ACT-BUCKET-FEED</strong>: <strong>Filter / Bucket Feeding, Bunker and Peanut Gulping</strong></p>
+<p><strong>What you see:</strong> Bass rolling slowly with mouths visible at the surface, gulping in bait. Less explosive than a crash. Often leaves a large swirl but not a spray.</p>
+<p><strong>What it means:</strong> Bass working large bait (bunker, peanuts) by bulk-feeding. They are not slashing individual targets, they are opening their mouths and engulfing bait from a pinned pod. Pogy and peanut-bunker signature.</p>
+<p><strong>Routing output:</strong> Large profiles. XL Dogwalker, large swimbaits, large soft plastics. Work through the edges of the bait pod. Do not cast into the center, your lure disappears in the school. Confident, not finesse.</p>
+<p><strong>ACT-FLASHING-BODIES</strong>: <strong>Flashing Bodies, Subsurface Feed Visible From Above</strong></p>
+<p><strong>What you see:</strong> Silver-sided flashes below the surface, often in clear water. Fish turning on bait without breaking. May be fleeting or sustained.</p>
+<p><strong>What it means:</strong> Active subsurface feed. Fish rolling on bait without committing to topwater. Often a mid-tide or mid-column bite on clear water.</p>
+<p><strong>Routing output:</strong> Subsurface presentations. Count down to the flash depth. Soft plastics, weighted swimmers, slow jigs. The feed can last longer than a visible blitz and produces quality fish.</p>
+<p><strong>ACT-DEEP-CONCENTRATION</strong>: <strong>Concentrated Activity in Deeper Water, Sonar-Driven Read</strong></p>
+<p><strong>What you see:</strong> Minimal surface sign but consistent sonar marks and bait in a concentrated zone. Occasional boils or flashes that fade quickly.</p>
+<p><strong>What it means:</strong> Fish holding deep on a loaded piece of structure. Light, pressure, or temperature is keeping them off the surface. Most common mid-day, bright light, or post-feed.</p>
+<p><strong>Routing output:</strong> Go vertical. Jigs, weighted soft plastics, tube-and-worm, trolling at the marked depth. The surface read is misleading, trust the screen. Often the most consistent bite of the day if you commit to depth.</p>
+<p><strong>Albie and bonito surface patterns</strong></p>
+<p>Albies and bonito feed differently from bass and blues. The patterns deserve their own entries because the visual signature, speed, and response window are distinct.</p>
+<p><strong>ACT-BIG-SLASH</strong>: <strong>Big Slashes and Surface Explosions, Albie Attack</strong></p>
+<p><strong>What you see:</strong> Fast, hard surface explosions. Larger spray than bass or blues would produce relative to the size of the fish. Single strike or short burst, then gone.</p>
+<p><strong>What it means:</strong> Albies or bonito in full commit mode. Short feed windows, seconds to a minute or two, then the fish move. Mobile feed.</p>
+<p><strong>Routing output:</strong> Cast beyond the explosion and retrieve through the zone fast. Epoxy jigs, small metals, speed retrieves. Do not stop the retrieve for any reason. If the feed moves, intercept the predicted path, do not chase the last splash.</p>
+<p><strong>ACT-ALBIE-BOIL</strong>: <strong>Albie Boils and Nervous Water, Subsurface Albie Feed</strong></p>
+<p><strong>What you see:</strong> Subsurface pressure on bait without the big slash. Bait balls visibly compressing. Nervous water over a concentrated area. Occasional swirl.</p>
+<p><strong>What it means:</strong> Albies working bait below the surface without committing to topwater. Often happens in bright sun or heavy pressure. Can stay in this mode for extended windows.</p>
+<p><strong>Routing output:</strong> Count down an epoxy jig to the bait depth. Fast retrieve through the zone. Slightly deeper presentation than you would use for a surface feed. Albies on nervous water are often more catchable than albies on blitzes.</p>
+<p><strong>ACT-SPRAYING</strong>: <strong>Baitfish Spraying, Active Feed Visible in Bait, Not Predators</strong></p>
+<p><strong>What you see:</strong> Bait jumping clear of the water. Spray visible in small bursts. The predators may not be visible at all, but the bait tells the story.</p>
+<p><strong>What it means:</strong> Active predator pressure below. Bait is fleeing. The feed is happening even if the predators stay subsurface. Common with albies, bluefish, and sometimes bass under calm conditions.</p>
+<p><strong>Routing output:</strong> Cast beyond the spray and retrieve through the edge. Match lure profile to the bait size (usually small, spraying behavior is often anchovy, peanut, or silverside driven). Fast retrieve. The feed window closes quickly, be ready to cast before you reach the zone.</p>
+<p><strong>ACT-CLEAR-LANE</strong>: <strong>Clear Feeding Lanes, Organized Albie Travel</strong></p>
+<p><strong>What you see:</strong> Albies visibly running along a predictable line, often a current seam, color break, or shoreline lane. Feeds repeat in the same direction and same zone.</p>
+<p><strong>What it means:</strong> Organized travel-and-feed pattern. Albies working a lane where bait is concentrated. The fish are moving but the lane is fixed.</p>
+<p><strong>Routing output:</strong> Position up-lane and cast across. Let the lane bring the fish to the lure rather than chasing. Long casts, fast retrieves. Do not move until the lane goes quiet, next pass may be minutes away.</p>
+<p><strong>Shore-specific activity reads: bait in the wash</strong></p>
+<p>Shore anglers see a class of signatures that do not exist for boat anglers: bait signs in the wash, in troughs, and on the sand itself. These are not the same as offshore bait reads, they are the shore-native tells that say whether the section of beach or jetty in front of you is live or dead. Walk-and-look is the shore equivalent of the diagnostic sonar pass, and these are the signatures you are looking for.</p>
+<p><strong>ACT-WASH-PEANUT</strong>: <strong>Peanut Bunker in the Wash, Pinned Against the Beach</strong></p>
+<p><strong>What you see:</strong> Peanut bunker stranded in the swash. Silver flashes in the foam. Bait visible rolling in the trough between waves. Sometimes whole pods shouldered against the sand by surf and current.</p>
+<p><strong>What it means:</strong> Bait is pinned against the beach, usually by wind or outgoing current pushing them shoreward. Predators are almost always behind them, either in the trough, just outside the outer bar, or working the wash directly.</p>
+<p><strong>Routing output:</strong> Cast into the wash, not past it. Fish are eating where the bait is pinned, often within 30 feet of the sand. Medium profiles, metal or soft plastic. In fall, this is one of the most reliable shore bites on the Cape.</p>
+<p><strong>ACT-WASH-SANDEEL</strong>: <strong>Sand Eels in the Swash, Dimpling the Shoreline</strong></p>
+<p><strong>What you see:</strong> Fine dimpling at the very edge of the water. Sand eels visible when waves recede, small silver bodies in the wet sand or writhing in inches of water. Sometimes terns picking at the waterline.</p>
+<p><strong>What it means:</strong> Sand eels stacked tight to the beach, often when the outer bar is exposed and the inside trough holds the bait. Early fall signature. Predators work the trough just outside the bait line.</p>
+<p><strong>Routing output:</strong> Slim profiles, sand eel imitations, slim epoxies. Cast parallel to the beach through the trough, not straight out. The feed lane runs along the beach, not perpendicular to it.</p>
+<p><strong>ACT-TROUGH-BAIT</strong>: <strong>Bait Holding in the Trough, Between Beach and Outer Bar</strong></p>
+<p><strong>What you see:</strong> Dark patches or streaks in the trough between shoreline and outer bar, visible from elevation (dune, jetty, high tide line). Bait forming schools in the calmer inside water.</p>
+<p><strong>What it means:</strong> Bait staging in the trough. On the outer Cape, south shore Long Island, and New Jersey, this is the primary bait lane. Predators work the bar face from outside and the trough from inside. The trough itself is the feed zone.</p>
+<p><strong>Routing output:</strong> Cast into or just past the trough, not beyond the outer bar. The trough is close, often within 40–60 feet of the sand. Matching profile to the bait visible in the trough usually outfishes trying to reach the bar.</p>
+<p><strong>ACT-SLICK-SHORE</strong>: <strong>Oil Slicks and Scale Patches, Recent Feed Evidence</strong></p>
+<p><strong>What you see:</strong> Oil sheen on the surface near the beach. Silvery scale patches floating in calm sections. Dead or injured bait drifting in the wash. Sometimes bait smell on the air before you see any sign.</p>
+<p><strong>What it means:</strong> A feed just happened here. Predators worked the zone recently. They may still be present but no longer committing to the surface. Same read as boat-side post-feed birds, different evidence.</p>
+<p><strong>Routing output:</strong> Work the zone subsurface. Soft plastics, weighted jigs, slow retrieves. The window is usually short, 30–45 minutes. If nothing develops, walk the slick direction: predators often push bait down-current or down-wind and the active feed may be around the next point or jetty.</p>
+<h3 id="s3-2">Activity Direction: The Energy Vector</h3>
+<p>v1.0 describes activity as a level (slow, moderate, aggressive) and as a pattern (boil, blitz, vortex). v1.1 adds the directional dimension: activity has DIRECTION as well as intensity. The same intensity moving in different directions is a different opportunity. Direction tells you not just where the fish ARE, it tells you where they will be NEXT.</p>
+<p>This converts surface activity from a static observation into a vector: position + bearing + speed of the feeding system. The Coach reads direction and surfaces intercept-vs-commit recommendations based on whether the system is moving or anchored.</p>
+<h4 id="s3-2-1">Three Energy Vectors</h4>
+<ul><li><strong>VERTICAL (deep to surface):</strong> Predators attacking from below, pushing bait up. Compression event. Surface boils suddenly, then quiet, then again. Fishing approach: position on the spot, fish vertical lures.</li>
+<li><strong>HORIZONTAL / TRAVEL:</strong> Feeding system moving across water. Linear progression of pops, blitzes, or bait pushes. Fishing approach: intercept ahead of the line, never chase.</li>
+<li><strong>STATIONARY / ANCHORED:</strong> Sustained activity in a fixed location. Pinned bait or structure-driven. Fishing approach: commit, multiple drifts.</li></ul>
+<table>
+<thead><tr><th>Vector Type</th><th>Surface Signature</th><th>Where Fish Will Be Next</th><th>Coach Approach</th></tr></thead>
+<tbody>
+<tr><td>Vertical (compression)</td><td>Repeated boils in same spot, vertical mark slashes on sonar</td><td>Same spot: keep coming up</td><td>COMMIT. Anchor or hold position. Vertical jig + topwater rotation.</td></tr>
+<tr><td>Horizontal travel: left to right</td><td>Line of pops moving 200-300 yd over 5-10 min</td><td>300 yd ahead in the moving direction</td><td>INTERCEPT. Run ahead 400 yd, stop motor, wait.</td></tr>
+<tr><td>Horizontal travel: toward shore</td><td>Bait pushing toward beach, predators behind</td><td>Tight to shoreline structure</td><td>Position at next downstream structure, intercept arrival.</td></tr>
+<tr><td>Horizontal travel: toward open water</td><td>Predators pushing bait away from structure</td><td>Open water 500+ yd downstream</td><td>Difficult: may not catch. Note pattern for next trip.</td></tr>
+<tr><td>Anchored (sustained)</td><td>Same position, multiple feeds over 15+ min</td><td>Same spot: committed</td><td>COMMIT. Multiple drifts, set up properly.</td></tr>
+<tr><td>Anchored decaying</td><td>Activity slowing over 5-10 min</td><td>Same spot, less productive</td><td>One more drift, then move.</td></tr>
+<tr><td>Mixed (anchored + horizontal)</td><td>Multiple feeds, drifting locations</td><td>Read which is dominant</td><td>Watch 5 min, identify primary vector.</td></tr>
+</tbody></table>
+<h4 id="s3-2-2">Reading Direction From Surface Signs</h4>
+<p>The angler reads vector direction by tracking sequential events:</p>
+<ul><li><strong>Multiple boils in sequence:</strong> Plot mentally, same spot = vertical. Linear progression = horizontal. Speed of progression = travel speed.</li>
+<li><strong>Bird movement:</strong> Birds moving with the system reveal the vector. Stationary birds = anchored. Birds moving in a direction = travel.</li>
+<li><strong>Bait push direction:</strong> Bait fleeing in a direction reveals where predators are pushing FROM (predators behind bait).</li>
+<li><strong>Slick line direction:</strong> Surface oil/foam extending = direction of recent feed or surface flow.</li></ul>
+<aside data-kind="output"><p><strong>COACH OUTPUT: Direction Examples</strong></p><p><strong>Example 1:</strong> "Three boils in same spot over 4 minutes. Vertical compression confirmed, predators staging deep, attacking up, resetting. COMMIT. Drop a heavy slow-pitch jig on the position. Topwater on top. Don't move."</p><p><strong>Example 2:</strong> "Sequence of pops moving 250 yd over 6 minutes, clear horizontal travel feed bearing 080°. INTERCEPT. Run 400 yd ahead on bearing 080°, kill motor, prepare topwater, wait. Don't chase the pops you saw, chase where the pops will be."</p><p><strong>Example 3:</strong> "Sustained activity 18+ min same spot, multiple feeds, birds anchored. ANCHORED PATTERN. This is the day-maker. Set up upwind, controlled drifts through the spot, reset and repeat. Up to 4-5 drifts."</p></aside>
+<h2 id="s4-structure">Structure: How Fish Are Using It Right Now</h2>
+<h3 id="s4-1">S, Structure: How Fish Are Using It Right Now</h3>
+<p>Birds, bait, and activity told you what is happening on and near the surface. Structure reads anchor all of that in three dimensions. This layer is not about the structure itself, which is defined in the Structure and Approach documents. This layer is about the relationship between fish and structure at this moment. How are they positioned? Where in the water column are they holding? Are they ambushing, cruising, bottom-hugging, or suspended? The answer determines your presentation angle and depth, the two variables that most directly affect whether your lure enters the strike zone or misses it entirely.</p>
+<p>Structure gives every other observation its spatial context. Birds over a rip mean something different than birds over a flat. Activity at the surface over deep water means something different than activity at the surface over a shallow bar. The structure read is the frame that makes every other layer actionable.</p>
+<h4 id="s4-1-1">Fish-to-Structure Positioning States</h4>
+<ul><li><strong>Pinned to structure:</strong> fish tight to rocks, ledges, pilings, bottom features. Precision presentations. Slow. Structure-adjacent.</li>
+<li><strong>Suspended mid-column:</strong> fish hanging between surface and bottom. Count-down presentations. Sliders, glide jigs, weighted soft plastics.</li>
+<li><strong>Staged in ambush:</strong> fish positioned at rip edges, channel mouths, current seams. Waiting for bait to come to them. Fish the swing. Let current deliver the lure.</li>
+<li><strong>Roaming or cruising:</strong> fish moving and covering ground. Intercept, do not attract. Lead the fish. Cast ahead. Match speed and direction.</li>
+<li><strong>Bottom-hugging:</strong> fish on or within a foot of bottom. Vertical presentations. Jigs, bottom-contact lures, slow lift-and-drop.</li>
+<li><strong>Holding in current:</strong> fish using current to funnel bait. Energy-efficient ambush. The swing is the signature technique. Cast uptide and let the lure arc through their window.</li></ul>
+<h4 id="s4-1-2">Questions to Ask When Reading Structure</h4>
+<ul><li>What structure type am I looking at? Rip? Point? Boulder field? Flat? Ledge? Each behaves differently under the current and wind of the moment.</li>
+<li>Where is the ambush zone? Front edge? Back eddy? Seam? Down-current pocket?</li>
+<li>Is the action uptide or downtide of the structure? Tide direction changes how bait moves and how predators stage.</li>
+<li>Where exactly are you seeing surface signs or sonar marks? Is nervous water consistently appearing behind a bar? Are your sonar arches clustered just above a shelf? Repetition is the signal.</li>
+<li>Where would a predator logically stage? Think like a hunter. Where can the fish hide, hold, and feed without burning energy?</li></ul>
+<h4 id="s4-1-3">Shore Structure Reading: Walk to the Structure, Do Not Wait For It</h4>
+<p>The structure reads above apply identically from any platform. But shore discipline inverts one key behavior: the boat angler positions the boat over the structure, while the shore angler walks along the shoreline until they find the structure. The read becomes directional, the angler is scanning for structure rather than sitting on top of it. Which means shore anglers read structure from an elevated, fixed viewpoint (the dune, the jetty, the rocks, the bridge abutment) and then commit to a casting position once they have identified the active structure.</p>
+<p>The shore structure inventory is also narrower and more specific than the boat inventory. Most shore structure falls into one of a handful of categories, each with a signature read. A beach has an outer bar and an inner trough, the structure is the relationship between the two. A rocky shoreline has points, surge pockets, and submerged boulder pockets, the structure is the edges and holes. A jetty has a tip, a face, a base, and a shadow line, each is a separate micro-structure. An inlet has a mouth, a throat, and an adjacent channel, each activates on a different tide phase. Most shore spots combine two or three of these elements; the job is to identify which is active now.</p>
+<ul><li><strong>Beach anglers:</strong> read the outer bar and inner trough as the structure. Look for breaks in the bar (cuts, points, deeper sections) where water flows through on tide changes, those are your ambush lanes. Dark patches in the trough signal bait or depth. Repeat wave patterns along the bar show where the bottom changes.</li>
+<li><strong>Jetty anglers:</strong> the tip is the obvious piece but often not the productive one. Walk the full length and read the face, the shadow line, the eddies between rocks, and the base where the rocks meet the sand. Different sections produce on different tide phases, the face fires on incoming, the tip on peak current, the base on low and on the flush after rain.</li>
+<li><strong>Rocky shoreline anglers:</strong> read from elevation before you scramble down. Points and surge pockets show themselves in the wave pattern. Submerged boulders reveal themselves at low tide, note them, then fish the same zones at higher water. Fish almost always stage behind visible structure, not in front of it.</li>
+<li><strong>Inlet and creek mouth anglers:</strong> tide direction sets the read. On outgoing, fish the outflow seam just outside the mouth. On incoming, fish inside the throat or on the flats the water is newly covering. The same spot is two different fisheries on two different tide stages.</li></ul>
+<h4 id="s4-1-4">Five Universal Rules: Bait, Structure, and Current</h4>
+<p>These rules apply at every structure type in every fishery. They govern where bait stacks and where predators position relative to it.</p>
+<ul><li><strong>Current creates opportunity.</strong> Structure is scenery without flow. When current activates structure, feeding zones switch on. Slack tide = structure is "off." Peak flood/ebb = structure is "on."</li>
+<li><strong>Bait stacks where flow meets obstacle.</strong> Pinned, wrapped, funneled. Flood tide over points or bars brings bait shallow. Outgoing tide at inlets and channels flushes bait. Current over boulders or wrecks creates eddies and breaks where bait stalls, and predators wait.</li>
+<li><strong>Depth dictates safety zones.</strong> Bait seeks structure with depth during low tide and spreads onto flats during high tide. Rule of thumb: where can bait hide now? That is where the stripers will be.</li>
+<li><strong>Structure tells you where to cast.</strong> Front edge of current-facing structure is the collision zone (fish may face into current). Back eddies and down-current pockets are the ambush zones. Corners, seams, and bends are natural compression points.</li>
+<li><strong>Flat = Flood Bite. Drop = Ebb Bite.</strong> Flats fish best as water first pushes over (bait spreads, bass hunt). Ledges and drop-offs fish best during ebb as fish stage along depth transitions to intercept flushed bait.</li></ul>
+<h4 id="s4-1-5">Bait Vulnerability by Structure Type</h4>
+<table>
+<thead><tr><th>Structure Type</th><th>When Bait Is Most Vulnerable</th><th>Tactical Cue</th></tr></thead>
+<tbody>
+<tr><td>Rips</td><td>Peak current (not tide stage)</td><td>Drift edge with bait-colored lures</td></tr>
+<tr><td>Points &amp; Bars</td><td>Flood tide when freshly covered</td><td>Work uptide edge and sides</td></tr>
+<tr><td>Inlets / Estuary Mouths</td><td>Outgoing tide (peak bait flush)</td><td>Cast across seams, not directly in current</td></tr>
+<tr><td>Boulder Fields</td><td>Late flood or early ebb with strong wrap-around current</td><td>Hit inside seams and eddy pockets</td></tr>
+<tr><td>Channels</td><td>Mid-ebb, especially bends and inside corners</td><td>Use jigs on ledges; topwater on edges</td></tr>
+<tr><td>Flats</td><td>First half of flood</td><td>Quiet, stealthy presentation; shallow lures</td></tr>
+<tr><td>Deep Ledges &amp; Wrecks</td><td>Peak current; low tide stage</td><td>Drop jigs across ledge; swing soft baits</td></tr>
+<tr><td>River Systems</td><td>Moderate current; eddies, inside corners</td><td>Fish seams with slow-moving baits</td></tr>
+<tr><td>Open Water Shoals</td><td>Wind + tide convergence zones</td><td>Watch birds for bait stacking clues</td></tr>
+</tbody></table>
+<aside data-kind="takeaway"><p><strong>Takeaway</strong> Structure is your mental chart overlay. It is how you process birds, activity, and echoes in three dimensions, what is happening, where it is happening, and why it matters. Always asking: where is the bait in relation to the structure? Where is the feed starting? Where should I place my cast? Answer those three, and everything downstream snaps into focus.</p></aside>
+<h3 id="s4-2">Structure Failure Modes: When Good Structure Doesn't Produce</h3>
+<p>v1.0 documents how fish use structure, where they stage, and how bait interacts with it. The on/off treatment is real but incomplete. Structure has a richer failure space than just slack-tide-off. v1.1 documents seven specific failure modes, and crucially, each one calls for a DIFFERENT diagnostic move. The Coach's value is identifying which failure mode is in play and recommending the specific pivot.</p>
+<h4 id="s4-2-1">Seven Structure Failure Modes</h4>
+<ul><li><strong>BLOWN OUT (too much current):</strong> Current velocity exceeds the structure's holding capacity. Bait swept through, predators can't stage, water muddied. Different from slack, current is too strong, not too weak.</li>
+<li><strong>NO BAIT DELIVERY:</strong> Current direction wrong for this structure. Bait isn't being delivered to the active side. Wind history may have placed bait elsewhere.</li>
+<li><strong>WRONG SIDE LOADED:</strong> Current direction has shifted. The historical productive side is now the leeward side. Predators are on the OTHER side from where you're fishing.</li>
+<li><strong>CLARITY MISMATCH:</strong> Water clarity wrong for this structure type. Boulder fields with stained water = visual feeders refuse. Open beach with too-clear water = bait won't commit shallow.</li>
+<li><strong>PRESSURE-SUPPRESSED:</strong> Recent boat traffic, hooked-and-released fish, or post-frontal pressure has shut down this specific structure. Other structures may still produce.</li>
+<li><strong>BAIT WINDOW MISALIGNED:</strong> Bait migration timing is off. Sand eels not yet here, peanut bunker already through, etc. Not the structure's fault, the season phase is wrong.</li>
+<li><strong>WIND-DESTABILIZED:</strong> Sea state has reached the threshold where this structure becomes ineffective for the program. Boat can't hold position; lures can't track. Switch program or move.</li></ul>
+<table>
+<thead><tr><th>Failure Mode</th><th>Diagnostic Signal</th><th>Distinguishing From Other Modes</th><th>Coach Response</th></tr></thead>
+<tbody>
+<tr><td>Blown out (too much current)</td><td>Sonar shows bait dispersed/streaming, no holds</td><td>Different from slack: water IS moving fast</td><td>Wait for current to drop OR move to lee structure with calmer flow</td></tr>
+<tr><td>No bait delivery (wrong direction)</td><td>Empty structure, but current and conditions otherwise good</td><td>Wind/current vector check</td><td>Read upstream: bait is somewhere else. Find it and reposition.</td></tr>
+<tr><td>Wrong side loaded</td><td>Bait + activity visible 100-200 yd from your position</td><td>Same structure but wrong face</td><td>Reposition to other side. Often dramatic improvement.</td></tr>
+<tr><td>Clarity mismatch</td><td>Visible bait, no commits, fish visible but refusing</td><td>Match clarity tier to structure type</td><td>Pivot to clarity-appropriate structure (lee, harbor, deeper edge).</td></tr>
+<tr><td>Pressure-suppressed</td><td>Recent activity now silent. Other anglers visible nearby.</td><td>Time-of-day matches but no action</td><td>Move 1-2 nm to less-pressured structure of same type</td></tr>
+<tr><td>Bait window misaligned</td><td>Conditions perfect but no bait at all</td><td>Season phase check</td><td>Pivot to species/structure aligned with current bait phase</td></tr>
+<tr><td>Wind-destabilized</td><td>Conditions too rough for tactical fishing</td><td>Sea state vs structure type</td><td>Move to sheltered structure or change program (deep slow-troll)</td></tr>
+</tbody></table>
+<aside data-kind="output"><p><strong>COACH OUTPUT: Structure Failure Examples</strong></p><p><strong>Example 1:</strong> "Predicted-active structure showing nothing. Diagnostic: NOAA current 2.3 kt at this structure, that's above the holding threshold. Structure is BLOWN OUT. Move to lee-side alternate where current is 0.8 kt, same species program, calmer water."</p><p><strong>Example 2:</strong> "Dead drift on the rip. Diagnostic: current direction shifted 30° in last 90 min, bait is now loading on the SOUTH face, not the WEST face you're working. WRONG SIDE LOADED. Reposition 200 yd S, drift through the new productive face."</p><p><strong>Example 3:</strong> "Bait visible, fish visible, no commits. Diagnostic: NASA chlorophyll showing stained water at this exposed structure (recent NE blow). CLARITY MISMATCH for albies, they refuse stained water. Pivot to lee-side harbor mouth where clarity is moderate. Albies will eat there if they're around at all today."</p></aside>
+<h2 id="s5-echoes-electronics">Echoes &amp; Electronics: Confirm Everything</h2>
+<h3 id="s5-1">E, Echoes and Electronics: Confirm Everything</h3>
+<p>The first three layers read from the surface and the air. Echoes read from under the water. Electronics provide the information that eyes cannot: precise depth of marks, density of bait, position relative to structure, thermocline location, and bottom composition. The diagnostic sonar pass, one slow idle over your target structure, confirms or overrides everything the other layers told you. A surface full of birds and activity with no marks on the screen may mean the feed already ended and the birds are scavenging. A quiet surface with dense marks at 30 feet means the fish are there but not showing. The screen is ground truth.</p><figure data-kind="action"><img src="https://ik.imagekit.io/hogylures/x.x.x.ib.x.x.x.x.sonar-downvision-29ft-001_9J5sGuHOF.png" alt="X, boat"></figure>
+<p>For boat anglers, the diagnostic pass is the most important minute of the session. For shore anglers and kayakers without electronics, the first three layers carry the full diagnostic load, which is why they are taught first. Electronics are confirmation and precision tools. They are not a replacement for learning to read birds, bait, and activity with your eyes.</p>
+<h4 id="s5-1-1">Diagnostic Sonar Pass: The Opening Move</h4>
+<ul><li><strong>One slow diagnostic pass before the first cast.</strong> Idle speed. Read the screen. Confirm what your eyes told you.</li>
+<li><strong>Three questions:</strong> Is bait present? Are predator marks present? At what depth?</li>
+<li>Bait clouds on or near structure with predator marks below: loaded. Commit to the approach.</li>
+<li><strong>Bait present, no predator marks:</strong> worth fishing. Current may deliver predators. Give it 20 to 30 minutes.</li>
+<li>Predator marks on structure, no visible bait: fish holding on structure eating crabs, worms, or bottom forage. Jig it.</li>
+<li><strong>Clean structure, no marks, no bait:</strong> empty right now. Move to the next target in your rotation.</li>
+<li><strong>Bait suspended mid-column, not on structure:</strong> bait in the area but not delivered to the structure yet. Fish between you and the structure, or wait for current to push bait onto it.</li>
+<li><strong>Thermocline visible:</strong> everything compresses above the temperature break. Fish above it. Ignore everything below.</li>
+<li><strong>Side-scan finds structure.</strong> Down-imaging confirms it is loaded. Traditional sonar reads the column in real time during the approach. Use all three for their strengths.</li>
+<li><strong>Shore and kayak anglers without electronics:</strong> the first three layers carry the diagnostic. Trust birds, bait behavior, and activity reads. Your eyes are your sonar.</li></ul>
+<h4 id="s5-1-2">Shore Angler "Sonar Substitute" Reads: What Your Eyes Tell You Without a Screen</h4>
+<p>Shore anglers do not have a diagnostic pass. But the first three B.A.S.E. layers carry a surprising amount of what sonar would tell you, if you know what to read. These are the substitute diagnostics. Each maps to a sonar question and gives you an answer without a screen.</p>
+<table>
+<thead><tr><th>Sonar question a boat angler would ask</th><th>Shore angler substitute read</th><th>What it tells you</th></tr></thead>
+<tbody>
+<tr><td>Is there bait on the structure?</td><td>Dimpling at the surface, nervous water, birds picking, bait visible in the wash or trough.</td><td>Surface and near-surface bait presence. Misses deeper bait but catches everything a shore caster could reach anyway.</td></tr>
+<tr><td>Are predator marks present below the bait?</td><td>Birds diving with commitment, activity patterns (boils, slashes, flashing bodies), repeat surface events in the same zone.</td><td>Active predators present. Birds sitting on scattered bait without diving usually means no active predators right now.</td></tr>
+<tr><td>At what depth are the fish holding?</td><td>Bird dive style: terns picking the surface means shallow bait; gulls hovering and diving means mid; gannets (rare inshore) mean deep.</td><td>Rough depth cue. Matches shore casting range either way, if gannets are working, the bait is out of shore casting range.</td></tr>
+<tr><td>Is there a thermocline?</td><td>Wind direction plus recent weather. Sustained SW in summer stratifies shallow water; NW fronts mix it. Rainfall cools upper layers.</td><td>Indirect but usable. If recent SW has been steady and the day is bright, expect fish deeper and more lethargic. Shore anglers rarely fight thermocline issues because they fish shallow water where it matters less.</td></tr>
+<tr><td>What is the bottom like?</td><td>Low tide walk. Every shore angler's best diagnostic tool. Walk the beach at dead low and map the structure you cannot see at higher water. Photograph it if you fish the spot repeatedly.</td><td>Best single piece of shore intel you can gather. A low-tide walk of a new beach or jetty teaches you more about the spot than any sonar pass.</td></tr>
+<tr><td>Is there a current seam?</td><td>Surface current lines, foam lines, color breaks, bait behavior change, visible V-wakes. The seam is usually visible from elevation.</td><td>Accurate once you learn to read surface seams. Boat anglers rely on sonar to find the seam; shore anglers see it directly from the jetty or dune.</td></tr>
+</tbody></table>
+<aside data-kind="capt-mike"><p><strong>Capt. Mike, the low-tide walk</strong> If you fish one spot from shore more than three times a year, walk it at dead low tide at least once. Preferably on a spring low. You will see everything the water hides at high tide, the boulder pockets, the trough edges, the bar cuts, the submerged structure. Shore anglers who walk their spots at low tide consistently outfish anglers who only see the water at fishing tide. This is the shore angler's equivalent of a chartplotter and side-scan run combined.</p></aside>
+<h4 id="s5-1-3">Screen Read: Quick Reference</h4>
+<table>
+<thead><tr><th>Screen Read</th><th>What It Means</th><th>Your Move</th></tr></thead>
+<tbody>
+<tr><td>Bait cloud on structure, arches below</td><td>Loaded. Predators and prey both present. Structure is active.</td><td>Commit. Position for the approach. This is what you came for.</td></tr>
+<tr><td>Bait on structure, no arches</td><td>Bait present but predators have not arrived or are holding tight and not marking distinctly.</td><td>Fish it. Current may deliver predators. Work the structure for 20 to 30 minutes.</td></tr>
+<tr><td>Arches on structure, no visible bait</td><td>Predators holding on structure without obvious bait. Eating bottom forage or in ambush mode.</td><td>Jigs and soft plastics tight to structure. Slow, precise, bottom-oriented.</td></tr>
+<tr><td>Scattered marks, no concentration</td><td>Fish present but not organized. Roaming between feeds.</td><td>Wait for current to build, or use search approaches: trolling, fan casting, covering water.</td></tr>
+<tr><td>Clean structure, no marks, no bait</td><td>Empty. Structure is not active at this tide stage or under these conditions.</td><td>Move. Do not grind empty water. Rotate to the next spot.</td></tr>
+<tr><td>Bait suspended mid-column away from structure</td><td>Bait in area but not yet delivered to structure. Current or wind not loading.</td><td>Fish mid-column presentations. Or wait for conditions to push bait onto the structure.</td></tr>
+<tr><td>Thermocline visible, life above it</td><td>Temperature break compressing all biology above it. Dead water below.</td><td>Match lure depth to thermocline ceiling. Everything below the break is wasted effort.</td></tr>
+<tr><td>Marks rising into bait cloud</td><td>Active vertical feeding. Predators attacking from below.</td><td>Time your drop or swim-through to match the feeding depth. This is live action.</td></tr>
+<tr><td>Marks following your lure on screen</td><td>Fish tracking your presentation. Interested but not committed.</td><td>Change speed, add a pause, twitch, or stop completely. The screen is showing you the moment of decision.</td></tr>
+</tbody></table>
+<h4 id="s5-1-4">Species-Specific Sonar Reads: What the Three Main Predators Look Like</h4>
+<p>The generic screen-read table above gives you the high-level lookup. The entries below add the species layer. Striped bass, bluefish, and albies/bonito mark differently from one another, sometimes dramatically so. Learning to read which species is under you from the screen alone is a separator skill. It is what lets you rig the right profile before the surface sign develops.</p>
+<p><strong>Striped Bass: The Most Readable Inshore Predator</strong></p>
+<p>Stripers are the most commonly marked and interpretable inshore predator. Their sonar presence varies by activity level, structure interaction, and bait behavior. Of the three main species, bass are the most consistently markable, which makes them the calibration species for learning to read the screen.</p>
+<table>
+<thead><tr><th>Situation</th><th>Mark Type</th><th>Interpretation</th></tr></thead>
+<tbody>
+<tr><td>Stacked arches on the back side of a shoal or rip</td><td>Clean arches in a vertical column, often tight to structure</td><td>Feeding mode; current is pushing bait over the edge, bass are intercepting down-tide</td></tr>
+<tr><td>Random big dots in the water column (no arch)</td><td>Soft blobs or isolated returns at various depths</td><td>Often cruising or staging fish: arches may not form if they are not moving enough through the cone</td></tr>
+<tr><td>Bottom-hugging blobs</td><td>Half arches or shadows within a foot of bottom</td><td>Grubbing or lying in ambush: especially when bait like sand eels is near bottom</td></tr>
+<tr><td>Rising arches cutting into a bait cloud</td><td>Strong arches slicing upward into dense bait</td><td>Active vertical feeding: time lure drop or swim-through accordingly</td></tr>
+<tr><td>Stair-step along slope or drop-off</td><td>Tiered marks moving from bottom up structure</td><td>Fish positioning themselves with current to intercept bait, classic ledge feeding behavior</td></tr>
+</tbody></table>
+<p><strong>Bluefish: The Unpredictable Crashers</strong></p>
+<p><strong>Bluefish do not always mark well:</strong> especially when surface-feeding, but they can be seen when schooled in deeper water or in between blitzes. The bluefish screen read is about pattern recognition more than arch identification.</p>
+<table>
+<thead><tr><th>Situation</th><th>Mark Type</th><th>Interpretation</th></tr></thead>
+<tbody>
+<tr><td>Mid-column solid band or dense stripe</td><td>Wide, flat "bar" across sonar</td><td>A fast-moving pack of bluefish working bait laterally, classic when suspended</td></tr>
+<tr><td>Loose, jerky blobs above bait cloud</td><td>Scattered, not arch-shaped</td><td>Midwater attack phase; usually disorganized and chaotic</td></tr>
+<tr><td>No sonar return + surface chaos</td><td>Sonar blank, surface explodes</td><td>Bluefish feeding in top 3 feet: above cone angle. Trust birds and boil location more than sonar</td></tr>
+<tr><td>Tight school close to bottom</td><td>Cluster of mini-arches or fuzz</td><td>Holding between blitzes, often near thermoclines or structure edges</td></tr>
+</tbody></table>
+<aside data-kind="note"><p><strong>Key tip: bluefish</strong> Bluefish are more visible just before or after a feed. During a surface blitz, they are often unmarkable. Use bird and surface reads for active blitzes; use the screen for pre- and post-feed holds.</p></aside>
+<p><strong>Bonito and False Albacore (Albies): Hardest to Mark</strong></p>
+<p>Albies are the hardest of the three to mark, especially inshore. Their feeds are fast, erratic, and mostly occur in shallow or near-surface water where sonar cannot reliably track. Do not expect clean albie arches, learn the indirect reads instead.</p>
+<table>
+<thead><tr><th>Situation</th><th>Mark Type</th><th>Interpretation</th></tr></thead>
+<tbody>
+<tr><td>Compressed bait cloud with no arches</td><td>Dense blob suddenly tightens or shifts</td><td>Albies attacking from outside the cone; they are there, but moving too fast/shallow to mark</td></tr>
+<tr><td>Zipping diagonal streaks mid-column</td><td>Thin, slashing returns cutting through bait</td><td>Rare but visible offshore or in deeper water; indicates ultra-fast feed bursts</td></tr>
+<tr><td>Cloud with a "tail" or streak below</td><td>Puff with a descending trail mark</td><td>Post-hit movement: albies driving bait and diving after it</td></tr>
+<tr><td>Nothing marked + rapid bird movement + tight bait</td><td>Total sonar silence</td><td>Surface attack zone: rely on water reading and bait cues, not electronics</td></tr>
+</tbody></table>
+<aside data-kind="note"><p><strong>Key tip: albies</strong> Do not expect to see albies on your screen unless you are deep offshore or fishing in more than 50 feet of water. Read bait behavior and bird patterns, not marks. The generic screen-read table fails for albies, the species demands a different diagnostic approach.</p></aside>
+<h4 id="s5-1-5">Mark Shape Glossary: Compact Cross-Species Lookup</h4>
+<p>The glossary below is the one-page cross-reference. Use it when you see a mark and need to resolve it back to a probable species fast. This does not replace the species-specific tables above, it complements them as the quick-scan layer.</p>
+<table>
+<thead><tr><th>Mark Type</th><th>Species Most Common</th><th>What It Means</th></tr></thead>
+<tbody>
+<tr><td>Clean, stacked arches</td><td>Stripers</td><td>Feeding or staged in current. Mid to bottom zones.</td></tr>
+<tr><td>Blurry blobs mid-column</td><td>Stripers, Bluefish</td><td>Holding or inactive fish. Possibly staging.</td></tr>
+<tr><td>Flat horizontal band</td><td>Bluefish</td><td>Feeding school in lateral motion.</td></tr>
+<tr><td>Nothing marked, but activity obvious</td><td>Albies, Bluefish</td><td>Shallow blitz zone: marks are out of cone range.</td></tr>
+<tr><td>Tight cluster of half arches</td><td>Stripers, sometimes Blues</td><td>Bottom structure ambush or grubbing behavior.</td></tr>
+</tbody></table>
+<aside data-kind="takeaway"><p><strong>Takeaway: Fish Behavior First, Marks Second</strong> Sonar marks are only as useful as your interpretation. You are not looking for textbook arches, you are looking for depth relative to structure, distance from bait, formation (stack, scatter, sweep), and movement (upward, stationary, passing). Fish do not always arch. But every return is a clue, and stacked patterns, even if soft or weirdly shaped, usually mean they are feeding or getting ready to.</p></aside>
+<h3 id="s5-2">Sonar Confidence Weighting: Not All Reads Are Equal</h3>
+<p>v1.0 treats sonar marks as truth. The screen says fish, fish are there. v1.1 adds the missing nuance: sonar marks have a CONFIDENCE LEVEL. Some reads are high-confidence (stacked clean arches) and some are low-confidence (scattered ambiguous returns). The Coach should weight sonar input by confidence, and crucially, in deeper water, marks become progressively less reliable. A confident mark in 25 ft is high-trust; the same return in 80 ft is much less so.</p>
+<p>This applies offshore most strongly, but it absolutely holds inshore once depth crosses 40-50 ft. Cape Cod Bay, Vineyard Sound deeper structure, the canyons of the inshore boat range, all benefit from explicit confidence weighting.</p>
+<h4 id="s5-2-1">Confidence Tiers</h4>
+<ul><li><strong>HIGH CONFIDENCE: stacked arches, clean returns:</strong> Multiple distinct arches at consistent depth, clear sonar signature, predator-sized returns. TRUST. Fish presence confirmed.</li>
+<li><strong>HIGH CONFIDENCE: bait + arch interaction:</strong> Bait cloud with arches around or below it. Predator-prey relationship visible. TRUST. Active or staging system.</li>
+<li><strong>MODERATE CONFIDENCE: single clean arch:</strong> One predator-sized return. Real but isolated. Could be transient. Trust enough to make one drift; don't anchor.</li>
+<li><strong>MODERATE CONFIDENCE: dense bait, no arches:</strong> Bait is real but predator presence unconfirmed. AMBIGUOUS, could be staging, could be predator-free.</li>
+<li><strong>LOW CONFIDENCE: scattered marks:</strong> Disorganized returns, possibly debris, interference, or transient single fish. Don't anchor on this read alone.</li>
+<li><strong>LOW CONFIDENCE: deep water marks (40+ ft):</strong> Cone widens at depth. Marks may not be where you think. Lateral position uncertain.</li>
+<li><strong>VERY LOW: deep + scattered:</strong> Sonar artifact, debris, or minimal fish. Don't make decisions on this alone, confirm with surface or move.</li></ul>
+<table>
+<thead><tr><th>Sonar Read</th><th>Confidence</th><th>What It Tells You</th><th>Coach Action</th></tr></thead>
+<tbody>
+<tr><td>Stacked tight arches at structure</td><td>HIGH</td><td>Active staging predators</td><td>Commit. Position over the marks.</td></tr>
+<tr><td>Bait cloud + arches around/below</td><td>HIGH</td><td>Active or imminent feed</td><td>Commit. Match approach to bait depth.</td></tr>
+<tr><td>Single clean arch</td><td>MODERATE</td><td>One predator, possibly transient</td><td>One pass: don't anchor on it.</td></tr>
+<tr><td>Dense bait, no arches</td><td>MODERATE: ambiguous</td><td>Bait present, predators unclear</td><td>Wait or work edges. Don't commit until confirmed.</td></tr>
+<tr><td>Scattered marks shallow</td><td>LOW</td><td>Possibly transient or interference</td><td>Cross-check with surface. Don't trust alone.</td></tr>
+<tr><td>Deep water marks (40-60 ft)</td><td>MODERATE → LOW</td><td>Marks real but lateral position uncertain</td><td>Cone-aware. Slow approach to confirm position.</td></tr>
+<tr><td>Deep water marks (60+ ft)</td><td>LOW</td><td>High lateral uncertainty</td><td>Cross-check carefully. Use multiple passes.</td></tr>
+<tr><td>Bottom-locked uniform layer</td><td>MODERATE-HIGH if sand eel pattern</td><td>Sand eels possibly present</td><td>Slow-pitch jig program if other signals align.</td></tr>
+<tr><td>Streaks (no arches)</td><td>MODERATE-HIGH for transient predators</td><td>Albies/tuna passing through</td><td>Intercept ahead, don't anchor.</td></tr>
+</tbody></table>
+<h4 id="s5-2-2">Deep-Mark Deception: Why Depth Reduces Confidence</h4>
+<p><strong>The longest line on Mike's notes:</strong> "deep marks can be deceiving." This is the offshore principle that holds true inshore once depth crosses 40-50 ft. The cone width of the transducer expands with depth, a typical 20° cone covers 7 ft of bottom at 20 ft depth, but 28 ft at 80 ft depth. A mark at 80 ft could be directly below the boat or 14 ft to either side. The angler casts to where the boat is and presents the lure to where the fish actually is, sometimes a meaningful miss.</p>
+<ul><li><strong>Deep marks are real but lateral position is uncertain:</strong> Don't assume the mark is directly under the boat in 60+ ft of water. Drift across the area to refine.</li>
+<li><strong>Multiple passes confirm lateral position:</strong> If the mark consistently appears on one side of the boat across passes, that's its real position.</li>
+<li><strong>Bait + marks together at depth:</strong> More reliable than marks alone, bait gives a positional anchor.</li>
+<li><strong>Down-imaging or side-imaging help:</strong> Modern electronics can disambiguate cone-width position issues.</li>
+<li><strong>Sonar confidence drops faster than depth:</strong> 10 ft = 95% confident. 40 ft = 80%. 80 ft = 60%. 150 ft (offshore) = 40%.</li></ul>
+<aside data-kind="note"><p><strong>OBS NOTE: The Screen Doesn't Show You Fish. It Shows You Behavior.</strong></p><p>Restated from Mike's principle: electronics aren't about finding fish or reading arches in isolation. They are about identifying RELATIONSHIPS, bait and predator interaction, structure and movement alignment, vertical and horizontal patterns. A high-confidence read tells you something about the system; a low-confidence read tells you to keep looking. The Coach's job is to weight each read appropriately and avoid over-committing to ambiguous data.</p></aside>
+<aside data-kind="output"><p><strong>COACH OUTPUT: Confidence Examples</strong></p><p><strong>Example 1:</strong> "You're seeing scattered marks at 50 ft. Confidence: LOW-MODERATE, depth + scatter. Don't commit on this read alone. Cross-check with surface activity. If quiet topside, do one slow pass with vertical jig. If marks reappear consistently, run another pass to confirm lateral position before committing."</p><p><strong>Example 2:</strong> "Stacked tight arches at 35 ft on the structure edge. Confidence: HIGH. This is the kind of read that justifies anchoring or controlled drift commit. Match depth on first cast (35 ft = count 8-10 sec on a 1-oz jig)."</p></aside>
+<h2 id="s6-the-echo-pattern-library">The Echo Pattern Library</h2>
+<p>Electronics are not just about finding fish. They are about identifying relationships between bait, predators, structure, and movement. Different bait types produce distinctly different sonar signatures. Different predators interact with those bait types in predictable ways. The goal is not just to see marks, but to understand what species of bait is present, how it is behaving, and how predators are interacting with it. This section is the technical reference for that interpretation.</p>
+<p>Each entry below uses a code prefix (ECHO-) for system-wide referencing. Coach can output the code, app can render the visual reference.</p>
+<h3 id="s6-1">Bait-Specific Sonar Signatures</h3>
+<h4 id="echo-se">ECHO-SE: Sand Eels, Bottom Carpeting / False Bottom</h4>
+<ul><li><strong>What you see:</strong> Thick, uniform layer glued to bottom. Often looks like a "raised bottom" or fuzzy base. Minimal vertical separation. Sometimes small flickers just above.</li>
+<li><strong>What it means:</strong> Sand eels burrowed or tightly packed. Low movement, high density. Often invisible to inexperienced operators.</li>
+<li><strong>Behavioral implication:</strong> Bait is not mobile. Predators must pin them or dig them out.</li>
+<li><strong>Predator response:</strong> Stripers, tight to bottom, slow deliberate feeding. Albies, fast bursts then disappear. Tuna, vertical slash-and-reset.</li>
+<li><strong>Your read:</strong> This is a BOTTOM GAME, not a chasing game.</li></ul>
+<h4 id="echo-mack">ECHO-MACK: Mackerel, Tight Moving Pods</h4>
+<ul><li><strong>What you see:</strong> Dense, oval or torpedo-shaped clusters. Mid-column to upper column. Often moving laterally across screen. Clean edges, not amorphous.</li>
+<li><strong>What it means:</strong> Mobile, fast bait. Often in open water or near edges.</li>
+<li><strong>Behavioral implication:</strong> Bait is organized and moving. Predators must match speed and timing.</li>
+<li><strong>Predator response:</strong> Stripers, trail below or behind. Albies, aggressive, fast-moving blitzes. Tuna, high-speed lateral attacks.</li>
+<li><strong>Your read:</strong> This is a MOVEMENT SYSTEM, not structure-anchored.</li></ul>
+<h4 id="echo-herring">ECHO-HERRING: Herring / Bunker, Large Dense Balls</h4>
+<ul><li><strong>What you see:</strong> Large, thick, rounded clouds. Often high in the column. Dense core with softer edges. Can be massive (fills screen).</li>
+<li><strong>What it means:</strong> High biomass. Strong feeding potential.</li>
+<li><strong>Behavioral implication:</strong> Bait is vulnerable when compressed. System can flip from calm → chaos quickly.</li>
+<li><strong>Predator response:</strong> Stripers, underneath or shadowing edges. Albies, hit edges, rarely penetrate core. Tuna, crash from below, push upward.</li>
+<li><strong>Key read:</strong> Tight ball → under pressure. Expanding → pressure released.</li>
+<li><strong>Your move:</strong> Fish the EDGES and BELOW, never the center.</li></ul>
+<h4 id="echo-squid">ECHO-SQUID: Squid, "Pool Noodles" (Vertical Streaks / Columns)</h4>
+<ul><li><strong>What you see:</strong> Long vertical or slightly angled streaks. Repeating noodle-like shapes. Often mid-column to near bottom. Not round, not cloud-like.</li>
+<li><strong>What it means:</strong> Squid schools. Vertical movers, not horizontal bait.</li>
+<li><strong>Behavioral implication:</strong> Squid rise and fall in the column. Predators often follow vertically.</li>
+<li><strong>Predator response:</strong> Stripers, suspend and rise. Albies, aggressive mid-column hits. Tuna, classic streaking behavior.</li>
+<li><strong>Your read:</strong> This is a VERTICAL FEEDING SYSTEM, not lateral.</li></ul>
+<h3 id="s6-2">Predator-Specific Sonar Signatures</h3>
+<h4 id="echo-albie">ECHO-ALBIE: Albie Streaking / Slashing</h4>
+<ul><li><strong>What you see:</strong> Fast, diagonal or horizontal streaks. Thin, sharp lines cutting through bait. Often appear and disappear quickly. Rarely clean arches.</li>
+<li><strong>What it means:</strong> High-speed predators. Hit-and-move feeding. Not holding in place.</li>
+<li><strong>Behavioral implication:</strong> Albies are not staging, not sitting, not waiting. They are passing through and attacking.</li>
+<li><strong>Key read:</strong> Repeated streaks → active zone. One-off streak → transient fish.</li>
+<li><strong>Your move:</strong> Do not fish where they were. Fish where they are GOING.</li></ul>
+<h4 id="echo-tuna">ECHO-TUNA: Tuna Streaking, Vertical &amp; Diagonal Cuts</h4>
+<ul><li><strong>What you see:</strong> Thick, powerful streaks. Often vertical or steep diagonal. Cutting from deep → bait → back down. Much heavier return than albies.</li>
+<li><strong>What it means:</strong> Tuna attacking from below. Using depth as a weapon.</li>
+<li><strong>Behavioral implication:</strong> Tuna stage deep, explode upward, reset.</li>
+<li><strong>Key read:</strong> Repeated vertical streaks → feeding cycle. Deep marks + streaks → not surface yet.</li>
+<li><strong>Your move:</strong> Match the vertical lane, not surface assumptions.</li></ul>
+<h4 id="echo-striper">ECHO-STRIPER: Structure-Holding Arches</h4>
+<ul><li><strong>What you see:</strong> Classic arches or half arches. Tight to structure or bottom. Often stacked or staggered.</li>
+<li><strong>What it means:</strong> Fish are positioned, predictable, using structure.</li>
+<li><strong>Behavioral implication:</strong> Ambush feeders. Current-dependent.</li>
+<li><strong>Key read:</strong> Tight stacks → active. Scattered → neutral.</li></ul>
+<h3 id="s6-3">Interaction Patterns: The Real Read</h3>
+<p>The most important reads are not individual signals but RELATIONSHIPS between layers. Four canonical interaction patterns:</p>
+<table>
+<thead><tr><th>Interaction Pattern</th><th>What You See</th><th>What It Means</th><th>Coach Action</th></tr></thead>
+<tbody>
+<tr><td>BAIT + STREAKS (high-energy system)</td><td>Bait cloud + streaking marks cutting through it</td><td>Active predation in progress</td><td>ONE OF HIGHEST-VALUE SIGNALS. Commit. Match the lane.</td></tr>
+<tr><td>BAIT ONLY (staging system)</td><td>Bait present, no predator marks</td><td>Early phase OR dead zone</td><td>Time decision: wait if conditions building, move if not.</td></tr>
+<tr><td>MARKS ONLY (post-feed / holding)</td><td>Fish present, no bait</td><td>Structure hold or recent feed (digestion)</td><td>Slower presentations. Less aggressive. May commit slowly.</td></tr>
+<tr><td>SURFACE CHAOS + EMPTY SCREEN</td><td>Pops/birds/blitz visible, sonar empty</td><td>Fish above the cone (shallow water)</td><td>TRUST SURFACE, ignore electronics. Fish topwater immediately.</td></tr>
+<tr><td>BAIT + ARCHES + NO ACTIVITY</td><td>Sonar full, surface dead</td><td>System loaded but pre-feed</td><td>Wait. Feeding likely imminent if conditions building.</td></tr>
+<tr><td>STREAKS without bait</td><td>Predators passing, no visible food</td><td>Travel feed or transient</td><td>Don't commit. Note direction.</td></tr>
+<tr><td>BOTTOM LAYER + ARCHES</td><td>Sand eel layer + tight arches at bottom</td><td>Bottom-grubbing pattern</td><td>Slow-pitch jig program. Heavy weights. Dead-stick legitimate.</td></tr>
+</tbody></table>
+<h3 id="s6-4">Side Scan Additions</h3>
+<ul><li><strong>SS-MACK / HERRING PODS:</strong> Bright clusters moving across scan. Defined edges. Track direction → intercept ahead.</li>
+<li><strong>SS-SQUID FIELDS:</strong> Scattered elongated returns. Less dense, more spread. Vertical system, not horizontal.</li>
+<li><strong>SS-STRUCTURE WITH HOLDS:</strong> Visible structure with bright returns adjacent, fish staging on the edge.</li>
+<li><strong>SS-BAIT-FREE STRUCTURE:</strong> Visible structure with no adjacent returns, empty structure, move on.</li></ul>
+<h3 id="s6-5">The System-Type Read: Final Synthesis</h3>
+<p>The screen doesn't show you fish. It shows you BEHAVIOR. And behavior tells you what kind of SYSTEM you are in. Identify the system and the rest of the trip plan follows.</p>
+<table>
+<thead><tr><th>System Type</th><th>Bait Signature</th><th>Predator Signature</th><th>Approach</th></tr></thead>
+<tbody>
+<tr><td>Bottom System</td><td>Sand eel layer (ECHO-SE)</td><td>Tight bottom arches</td><td>Slow-pitch jig, heavy, vertical</td></tr>
+<tr><td>Movement System</td><td>Mackerel pods (ECHO-MACK)</td><td>Lateral chase marks</td><td>High-speed troll, intercept ahead</td></tr>
+<tr><td>Compression System</td><td>Herring/bunker balls (ECHO-HERRING)</td><td>Crash marks below ball</td><td>Fish edges and below, swim baits</td></tr>
+<tr><td>Vertical System</td><td>Squid noodles (ECHO-SQUID)</td><td>Vertical streaks</td><td>Vertical jig, count to depth</td></tr>
+<tr><td>Transient Predator</td><td>Sparse bait, fast streaks</td><td>Albie passing through</td><td>Intercept, never anchor</td></tr>
+<tr><td>Deep Attack System</td><td>Deep bait + heavy vertical streaks</td><td>Tuna staging deep, exploding up</td><td>Match vertical lane, deep + topwater</td></tr>
+<tr><td>Empty / Inactive</td><td>No bait, scattered or no marks</td><td>No clear pattern</td><td>Diagnose negative signal (Section A)</td></tr>
+</tbody></table>
+<aside data-kind="takeaway"><p><strong>FINAL PRINCIPLE</strong></p><p>The screen does not show you fish. It shows you BEHAVIOR. And behavior tells you what to do next. Reading the system type, bottom vs movement vs compression vs vertical vs transient, is the highest-leverage skill in inshore boat sonar interpretation. Once the system type is identified, the entire trip plan downstream (lure choice, presentation, position, commitment level) follows from it.</p></aside>
+<aside data-kind="output"><p><strong>COACH OUTPUT: Echo Pattern Examples</strong></p><p><strong>Example 1:</strong> "Sonar showing thick uniform layer at bottom, ECHO-SE confirmed. Sand eel pattern. Bottom system. Switch to slow-pitch heavy jig program (3-8 oz Sand Eel Jig). Drop to bottom, slow lift-fall pattern. Stripers will be tight to bottom, work the bottom 2 ft."</p><p><strong>Example 2:</strong> "Vertical streaks repeating at 35 ft over a sand eel layer. ECHO-TUNA pattern. Deep attack system. They are staging at 35 ft and exploding up. Drop a heavy slow-pitch jig to 30-35 ft and let it pulse. Topwater on stand-by, they will surface eventually."</p><p><strong>Example 3:</strong> "Birds working but sonar empty in 15 ft of water. SURFACE CHAOS + EMPTY SCREEN, fish are above the sonar cone. TRUST THE SURFACE. Run topwater through the working birds. Ignore the screen, the screen can't see what's right under the boat."</p></aside>
+<h2 id="s7-from-b-a-s-e-to-a-mode">From B.A.S.E. to a Mode</h2>
+<h3 id="s7-1">Negative Signals: The Absence Read</h3>
+<p>v1.0 is built on the rule: E predicts → O confirms or overrides. The most powerful override is absence of expected observation, when the environmental analysis predicted life and there is none. v1.0 says "move" in this case. v1.1 says: read the type of empty. Different empties produce different decisions.</p><figure data-kind="action"><img src="https://ik.imagekit.io/hogylures/IMG_1177.heic" alt="On the water"></figure>
+<p>The elite move is not just to detect that the expected signal is missing, but to diagnose WHY it is missing. The Coach App's most valuable diagnostic output is exactly this: the angler arrived where the system predicted fish; there are no fish; what is the explanation, and what should the angler do?</p>
+<h4 id="s7-1-1">Five Categories of Empty</h4>
+<ul><li><strong>Bait never arrived:</strong> The system did not load. Wind shifted, regime didn't form, predicted bait migration didn't happen. Move to alternate structure or skip.</li>
+<li><strong>Bait passed already:</strong> The system loaded earlier than expected. Window has closed. Move to next downstream structure or come back next cycle.</li>
+<li><strong>Bait is present but deep:</strong> Surface empty but the system is loaded, vertical compression instead of surface display. Run sonar carefully. Switch to deep program.</li>
+<li><strong>System is delayed:</strong> Conditions still building. Bait will arrive. Wait, but with a clock. 20-30 min hold, then re-evaluate.</li>
+<li><strong>System is incoherent:</strong> Conditions don't actually align as predicted. Coach's pre-trip read was wrong. Pivot to alternate program entirely.</li></ul>
+<table>
+<thead><tr><th>Negative Signal Pattern</th><th>Most Likely Cause</th><th>Coach Diagnostic</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td>No birds where bait should be staged</td><td>Bait never arrived OR system delayed</td><td>Check upstream wind history vs forecast: did regime form?</td><td>Wait 20 min if conditions building. Move if regime confirmed wrong.</td></tr>
+<tr><td>No bait visible but birds present</td><td>Bait passed already OR bait deep</td><td>Birds high circling = scanning, not feeding. Check sonar carefully.</td><td>Check downstream structure. Or look for bait deep on screen.</td></tr>
+<tr><td>No marks despite predicted activity</td><td>Bait deep below cone OR system incoherent</td><td>Sweep with sonar, check different depth scales. Listen for surface pops.</td><td>Don't trust the screen alone: work surface 15 min.</td></tr>
+<tr><td>No surface activity but marks present</td><td>Pre-feed staging OR post-feed digestion</td><td>Pressure check (rising = post-feed dormant). Tide direction (building = pre-feed staging).</td><td>If pre-feed, wait. If post-feed, slow finesse or move.</td></tr>
+<tr><td>No bait, no birds, no marks at expected window</td><td>Pure regime failure</td><td>Pre-trip variables don't match on-scene reality.</td><td>Acknowledge wrong call. Pivot or end trip.</td></tr>
+<tr><td>Bait + birds + marks, no surface activity</td><td>Pressure suppression OR predator absence</td><td>Recent pressure spike? Recent boat noise? Other anglers nearby?</td><td>Slow down, downsize, change angle. If still nothing, predators absent, move.</td></tr>
+<tr><td>Activity heard not seen (pops without visual)</td><td>Bait passed, predators just behind</td><td>Listen for direction of pop sequence.</td><td>Run downstream of pops, anticipate where predators next surface.</td></tr>
+</tbody></table>
+<aside data-kind="output"><p><strong>COACH DIAGNOSTIC OUTPUT: Negative Signal Examples</strong></p><p><strong>Example 1:</strong> "You're at the predicted structure with full conditions match, but no birds, no bait, no marks. This is a regime failure: NOAA wind history shifted differently than forecast. Sustained N from yesterday displaced bait further south than the model expected. Pivot SE to next structure (12 nm). Window holds another 90 min."</p><p><strong>Example 2:</strong> "Birds high circling but no surface activity, no bait visible. Diagnostic: birds are scanning, system is in transition phase. Sonar sweep first, bait may be deep. If deep marks confirmed, switch to slow-pitch jig program. If sonar empty, system is delayed, hold 20 min then re-evaluate."</p><p><strong>Example 3:</strong> "Bait + birds + marks all present, NO surface activity. Diagnostic: pressure spike 3 hours ago suppressing aggression. Slow down 50%, downsize one step, fish deeper seams. If still nothing in 30 min, predators have left, move."</p></aside>
+<aside data-kind="note"><p><strong>OBS NOTE: The Most Valuable Read Is the Absence Read</strong></p><p>Average anglers see what is there. Good anglers also see what is not there. Elite anglers diagnose WHY it is not there, and that diagnosis is what determines whether to wait, move, or pivot the entire trip plan. The Coach App's highest-value differentiator is making this absence-read explicit and turning it into an actionable recommendation.</p></aside>
+<h3 id="s7-2">How the Pieces Assemble: From Moving Parts to a Recognizable Situation</h3>
+<p>The B.A.S.E. cascade gives you four layers of observation. Echoes tell you what is under the water. Bait tells you what is in it. Birds tell you where to look. Activity tells you how aggressively fish are feeding. Structure reads tell you how everything is organized in space. But observations alone are not a fishing plan. They are ingredients. The plan comes from understanding how those ingredients assemble into a situation you can recognize and act on.</p>
+<p>That assembly follows a chain. It is the same chain everywhere saltwater moves, on every coastline, for every species. The links are: tide creates current. Current hits structure. Structure shapes how bait behaves. Bait behavior organizes predators. The organized pattern of predators responding to bait responding to structure responding to current is the situation. When you can name the situation, you can fish it. When you cannot name it, you are guessing.</p>
+<h4 id="s7-2-1">The Assembly Chain</h4>
+<p>Start at the beginning. The moon pulls water. That gravitational force creates the tide, the vertical rise and fall that governs access and depth. As water rises and falls, it moves horizontally: that is current. Current velocity and direction change through the tidal cycle, and those changes are the engine that drives everything else in the chain.</p>
+<p>Current meets structure. A rip forms where current accelerates over a shoal. A seam forms where fast water meets slow water at a channel edge. An eddy forms behind a boulder as current wraps around it. A flat floods as the tide rises and drains as it falls. Structure without current is scenery. Structure with current is a feeding zone. The same piece of bottom that sits quiet at slack tide becomes a predator ambush line two hours into the outgoing. The structure did not change. The current activated it.</p>
+<p>Activated structure shapes bait behavior. Bait gets pushed, pinned, funneled, disoriented, or swept through depending on how current interacts with the structure. Sand eels riding a current seam get compressed against a rip face. Peanut bunker get pinned against a windward boulder field. Squid get swept through an inlet on the outgoing tide. The bait did not choose to be there. The current and structure put them there. And the bait's response to that pressure, whether they ball up, scatter, flee to the surface, or drop to the bottom, is what predators read.</p>
+<p>Predators organize around the bait-structure-current interaction. They do not position randomly. They set up where the chain delivers food most efficiently. The inside shoulder of a rip seam, where bait transitions from fast water to slow water and is momentarily disoriented. The down-current pocket behind a boulder, where bait eddies and stalls. The drop-off edge of a flat, where bait drains off on the falling tide. Predators are energy economists. They position where the food comes to them with the least effort. That positioning, repeated and predictable under the same conditions, is what we call a mode.</p>
+<h4 id="s7-2-2">What a Mode Is</h4>
+<p>A mode is a named, recognizable state of the fishing environment. It describes a specific situation: how fish, bait, structure, and conditions are organized at a specific moment. It is not a condition. Outgoing tide is a condition. Rip Feed is a mode. The condition is one input that helped produce the mode. The mode is what the fish are doing as a result of all the inputs assembled together.</p>
+<p>The power of the mode concept is compression. The full matrix of tide stage, current velocity, structure type, bait species, bait behavior, light condition, wind direction, and predator positioning is too complex to hold in your head while you are also trying to cast, manage drift, and read the water. The mode collapses that matrix into a single named situation you can recognize. When you see boils at the inside shoulder of a rip seam, repeating in the same 20-yard zone, on a working outgoing tide at first light, you do not need to process eight variables independently. You recognize the pattern. That is Rip Feed. And Rip Feed carries the approach: stem the tide, cast across the seam, swing the lure into the shoulder.</p>
+<p>Every mode assembles from the same chain: current activates structure, structure shapes bait, bait organizes predators. What changes between modes is which structure, which current stage, which bait behavior, and which predator response. The chain is universal. The specific assembly is what makes each mode distinct.</p>
+<h4 id="s7-2-3">The Assembly in Practice</h4>
+<p>Consider how different assemblies produce completely different modes at the same spot. A rip system at mid-outgoing with working current, bait compressed in the seam, and predators boiling at the inside shoulder assembles into Rip Feed. The approach is casting, the lure swings through the seam, and the presentation is horizontal. The same rip system two hours later, tide declining, surface gone quiet, but marks still showing at 30 feet along the contour edge, assembles into a different mode: Deep Hold or Post-Feed Subsurface. The approach shifts to jigging or counted-down soft plastics, the lure goes vertical, and the presentation is slow and precise. Same structure. Same spot. Different assembly. Different mode. Different approach. Different lure.</p>
+<p>Or consider two different structures at the same moment. A rip at mid-outgoing assembles Rip Feed: current-driven, seam-focused, swing presentations. A flat on the same tide assembles differently: the flat is draining, bait is flushing off the shallow edge, and predators are staged at the drop-off picking off disoriented bait. That is Drain Feed or Ebb Edge. The current is the same force in both cases, but the structure shapes it differently, which shapes the bait differently, which shapes the predator response differently. Two modes, same tide, same moment, different structures, different approaches.</p>
+<h4 id="s7-2-4">How B.A.S.E. Resolves to a Mode</h4>
+<p>The four layers of B.A.S.E. are the observation tools that read the assembly. Each layer answers a different question about how the chain has assembled at this moment.</p>
+<ul><li><strong>Echoes (E) tell you whether the assembly produced fish at the structure.</strong> Marks on the screen confirm predators are positioned. No marks means the assembly has not happened here yet, or conditions did not deliver.</li>
+<li><strong>Bait (B) tells you what forage the assembly concentrated.</strong> The bait species, size, and behavior state confirm which link in the chain is active and what the predators are responding to.</li>
+<li><strong>Birds (B) confirm from a distance that the assembly is producing surface-level results.</strong> They are the early warning that the chain is running.</li>
+<li><strong>Activity (A) tells you how the predators are responding to the assembly.</strong> The aggression level, the surface signature, the feeding style, all confirm which mode has formed.</li>
+<li><strong>Structure reads (S) anchor the assembly in three dimensions.</strong> Where are the fish positioned relative to the structure? How are they using it? This confirms the specific mode rather than a generic feeding state.</li></ul>
+<p>When the observations across all layers align with a recognizable pattern, the mode resolves. The angler does not need to name it formally. They need to recognize it: this is a rip feed situation, this is a deep hold, this is a traveling open-water blitz, this is a post-feed subsurface stage. The recognition drives the approach. The approach drives everything downstream.</p>
+<h4 id="s7-2-5">Describe and Confirm: How the System Validates the Read</h4>
+<p>In the Salty Cape System, mode assignment is not served raw. The system describes the candidate situation back to the angler in plain language. Here is what I think is happening: fish are organized and feeding in a defined current seam. Position is predictable. The feed is anchored to structure and driven by the tide. You should be seeing boils at the inside shoulder, repeating in the same zone. Does that match what you are seeing?</p>
+<p>This pattern works because anglers are far better at recognizing a described situation than they are at decomposing what they see into isolated variables and reporting them back. Asking the angler to specify tide stage, current velocity, bait species, light condition, and feeding behavior separately is asking them to be an instrument. Asking them whether a described picture matches what they are looking at lets them be an angler. They know immediately whether the description fits, even if they could not have articulated the individual variables that produced it.</p>
+<p>If the description fits, the mode is confirmed and the full action package is served: approach, method, lure, technique, and the signals to watch for that indicate the mode is changing. If the description does not fit, the system does not restart from scratch. It asks one or two targeted follow-up questions drawn from the specific observations that distinguish the candidate mode from its closest neighbors. Those one or two answers are usually enough to pivot to the correct mode.</p>
+<h4 id="s7-2-6">The Mode Is Not the End. It Is the Hinge.</h4>
+<p>Everything upstream of the mode, the E factors, the B.A.S.E. observations, the structure reads, all of it funnels into mode assignment. Everything downstream, the approach, the method, the lure, the technique, the monitoring signals, all of it flows out of the confirmed mode. The mode is the hinge between reading the water and fishing it. It is the moment where diagnosis becomes action.</p>
+<p>The mode also carries a clock. If 30 minutes pass with no contact and no observational change, the system re-prompts. It asks what you are seeing now, runs a fresh B.A.S.E. check, and either confirms the current mode, pivots to a new one, or recommends moving to a different spot. Conditions change on the water. The tide shifts, the feed moves, the wind clocks. The mode system is not a one-time assignment. It is a continuous read that stays current with the water.</p>
+<h3 id="s7-3">B.A.S.E. Conflict Resolution: When Layers Disagree</h3>
+<p>v1.0 frames B.A.S.E. as a cascade, Birds, Activity, Structure, Echoes, that resolves to a Mode. The cascade works when the four layers stack cleanly and point at the same conclusion. The cascade does not yet have a formal layer for what happens when the four layers disagree. This is one of the most common real-world scenarios, and often the highest-information scenario, because contradictions reveal what's actually going on better than alignments do.</p>
+<p>v1.1 adds the conflict-resolution layer. When B.A.S.E. layers disagree, the angler's job is not to pick the most convincing layer and trust it, it is to diagnose what the contradiction means and decide what to do.</p>
+<h4 id="s7-3-1">Common Inter-Layer Conflicts and Their Resolutions</h4>
+<table>
+<thead><tr><th>Conflict Pattern</th><th>Possible Explanations</th><th>Diagnostic Move</th><th>Coach Resolution</th></tr></thead>
+<tbody>
+<tr><td>BIRDS strong, SCREEN empty</td><td>1. Surface-only feed (above sonar cone) 2. Birds scavenging old slick 3. Predators just passed 4. Birds reading from height, bait you can't see</td><td>Slow approach with sonar at multiple depths. Look for surface debris/slick. Listen for fresh pops.</td><td>If surface pops continue → trust birds, fish surface program. If just slick + no fresh activity → birds are scavenging, move.</td></tr>
+<tr><td>BAIT strong, NO ACTIVITY</td><td>1. Pre-feed staging (predators incoming) 2. Predator absence (bait safe) 3. Pressure suppression 4. Wrong-time-of-day window</td><td>Check tide stage (building = pre-feed likely). Check pressure (rising = suppression). Listen at different parts of bait ball.</td><td>Building tide + falling pressure → wait, predators arriving. Rising pressure → predators absent or suppressed, move.</td></tr>
+<tr><td>MARKS strong, NO BAIT</td><td>1. Structure hold (resting) 2. Alternative forage (sand eels in bottom, invisible) 3. Post-feed digesting 4. Travel/transit fish</td><td>Bottom check carefully. Read mark behavior, staging or moving?</td><td>Stacked tight to structure → ambush waiting, slow finesse. Scattered moving → in transit, won't commit, move.</td></tr>
+<tr><td>ACTIVITY surface, NO STRUCTURE alignment</td><td>1. Open-water feed (offshore-pattern) 2. Bait moved away from structure 3. Wind-driven concentration without structure</td><td>Map the activity: is it stationary (anchored) or moving (transit)?</td><td>Anchored in open water → fish the spot intensively. Moving → intercept ahead, don't chase.</td></tr>
+<tr><td>SCREEN full of marks, NO surface and NO birds</td><td>1. Bottom-locked feed (sand eel pattern) 2. Deep program only 3. Fish present but inactive</td><td>Mark behavior: rising/falling tells active vs hold.</td><td>Active rising marks → deep program with vertical lure. Static marks → hold pattern, slow finesse or move.</td></tr>
+<tr><td>BIRDS + BAIT, no MARKS</td><td>1. Bait above predators (sonar cone limit) 2. Predators not yet arrived 3. Bait without predator attention</td><td>Cone width check: bait may be in shallow water above cone.</td><td>Shallow water + bait + birds → trust visual, fish surface. Deep water + no marks → predators absent, move.</td></tr>
+<tr><td>Multiple loud surface BLITZES, ONE EMPTY DRIFT</td><td>1. Drift wrong (off the line) 2. Spooked by boat 3. Predators moved between drifts</td><td>Re-read wind/current vector for drift bearing.</td><td>Reset upwind 100 yds. Drift through where pops occurred. If still empty, predators relocated, find new pops.</td></tr>
+</tbody></table>
+<h4 id="s7-3-2">The Conflict-Resolution Hierarchy</h4>
+<p>When layers conflict, weight them in this order. The cascade in v1.0 reads in B-A-S-E order; conflict resolution adds the trust hierarchy.</p>
+<ul><li><strong>1. Direct sonar marks (with confidence weight from §G):</strong> Highest reliability when confidence is high. Lowest when confidence is low.</li>
+<li><strong>2. Surface activity (visual confirmation):</strong> Direct observation of predator behavior. Cannot lie, though can mislead about magnitude.</li>
+<li><strong>3. Bait visibility:</strong> Direct observation of food source. Establishes the system.</li>
+<li><strong>4. Birds:</strong> Indirect, scouts of the system. Tell you where, not always what or when.</li>
+<li><strong>5. Structure:</strong> Predictive layer, tells you where this SHOULD be happening.</li></ul>
+<aside data-kind="output"><p><strong>COACH DIAGNOSTIC OUTPUT: Conflict Examples</strong></p><p><strong>Example 1:</strong> "Birds working aggressively but your screen is empty. Conflict resolution: in shallow water (under 30 ft) bait above sonar cone is the most likely explanation. Trust the birds. Run a topwater pattern through where they're working. If bigger water (40+ ft), birds are scavenging old slick, move on."</p><p><strong>Example 2:</strong> "Bait ball thick on sonar, no activity for 15 min. Conflict resolution: tide is just turning to flood (building) and pressure falling, pre-feed staging is likely. Hold position 20 minutes. Predators should arrive on building current. If still nothing in 30 min, pivot."</p><p><strong>Example 3:</strong> "Single hot blitz heard 200 yds out, your drift produced nothing. Conflict resolution: drift is wrong, current shifted in the last hour. Reset upwind, recalculate vector, drift through the pop zone. If empty again, predators have moved on, relocate to next blitz signal."</p></aside>
+<h2 id="s8-reading-the-three-predators-differently">Reading the Three Predators Differently</h2>
+<p>The named surface patterns in Section 1.3 give you the behavioral vocabulary. This section resolves the species question: when you see a feed, which species is most likely driving it? The three main Cape inshore predators feed with distinctive signatures. Reading the species off the surface tells you which profile, which speed, which approach, often before you ever see the fish.</p>
+<table>
+<thead><tr><th>Dimension</th><th>Striped Bass</th><th>Bluefish</th><th>Albies / Bonito</th></tr></thead>
+<tbody>
+<tr><td>Feeding style</td><td>Deliberate. Ambush-oriented. Often feeds in short windows with clear position. Uses structure.</td><td>Reckless. Competitive pack behavior. Slashing through bait rather than picking individuals.</td><td>Hyperfast. Surgical commits. Burst feeds that start and end in seconds.</td></tr>
+<tr><td>Surface signature</td><td>Boils, rolls, controlled swirls. Random single crashes from big fish. Bucket/gulp feeds on bunker.</td><td>Explosive crashes. Lots of spray. Continuous surface churn during a blitz. Scraps and cut bait floating.</td><td>Big single slashes. Hard spray relative to fish size. Short-duration. Often surface-only for seconds then gone.</td></tr>
+<tr><td>Travel pattern</td><td>Holds to structure. Repeats in the same 20-yard zone over tide cycle. Predictable.</td><td>Mobile pack. Travels in packs. Feed moves laterally and can relocate miles within an hour.</td><td>Travel lanes. Works a defined lane (color break, seam, shoreline). Repeats the pass, then gone for minutes.</td></tr>
+<tr><td>Bait response</td><td>Measured. Picks vulnerable individuals. Drops under peanut/silverside schools and feeds up.</td><td>Disruptive. Runs through the ball scattering everything. Not selective.</td><td>Precision. Picks single bait out of tight clusters at speed. Can be selective on profile.</td></tr>
+<tr><td>Primary bait</td><td>Sand eels, bunker, peanuts, squid, herring, mackerel. Wide menu.</td><td>Same as bass but less selective. Will hit anything under pressure.</td><td>Small bait almost exclusively: anchovies, silversides, juvenile sand eels, tiny peanuts.</td></tr>
+<tr><td>Sonar read</td><td>Markable. Arches, stacks, stair-steps. Most read-able of the three.</td><td>Mixed. Bands mid-column are classic; surface blitzes are blank on screen.</td><td>Mostly invisible. Bait cloud compressions are the indirect tell.</td></tr>
+<tr><td>Response when following a lure</td><td>Slow down, downsize, pause. Bass commit when the lure stalls or changes.</td><td>Speed up. Blues commit when the lure panics.</td><td>Match speed exactly. Do not stop the retrieve. Any pause loses the fish.</td></tr>
+<tr><td>Primary approach</td><td>Casting to structure. Swinging through seams. Jigging over marks. Slow to moderate.</td><td>Fast metals, poppers, speed retrieves. Follow the pack.</td><td>Long-cast epoxies, small metals. Intercept lanes. Fastest retrieves in inshore fishing.</td></tr>
+</tbody></table>
+<aside data-kind="capt-mike"><p><strong>Capt. Mike, species vs. mode</strong> The surface pattern tells you species; the mode tells you what to do about it. Both reads run in parallel. A Rip Feed with bass needs a different profile than a Rip Feed with albies, same mode, different species, different lure. Once you can identify species from behavior in the first five minutes, you rig before the feed peaks instead of chasing the rig change while the window closes.</p></aside>
+<h2 id="s9-how-the-read-changes-the-plan">How the Read Changes the Plan</h2>
+<h3 id="s9-1">How Observational Factors Confirm or Override the Plan</h3>
+<p>Environmental factors built the hypothesis before you arrived. Observational factors test it. When E and O align, the hypothesis is confirmed: the wind loaded the structure as predicted, the tide is at the right stage, bait is present, and marks show fish in the expected position. This is the highest-confidence scenario. Commit to the approach and execute.</p>
+<p>When E and O do not align, the observation overrides the plan. The E factors said surface feed, but the screen shows marks at 30 feet with no surface sign. The E factors said the rip should be loaded, but the diagnostic pass shows clean structure. A mismatched hypothesis is not a failure. It is information. The system does not cling to the plan. It reads the reality, updates the approach, and adjusts. The angler who adjusts in the first ten minutes outfishes the angler who grinds the plan for two hours.</p>
+<table>
+<thead><tr><th>E Factor Predicted</th><th>O Factor Shows</th><th>What Happened</th><th>System Response</th></tr></thead>
+<tbody>
+<tr><td>Surface feed on loaded structure</td><td>Birds active, bait spraying, marks shallow</td><td>Prediction confirmed. Everything aligned.</td><td>Full commitment. Execute the planned approach at full intensity.</td></tr>
+<tr><td>Surface feed on loaded structure</td><td>No birds, no surface sign, marks at 30 ft</td><td>Fish are present but deeper than predicted. Light or pressure may have pushed them down.</td><td>Switch to subsurface or vertical. Same structure, different depth. Adjust, do not move.</td></tr>
+<tr><td>Loaded structure, active feeding</td><td>Clean screen, no bait, no marks</td><td>Structure is empty. Conditions did not deliver bait as predicted.</td><td>Move. Rotate to next spot. The structure may activate later in the tide cycle.</td></tr>
+<tr><td>Subsurface hold, jigging expected</td><td>Birds appear, surface explosions start</td><td>Fish rose. Conditions improved beyond prediction. Feeding escalated.</td><td>Switch to surface. Capitalize on the upgrade. Put topwater on immediately.</td></tr>
+<tr><td>Calm conditions, finesse window</td><td>Wind shifted on-scene, chop building</td><td>E factors changed after the plan was made.</td><td>Reassess. The new wind may load a different structure face. Adjust approach to match reality.</td></tr>
+<tr><td>Activity expected on incoming tide</td><td>Slack water, no current, no activation</td><td>Tide is behind schedule or weaker than predicted (neap, weather delay).</td><td>Wait or move to structure that activates on lighter current. Do not force a dead window.</td></tr>
+</tbody></table>
+<h3 id="s9-2">How Observational Factors Drive Approach and Method</h3>
+<p>What you observe determines how you fish. The O factors resolve the three execution questions that the E factors could only predict: what depth are the fish at (which determines method), how aggressively are they feeding (which determines presentation intensity), and where are they positioned relative to structure (which determines approach angle). These three answers, drawn from the B.A.S.E. cascade, are the direct inputs to approach and method selection.</p>
+<table>
+<thead><tr><th>O Factor Read</th><th>Depth Implication</th><th>Method Direction</th><th>Approach Direction</th></tr></thead>
+<tbody>
+<tr><td>Surface blitz, birds diving, spray</td><td>Top of water column. Fish committed to surface.</td><td>Casting. Topwater through upper column.</td><td>Position to intercept. Cast beyond the activity. Fast presentations.</td></tr>
+<tr><td>Subsurface boils, no full breaks</td><td>Upper to mid column. Fish feeding 2 to 10 feet down.</td><td>Casting. Subsurface plugs, weighted soft plastics.</td><td>Same structure, count the lure down before retrieving. Moderate speed.</td></tr>
+<tr><td>Marks on sonar at specific depth, no surface</td><td>Mid to bottom. Fish holding at diagnosed depth.</td><td>Jigging primary. Trolling secondary.</td><td>Vertical presentations at the marked depth. Or troll through at that depth band.</td></tr>
+<tr><td>Marks tight to bottom on structure</td><td>Bottom. Fish ambushing or grubbing.</td><td>Jigging. Bottom-contact presentations.</td><td>Drift or anchor over the structure. Drop to the marks. Slow, precise.</td></tr>
+<tr><td>Nothing visible, nothing on sonar</td><td>Unknown. No data to set depth.</td><td>Trolling (search mode). Covering water.</td><td>Systematic search. Cover ground at controlled depth until you find life.</td></tr>
+<tr><td>Scattered surface events, no pattern</td><td>Upper column but widely dispersed.</td><td>Casting. Distance tools. Fan-casting.</td><td>Mobile. Cover water. Do not commit to one spot. React to each event.</td></tr>
+<tr><td>Bait visible but no predator activity</td><td>Bait depth sets the target. Predators may be below.</td><td>Casting or jigging depending on bait depth.</td><td>Work below the bait. Predators stage beneath, not in the middle of the school.</td></tr>
+</tbody></table>
+<h4 id="s9-2-1">Shore and Kayak Method Collapse</h4>
+<p>The table above works across platforms, but the Method Direction column compresses for shore and kayak anglers. From the beach or a jetty, trolling is off the table and anchored jigging is usually off the table. What remains is casting, with four method subsets that cover almost everything a shore angler needs. The O factor read still drives the choice, it just routes to a narrower method menu.</p>
+<table>
+<thead><tr><th>Shore method subset</th><th>When it fits</th><th>Primary lures</th></tr></thead>
+<tbody>
+<tr><td>Surface casting</td><td>Blitz, surface feed, low-light cruising bass, bait pinned in the wash.</td><td>Pencil poppers, dogwalkers, spooks, sliders.</td></tr>
+<tr><td>Subsurface casting</td><td>Boils without full breaks, bait in the trough, most daytime bass fishing, albies in lanes.</td><td>Soft plastics on weighted heads, shallow swimmers, weighted slim profiles, epoxy jigs.</td></tr>
+<tr><td>Bottom casting</td><td>Fish holding deep on structure, tog, fluke in the surf, outer bar plays, night bass on deep plugs.</td><td>Bucktails, heavy soft plastics, needle fish, darters, tins with teasers.</td></tr>
+<tr><td>Live and dead bait</td><td>Night bass fishing, big-fish targeting, tide-specific drain feeds, situations where artificial casting is not producing.</td><td>Live eels, dead eels, chunk bait, live pogy if available.</td></tr>
+</tbody></table>
+<p>Kayak anglers have a slightly broader method menu than shore but narrower than boat. Jigging is on the table in calm conditions. Trolling is possible but awkward. Casting remains the primary method for most kayak sessions. The platform-specific constraint is drift control, the kayak drifts with wind more than tide, which changes the approach geometry compared to boat drifts.</p>
+<h3 id="s9-3">How Observational Factors Drive Lure Selection</h3>
+<p>Four observational inputs feed directly into lure selection. Bait identification sets profile and size. Activity level sets presentation intensity and retrieve speed. Depth of marks sets lure weight. Water clarity and fish selectivity set the color path: imitator when fish are inspecting, attractor when fish need to find the lure. These four inputs, all drawn from B.A.S.E., narrow the lure recommendation from the full catalog to a specific type, size, color, and weight.</p>
+<table>
+<thead><tr><th>O Factor Input</th><th>Lure Decision It Drives</th><th>Logic</th></tr></thead>
+<tbody>
+<tr><td>Bait species identified</td><td>Profile and size</td><td>The bait's body shape selects the lure silhouette. The bait's length selects the lure size. One identification resolves both.</td></tr>
+<tr><td>Bait archetype (if species unknown)</td><td>Profile direction</td><td>Short+skinny: slim jigs, small soft plastics. Short+fat: rounded profiles, flash. Big+fat: large plugs, big soft plastics. Long+skinny: eels, needles, sand eel profiles.</td></tr>
+<tr><td>Activity level (aggression gauge)</td><td>Retrieve speed and style</td><td>Blitzing: fast, noisy. Boiling: moderate, subsurface. Following: slow, finesse. Silent: search mode, cover water.</td></tr>
+<tr><td>Depth of marks (from echoes)</td><td>Lure weight</td><td>Deeper marks or faster current demand heavier lures to reach and hold the strike zone. Shallower or slower conditions allow lighter presentations.</td></tr>
+<tr><td>Water clarity (from structure read)</td><td>Color path</td><td>Clear water with selective fish: imitator colors matched to forage. Stained water, low visibility, or fish that need to find the lure: attractor colors.</td></tr>
+<tr><td>Fish refusing presentations</td><td>Adjustment sequence</td><td>First adjust technique (slow down, add pauses). Then adjust color. Then adjust size. Then adjust depth. Change one variable at a time.</td></tr>
+</tbody></table>
+<h4 id="s9-3-1">Shore and Kayak Lure Weight: The Distance Adjustment</h4>
+<p>One additional input drives lure weight for shore and kayak anglers that does not exist for boat anglers: distance to the strike zone. From a boat, the angler positions over or near the fish, so lure weight is set by depth and current. From the beach or a jetty, the angler often needs to reach a strike zone that is farther away than the ideal presentation weight would allow. This means the same observational read produces a heavier lure from shore than from a boat, not because the fish are deeper, but because the angler is farther.</p>
+<ul><li><strong>Same bait, same depth, different platform = different weight.</strong> A 1-oz epoxy is often right from a boat over sand eels in 10 feet. From the beach trying to reach the same 10-foot trough at 60 yards, 1.25–1.5 oz is the shore-equivalent profile.</li>
+<li><strong>Do not outcast the fish.</strong> The opposite error is also common, shore anglers reaching for maximum distance when the fish are 30 feet away in the wash. The lure goes over the fish. Read the bait signatures in §1.3 carefully: peanuts in the wash means cast into the wash, not past the outer bar.</li>
+<li><strong>Kayak anglers are in-between.</strong> The kayak positions the angler closer than the shore but the small platform limits the rod and reel combos that handle heavier gear well. Most kayak anglers fish boat-equivalent weights because they position boat-close, but the tackle range is narrower, step one or two sizes down from boat gear for the same retrieve.</li>
+<li><strong>Wind is a shore weight variable too.</strong> A 10-kt headwind reduces casting distance meaningfully. Step up lure weight on days with onshore wind to hold distance. This is the reverse of the boat logic (where wind affects drift, not cast).</li></ul>
+<h2 id="s10-the-10-minute-verdict-the-handoff-the-feedback-loop">The 10-Minute Verdict, the Handoff &amp; the Feedback Loop</h2>
+<h3 id="s10-1">The 10-Minute Verdict: Your Opening Diagnostic Window</h3>
+<p>The first ten minutes on scene are not fishing time. They are diagnostic time. The angler who spends ten minutes reading the water before making the first cast consistently outperforms the angler who starts casting at idle speed. Those ten minutes resolve the B.A.S.E. cascade, confirm or override the E factor hypothesis, and set the approach for the session. Rushed, they produce a plan based on assumption. Done correctly, they produce a plan based on evidence.</p>
+<h4 id="s10-1-1">The Sequence: Boat</h4>
+<ul><li><strong>Minute 0 to 1:</strong> Approach quietly. Shut down early. Engine noise and hull slap push fish off structure before you arrive.</li>
+<li><strong>Minute 1 to 3:</strong> Diagnostic sonar pass. One slow idle over the target structure. Read the screen. Bait? Marks? Depth? Thermocline?</li>
+<li><strong>Minute 3 to 5:</strong> Confirm the wind. Is it loading the structure the way you planned? Feel the current. Is the tide phase where you expected?</li>
+<li><strong>Minute 5 to 7:</strong> Read the surface. Birds? Bait behavior? Nervous water? Slicks? Surface activity? Scan wide before focusing narrow.</li>
+<li><strong>Minute 7 to 10:</strong> Integrate. Does the sonar match the surface? Do the birds match the bait? Does the E factor prediction match the O factor reality?</li>
+<li><strong>Minute 10:</strong> Make the call. Commit to the approach, select the lure, and make your first cast with a clear picture of what is happening and why.</li></ul>
+<h4 id="s10-1-2">The Sequence: Shore and Kayak</h4>
+<p>The shore version of the 10-minute verdict inverts the boat sequence. There is no diagnostic sonar pass. The replacement is pre-walk scouting: arriving at the spot with enough time to walk, read, and position before fishing. The same ten minutes, reorganized around the shore angler's actual workflow.</p>
+<ul><li><strong>Minute 0 to 2:</strong> Park and scout from elevation. The dune, the top of the jetty, the bridge abutment, the rocks above the waterline. The highest vantage point you have is your first diagnostic station. Scan wide, look for birds, surface activity, color breaks, bait dimpling. Do not start walking toward the water yet.</li>
+<li><strong>Minute 2 to 4:</strong> Bird and bait read. What birds are working, where, and how? Bait visible in the wash, trough, or at distance? Peanuts pinned anywhere? Scale patches or slicks suggesting recent feed? Use the named surface patterns from §1.3, put a name on what you are seeing before you commit.</li>
+<li><strong>Minute 4 to 6:</strong> Walk the shoreline. Cover the full productive stretch of the spot, reading as you go. This is the shore equivalent of the diagnostic sonar pass, you are identifying which micro-zone is active, not just confirming the spot overall. Look for trough depth changes, boulder pockets revealed at low tide, eddies at jetty ends, foam lines that suggest current seams.</li>
+<li><strong>Minute 6 to 8:</strong> Confirm wind and tide against plan. Is the wind direction loading the face of the structure the way you expected? Is the tide phase on schedule? Check your watch against the tide chart, a 30-minute offset can change which zone is active.</li>
+<li><strong>Minute 8 to 10:</strong> Pick the casting station. Based on everything above, decide where you are actually going to stand and cast from. This is often not where you would have gone based on the plan alone, the on-scene read frequently moves the angler 50 or 100 yards from the original target zone.</li>
+<li><strong>Minute 10:</strong> Make the call. Commit to the casting position, select the lure, and make your first cast with a clear picture of what is happening and why.</li></ul>
+<aside data-kind="note"><p><strong>The parked-and-watching rule</strong></p><p>Shore anglers consistently underrate the first five minutes spent standing still and watching. The instinct is to grab the rod, walk to the water, and start casting. The discipline is to park, watch, walk the spot once without the rod, and only then commit. The top shore anglers you see on the beach are almost always the ones who spent the first ten minutes looking before they ever made a cast. They caught the bait pattern, found the active micro-zone, and picked the right spot, while everyone else was already blind-casting the wrong section.</p></aside>
+<h4 id="s10-1-3">Commit or Move</h4>
+<p>After the opening diagnostic, you make a binary decision. If B.A.S.E. confirms life on the structure, commit. Fish the approach for at least 30 minutes before reassessing. If B.A.S.E. shows empty water, no bait, no marks, no surface sign, move. Do not grind dead structure hoping something will appear. Rotate to the next target in your plan and run the diagnostic again. The system gives you a rotation, not a single spot. Use it.</p>
+<h3 id="s10-2">From Observation to Execution: The Handoff</h3>
+<p>The B.A.S.E. cascade produces a clear picture of what is happening on the water right now. That picture resolves into an approach: how to position, what method to use, what lure to throw, and how to animate it. In the Salty Cape System, this resolution happens through mode assignment, where the observation pattern matches a named behavioral archetype that carries the complete action package. But the principles in this document do not depend on mode vocabulary. They work with or without the mode system.</p>
+<p>The chain is simple. Echoes tell you what is under the water. Bait tells you what is in it. Birds tell you where to look from a distance. Activity tells you how aggressively the fish are feeding. Structure reads tell you where the fish are positioned and at what depth. Stack those five answers together and the approach, method, lure, and technique follow logically. The observation system does not guess. It reads, interprets, and acts.</p>
+<aside data-kind="takeaway"><p><strong>Closing principle</strong></p><p>Environmental factors told you what should be happening. Observational factors tell you what is actually happening. The angler who reads the difference, and adjusts in the first ten minutes, whether that is ten minutes of sonar work from the boat or ten minutes of walking and watching from the beach, converts a good plan into fish. Everyone else fishes yesterday's plan against today's water and wonders why it stopped working.</p></aside>
+<h3 id="s10-3">O → E Feedback Loop and Trip Tix Pattern Learning</h3>
+<p>v1.0 frames the relationship as E predicts → O confirms or overrides. That is one-directional. The system v1.1 enables is bidirectional: O → E. When observational reality differs from environmental prediction, the environmental model should LEARN. This is the Trip Tix value layer, every trip's outcomes update the angler's personal pattern history and the system's general accuracy.</p>
+<p>Without this loop, the angler relies on cumulative experience to refine their own judgments. With this loop, the system encodes the learning automatically. Same conditions next month produce a sharper recommendation because last month's observation closed the loop.</p>
+<h4 id="s10-3-1">What the Loop Captures</h4>
+<ul><li><strong>Prediction confirmation:</strong> Coach predicted activated structure → trip confirmed activation. Pattern reinforced.</li>
+<li><strong>Prediction failure:</strong> Coach predicted activation → trip showed empty. Reason captured: wind history, timing, bait migration shift, etc.</li>
+<li><strong>Unexpected success:</strong> Trip produced at structure that wasn't top-recommended. Capture the conditions, secondary spot may be promoted in similar future conditions.</li>
+<li><strong>Unexpected failure:</strong> Trip went to high-confidence spot, conditions matched, no fish. Capture: regime failure, pressure suppression, recent boat traffic.</li>
+<li><strong>Mode resolution accuracy:</strong> Did B.A.S.E. cascade resolve to the actual mode the angler experienced? If yes, system reinforced. If no, mode resolution rules updated.</li></ul>
+<h4 id="s10-3-2">Per-Trip Capture (Trip Tix Inputs)</h4>
+<p>What Trip Tix logs after each trip:</p>
+<ul><li>Conditions snapshot at start of trip (NOAA + NASA captured automatically)</li>
+<li>Spot fished + structure type</li>
+<li>Coach's pre-trip recommendation (was it followed? if not, why?)</li>
+<li>Coach's pre-trip confidence score</li>
+<li>Mode predicted (from B.A.S.E. cascade) vs mode encountered</li>
+<li><strong>Catch outcome:</strong> species, count, sizes</li>
+<li><strong>Lure progression:</strong> what worked, what didn't</li>
+<li><strong>Notable observations:</strong> bait visible? birds active? surface activity? clarity actual?</li>
+<li>Trip narrative tag (one of: skunk, slow, average, hot, day-maker)</li>
+<li>Negative signal log if applicable (see Section A)</li></ul>
+<h4 id="s10-3-3">How the Loop Updates the Model</h4>
+<p>Trip Tix data feeds two layers of learning:</p>
+<ul><li><strong>Personal pattern history:</strong> The angler's specific data. "I produce best on outgoing tide at this rip when wind has been SW for 36+ hours." Builds over season + multi-season.</li>
+<li><strong>System-wide model refinement:</strong> Aggregate data across many anglers updates the general activation model. "This rip activates 78% of the time when these conditions align."</li>
+<li><strong>Confidence calibration:</strong> When Coach said "high confidence" trips deliver 80% of the time, confidence weighting is calibrated correctly. When confidence is too high, model adjusts.</li>
+<li><strong>Negative signal patterns:</strong> Patterns of failure get captured and surfaced. "After 4-day NE blow, this structure produces 30% of the time even if other factors align."</li></ul>
+<table>
+<thead><tr><th>Trip Outcome</th><th>Pre-Trip Coach Read</th><th>Loop Update</th><th>Future Effect</th></tr></thead>
+<tbody>
+<tr><td>Hot day at top recommendation</td><td>High confidence, top spot</td><td>Pattern reinforced</td><td>Future similar conditions: same recommendation, higher confidence.</td></tr>
+<tr><td>Skunk at top recommendation</td><td>High confidence, top spot</td><td>Capture failure mode (Section F)</td><td>Future: surface failure mode possibilities at decision time.</td></tr>
+<tr><td>Hot day at backup spot</td><td>Backup option</td><td>Backup may have been overlooked</td><td>Future similar conditions: re-rank backup higher.</td></tr>
+<tr><td>Skunk at backup spot</td><td>Backup option</td><td>No surprise: backup was lower confidence</td><td>No major model update.</td></tr>
+<tr><td>Discovery (new spot found productive)</td><td>Not yet in system</td><td>New spot enters with initial confidence</td><td>Future: surfaces in similar conditions for testing.</td></tr>
+<tr><td>Wrong mode predicted</td><td>Cascade resolved to mode X, encountered Y</td><td>Mode resolution rule updated</td><td>Future: cascade more accurate in similar setups.</td></tr>
+</tbody></table>
+<h4 id="s10-3-4">Coach Trip Output With Feedback Loop Awareness</h4>
+<aside data-kind="output"><p><strong>COACH OUTPUT: Loop-Aware Recommendations</strong></p><p><strong>Example 1 (loop reinforcing recommendation):</strong> "Conditions today match your last 4 productive trips at this rip. Confidence: HIGH (your personal hit rate at this structure under these conditions: 75% over 12 trips). Run primary plan."</p><p><strong>Example 2 (loop flagging risk):</strong> "This structure would normally rank #1, BUT: last 3 trips with similar wind history showed regime failure (bait displaced further south than model predicted). Recommend running 8 nm SW first, check structure there before committing to primary. Personal pattern history flags this risk."</p><p><strong>Example 3 (loop surfacing discovery):</strong> "You produced unexpectedly at a non-top-recommended spot two trips ago in similar conditions. That spot is now ranked #2 today instead of #6. Worth a check on the way to primary."</p></aside>
+<aside data-kind="note"><p><strong>OBS NOTE: The Loop Is the Multiplier</strong></p><p>The intelligence layers in Sections A-H make any single trip read sharper. The feedback loop in Section I makes ALL FUTURE trips sharper. Without the loop, every angler relies on personal memory and intuition. With the loop, every trip's outcome is captured and made available to refine the next recommendation. This is the structural advantage of the system, it gets better with use, and the angler's session-to-session improvement comes from the system itself, not just personal experience.</p></aside>
+</body>
+</html>

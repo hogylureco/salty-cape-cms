@@ -1,0 +1,188 @@
+id,code,name,slug
+PM-KRL - Krill Puddle Feed (Open Water),PM-KRL,Krill Puddle Feed (Open Water),krill-puddle-feed-open-water
+PM-RSM - Reading Search Mode (Anti-Feed),PM-RSM,Reading Search Mode (Anti-Feed),reading-search-mode-anti-feed
+PM-PFD - Post-Feed Hold (Anti-Feed),PM-PFD,Post-Feed Hold (Anti-Feed),post-feed-hold-anti-feed
+PM-SLK - Empty Slack (Anti-Feed),PM-SLK,Empty Slack (Anti-Feed),empty-slack-anti-feed
+PM-SQT - Squid Target (Specialty - Squid as Target Species),PM-SQT,Squid Target (Specialty - Squid as Target Species),squid-target-specialty-squid-as-target-species
+PM-BBY - Back-Bay Shallow Striper (Estuary / Salt Pond),PM-BBY,Back-Bay Shallow Striper (Estuary / Salt Pond),back-bay-shallow-striper-estuary-salt-pond
+PM-WRM - Worm Hatch (Estuary / Salt Pond),PM-WRM,Worm Hatch (Estuary / Salt Pond),worm-hatch-estuary-salt-pond
+PM-WIN - Wading Intercept (Shallow Flats),PM-WIN,Wading Intercept (Shallow Flats),wading-intercept-shallow-flats
+PM-BCB - Beach Blitz (Beach / Surf),PM-BCB,Beach Blitz (Beach / Surf),beach-blitz-beach-surf
+PM-WSH - Wash Feed (Beach / Surf),PM-WSH,Wash Feed (Beach / Surf),wash-feed-beach-surf
+PM-FLC - Flats Cruisers / Sight-Cast (Shallow Flats),PM-FLC,Flats Cruisers / Sight-Cast (Shallow Flats),flats-cruisers-sight-cast-shallow-flats
+PM-NBS - Night Bass on Structure (Boulder / Reef),PM-NBS,Night Bass on Structure (Boulder / Reef),night-bass-on-structure-boulder-reef
+PM-BPE - Bridge Piling Eddy (Jetty / Hard Edge),PM-BPE,Bridge Piling Eddy (Jetty / Hard Edge),bridge-piling-eddy-jetty-hard-edge
+PM-WRH - Wreck / Reef Hold (Reef / Wreck),PM-WRH,Wreck / Reef Hold (Reef / Wreck),wreck-reef-hold-reef-wreck
+PM-BAM - Boulder Ambush (Boulder Field),PM-BAM,Boulder Ambush (Boulder Field),boulder-ambush-boulder-field
+PM-PHF - Penning on Hard Face (Boulder Field),PM-PHF,Penning on Hard Face (Boulder Field),penning-on-hard-face-boulder-field
+PM-HBH - Hard-Structure Bottom Hold (Reef / Wreck),PM-HBH,Hard-Structure Bottom Hold (Reef / Wreck),hard-structure-bottom-hold-reef-wreck
+PM-OFL - Outflow Funnel (Estuary / Channel),PM-OFL,Outflow Funnel (Estuary / Channel),outflow-funnel-estuary-channel
+PM-CDR - Channel Drift (Estuary / Channel),PM-CDR,Channel Drift (Estuary / Channel),channel-drift-estuary-channel
+PM-TPH - Tidal Push (Estuary / Channel),PM-TPH,Tidal Push (Estuary / Channel),tidal-push-estuary-channel
+PM-CBT - Canal Breaking Tide (Canal / Tide Race),PM-CBT,Canal Breaking Tide (Canal / Tide Race),canal-breaking-tide-canal-tide-race
+PM-EDA - Estuary Drain Ambush (Estuary / Channel),PM-EDA,Estuary Drain Ambush (Estuary / Channel),estuary-drain-ambush-estuary-channel
+PM-STG - Stem-the-Tide Stage (Rip / Current Edge),PM-STG,Stem-the-Tide Stage (Rip / Current Edge),stem-the-tide-stage-rip-current-edge
+PM-RIP - Rip Feed (Rip / Current Edge),PM-RIP,Rip Feed (Rip / Current Edge),rip-feed-rip-current-edge
+PM-CHP - Chopper Slash / Bluefish Frenzy (Open Water / Beach),PM-CHP,Chopper Slash / Bluefish Frenzy (Open Water / Beach),chopper-slash-bluefish-frenzy-open-water-beach
+PM-DDP - Daytime Deep Drop (Offshore Canyon),PM-DDP,Daytime Deep Drop (Offshore Canyon),daytime-deep-drop-offshore-canyon
+PM-SMD - Scattered Multi-Depth Fish (Open Water - minimal surface signs),PM-SMD,Scattered Multi-Depth Fish (Open Water - minimal surface signs),scattered-multi-depth-fish-open-water-minimal-surface-signs
+PM-IPF - Intermittent Pelagic Feed (Open Water - non-sustained surface bursts),PM-IPF,Intermittent Pelagic Feed (Open Water - non-sustained surface bursts),intermittent-pelagic-feed-open-water-non-sustained-surface-bursts
+PM-WLN - Wind Line / Weed Line Drift (Open Water - transient line),PM-WLN,Wind Line / Weed Line Drift (Open Water - transient line),wind-line-weed-line-drift-open-water-transient-line
+PM-HFL - High-Flyer / Floating Structure Bite (Open Water - floating point),PM-HFL,High-Flyer / Floating Structure Bite (Open Water - floating point),high-flyer-floating-structure-bite-open-water-floating-point
+PM-SED - SST Edge Tuna Bite (Open Water - thermal edge),PM-SED,SST Edge Tuna Bite (Open Water - thermal edge),sst-edge-tuna-bite-open-water-thermal-edge
+PM-BTM - Bottom Mining / Sand Eel Plow (Open Water - sand bottom),PM-BTM,Bottom Mining / Sand Eel Plow (Open Water - sand bottom),bottom-mining-sand-eel-plow-open-water-sand-bottom
+PM-EDY - Pelagic Eddy Feed (Offshore),PM-EDY,Pelagic Eddy Feed (Offshore),pelagic-eddy-feed-offshore
+PM-PSH - Pogy School Hold / Subsurface (Open Water),PM-PSH,Pogy School Hold / Subsurface (Open Water),pogy-school-hold-subsurface-open-water
+PM-CON - Contour Hold / Subsurface on Contour (Deep Contour Break),PM-CON,Contour Hold / Subsurface on Contour (Deep Contour Break),contour-hold-subsurface-on-contour-deep-contour-break
+PM-SST - Subsurface Stage (Open Water),PM-SST,Subsurface Stage (Open Water),subsurface-stage-open-water
+PM-FAR - First Arrival / Pelagic Scout (Open Water),PM-FAR,First Arrival / Pelagic Scout (Open Water),first-arrival-pelagic-scout-open-water
+PM-NRV - Nervous Water (Open Water),PM-NRV,Nervous Water (Open Water),nervous-water-open-water
+PM-CRU - Cruisers (Open Water),PM-CRU,Cruisers (Open Water),cruisers-open-water
+PM-LZR - Lazy Roll / Single-Fish Surface (Open Water),PM-LZR,Lazy Roll / Single-Fish Surface (Open Water),lazy-roll-single-fish-surface-open-water
+PM-SIP - Sip Feed on Small Bait (Open Water),PM-SIP,Sip Feed on Small Bait (Open Water),sip-feed-on-small-bait-open-water
+PM-RAM - Ram / Bucket Feed (Open Water),PM-RAM,Ram / Bucket Feed (Open Water),ram-bucket-feed-open-water
+PM-KRL-ALB-KRILL - Krill Puddle (Albies / Krill),PM-KRL-ALB-KRILL,Krill Puddle (Albies / Krill),krill-puddle-albies-krill
+PM-KRL-BLF-KRILL - Krill Puddle (Blues / Krill),PM-KRL-BLF-KRILL,Krill Puddle (Blues / Krill),krill-puddle-blues-krill
+PM-KRL-STB-KRILL - Krill Puddle (Bass / Krill),PM-KRL-STB-KRILL,Krill Puddle (Bass / Krill),krill-puddle-bass-krill
+"PM-RSM-XX-XX - Reading Search Mode (Cross-Species - recon, no confirmed mode)",PM-RSM-XX-XX,"Reading Search Mode (Cross-Species - recon, no confirmed mode)",reading-search-mode-cross-species-recon-no-confirmed-mode
+PM-PFD-XX-XX - Post-Feed Hold (Cross-Species - fish full and lazy),PM-PFD-XX-XX,Post-Feed Hold (Cross-Species - fish full and lazy),post-feed-hold-cross-species-fish-full-and-lazy
+PM-SLK-XX-XX - Empty Slack (Cross-Species - slack tide window),PM-SLK-XX-XX,Empty Slack (Cross-Species - slack tide window),empty-slack-cross-species-slack-tide-window
+"PM-SQT-SQD - Squid Target (Loligo Squid Spawning) [May, 10ft, hi-low rig]",PM-SQT-SQD,"Squid Target (Loligo Squid Spawning) [May, 10ft, hi-low rig]",squid-target-loligo-squid-spawning-may-10ft-hi-low-rig
+PM-BBY-STB-CRB - Back-Bay Shallow (Bass / Crab on marsh edge),PM-BBY-STB-CRB,Back-Bay Shallow (Bass / Crab on marsh edge),back-bay-shallow-bass-crab-on-marsh-edge
+PM-BBY-STB-PNT - Back-Bay Shallow (Bass / Peanut Bunker juveniles),PM-BBY-STB-PNT,Back-Bay Shallow (Bass / Peanut Bunker juveniles),back-bay-shallow-bass-peanut-bunker-juveniles
+PM-BBY-STB-SS - Back-Bay Shallow (Bass / Silversides),PM-BBY-STB-SS,Back-Bay Shallow (Bass / Silversides),back-bay-shallow-bass-silversides
+PM-WRM-STB-CWM - Worm Hatch (Bass / Cinder Worms),PM-WRM-STB-CWM,Worm Hatch (Bass / Cinder Worms),worm-hatch-bass-cinder-worms
+PM-WIN-STB-SS - Wading Intercept (Bass / Silversides),PM-WIN-STB-SS,Wading Intercept (Bass / Silversides),wading-intercept-bass-silversides
+PM-BCB-BLF-PNT - Beach Blitz (Blues / Peanut Bunker),PM-BCB-BLF-PNT,Beach Blitz (Blues / Peanut Bunker),beach-blitz-blues-peanut-bunker
+PM-BCB-STB-PNT - Beach Blitz (Bass / Peanut Bunker),PM-BCB-STB-PNT,Beach Blitz (Bass / Peanut Bunker),beach-blitz-bass-peanut-bunker
+PM-WSH-STB-MIX - Wash Feed (Bass / Mixed Surf Bait),PM-WSH-STB-MIX,Wash Feed (Bass / Mixed Surf Bait),wash-feed-bass-mixed-surf-bait
+PM-FLC-STB-SS - Flats Cruisers (Bass / Silversides),PM-FLC-STB-SS,Flats Cruisers (Bass / Silversides),flats-cruisers-bass-silversides
+PM-FLC-STB-CRB - Flats Cruisers (Bass / Crab on Flats),PM-FLC-STB-CRB,Flats Cruisers (Bass / Crab on Flats),flats-cruisers-bass-crab-on-flats
+PM-NBS-STB-SQD - Night Bass on Structure (Bass / Squid),PM-NBS-STB-SQD,Night Bass on Structure (Bass / Squid),night-bass-on-structure-bass-squid
+PM-NBS-STB-EEL - Night Bass on Structure (Bass / Eels),PM-NBS-STB-EEL,Night Bass on Structure (Bass / Eels),night-bass-on-structure-bass-eels
+PM-BPE-STB-MIX - Bridge Piling Eddy (Bass / Mixed Forage),PM-BPE-STB-MIX,Bridge Piling Eddy (Bass / Mixed Forage),bridge-piling-eddy-bass-mixed-forage
+PM-WRH-COD-MIX - Wreck Hold (Cod / Mixed Forage),PM-WRH-COD-MIX,Wreck Hold (Cod / Mixed Forage),wreck-hold-cod-mixed-forage
+PM-WRH-SBX-CRB - Wreck Hold (Sea Bass / Crustaceans),PM-WRH-SBX-CRB,Wreck Hold (Sea Bass / Crustaceans),wreck-hold-sea-bass-crustaceans
+PM-PHF-STB-PNT - Penning (Bass / Peanut Bunker pinned to boulder),PM-PHF-STB-PNT,Penning (Bass / Peanut Bunker pinned to boulder),penning-bass-peanut-bunker-pinned-to-boulder
+PM-BAM-STB-SE - Boulder Ambush (Bass / Sand Eels),PM-BAM-STB-SE,Boulder Ambush (Bass / Sand Eels),boulder-ambush-bass-sand-eels
+PM-BAM-STB-EEL - Boulder Ambush (Bass / Eels),PM-BAM-STB-EEL,Boulder Ambush (Bass / Eels),boulder-ambush-bass-eels
+"PM-HBH-FLD-CLM - Bottom Hold (Winter Flounder / Clams) [CCB sand bottom, June, double rig]",PM-HBH-FLD-CLM,"Bottom Hold (Winter Flounder / Clams) [CCB sand bottom, June, double rig]",bottom-hold-winter-flounder-clams-ccb-sand-bottom-june-double-rig
+PM-HBH-COD-MIX - Bottom Hold (Cod / Mixed Forage - also Haddock & Pollock),PM-HBH-COD-MIX,Bottom Hold (Cod / Mixed Forage - also Haddock & Pollock),bottom-hold-cod-mixed-forage-also-haddock-and-pollock
+PM-HBH-SCP-CRB - Bottom Hold (Scup / Crustaceans),PM-HBH-SCP-CRB,Bottom Hold (Scup / Crustaceans),bottom-hold-scup-crustaceans
+PM-HBH-SBX-CRB - Bottom Hold (Sea Bass / Crustaceans),PM-HBH-SBX-CRB,Bottom Hold (Sea Bass / Crustaceans),bottom-hold-sea-bass-crustaceans
+PM-HBH-TAU-CRB - Bottom Hold (Tautog / Crustaceans),PM-HBH-TAU-CRB,Bottom Hold (Tautog / Crustaceans),bottom-hold-tautog-crustaceans
+PM-OFL-STB-MIX - Outflow Funnel (Bass / Mixed Forage),PM-OFL-STB-MIX,Outflow Funnel (Bass / Mixed Forage),outflow-funnel-bass-mixed-forage
+PM-CDR-FLK-MIX - Channel Drift (Fluke / Mixed Forage on drop-off),PM-CDR-FLK-MIX,Channel Drift (Fluke / Mixed Forage on drop-off),channel-drift-fluke-mixed-forage-on-drop-off
+PM-CDR-STB-MIX - Channel Drift (Bass / Mixed Forage),PM-CDR-STB-MIX,Channel Drift (Bass / Mixed Forage),channel-drift-bass-mixed-forage
+PM-TPH-STB-MIX - Tidal Push (Bass / Mixed Forage),PM-TPH-STB-MIX,Tidal Push (Bass / Mixed Forage),tidal-push-bass-mixed-forage
+PM-CBT-STB-SQD - Canal Breaking Tide (Bass / Squid) [late spring],PM-CBT-STB-SQD,Canal Breaking Tide (Bass / Squid) [late spring],canal-breaking-tide-bass-squid-late-spring
+PM-CBT-STB-POG - Canal Breaking Tide (Bass / Pogies) [summer break],PM-CBT-STB-POG,Canal Breaking Tide (Bass / Pogies) [summer break],canal-breaking-tide-bass-pogies-summer-break
+PM-CBT-STB-MAC - Canal Breaking Tide (Bass / Mackerel) [spring east tide],PM-CBT-STB-MAC,Canal Breaking Tide (Bass / Mackerel) [spring east tide],canal-breaking-tide-bass-mackerel-spring-east-tide
+PM-EDA-STB-PNT - Estuary Drain (Bass / Peanut Bunker),PM-EDA-STB-PNT,Estuary Drain (Bass / Peanut Bunker),estuary-drain-bass-peanut-bunker
+PM-EDA-STB-SS - Estuary Drain (Bass / Silversides),PM-EDA-STB-SS,Estuary Drain (Bass / Silversides),estuary-drain-bass-silversides
+PM-STG-STB-SE - Stem-the-Tide (Bass / Sand Eels),PM-STG-STB-SE,Stem-the-Tide (Bass / Sand Eels),stem-the-tide-bass-sand-eels
+PM-STG-STB-SQD - Stem-the-Tide (Bass / Squid),PM-STG-STB-SQD,Stem-the-Tide (Bass / Squid),stem-the-tide-bass-squid
+PM-RIP-MIX-SS - Rip Feed (Mixed Surface / Silversides),PM-RIP-MIX-SS,Rip Feed (Mixed Surface / Silversides),rip-feed-mixed-surface-silversides
+"PM-RIP-BLF-SQD - Rip Feed (Bluefish / Squid) [June, Hedgefence]",PM-RIP-BLF-SQD,"Rip Feed (Bluefish / Squid) [June, Hedgefence]",rip-feed-bluefish-squid-june-hedgefence
+PM-RIP-BON-MIX - Rip Feed (Bonito / Mixed Bait - July-Aug rips),PM-RIP-BON-MIX,Rip Feed (Bonito / Mixed Bait - July-Aug rips),rip-feed-bonito-mixed-bait-july-aug-rips
+PM-RIP-ALB-MIX - Rip Feed (Albies / Mixed Bait - fall rips),PM-RIP-ALB-MIX,Rip Feed (Albies / Mixed Bait - fall rips),rip-feed-albies-mixed-bait-fall-rips
+PM-RIP-ALB-ANC - Rip Feed (Albies / Bay Anchovies),PM-RIP-ALB-ANC,Rip Feed (Albies / Bay Anchovies),rip-feed-albies-bay-anchovies
+"PM-RIP-STB-POG - Rip Feed (Bass / Pogies) [fall, Wasque]",PM-RIP-STB-POG,"Rip Feed (Bass / Pogies) [fall, Wasque]",rip-feed-bass-pogies-fall-wasque
+PM-RIP-STB-SE - Rip Feed (Bass / Sand Eels) [summer rips],PM-RIP-STB-SE,Rip Feed (Bass / Sand Eels) [summer rips],rip-feed-bass-sand-eels-summer-rips
+"PM-RIP-STB-SQD - Rip Feed (Bass / Squid) [June, S. Side rips]",PM-RIP-STB-SQD,"Rip Feed (Bass / Squid) [June, S. Side rips]",rip-feed-bass-squid-june-s-side-rips
+PM-CHP-BLF-MIX - Chopper Slash (Bluefish / Mixed Surface Forage),PM-CHP-BLF-MIX,Chopper Slash (Bluefish / Mixed Surface Forage),chopper-slash-bluefish-mixed-surface-forage
+PM-CHP-BLF-MAC - Chopper Slash (Bluefish / Mackerel),PM-CHP-BLF-MAC,Chopper Slash (Bluefish / Mackerel),chopper-slash-bluefish-mackerel
+PM-CHP-BLF-PNT - Chopper Slash (Bluefish / Peanut Bunker),PM-CHP-BLF-PNT,Chopper Slash (Bluefish / Peanut Bunker),chopper-slash-bluefish-peanut-bunker
+"PM-DDP-SWO-MIX - Deep Drop (Swordfish / Squid & Butterfish) [1700ft, lights, deep-drop weight]",PM-DDP-SWO-MIX,"Deep Drop (Swordfish / Squid & Butterfish) [1700ft, lights, deep-drop weight]",deep-drop-swordfish-squid-and-butterfish-1700ft-lights-deep-drop-weight
+PM-SMD-STB-MIX - Scattered Multi-Depth (Bass / Mixed) - also fires inshore,PM-SMD-STB-MIX,Scattered Multi-Depth (Bass / Mixed) - also fires inshore,scattered-multi-depth-bass-mixed-also-fires-inshore
+PM-SMD-YFT-MIX - Scattered Multi-Depth (Yellowfin / Mixed),PM-SMD-YFT-MIX,Scattered Multi-Depth (Yellowfin / Mixed),scattered-multi-depth-yellowfin-mixed
+PM-SMD-BFT-MIX - Scattered Multi-Depth (Bluefin / Mixed Pelagic Bait),PM-SMD-BFT-MIX,Scattered Multi-Depth (Bluefin / Mixed Pelagic Bait),scattered-multi-depth-bluefin-mixed-pelagic-bait
+PM-SMD-BFT-SE - Scattered Multi-Depth (Bluefin / Sand Eel),PM-SMD-BFT-SE,Scattered Multi-Depth (Bluefin / Sand Eel),scattered-multi-depth-bluefin-sand-eel
+PM-IPF-ALB-MIX - Intermittent Pelagic (Albies / Mixed Bait - fall scattered pods),PM-IPF-ALB-MIX,Intermittent Pelagic (Albies / Mixed Bait - fall scattered pods),intermittent-pelagic-albies-mixed-bait-fall-scattered-pods
+PM-IPF-YFT-MIX - Intermittent Pelagic (Yellowfin / Mixed Surface Bait),PM-IPF-YFT-MIX,Intermittent Pelagic (Yellowfin / Mixed Surface Bait),intermittent-pelagic-yellowfin-mixed-surface-bait
+PM-IPF-BFT-MIX - Intermittent Pelagic (Bluefin / Mixed Surface Bait),PM-IPF-BFT-MIX,Intermittent Pelagic (Bluefin / Mixed Surface Bait),intermittent-pelagic-bluefin-mixed-surface-bait
+PM-WLN-MIX-MIX - Wind Line (Mixed Pelagics / Mixed Bait),PM-WLN-MIX-MIX,Wind Line (Mixed Pelagics / Mixed Bait),wind-line-mixed-pelagics-mixed-bait
+PM-WLN-MAH-MIX - Wind Line (Mahi / Sargassum + Bait),PM-WLN-MAH-MIX,Wind Line (Mahi / Sargassum + Bait),wind-line-mahi-sargassum-bait
+PM-WLN-BFT-MIX - Wind Line (Bluefin / Drift-Aggregated Bait),PM-WLN-BFT-MIX,Wind Line (Bluefin / Drift-Aggregated Bait),wind-line-bluefin-drift-aggregated-bait
+PM-HFL-BMK-MIX - High-Flyer (Blue Marlin / Mixed Bait) - trophy,PM-HFL-BMK-MIX,High-Flyer (Blue Marlin / Mixed Bait) - trophy,high-flyer-blue-marlin-mixed-bait-trophy
+PM-HFL-YFT-MIX - High-Flyer (Yellowfin / Mixed Bait) - when present,PM-HFL-YFT-MIX,High-Flyer (Yellowfin / Mixed Bait) - when present,high-flyer-yellowfin-mixed-bait-when-present
+PM-HFL-BFT-MIX - High-Flyer (Bluefin / Mixed Bait) - overlap,PM-HFL-BFT-MIX,High-Flyer (Bluefin / Mixed Bait) - overlap,high-flyer-bluefin-mixed-bait-overlap
+PM-HFL-WAH-MIX - High-Flyer (Wahoo / Mixed Bait) - when present,PM-HFL-WAH-MIX,High-Flyer (Wahoo / Mixed Bait) - when present,high-flyer-wahoo-mixed-bait-when-present
+PM-HFL-MAH-MIX - High-Flyer (Mahi / Mixed Bait) - PRIMARY,PM-HFL-MAH-MIX,High-Flyer (Mahi / Mixed Bait) - PRIMARY,high-flyer-mahi-mixed-bait-primary
+PM-SED-BFT-MIX - SST Edge (Bluefin / Mixed Edge-Aggregated Bait) - overlap,PM-SED-BFT-MIX,SST Edge (Bluefin / Mixed Edge-Aggregated Bait) - overlap,sst-edge-bluefin-mixed-edge-aggregated-bait-overlap
+PM-SED-YFT-MIX - SST Edge (Yellowfin / Mixed Edge-Aggregated Bait) - PRIMARY,PM-SED-YFT-MIX,SST Edge (Yellowfin / Mixed Edge-Aggregated Bait) - PRIMARY,sst-edge-yellowfin-mixed-edge-aggregated-bait-primary
+PM-BTM-FLK-SE - Bottom Mining (Fluke / Sand Eels) [VS sand bottom],PM-BTM-FLK-SE,Bottom Mining (Fluke / Sand Eels) [VS sand bottom],bottom-mining-fluke-sand-eels-vs-sand-bottom
+PM-BTM-BFT-SE - Bottom Mining (Bluefin / Sand Eels) [Stellwagen sand banks],PM-BTM-BFT-SE,Bottom Mining (Bluefin / Sand Eels) [Stellwagen sand banks],bottom-mining-bluefin-sand-eels-stellwagen-sand-banks
+"PM-BTM-STB-SE - Bottom Mining (Bass / Sand Eels) [CCB flats, fall]",PM-BTM-STB-SE,"Bottom Mining (Bass / Sand Eels) [CCB flats, fall]",bottom-mining-bass-sand-eels-ccb-flats-fall
+PM-EDY-MAH-MIX - Pelagic Eddy Feed (Mahi / Mixed Pelagic Bait),PM-EDY-MAH-MIX,Pelagic Eddy Feed (Mahi / Mixed Pelagic Bait),pelagic-eddy-feed-mahi-mixed-pelagic-bait
+PM-EDY-YFT-MIX - Pelagic Eddy Feed (Yellowfin / Mixed Pelagic Bait),PM-EDY-YFT-MIX,Pelagic Eddy Feed (Yellowfin / Mixed Pelagic Bait),pelagic-eddy-feed-yellowfin-mixed-pelagic-bait
+PM-EDY-BFT-MIX - Pelagic Eddy Feed (Bluefin / Mixed Pelagic Bait),PM-EDY-BFT-MIX,Pelagic Eddy Feed (Bluefin / Mixed Pelagic Bait),pelagic-eddy-feed-bluefin-mixed-pelagic-bait
+"PM-PSH-BFT-POG - Pogy School Hold (Bluefin / Pogies, subsurface)",PM-PSH-BFT-POG,"Pogy School Hold (Bluefin / Pogies, subsurface)",pogy-school-hold-bluefin-pogies-subsurface
+"PM-PSH-STB-POG - Pogy School Hold (Bass / Pogies, subsurface)",PM-PSH-STB-POG,"Pogy School Hold (Bass / Pogies, subsurface)",pogy-school-hold-bass-pogies-subsurface
+PM-CON-BFT-SE - Contour Hold (Bluefin / Sand Eels mid-column),PM-CON-BFT-SE,Contour Hold (Bluefin / Sand Eels mid-column),contour-hold-bluefin-sand-eels-mid-column
+PM-CON-STB-MIX - Contour Hold (Bass / Mixed Forage),PM-CON-STB-MIX,Contour Hold (Bass / Mixed Forage),contour-hold-bass-mixed-forage
+PM-CON-STB-SE - Contour Hold (Bass / Sand Eels),PM-CON-STB-SE,Contour Hold (Bass / Sand Eels),contour-hold-bass-sand-eels
+PM-SST-BFT-BTR - Subsurface Stage (Bluefin / Mid-Column Butterfish),PM-SST-BFT-BTR,Subsurface Stage (Bluefin / Mid-Column Butterfish),subsurface-stage-bluefin-mid-column-butterfish
+PM-SST-BFT-MAC - Subsurface Stage (Bluefin / Mid-Column Mackerel),PM-SST-BFT-MAC,Subsurface Stage (Bluefin / Mid-Column Mackerel),subsurface-stage-bluefin-mid-column-mackerel
+PM-SST-BFT-SQD - Subsurface Stage (Bluefin / Mid-Column Squid),PM-SST-BFT-SQD,Subsurface Stage (Bluefin / Mid-Column Squid),subsurface-stage-bluefin-mid-column-squid
+PM-SST-BFT-POG - Subsurface Stage (Bluefin / Pogies) [folds PM-PSH],PM-SST-BFT-POG,Subsurface Stage (Bluefin / Pogies) [folds PM-PSH],subsurface-stage-bluefin-pogies-folds-pm-psh
+PM-SST-BFT-HER - Subsurface Stage (Bluefin / Adult Herring),PM-SST-BFT-HER,Subsurface Stage (Bluefin / Adult Herring),subsurface-stage-bluefin-adult-herring
+PM-SST-STB-MAC - Subsurface Stage (Bass / Mackerel),PM-SST-STB-MAC,Subsurface Stage (Bass / Mackerel),subsurface-stage-bass-mackerel
+PM-SST-STB-HER - Subsurface Stage (Bass / Adult Herring),PM-SST-STB-HER,Subsurface Stage (Bass / Adult Herring),subsurface-stage-bass-adult-herring
+PM-SST-STB-POG - Subsurface Stage (Bass / Pogies),PM-SST-STB-POG,Subsurface Stage (Bass / Pogies),subsurface-stage-bass-pogies
+PM-FAR-ALB-EARLY - First Arrival (Albies / Early Bait),PM-FAR-ALB-EARLY,First Arrival (Albies / Early Bait),first-arrival-albies-early-bait
+PM-FAR-BON-EARLY - First Arrival (Bonito / Early Bait),PM-FAR-BON-EARLY,First Arrival (Bonito / Early Bait),first-arrival-bonito-early-bait
+PM-FAR-YFT-EARLY - First Arrival (Yellowfin / Early-Season Bait),PM-FAR-YFT-EARLY,First Arrival (Yellowfin / Early-Season Bait),first-arrival-yellowfin-early-season-bait
+PM-FAR-BFT-EARLY - First Arrival (Bluefin / Early-Season Bait),PM-FAR-BFT-EARLY,First Arrival (Bluefin / Early-Season Bait),first-arrival-bluefin-early-season-bait
+PM-NRV-STB-MIX - Nervous Water (Bass / Mixed Sub-Surface),PM-NRV-STB-MIX,Nervous Water (Bass / Mixed Sub-Surface),nervous-water-bass-mixed-sub-surface
+PM-CRU-MAR-MIX - Cruisers (White Marlin / Mixed Forage),PM-CRU-MAR-MIX,Cruisers (White Marlin / Mixed Forage),cruisers-white-marlin-mixed-forage
+PM-CRU-YFT-MIX - Cruisers (Yellowfin / Mixed Forage),PM-CRU-YFT-MIX,Cruisers (Yellowfin / Mixed Forage),cruisers-yellowfin-mixed-forage
+"PM-CRU-BFT-MIX - Cruisers (Bluefin / Mixed Forage) - slow-cruising subsurface, sight cast",PM-CRU-BFT-MIX,"Cruisers (Bluefin / Mixed Forage) - slow-cruising subsurface, sight cast",cruisers-bluefin-mixed-forage-slow-cruising-subsurface-sight-cast
+PM-CRU-STB-MIX - Cruisers (Bass / Mixed Forage),PM-CRU-STB-MIX,Cruisers (Bass / Mixed Forage),cruisers-bass-mixed-forage
+PM-LZR-BON-ANC - Lazy Roll (Bonito / Bay Anchovies),PM-LZR-BON-ANC,Lazy Roll (Bonito / Bay Anchovies),lazy-roll-bonito-bay-anchovies
+PM-LZR-ALB-ANC - Lazy Roll (Albies / Bay Anchovies),PM-LZR-ALB-ANC,Lazy Roll (Albies / Bay Anchovies),lazy-roll-albies-bay-anchovies
+PM-LZR-STB-SS - Lazy Roll (Bass / Silversides),PM-LZR-STB-SS,Lazy Roll (Bass / Silversides),lazy-roll-bass-silversides
+PM-SIP-BFT-HBK - Sip Feed (Bluefin / Single Skipper Halfbeak),PM-SIP-BFT-HBK,Sip Feed (Bluefin / Single Skipper Halfbeak),sip-feed-bluefin-single-skipper-halfbeak
+PM-SIP-BFT-BTR - Sip Feed (Bluefin / Butterfish & Halfbeak),PM-SIP-BFT-BTR,Sip Feed (Bluefin / Butterfish & Halfbeak),sip-feed-bluefin-butterfish-and-halfbeak
+PM-SIP-BFT-ANC - Sip Feed (Bluefin / Bay Anchovies),PM-SIP-BFT-ANC,Sip Feed (Bluefin / Bay Anchovies),sip-feed-bluefin-bay-anchovies
+PM-SIP-BFT-SS - Sip Feed (Bluefin / Silversides) [Stellwagen surface],PM-SIP-BFT-SS,Sip Feed (Bluefin / Silversides) [Stellwagen surface],sip-feed-bluefin-silversides-stellwagen-surface
+PM-SIP-BON-ANC - Sip Feed (Bonito / Bay Anchovies),PM-SIP-BON-ANC,Sip Feed (Bonito / Bay Anchovies),sip-feed-bonito-bay-anchovies
+PM-SIP-ALB-SS - Sip Feed (Albies / Silversides),PM-SIP-ALB-SS,Sip Feed (Albies / Silversides),sip-feed-albies-silversides
+PM-SIP-ALB-ANC - Sip Feed (Albies / Bay Anchovies),PM-SIP-ALB-ANC,Sip Feed (Albies / Bay Anchovies),sip-feed-albies-bay-anchovies
+"PM-SIP-STB-SQDM - Sip Feed (Bass / Micro Squid) [Squibnocket, Nomans]",PM-SIP-STB-SQDM,"Sip Feed (Bass / Micro Squid) [Squibnocket, Nomans]",sip-feed-bass-micro-squid-squibnocket-nomans
+PM-SIP-STB-ANC - Sip Feed (Bass / Bay Anchovies),PM-SIP-STB-ANC,Sip Feed (Bass / Bay Anchovies),sip-feed-bass-bay-anchovies
+PM-SIP-STB-SS - Sip Feed (Bass / Silversides),PM-SIP-STB-SS,Sip Feed (Bass / Silversides),sip-feed-bass-silversides
+PM-RAM-MIX-PNT - Ram/Bucket (Mixed Surface / Peanut Bunker),PM-RAM-MIX-PNT,Ram/Bucket (Mixed Surface / Peanut Bunker),ram-bucket-mixed-surface-peanut-bunker
+PM-RAM-BFT-SE - Ram/Bucket (Bluefin / Sand Eels - surface pods),PM-RAM-BFT-SE,Ram/Bucket (Bluefin / Sand Eels - surface pods),ram-bucket-bluefin-sand-eels-surface-pods
+PM-RAM-BFT-HBK - Ram/Bucket (Bluefin / Halfbeak schools),PM-RAM-BFT-HBK,Ram/Bucket (Bluefin / Halfbeak schools),ram-bucket-bluefin-halfbeak-schools
+PM-RAM-BFT-MAC - Ram/Bucket (Bluefin / Mackerel),PM-RAM-BFT-MAC,Ram/Bucket (Bluefin / Mackerel),ram-bucket-bluefin-mackerel
+PM-RAM-ALB-PNT - Ram/Bucket (Albies / Peanut Bunker),PM-RAM-ALB-PNT,Ram/Bucket (Albies / Peanut Bunker),ram-bucket-albies-peanut-bunker
+PM-RAM-BLF-PNT - Ram/Bucket (Bluefish / Peanut Bunker),PM-RAM-BLF-PNT,Ram/Bucket (Bluefish / Peanut Bunker),ram-bucket-bluefish-peanut-bunker
+PM-RAM-ALB-ANC - Ram/Bucket (Albies / Bay Anchovies),PM-RAM-ALB-ANC,Ram/Bucket (Albies / Bay Anchovies),ram-bucket-albies-bay-anchovies
+PM-RAM-STB-ANC - Ram/Bucket (Bass / Bay Anchovies),PM-RAM-STB-ANC,Ram/Bucket (Bass / Bay Anchovies),ram-bucket-bass-bay-anchovies
+PM-RAM-STB-PNT - Ram/Bucket (Bass / Peanut Bunker),PM-RAM-STB-PNT,Ram/Bucket (Bass / Peanut Bunker),ram-bucket-bass-peanut-bunker
+PM-RAM-STB-SS - Ram/Bucket (Bass / Silversides),PM-RAM-STB-SS,Ram/Bucket (Bass / Silversides),ram-bucket-bass-silversides
+PM-WBF - Whale Bubble-Feed (Offshore Search),PM-WBF,Whale Bubble-Feed (Offshore Search),whale-bubble-feed-offshore-search
+PM-BGR - Bottom Grubbing (Sand Eel) (Offshore),PM-BGR,Bottom Grubbing (Sand Eel) (Offshore),bottom-grubbing-sand-eel-offshore
+PM-CHL - Chunk Line Feed (Offshore / Inshore),PM-CHL,Chunk Line Feed (Offshore / Inshore),chunk-line-feed-offshore-inshore
+PM-BRZ - Breezers / Will Not Eat (Offshore),PM-BRZ,Breezers / Will Not Eat (Offshore),breezers-will-not-eat-offshore
+PM-TSL - Tuna Slick Feed (Offshore),PM-TSL,Tuna Slick Feed (Offshore),tuna-slick-feed-offshore
+PM-RAM-ALB-SE - Ram/Bucket (Albies / Sand Eels),PM-RAM-ALB-SE,Ram/Bucket (Albies / Sand Eels),ram-bucket-albies-sand-eels
+PM-RIP-ALB-SE - Rip Feed (Albies / Sand Eels),PM-RIP-ALB-SE,Rip Feed (Albies / Sand Eels),rip-feed-albies-sand-eels
+PM-RAM-BON-SE - Ram/Bucket (Bonito / Sand Eels),PM-RAM-BON-SE,Ram/Bucket (Bonito / Sand Eels),ram-bucket-bonito-sand-eels
+PM-RIP-BON-SE - Rip Feed (Bonito / Sand Eels),PM-RIP-BON-SE,Rip Feed (Bonito / Sand Eels),rip-feed-bonito-sand-eels
+PM-RAM-STB-SE - Ram/Bucket (Bass / Sand Eels - subsurface),PM-RAM-STB-SE,Ram/Bucket (Bass / Sand Eels - subsurface),ram-bucket-bass-sand-eels-subsurface
+PM-STG-STB-HER - Stem-the-Tide (Bass / Adult Herring),PM-STG-STB-HER,Stem-the-Tide (Bass / Adult Herring),stem-the-tide-bass-adult-herring
+PM-RAM-STB-HER - Ram/Bucket (Bass / Adult Herring),PM-RAM-STB-HER,Ram/Bucket (Bass / Adult Herring),ram-bucket-bass-adult-herring
+PM-EDA-STB-HER - Estuary Drain (Bass / Juvenile Herring),PM-EDA-STB-HER,Estuary Drain (Bass / Juvenile Herring),estuary-drain-bass-juvenile-herring
+PM-RIP-STB-HER - Rip Feed (Bass / Adult Herring),PM-RIP-STB-HER,Rip Feed (Bass / Adult Herring),rip-feed-bass-adult-herring
+PM-WBF-BFT-SE - Whale Bubble-Feed · Bluefin / Sand Eel,PM-WBF-BFT-SE,Whale Bubble-Feed · Bluefin / Sand Eel,whale-bubble-feed-bluefin-sand-eel
+PM-PFD-STB-MIX - Post-Feed Hold (Bass / Mixed),PM-PFD-STB-MIX,Post-Feed Hold (Bass / Mixed),post-feed-hold-bass-mixed
+PM-PFD-BFT-SE - Post-Feed Hold (Bluefin / Sand Eel),PM-PFD-BFT-SE,Post-Feed Hold (Bluefin / Sand Eel),post-feed-hold-bluefin-sand-eel
+PM-SQT-STB-SQD - Squid Feed (Bass / Squid),PM-SQT-STB-SQD,Squid Feed (Bass / Squid),squid-feed-bass-squid
+PM-SQT-BFT-SQD - Squid Feed (Bluefin / Squid),PM-SQT-BFT-SQD,Squid Feed (Bluefin / Squid),squid-feed-bluefin-squid
+PM-BGR-BFT-SE - Bottom Grubbing (Bluefin / Sand Eel),PM-BGR-BFT-SE,Bottom Grubbing (Bluefin / Sand Eel),bottom-grubbing-bluefin-sand-eel
+PM-CHL-STB-MIX - Chunk Line Feed (Bass / Mixed),PM-CHL-STB-MIX,Chunk Line Feed (Bass / Mixed),chunk-line-feed-bass-mixed
+PM-EDY-STB-MIX - Eddy Feed (Bass / Mixed),PM-EDY-STB-MIX,Eddy Feed (Bass / Mixed),eddy-feed-bass-mixed
+PM-EDY-ALB-ANC - Eddy Feed (Albie / Anchovy),PM-EDY-ALB-ANC,Eddy Feed (Albie / Anchovy),eddy-feed-albie-anchovy
+PM-HBH-STB-MIX - Hard-Bottom Hold (Bass / Mixed),PM-HBH-STB-MIX,Hard-Bottom Hold (Bass / Mixed),hard-bottom-hold-bass-mixed

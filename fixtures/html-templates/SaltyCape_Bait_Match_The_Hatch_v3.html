@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bait Match The Hatch</title>
+<meta name="sc-id" content="BF-MH - Bait Match The Hatch">
+<meta name="sc-version" content="v3">
+<meta name="sc-source" content="SaltyCape_Bait_Match_The_Hatch_v1.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body>
+<figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/bait.x.x.x.x.x.x.x.matchtheha-044_lnKfGDb13.jpeg" alt="A sand eel beside a Hogy Epoxy Jig"></figure>
+<p>Every guide in this suite comes down to one question: what are the fish eating, and what in the crate looks like it. This is the whole bait suite on a few tables. Find the bait, match the size and the shape first, then the color. The per-bait guides carry the detail.</p>
+<p><strong>CAPT. MIKE</strong> Shape and size do most of the work; the profile is what sells the bait. But color is how you fine-tune the match and how you trigger a reaction.</p>
+<h2 id="s1">Start With the Shape</h2>
+<p>Every bait on the Cape falls into a body plan. Get the plan right and you are most of the way there.</p><figure data-kind="action"><img src="https://ik.imagekit.io/hogylures/albie.Casting.x.ib.x.x.x.x.albiesbone-092_nShu2h-qh.jpg" alt="False Albacore, casting, boat"></figure>
+<table>
+<thead><tr><th><strong>Shape</strong></th><th><strong>What It Looks Like</strong></th><th><strong>The Baits</strong></th><th><strong>Reach For</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Long + Skinny</strong></td><td>Slim and eel-like; glides, does not dart</td><td>Sand Eels · American Eels · Halfbeaks</td><td>CGPN.P - Perfect Needle · SE.P - Sand Eel Jig · HJH.P - Slappy Swim Eel · CS.P - Tuna Slider</td></tr>
+<tr><td><strong>Short + Skinny</strong></td><td>Tiny, slim and translucent</td><td>Atlantic Silversides · Bay Anchovies · juvenile herring</td><td>EPO.P - Epoxy Jig · BJH.P - Peanut Jig · CGSPL.P - Surface Eraser</td></tr>
+<tr><td><strong>Short + Fat</strong></td><td>Round and deep-bodied; flutters and panics</td><td>Peanut Bunker · Butterfish</td><td>CGDW.P - Dog Walker · EPO.P - Epoxy Jig · PT.P - Protail Paddle</td></tr>
+<tr><td><strong>Big + Fat</strong></td><td>Big profile, deep-bodied or streamlined</td><td>Adult Pogies · Atlantic Herring · Atlantic Mackerel · Squid</td><td>H7.P - Hogy Original · OG10.P - 10in Original · CS.P - Tuna Slider · CGDW.P - Dog Walker</td></tr>
+<tr><td><strong>Specialty</strong></td><td>Match it or fail</td><td>Cinder Worms · Crabs &amp; Crustaceans</td><td>WRM.P - Cinder Worm Imitation · JBK.P - Jig Biki Teaser</td></tr>
+</tbody></table>
+<h2 id="s2">The Bait Table</h2>
+<p>Size, season and who eats it, bait by bait.</p>
+<h3 id="s2-1">Inshore</h3>
+<table>
+<thead><tr><th><strong>Bait</strong></th><th><strong>Size</strong></th><th><strong>Season</strong></th><th><strong>Who Eats It</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Atlantic Silversides</strong></td><td>2 to 5 in</td><td>May to October, peak July to September</td><td>Striped Bass · False Albacore · Bonito · Bluefin Tuna</td></tr>
+<tr><td><strong>Bay Anchovies</strong></td><td>1.5 to 3 in</td><td>August to October, peak September</td><td>False Albacore · Bonito · Bluefin Tuna · Striped Bass</td></tr>
+<tr><td><strong>Sand Eels</strong></td><td>4 to 8 in</td><td>May to July, October to November</td><td>Striped Bass · Black Sea Bass · Fluke · Bluefin Tuna</td></tr>
+<tr><td><strong>Peanut Bunker</strong></td><td>2 to 4 in</td><td>August to November, peak September to October</td><td>Striped Bass · Bluefish · False Albacore</td></tr>
+<tr><td><strong>Atlantic Herring</strong></td><td>8 to 12 in adult, 3 to 5 in juvenile</td><td>April to May adult run, September to November juveniles</td><td>Striped Bass (trophy) · Bluefin Tuna</td></tr>
+<tr><td><strong>Adult Pogies</strong></td><td>8 to 14 in</td><td>May to October, pushes May to June and September to October</td><td>Striped Bass (trophy) · Bluefin Tuna</td></tr>
+<tr><td><strong>Squid</strong></td><td>4 to 12 in</td><td>May to July spawn, again September to October</td><td>Striped Bass · Bluefish · Bluefin Tuna</td></tr>
+<tr><td><strong>Atlantic Mackerel</strong></td><td>8 to 16 in</td><td>May to October, peak June to August</td><td>Bluefin Tuna · Striped Bass (trophy) · Bluefish</td></tr>
+<tr><td><strong>American Eels</strong></td><td>12 to 30 in</td><td>June to October, night peak August to September</td><td>Striped Bass (trophy)</td></tr>
+<tr><td><strong>Cinder Worms</strong></td><td>2 to 4 in, thin</td><td>Late May to June</td><td>Striped Bass</td></tr>
+<tr><td><strong>Crabs &amp; Crustaceans</strong></td><td>0.5 to 4 in</td><td>Spring to fall</td><td>Black Sea Bass · Tautog · Scup · Cod · Haddock</td></tr>
+</tbody></table>
+<h3 id="s2-2">Offshore</h3>
+<table>
+<thead><tr><th><strong>Bait</strong></th><th><strong>Size</strong></th><th><strong>Season</strong></th><th><strong>Who Eats It</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Sand Eels</strong></td><td>8 to 12 in</td><td>June and October peaks, all season</td><td>Bluefin Tuna</td></tr>
+<tr><td><strong>Adult Pogies</strong></td><td>8 to 14 in</td><td>August to early September, Cape Cod Bay</td><td>Bluefin Tuna (giants)</td></tr>
+<tr><td><strong>Butterfish</strong></td><td>4 to 8 in, baby butters 1 to 3 in</td><td>August to September south of Martha's Vineyard; October 20 to November 30 Cape Cod Bay</td><td>Bluefin Tuna · Yellowfin Tuna</td></tr>
+<tr><td><strong>Halfbeaks</strong></td><td>6 to 12 in</td><td>Late July to September</td><td>Yellowfin Tuna · Bluefin Tuna · White Marlin</td></tr>
+</tbody></table>
+<h2 id="s3">The Hogy Match</h2>
+<p>The lures I reach for first and the Hogy colors for each bait.</p>
+<table>
+<thead><tr><th><strong>Bait</strong></th><th><strong>First Lures</strong></th><th><strong>Hogy Colors</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Atlantic Silversides</strong></td><td>EPO.P - Epoxy Jig · BJH.P - Peanut Jig · CGSPL.P - Surface Eraser</td><td>Silver · Bone · Albie Crack</td></tr>
+<tr><td><strong>Bay Anchovies</strong></td><td>EPO.P - Epoxy Jig · CGSPL.P - Surface Eraser · BJH.P - Peanut Jig</td><td>Amber · Shrimp · Pink</td></tr>
+<tr><td><strong>Sand Eels</strong></td><td>CGPN.P - Perfect Needle · SE.P - Sand Eel Jig · H7.P - Hogy Original</td><td>Olive · Amber · Silver · Bone</td></tr>
+<tr><td><strong>Peanut Bunker</strong></td><td>CGDW.P - Dog Walker · CGP.P - Classic Popper · EPO.P - Epoxy Jig</td><td>Bone · Olive · Albie Crack · Pink</td></tr>
+<tr><td><strong>Atlantic Herring</strong></td><td>H7.P - Hogy Original · PT.P - Protail Paddle · ST.P - Slow Tail</td><td>Silver · Bone</td></tr>
+<tr><td><strong>Adult Pogies</strong></td><td>CGDW.P - Dog Walker · OG10.P - 10in Original · CGP.P - Classic Popper</td><td>Silver · Bone</td></tr>
+<tr><td><strong>Squid</strong></td><td>SQNW.P - Squid Soft Plastic · BARB.P - Barbarian Jig · CGSPL.P - Surface Eraser</td><td>Amber · Bone · Pink</td></tr>
+<tr><td><strong>Atlantic Mackerel</strong></td><td>CS.P - Tuna Slider · OG10.P - 10in Original · SE.P - Sand Eel Jig</td><td>Silver · Green · Bone</td></tr>
+<tr><td><strong>American Eels</strong></td><td>HJH.P - Slappy Swim Eel · H7.P - Hogy Original · ST.P - Slow Tail</td><td>Black · Olive · glow Bone</td></tr>
+<tr><td><strong>Cinder Worms</strong></td><td>WRM.P - Cinder Worm Imitation · PT.P - Protail Paddle (thin)</td><td>Pink</td></tr>
+<tr><td><strong>Crabs &amp; Crustaceans</strong></td><td>JBK.P - Jig Biki Teaser · CRB.P - Crab Crawler · HM.P - Heavy Minnow</td><td>Green · Olive · Pink</td></tr>
+<tr><td><strong>Sand Eels (offshore)</strong></td><td>SE.P - Sand Eel Jig · HARN.P - Harness Jig · PT.P - Protail Paddle</td><td>Olive · Amber · Silver</td></tr>
+<tr><td><strong>Adult Pogies (offshore)</strong></td><td>CS.P - Tuna Slider · OG10.P - 10in Original · PTHJ.P - Pro Tail Harness Jig</td><td>Silver</td></tr>
+<tr><td><strong>Butterfish</strong></td><td>PT.P - Protail Paddle · SE.P - Sand Eel Jig · HARN.P - Harness Jig</td><td>Olive · Bone · Silver</td></tr>
+<tr><td><strong>Halfbeaks</strong></td><td>CS.P - Tuna Slider · TCHUG.P - Tuna Chug Popper · EPOTS.P - Tuna Epoxy Jig</td><td>Silver</td></tr>
+</tbody></table>
+<h2 id="s4">Bait by Month</h2>
+<p>What is in the water, April through November. A solid dot is the peak or the push; an open dot means the bait is around.</p>
+<table>
+<thead><tr><th><strong>Bait</strong></th><th><strong>Apr</strong></th><th><strong>May</strong></th><th><strong>Jun</strong></th><th><strong>Jul</strong></th><th><strong>Aug</strong></th><th><strong>Sep</strong></th><th><strong>Oct</strong></th><th><strong>Nov</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Atlantic Herring</strong></td><td>●</td><td>●</td><td></td><td></td><td></td><td>○</td><td>○</td><td>○</td></tr>
+<tr><td><strong>Sand Eels</strong></td><td></td><td>○</td><td>○</td><td>○</td><td></td><td></td><td>○</td><td>○</td></tr>
+<tr><td><strong>Adult Pogies</strong></td><td></td><td>●</td><td>●</td><td>○</td><td>○</td><td>●</td><td>●</td><td></td></tr>
+<tr><td><strong>Squid</strong></td><td></td><td>●</td><td>●</td><td>●</td><td></td><td>○</td><td>○</td><td></td></tr>
+<tr><td><strong>Atlantic Mackerel</strong></td><td></td><td>○</td><td>●</td><td>●</td><td>●</td><td>○</td><td>○</td><td></td></tr>
+<tr><td><strong>Cinder Worms</strong></td><td></td><td>○</td><td>○</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><strong>Atlantic Silversides</strong></td><td></td><td>○</td><td>○</td><td>●</td><td>●</td><td>●</td><td>○</td><td></td></tr>
+<tr><td><strong>American Eels</strong></td><td></td><td></td><td>○</td><td>○</td><td>●</td><td>●</td><td>○</td><td></td></tr>
+<tr><td><strong>Bay Anchovies</strong></td><td></td><td></td><td></td><td></td><td>○</td><td>●</td><td>○</td><td></td></tr>
+<tr><td><strong>Peanut Bunker</strong></td><td></td><td></td><td></td><td></td><td>○</td><td>●</td><td>●</td><td>○</td></tr>
+<tr><td><strong>Crabs &amp; Crustaceans</strong></td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td></tr>
+<tr><td><strong>Sand Eels (offshore)</strong></td><td></td><td></td><td>●</td><td>○</td><td>○</td><td>○</td><td>●</td><td>○</td></tr>
+<tr><td><strong>Adult Pogies (offshore)</strong></td><td></td><td></td><td></td><td></td><td>●</td><td>○</td><td></td><td></td></tr>
+<tr><td><strong>Halfbeaks</strong></td><td></td><td></td><td></td><td>○</td><td>○</td><td>○</td><td></td><td></td></tr>
+<tr><td><strong>Butterfish</strong></td><td></td><td></td><td></td><td></td><td>○</td><td>○</td><td>○</td><td>○</td></tr>
+</tbody></table>
+<p><strong><em>Herring:</em></strong> <em>the adult spawn run in spring, the juveniles in fall. Butterfish: south of the Vineyard in August and September, Cape Cod Bay from October 20. The two calendars carry the month-by-month read by water.</em></p>
+<h2 id="s5">Read the Feed</h2>
+<p>What you see on the water, the bait it points to, and the first move.</p>
+<table>
+<thead><tr><th><strong>What You See</strong></th><th><strong>The Bait</strong></th><th><strong>The Move</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Gentle surface rolls, one fish at a time, no aggression</strong></td><td>Atlantic Silversides</td><td>A small Silver Epoxy or Surface Eraser, long casts, light splash. Set up off the feed and slow it down.</td></tr>
+<tr><td><strong>Albies filtering the cloud fast on a calm day</strong></td><td>Bay Anchovies</td><td>Pink or Amber Epoxy, fast burn, cast outside the pod. 12 to 15lb fluoro.</td></tr>
+<tr><td><strong>Soft boils, or just marks with bass suspended over the bait</strong></td><td>Sand Eels</td><td>Get level first. Dead drift or go vertical at the depth of the marks.</td></tr>
+<tr><td><strong>Fish mowing a dense ball of small, round bait</strong></td><td>Peanut Bunker</td><td>Your lure is lost in the mass. Fish the edge, downsize, fast burn.</td></tr>
+<tr><td><strong>Big bait staged mid-column at the river mouths, nothing on top</strong></td><td>Atlantic Herring</td><td>Fish the column, not the top. A big soft plastic counted down to the marks.</td></tr>
+<tr><td><strong>Tight pod, birds idle, fish under but not committing</strong></td><td>Adult Pogies</td><td>Work the perimeter, not the core. A big topwater for the ambush, or drop under the pod.</td></tr>
+<tr><td><strong>Bass nose-into-current, picking drifting bait in the rip</strong></td><td>Squid</td><td>An Amber or Bone soft plastic on a slow swing through the seam.</td></tr>
+<tr><td><strong>Macks on top, bass deep underneath, no eats on the surface</strong></td><td>Atlantic Mackerel</td><td>Drop or slow-troll a big mackerel profile to the marks mid-column.</td></tr>
+<tr><td><strong>Big bass tight to the boulders after dark</strong></td><td>American Eels</td><td>Cast into the gaps between boulders and slow-glide the eel through the slots.</td></tr>
+<tr><td><strong>Soft rises and sips along the film at dusk in a salt pond</strong></td><td>Cinder Worms</td><td>A thin Pink profile dead-drifted to individual rises. Slow as you can.</td></tr>
+<tr><td><strong>Sea bass stacked on a wreck or ledge</strong></td><td>Crabs &amp; Crustaceans</td><td>A teaser to the bottom on short hops. Upsize and slow down for the big ones holding back.</td></tr>
+<tr><td><strong>A bar of bait stacked deep on a contour with tuna on it</strong></td><td>Sand Eels (offshore)</td><td>Mark the bar and drop a sand eel jig or harness jig to that depth.</td></tr>
+<tr><td><strong>Bluefin crashing a tight bunker pod</strong></td><td>Adult Pogies (offshore)</td><td>A big topwater or slider on the edge of the pod, not the chaos in the middle.</td></tr>
+<tr><td><strong>Bluefin on a plume at 50 to 150 feet in the late-fall Bay</strong></td><td>Butterfish</td><td>Drop a sand eel jig to the top of the stack, or swim a paddle tail slow through it.</td></tr>
+<tr><td><strong>Fish crashing and airborne behind skipping bait</strong></td><td>Halfbeaks</td><td>Lead the spray 10 or 15 yards with a slider or popper and keep it moving.</td></tr>
+</tbody></table>
+<h2 id="s6">Pick the Color in Ten Seconds</h2>
+<p>The bait sets the natural color. The water tells you how far to lean toward an attractor.</p>
+<table>
+<thead><tr><th><strong>Condition</strong></th><th><strong>Lean Toward</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Clear water, bright sun</strong></td><td>Natural match: Silver, Olive, Bone</td></tr>
+<tr><td><strong>Stained or churned water</strong></td><td>Attractor: Pink, Albie Crack</td></tr>
+<tr><td><strong>Low light, dawn, dusk and night</strong></td><td>A dark silhouette or glow: Black, or a glow Bone</td></tr>
+<tr><td><strong>Deep water</strong></td><td>Glow, dark and high contrast</td></tr>
+<tr><td><strong>Aggressive, blitzing, competitive fish</strong></td><td>Loud: Black and the off colors</td></tr>
+<tr><td><strong>Bait unknown</strong></td><td>A natural to start, an attractor ready</td></tr>
+</tbody></table>
+<p><strong>The Hogy palette:</strong> Olive · Bone · Silver · Amber · Shrimp · Green · Blue are the naturals; Pink and Albie Crack are the attractors; Black is the night and off-color call. Glow is a finish on Bone, and HDUV is the UV pigment in the soft plastics.</p>
+<p><strong>CAPT. MIKE</strong> When you do not know the bait, do not guess and marry one color. Tie on a natural you trust and keep an attractor ready, then let the fish decide. Follows but no eats, add a hot spot. Nothing looking, go bright and get noticed. The color answer is in the water, and the fish will give it to you if you offer both.</p>
+<p><em>Canonical tags (system layer): BAIT-SS - Atlantic Silversides · BAIT-ANC - Bay Anchovies · BAIT-SE - Sand Eels · BAIT-PNT - Peanut Bunker · BAIT-HER - Atlantic Herring · BAIT-POG - Adult Pogies (Atlantic Menhaden) · BAIT-SQD - Squid (Loligo) · BAIT-MAC - Atlantic Mackerel · BAIT-EEL - American Eels · BAIT-WRM - Cinder Worms (Palolo / Sand Worms) · BAIT-CRUST - Crustaceans (general) · BAIT-BTR - Butterfish · BAIT-HBK - Halfbeaks (Ballyhoo)</em></p>
+</body>
+</html>

@@ -1,0 +1,22 @@
+id,code,name,slug,level,state,status,sort
+ME - Maine,ME,Maine,maine,state,ME,Future Build,10
+NH - New Hampshire,NH,New Hampshire,new-hampshire,state,NH,Future Build,20
+MA - Massachusetts,MA,Massachusetts,massachusetts,state,MA,In system now,30
+RI - Rhode Island,RI,Rhode Island,rhode-island,state,RI,In system now,40
+CT - Connecticut,CT,Connecticut,connecticut,state,CT,Future Build,50
+NY - New York,NY,New York,new-york,state,NY,In system now,60
+NJ - New Jersey,NJ,New Jersey,new-jersey,state,NJ,Future Build,70
+DE - Delaware,DE,Delaware,delaware,state,DE,Future Build,80
+MD - Maryland,MD,Maryland,maryland,state,MD,Future Build,90
+VA - Virginia,VA,Virginia,virginia,state,VA,Future Build,100
+NC - North Carolina,NC,North Carolina,north-carolina,state,NC,Future Build,110
+SC - South Carolina,SC,South Carolina,south-carolina,state,SC,Future Build,120
+GA - Georgia,GA,Georgia,georgia,state,GA,Future Build,130
+FL - Florida,FL,Florida,florida,state,FL,Future Build,140
+AL - Alabama,AL,Alabama,alabama,state,AL,Future Build,150
+MS - Mississippi,MS,Mississippi,mississippi,state,MS,Future Build,160
+LA - Louisiana,LA,Louisiana,louisiana,state,LA,Future Build,170
+TX - Texas,TX,Texas,texas,state,TX,Future Build,180
+CA - California,CA,California,california,state,CA,Future Build,190
+OR - Oregon,OR,Oregon,oregon,state,OR,Future Build,200
+WA - Washington,WA,Washington,washington,state,WA,Future Build,210

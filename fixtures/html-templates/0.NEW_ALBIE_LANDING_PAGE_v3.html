@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Albie Landing Page</title>
+<meta name="sc-id" content="BA-00 - Albie Landing Page">
+<meta name="sc-version" content="v3">
+<meta name="sc-source" content="0.NEW_ALBIE_LANDING_PAGE.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body>
+<figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/ALB.SP.Vs.Bonito.vs.Albies.jpg" alt="Illustration: Bonito vs Albies: Same Water, Different Rhythms. Species stack plate, X vs Y comparison. Down-lane speed, pressure tolerance, surface personality, when they disappear, approach adjustment; mixed schools default to albie sensitivity."></figure>
+<p>Hey folks, Capt. Mike here. Welcome to my albie guide. I've been chasing bonito and false albacore on Cape Cod and the Islands for a long time, and I can tell you this: there is nothing quite like a full-on albie blitz. Screaming reels, blown-up bait, fish moving so fast you're still processing what happened after they're gone. It's addictive, and once you get a taste of it, you'll be reorganizing your entire fall around the tide charts. But here's the thing: most people are working way too hard for these fish. Running to every bird, burning fuel, getting there a minute late, and then watching the bite evaporate. I built the Salty Cape System because I wanted a smarter way to fish. A repeatable framework that puts you in the right place, at the right time, with the right approach, so when the bite turns on, you're already there. Less running. More fishing. Let's get into it.</p>
+<p>The system is organized in layers. Move through them in order:</p>
+<p><strong>Season → Region → Spot → Conditions → Observation → Structure &amp; Approach → Gear → Stewardship</strong></p>
+<h2 id="s1">Start Here</h2>
+<p><em>Work the system and the lure picks itself.</em></p><figure data-kind="action"><img src="https://ik.imagekit.io/hogylures/albie.Casting.x.ib.x.x.x.x.albiesbone-092_nShu2h-qh.jpg" alt="False Albacore, casting, boat"></figure>
+<p><strong>Albie &amp; Bonito Lure Selection Guide | Cape Cod &amp; The Islands</strong></p>
+<h2 id="s2">Part 1: Historical Analysis | Seasons | Regions | Spots</h2>
+<p><em>Season is the foundation of everything I do. Before I look at a map or pick a spot, I need to know where we are in the arc: what bait is present, which zones are historically active, and what the fish are doing right now versus what they'll be doing next week. In this section, we walk you through the full season at two scales: the big-picture overview and the month-by-month calendar that tells you exactly what to expect when.</em></p>
+<h3 id="s2-1">Seasons</h3>
+<p><strong>Bonito &amp; Albies | Guide | Cape Cod</strong></p>
+<p><strong>Bonito &amp; Albies | By Month | Cape Cod</strong></p>
+<h3 id="s2-2">Regions | Seven Zones, Three Docs Each</h3>
+<p><em>I've broken the fishery into seven regions from Buzzards Bay out to Newport, and for each one, I give you three documents that work together. Think of it as going from big picture down to the exact spot you're standing on.</em></p>
+<h4 id="s2-2-1">A. Regional Breakdowns</h4>
+<p>The tactical manual for each zone. Covers the flow personality of the body of water, inside vs. outside fishing logic, dominant structure types, wind and tide drivers, and the recommended recon sequence.</p>
+<ul><li>R1 | Buzzards Bay (Cape-Side)</li>
+<li>R2 | Marion to Newport</li>
+<li>R3 | Falmouth to Hyannis</li>
+<li>R4 | Vineyard Sound</li>
+<li>R5 | Martha's Vineyard</li>
+<li>R6 | Monomoy</li>
+<li>R7 | Nantucket</li></ul>
+<h4 id="s2-2-2">B. Suggested Recon Loops</h4>
+<p>Tide-sequenced circuit guides for each region. Two loops per region, outgoing start and incoming start, with sequenced stops, nautical distances, wind impact tables, and running conditions. Build a full-day plan around tide direction and launch location.</p>
+<ul><li>R1–R7 | Loop Guides for all seven regions</li></ul>
+<h4 id="s2-2-3">C. Spot Deep Dives</h4>
+<p>Full profiles for every named spot in each region: structure type, sub-zones, depth, behavioral patterns, tidal dynamics, seasonal timing, drift strategy, wind notes, and boater brief.</p>
+<ul><li>R1 | Spots 11–13</li>
+<li>R2 | Spots 21–25</li>
+<li>R3 | Spots 31–37</li>
+<li>R4 | Spots 41–45</li>
+<li>R5 | Spots 51–56</li>
+<li>R6 | Spots 61–66</li>
+<li>R7 | Spots 71–77</li></ul>
+<h2 id="s3">Part 2: Conditions | E&amp;O Factors | Planning</h2>
+<p><strong><em>Here's what I've learned:</em></strong> <em>conditions are not background noise; they are the system. Wind direction, tide phase, water clarity, and what you see when you arrive will tell you more than any report. In this section, I walk you through how to read those forces before you launch, how to build a plan from a recent report, and what to look for in the first ten minutes on the water before you ever pick up a rod.</em></p>
+<p><strong>Bonito &amp; Albies | Environmental &amp; Observational Factors</strong></p>
+<p><strong>Bonito &amp; Albies | Planning the Day</strong></p>
+<h2 id="s4">Part 3: On Scene | Reading the Water | Troubleshooting</h2>
+<p><em>You made a plan. You launched. You arrived. Now shut the engine down early and spend ten minutes reading the water. When the plan is not producing, you enter by symptom.</em></p>
+<p><strong>Bonito &amp; Albies | Ten Minutes On Scene</strong></p>
+<p><strong>The Ultimate Guide to Troubleshooting Albies: 30 On-Water Fixes for False Albacore and Bonito on Cape Cod</strong></p>
+<h2 id="s5">Part 4: Structure &amp; Approach | Bonito &amp; Albies</h2>
+<p><em>Knowing where to go is only half the equation, and most people figure that part out eventually. What separates consistent producers is how they approach it: boat angle, drift lane, throttle discipline, how far you stay off the feed. I've watched more bites get blown up by boat pressure than by the wrong lure. In this section, I break down the approaches that work for every structure type albies use, and why albie fishing demands a completely different mindset than striper fishing.</em></p><figure data-kind="action"><img src="https://ik.imagekit.io/hogylures/albie.Casting.x.ib.x.x.x.x.albiesbone-074_vS9tds3Gg.jpg" alt="Atlantic Bonito, casting, boat"></figure>
+<p><strong>The Salty Cape System | Structure &amp; Approach | Bonito &amp; Albies</strong></p>
+<h2 id="s6">Part 5: Gear &amp; Technique | Lures | Rods | Rigging</h2>
+<p><strong><em>Gear supports the system:</em></strong> <em>it doesn't lead it. I'll say that again because the tackle industry spends a lot of money trying to convince you otherwise. The right lure in the wrong position does nothing. In this section, I show you exactly what's in my mesh crate and why, how I set up four rods for a full albie season, and the rod philosophy I've landed on after years of simplifying. Fewer tools, more confidence.</em></p>
+<p><strong>Capt. Mike's Mesh Crate | The Albie Dimension</strong></p>
+<p><strong>The Best Rods for False Albacore and Bonito</strong></p>
+<h2 id="s7">Ethics &amp; Stewardship</h2>
+<p><em>This part matters to me personally. Albies are a catch-and-release fishery, and these fish are not built for prolonged fights or time out of the water. How you handle them, and how you conduct yourself when the fleet packs in, determines whether this fishery stays good for the next generation of anglers. Here I cover the etiquette that keeps it enjoyable for everyone on the water, and the handling practices that give every fish the best chance of a clean release.</em></p>
+<p><strong>Albie Etiquette | Close-Quarters Conduct for Fast Fish</strong></p>
+<p><strong>The Conservation Objective | Albies</strong></p>
+<p><em>Read the species stack to understand the system. Read the regional stack to execute on the water. · Salty Cape System · SaltyCape.com</em></p>
+</body>
+</html>

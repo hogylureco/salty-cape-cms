@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>East End Jetty, Cape Side (Shore Edition)</title>
+<meta name="sc-id" content="CC.EE.fs - East End Jetty, Cape Side (Shore Edition)">
+<meta name="sc-version" content="v14">
+<meta name="sc-source" content="CC_EE_fs_East_End_Jetty_Cape_Side_SHORE_v12.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body><figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/striper.Casting.x.ib.x.x.x.x.striper-241_HZVIDUgD7.jpg" alt="A shore angler crouched on jetty rocks with a striped bass"></figure>
+<h2 id="notes">Capt. Mike's Notes</h2>
+<h3 id="notes-1">Shore: East End Jetty (Cape Side)</h3>
+<p>Where the Ditch meets the Bay: the whole jetty holds potential, but the tip is the prize, with the rip of converging tides making the east end’s ambush point. Heavy gear country.</p>
+<h3 id="notes-2">Meta Block</h3>
+<table>
+<tbody>
+<tr><td><strong>Spot ID / Region</strong></td><td>CC.EE.fs - East End Jetty, Cape Side │ CC - Cape Cod Canal │ Sandwich │ Primary</td></tr>
+<tr><td><strong>Lat / Long</strong></td><td>41.7755, -70.4944 (Source MD)</td></tr>
+<tr><td><strong>Map Links</strong></td><td><a href="https://www.google.com/maps?q=41.7755,-70.4944">Map pin: 41.7755, -70.4944</a> <a href="https://saltycape.com/east-end-jetty-cape-side-shore-edition">Salty Cape spot page</a></td></tr>
+<tr><td><strong>Location</strong></td><td>Near the Cape Cod Canal Visitor Center off Gallo Road; park near the Sandwich Boat Basin and follow the path eastward along the jetty.</td></tr>
+<tr><td><strong>Structure Types</strong></td><td>SS800 - Jetty (the walk and the tip) · SS1100 - Cape Cod Canal (the mouth it guards)</td></tr>
+<tr><td><strong>Angler Faces</strong></td><td>Northeast, into Cape Cod Bay</td></tr>
+<tr><td><strong>Target Species</strong></td><td>Striped Bass · Bluefish · False Albacore · Scup on the rocks in summer</td></tr>
+<tr><td><strong>Tide / Current</strong></td><td>8447180 - Sandwich (tide proxy); COD0901 - Cape Cod Canal east end governs. Westward currents draw fish into the Canal mouth.</td></tr>
+<tr><td><strong>Parking</strong></td><td>Free at the Canal Visitor Center lot. Full treatment in Part 4.</td></tr>
+<tr><td><strong>Hazards</strong></td><td>The tip rip; steep rocky terrain; exposure in a hard N or E blow. Full detail in Safety.</td></tr>
+<tr><td><strong>Seasons</strong></td><td>Six micro seasons, the widest Canal calendar. Table in Part 1.</td></tr>
+<tr><td><strong>Approaches</strong></td><td>2 shore approaches</td></tr>
+</tbody></table><iframe src="https://maps.google.com/maps?q=41.7755,-70.4944&amp;t=k&amp;z=17&amp;output=embed" title="Satellite view: East End Jetty, Cape Side (Shore Edition)"></iframe>
+<h3 id="notes-3">Go / No-Go</h3>
+<table>
+<thead><tr><th>Gate</th><th>Go</th><th>No-Go / Skip</th></tr></thead>
+<tbody>
+<tr><td>Current</td><td>The tidal changes: converging tides build the tip rip, and westward currents draw fish into the Canal mouth.</td><td>Dead slack.</td></tr>
+<tr><td>Season</td><td>Fall is the marquee, at first light and peak flows; the S5 windows and spring herring behind it.</td><td>Deep winter.</td></tr>
+<tr><td>Light</td><td>First light; the fall dawn above all.</td><td>Bright midday.</td></tr>
+<tr><td>Weather</td><td>Settled days for the tip; the walk is exposed.</td><td>A hard northerly or east blow: stay off the outer rocks.</td></tr>
+<tr><td>Footing</td><td>Sturdy footwear and a deliberate pace; it is a real rock walk.</td><td>Wet rock in wind without studs.</td></tr>
+</tbody></table>
+<h3 id="notes-4">Lay of the Land</h3>
+<p>The East End Jetty guards the Cape-side corner where the Canal meets Cape Cod Bay, reached from the Canal Visitor Center off Gallo Road: park near the Sandwich Boat Basin and follow the path eastward along the jetty. Although the entire jetty holds potential, the prime fishing location is at its tip, where the convergence of tides creates the rip that makes the east end an ambush point for everything predatory.</p>
+<p><strong>The geometry does the recruiting:</strong> westward currents draw fish off the Bay and into the Canal mouth, pogy schools pass the rocks, and in fall the migration itself funnels past the tip at first light. This is heavy-gear country by terrain and by inhabitants: steep rock underfoot and powerful fish in fast water, with the S13 scup program on the inside rocks as the gentle exception.</p>
+<h3 id="notes-5">Nearby Spots</h3>
+<table>
+<thead><tr><th>Spot</th><th>Lat / Long</th><th>Distance</th><th>Profile</th></tr></thead>
+<tbody>
+<tr><td>Scusset Beach (Mainland Side)</td><td>41.7776, -70.4961 (audited FS)</td><td>across the mouth</td><td>The opposite jetty, Pip’s Rip, and the pier.</td></tr>
+<tr><td>Portagee Hole (Cape Side)</td><td>41.7750, -70.5484 (audited FS)</td><td>2.8 mi west</td><td>The deep hole and the mackerel chases.</td></tr>
+<tr><td>The Jungle (Cape Side)</td><td>41.7543, -70.5752 (audited FS)</td><td>4.4 mi west</td><td>Poles 255–265.</td></tr>
+</tbody></table>
+<h2 id="p1">Salty System Part 1: The Pattern Layer™, Historical Analysis</h2>
+<h3 id="p1-1">Micro Seasons</h3>
+<table>
+<thead><tr><th>Code</th><th>Window</th><th>Peak</th><th>Method</th><th>Primary Species</th></tr></thead>
+<tbody>
+<tr><td>763 - Herring Run Bass (S3 - Herring Run Bass)</td><td>Apr 1 – May 15</td><td>Late Apr – early May</td><td>Casting (big profiles)</td><td>Striped Bass</td></tr>
+<tr><td>765 - Canal Breaking-Tide Big Bass (S5 - Canal Breaking-Tide Big Bass)</td><td>May 15 – Jul 15</td><td>June moons</td><td>Casting + jigging</td><td>Striped Bass (trophy)</td></tr>
+<tr><td>739 - Hardtails (S9 - Shore Hardtails - Bonito &amp; Albies)</td><td>Aug 15 – Oct 10</td><td>September</td><td>Casting (epoxy, metal)</td><td>False Albacore</td></tr>
+<tr><td>760 - Fall Open Water Bass and Blues (S10 - Fall Run Surf)</td><td>Sep 15 – Nov 15</td><td>Oct</td><td>Casting + jigging</td><td>Striped Bass + Bluefish</td></tr>
+<tr><td>762 - Jetty and Canal Tautog (S12 - Jetty &amp; Canal Tautog)</td><td>Apr – May, Oct – Nov</td><td>May, late Oct</td><td>Bait (crabs)</td><td>Tautog</td></tr>
+<tr><td>733 - Summer Scup &amp; Sea Bass (S13 - Summer Pier &amp; Jetty Scup)</td><td>Jun 1 – Sep 30</td><td>Jul – Aug</td><td>Jigging (GBJ.P - Biki Jig 1oz, JBK.P - Jig Biki Teaser)</td><td>Scup</td></tr>
+</tbody></table>
+<h3 id="p1-2">Spot Notes by Micro Season</h3>
+<ul><li><strong>760 - Fall Open Water Bass and Blues (S10 - Fall Run Surf).</strong> The marquee, per the row: fall at first light and peak flows, when the migration funnels past the tip and the westward current pulls it into the mouth. The best weeks of the east end’s year.</li>
+<li><strong>739 - Hardtails (S9 - Shore Hardtails - Bonito &amp; Albies).</strong> Albies round the east end in September; the tip gives the reach and the rip gives the reason.</li>
+<li><strong>762 - Jetty and Canal Tautog / 733 - Summer Scup &amp; Sea Bass (S12 / S13) - The rock programs.</strong> Tautog on crabs in the spring and late-fall windows; scup on the inside rocks all summer: the jetty’s quieter trades.</li></ul>
+<h3 id="p1-3">The Bait</h3>
+<table>
+<thead><tr><th>Bait</th><th>When</th><th>Match</th></tr></thead>
+<tbody>
+<tr><td>Pogies</td><td>Schools passing the rocks</td><td>Big paddletails: the SHA501 - Pogy School Shore Intercept intercept.</td></tr>
+<tr><td>Mackerel / herring</td><td>Spring and the Bay pulses</td><td>Big profiles, green-and-silver.</td></tr>
+<tr><td>Sand eels / silversides</td><td>Season-long at the mouth</td><td>Slim profiles, epoxies, jigs.</td></tr>
+<tr><td>Squid</td><td>Pulses</td><td>Amber after dark.</td></tr>
+</tbody></table>
+<h2 id="p2">Salty System Part 2: The Conditions Layer™, Environmental Factors</h2>
+<h3 id="p2-1">Current and Tide (the Canal order)</h3>
+<table>
+<tbody>
+<tr><td><strong>Current Station</strong></td><td>COD0901 - Cape Cod Canal, east end: governing. The third of the Canal’s reach stations; plan the tip by this one.</td></tr>
+<tr><td><strong>Tide Station</strong></td><td>8447180 - Sandwich (proxy), water height only.</td></tr>
+<tr><td><strong>The geometry</strong></td><td>Converging tides at the mouth build the tip rip; westward (into-Canal) currents recruit fish off the Bay and deliver them past the rocks.</td></tr>
+<tr><td><strong>The rule</strong></td><td>Ideal fishing around the tidal changes; the west-running build is the recruiting current.</td></tr>
+<tr><td><strong>Best time</strong></td><td>Fall, first light, peak flows.</td></tr>
+</tbody></table>
+<h3 id="p2-2">The Wind Rose</h3>
+<p>The one Canal spot where wind is consequence, not just comfort: the tip is exposed to the Bay.</p>
+<table>
+<thead><tr><th>Wind</th><th>Relation</th><th>Bite</th><th>Comfort</th><th>Read</th></tr></thead>
+<tbody>
+<tr><td>N</td><td>Onshore, exposed</td><td>3</td><td>1</td><td>Stay off the outer rocks in a hard blow.</td></tr>
+<tr><td>NE</td><td>Onshore, exposed</td><td>4</td><td>1</td><td>The bite wind and the danger wind in one; small doses only.</td></tr>
+<tr><td>E</td><td>Onshore quarter</td><td>3</td><td>2</td><td>Swell on the tip; caution.</td></tr>
+<tr><td>SE – S</td><td>Cross / behind</td><td>3</td><td>4</td><td>Comfortable; the rip reads clean.</td></tr>
+<tr><td>SW – W</td><td>Behind, off the land</td><td>3</td><td>5</td><td>The settled days; the tip at its best.</td></tr>
+<tr><td>NW</td><td>Cross quarter</td><td>3</td><td>3</td><td>Workable with care.</td></tr>
+</tbody></table>
+<h3 id="p2-3">Time of Day</h3>
+<p>Fall first light with a peak flow is the appointment: check COD0901 for the west-running build nearest dawn, make the Visitor Center lot in the dark, and walk the rocks with a light so the tip is yours when the funnel opens. Summer runs the gentler clock: scup mornings on the inside rocks, tautog in the shoulder windows, and the tip saved for the days the Bay lies down.</p>
+<h3 id="p2-4">Current Strategy (in place of the beach tide table)</h3>
+<table>
+<thead><tr><th>Stage</th><th>Rating</th><th>What the water does</th><th>What the fish do</th><th>Your move</th></tr></thead>
+<tbody>
+<tr><td>Slack</td><td>1 / Reset</td><td>The rip lies down; the mouth pauses.</td><td>Scattered off the tip.</td><td>Walk out, rig, take the tip stand.</td></tr>
+<tr><td>The turn (to west-running)</td><td>5 / Prime</td><td>The into-Canal current builds; the tip rip stands up.</td><td>The Bay’s fish recruit into the mouth; the ambush line forms.</td><td>The money window. Swing the rip seam from the tip; big profiles first.</td></tr>
+<tr><td>Building west flow</td><td>4 / Go</td><td>The funnel runs; bait pours past the rocks.</td><td>Staged on the rip line and the jetty seams.</td><td>SHA1000 - Canal Swing; SHA501 - Pogy School Shore Intercept when a pogy school shows.</td></tr>
+<tr><td>Peak flow</td><td>3 / Go</td><td>Hard water off the tip.</td><td>Deep on the seam.</td><td>Jigs counted down; hold the zone.</td></tr>
+<tr><td>East-running (out)</td><td>3 / Go</td><td>The Canal empties past the rocks into the Bay.</td><td>Fish drop back through the mouth.</td><td>Work the outside corner and the Bay-side seam.</td></tr>
+</tbody></table>
+<h2 id="p3">Salty System Part 3: The B.A.S.E. Layer™, Observational Factors</h2>
+<p>The master signal is the tip rip standing up on the west-running build, with bait showering through it.</p>
+<table>
+<thead><tr><th>Signal</th><th>What you are looking for</th><th>What it means</th></tr></thead>
+<tbody>
+<tr><td>B: Birds</td><td>A working pile off the mouth; terns riding the rip line.</td><td>The funnel is carrying; the fall show may be on.</td></tr>
+<tr><td>A: Activity</td><td>Blowups in the rip; a pogy school dimpling toward the rocks.</td><td>The ambush line is manned; intercept, don’t chase.</td></tr>
+<tr><td>S: Structure</td><td>The tip and its rip, the jetty seams down the walk, the mouth’s corners.</td><td>The tip is the prize; the walk is a picket line of second chances.</td></tr>
+<tr><td>E: Echo</td><td>N/A</td><td>COD0901 is the east end’s sounder.</td></tr>
+</tbody></table>
+<h2 id="p4">Salty System Part 4: The Structure Layer™, Structure &amp; Approach</h2>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/SS1100.A.Cast.SHA1000.Canal.Swing.jpg" alt="Diagram of Canal Swing (SHA1000) on Cape Cod Canal"><figcaption>SHA1000 - Canal Swing</figcaption></figure><figure><img src="https://ik.imagekit.io/hogylures/Rods/Rod.System.Fight.Off.The.Hip.png" alt="Fighting a fish off the hip"></figure>
+<figure><img src="https://ik.imagekit.io/hogylures/SS200.A.Cast.SHA501.Pogy.School.Shore.Intercept.v2.jpg" alt="Diagram of Pogy School Shore Intercept (SHA501) on Open Beach"><figcaption>SHA501 - Pogy School Shore Intercept</figcaption></figure>
+<h3 id="p4-1">Parking &amp; Getting In</h3>
+<table>
+<tbody>
+<tr><td><strong>Parking</strong></td><td>Free at the Cape Cod Canal Visitor Center lot off Gallo Road; park near the Sandwich Boat Basin.</td></tr>
+<tr><td><strong>Access</strong></td><td>Follow the path eastward along the jetty; a real rock walk requiring sturdy footwear, with the prime water at the far end.</td></tr>
+<tr><td><strong>Kayak</strong></td><td>No.</td></tr>
+</tbody></table>
+<h3 id="p4-2">Structure 1: The tip and its rip (SS800 - Jetty + SS1100 - Cape Cod Canal)</h3>
+<table>
+<tbody>
+<tr><td><strong>Why it’s good</strong></td><td>Converging tides at the mouth create the rip, and westward currents deliver the Bay’s fish into it: the east end’s ambush point, and the reason the walk exists.</td></tr>
+<tr><td><strong>Where to stand</strong></td><td>The tip, with the rip seam in reach and an escape line planned.</td></tr>
+<tr><td><strong>How to fish it</strong></td><td>SHA1000 - Canal Swing through the rip; heavy gear per the terrain and the fish; jigs when the flow buries the surface game.</td></tr>
+<tr><td><strong>When</strong></td><td>The tidal changes; fall first light at peak flow.</td></tr>
+<tr><td><strong>Tell</strong></td><td>The rip line standing; bait showering through it.</td></tr>
+</tbody></table>
+<h3 id="p4-3">Structure 2: The jetty walk (SS800 - Jetty)</h3>
+<table>
+<tbody>
+<tr><td><strong>Why it’s good</strong></td><td>The entire jetty holds potential: seams, pockets, and the inside rocks carrying the scup and tautog trades.</td></tr>
+<tr><td><strong>Where to stand</strong></td><td>Work the seams on the walk out; the inside rocks for the bait programs.</td></tr>
+<tr><td><strong>How to fish it</strong></td><td>SHA501 - Pogy School Shore Intercept when schools pass; crabs and worm rigs for the S12/S13 windows.</td></tr>
+<tr><td><strong>When</strong></td><td>All season by program.</td></tr>
+<tr><td><strong>Tell</strong></td><td>A school dimpling along the rocks; scup taps on the drop.</td></tr>
+</tbody></table>
+<h2 id="p5">Salty System Part 5: The Gear Layer™, Gear &amp; Technique</h2>
+<h3 id="p5-1">The East End Crate</h3>
+<p><strong>Heavy gear country, per the row:</strong> sturdy rods capable of controlling powerful fish in fast water off steep rock. Canal jigs, big paddletails, a pencil for the breaks, the epoxy for September, and the bait kit for the rock trades. Sturdy footwear is the first item, not the last.</p>
+<ul><li><strong>The Tip Rip Swing.</strong> The signature: the rip seam swung from the tip on the west-running build, heavy enough to steer what eats.</li>
+<li><strong>Fall Funnel Dawn.</strong> The appointment: first light, peak flow, the migration pouring past the rocks into the mouth.</li>
+<li><strong>Pogy Intercept.</strong> When a school passes the jetty, the big paddletail cast beyond and brought through it: SHA501 - Pogy School Shore Intercept by the book.</li>
+<li><strong>The Rock Trades.</strong> Scup and tautog on the inside rocks: the family end of a heavy-gear spot.</li></ul>
+<h3 id="p5-2">Capt. Mike’s Seasonal Top 3: East End Jetty (Shore)</h3>
+<h3 id="p5-3">Spring</h3>
+<p><strong>1. PT - Hogy Protail Paddle (6.5", 4oz, Bone).</strong> I use the four-ounce Protail to cross the tip seam and then finish the cast parallel to the jetty face, where herring and mackerel can be pinned against the wall. I move to five ounces only when the west-running current prevents a clean touch-and-lift.</p>
+<p><strong>2. CGCHUG - Hogy Charter Grade Chug Popper (6", 1 7/8oz, T-White).</strong> The breaking tide at first light is the East End surface window, and the big Chug has the presence to call fish from the mouth. I pop hard, pause at the fast-to-slow edge and stop once the current takes away the hang time.</p>
+<p><strong>3. CGPN - Hogy Charter Grade Perfect Needle (7", 3oz, Black).</strong> At night or during the brief quiet turn, I cast parallel to the face and let the Needle swim just below the surface along the wall. I use a minimal R1603 - Needle retrieve; when the lure begins to roll or wash away from the structure, the Protail comes back.</p>
+<h3 id="p5-4">Summer</h3>
+<p><strong>1. PT - Hogy Protail Paddle (6.5", 3oz, Olive).</strong> I use three ounces during the first current build along the tip and face, then move to four when bluefish or stronger flow push the presentation deeper. R600 - Swimbait keeps the paddle swimming cleanly; I add weight before changing profile.</p>
+<p><strong>2. CGDW - Hogy Charter Grade Dog Walker (8.25", 3.5oz, Glow).</strong> The large walker is my brief-slack and first-light plug when fish are high at the tip but the water is too calm for a chugger. I walk it across the seam and pause beside the face; once the current becomes dominant, the softbait takes over.</p>
+<p><strong>3. HM - Hogy Heavy Minnow (2oz, Silverside).</strong> When bonito, albies or small-bait bluefish cross the outer tip or north-beach lane, I use the Heavy Minnow for speed and accuracy. I fish it in the softer travel lane, not the heart of the Canal current; if it cannot hold, I return to the heavy Protail.</p>
+<h3 id="p5-5">Late Summer / Fall</h3>
+<p><strong>1. PT - Hogy Protail Paddle (6.5", 4oz, Bone).</strong> Fall fish use the jetty face as a migration wall, and the four-ounce paddle lets me fish that edge through the moving tide. I keep the cast close enough to cross structure, then move to five ounces only when the lure rides above the fish.</p>
+<p><strong>2. CGCHUG - Hogy Charter Grade Chug Popper (6", 1 7/8oz, Olive).</strong> When peanuts, pogies or juvenile herring erupt at the tip during the breaking tide, this is my first surface plug. I use hard R200 - Slow and Low / Chug calls and long pauses; if the feed slides north or drops below the skin, I switch to the Eraser or Protail instead of chasing splashes.</p>
+<p><strong>3. CGSPL - Hogy Charter Grade Surface Eraser (6", 2.5oz, Bone).</strong> I use the larger Eraser on the north-beach travel lane or for fall fish crossing outside the tip, where distance and a slim profile matter. R230 - Surface Eraser Cadence lets me skip or subsurface-wag it through the bait; deep marks send me back to the paddle.</p>
+<h2 id="safety">Safety</h2>
+<p><em>Parking and access are in Part 4. This bar is hazards only.</em></p>
+<table>
+<tbody>
+<tr><td><strong>The tip rip</strong></td><td>Strong current and turbulence where the tides converge; fast water immediately off steep rock. Respect the seam.</td></tr>
+<tr><td><strong>The terrain</strong></td><td>Steep, rocky jetty requiring sturdy footwear and heavy gear to control fish; both hands free on the walk.</td></tr>
+<tr><td><strong>Exposure</strong></td><td>Caution traversing the rocks in a hard northerly or east blow; the outer jetty takes the Bay’s weather first.</td></tr>
+</tbody></table>
+</body>
+</html>

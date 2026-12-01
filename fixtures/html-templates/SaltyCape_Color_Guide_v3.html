@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Color Guide</title>
+<meta name="sc-id" content="BF-CG - Color Guide">
+<meta name="sc-version" content="v3">
+<meta name="sc-source" content="SaltyCape_Color_Guide_v1.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body>
+<figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/bait.x.x.x.x.x.x.x.matchtheha-044_lnKfGDb13.jpeg" alt="A sand eel beside a Hogy Epoxy Jig"></figure>
+<p><em>Capt. Mike Hogan • Salty Cape System • Color Guide</em></p>
+<p><strong><em>Match, attract, and the off colors:</em></strong> <em>choosing imitator colors.</em></p>
+<p>Color does two jobs, and they are not the same. The first is to match the bait, to put a tone in the water that looks like what the fish are already eating. The second is to attract, to add a flash, a hot spot, or a loud off-color that gets a fish to notice and react when matching alone is not enough; attract runs from a subtle accent on a natural body all the way to a wild color that imitates nothing and just provokes a strike. The best anglers know which job they are asking color to do, and when to ask for both.</p>
+<p>Shape and size do most of the work; the profile is what sells the bait. But color is how you fine-tune the match and how you trigger a reaction. This is the system for choosing it: the natural tones that match real bait, the attractors that draw a strike, and how water, light, and the bait of the day tell you which way to lean.</p>
+<table>
+<thead><tr><th><strong>TRIVIA</strong> <em>Water filters color with depth and distance. Red and orange wash out first, then yellow and green, until down deep or far off everything reads as blue-gray. It is why deep, dim, or off-color water rewards contrast, glow, and a strong silhouette over a true natural color, and why a dark lure can out-fish a realistic one where the light is gone.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<h2 id="s1">Match the bait | the natural palette</h2>
+<p>Most of the time you are matching real baitfish, and real baitfish are not bright. The core natural palette is short, and it covers the majority of days:</p><figure data-kind="action"><img src="https://ik.imagekit.io/hogylures/albie.Casting.x.ib.x.x.x.x.albiesbone-092_nShu2h-qh.jpg" alt="False Albacore, casting, boat"></figure>
+<ul><li><strong>Silver:</strong> The universal baitfish side. Almost every bait, sand eel, herring, pogy, butterfish, mackerel, halfbeak, flashes silver. When in doubt, silver matches.</li>
+<li><strong>Olive and Amber:</strong> The back-tone of sand eels and the green-brown of cold water and bottom bait. Olive is the match for sand eels and the most-used natural in the box; amber is its warmer, low-key partner.</li>
+<li><strong>Bone:</strong> The low-light, deep-water, and overcast tone, and the white, ghost, translucent and glow finishes all fall under it. It throws a clean silhouette in dim or stained water and is deadly on butterfish and after dark.</li></ul>
+<p>On top of those, a few baits carry a signature tone worth matching when you know what the fish are on:</p>
+<ul><li><strong>Green:</strong> Mackerel wear a green-blue tiger back. A green-backed profile sells a mack to bluefin and bass.</li>
+<li><strong>Halfbeak chrome:</strong> Halfbeaks and the warm-water surface baits carry a violet-blue sheen on a chrome body. Silver sells a skipping halfbeak.</li>
+<li><strong>Bunker back:</strong> Adult pogies and bunker show a dark, oily, purple-blue back over a silver side. Olive and Bone are the Hogy bunker colors; a big profile in either reads as a bunker.</li></ul>
+<h2 id="s2">Attractors | Pink, Albie Crack, and glow</h2>
+<p>Attractors are not about matching. They are about getting noticed and triggering a reaction, and they run a spectrum: from a subtle hot spot on a natural body, to a high-visibility color in tough water, to a loud off-color that imitates nothing and provokes a pure reaction strike. They earn their place when the fish need help finding the lure, when a hot spot tips a follower, or when a fired-up fish will smash something wild. Four to know:</p>
+<ul><li><strong>Pink:</strong> The great attractor. Pink is not a natural baitfish color, but it is a proven trigger, especially on tuna and albies, and a producer in low light and stained water. Albie Crack, the pink-and-chartreuse pattern, is the same idea taken all the way.</li>
+<li><strong>Albie Crack:</strong> The off-color-water and low-light cutter. Its chartreuse stays visible where natural tones disappear, so Albie Crack gets a lure seen in churned-up or tea-stained water. Some days it is my mackerel color too: the chartreuse reads like the green back.</li>
+<li><strong>Glow and HDUV:</strong> For low light, depth, and night. Glow puts a target in front of a fish that cannot see a natural color, and a charged glow lure is a real weapon down deep and after dark. Glow is a finish on Bone. HDUV is the UV pigment blended into Hogy soft plastics, the Protail, Slowtail, Harness tails and bird bar squids, for low-light visibility in every color.</li>
+<li><strong>Black and the off colors:</strong> The wild end. Black and the loud off-colors imitate nothing in the water; they trigger a reaction strike out of aggression, territoriality, or competition rather than hunger. When the fish are fired up, blitzing, or racing each other to eat, or when they are active but ignoring both the match and the subtle attractors, a loud off-color turns a looker into a biter. It is a reaction bite, not a feeding bite, so fish it when the fish have an attitude.</li></ul>
+<table>
+<thead><tr><th><strong>CAPT. MIKE</strong> <em>Attractors are not a match, they are a flag. Use them when the fish need help seeing the lure or a hot spot to commit: low light, off-color water, deep water, or a tough, picky bite. A Pink or Albie Crack hot spot on an otherwise natural body is often the difference between a follow and an eat, and when the fish are fired up, a loud off-color that matches nothing will draw a reaction strike a realistic lure never will.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<h2 id="s3">Color by water, light, and depth</h2>
+<p>The conditions tell you how far to lean toward the attractors. Read the water in front of you:</p>
+<ul><li><strong>Clear water, bright sun:</strong> Lean natural. The fish see well, so a realistic Silver, Olive, or Bone match is best, and a bright color can look wrong and turn fish off.</li>
+<li><strong>Stained or churned water:</strong> Lean attractor. Pink, Albie Crack and a glow Bone cut through where a natural tone simply vanishes.</li>
+<li><strong>Low light, dawn, dusk, and night:</strong> Lean to a strong silhouette or glow. A solid dark profile, Black or Bone, stands out against a dim sky, and a glow lure gives the fish a target in the dark.</li>
+<li><strong>Deep water:</strong> Lean glow, dark, and high-contrast. Color washes out with depth, so glow and a bold silhouette get seen where a silver lure has gone gray.</li>
+<li><strong>Aggressive, blitzing, or competitive fish:</strong> Lean loud. When fish are fired up and racing each other to eat, an off-color reaction lure, bright, wild, or black, draws strikes that have nothing to do with matching the bait.</li></ul>
+<p>And remember that the natural color follows the bait, and the bait follows the temperature. Cold water means sand eels and an olive lean; warm water means halfbeaks and pogies and a Silver lean. The season and the water temperature tell you the likely bait, which tells you the natural color to start from.</p>
+<h2 id="s4">When you don't know the bait | run both</h2>
+<p>Some days you cannot tell what the fish are eating; the bait is mixed, scattered, or out of sight. That is when you run both jobs at once. Start with a natural-match color in the most likely bait tone, and keep an attractor, Pink, Albie Crack, or a glow Bone, rigged and ready to switch in or to fish alongside. If the natural match draws follows but no eats, a hot spot often closes them; if nothing even looks at the natural, the attractor gets you noticed. A natural body with an attractor accent covers both jobs when you are guessing, and lets the fish tell you which one they wanted.</p>
+<table>
+<thead><tr><th><strong>CAPT. MIKE</strong> <em>When you do not know the bait, do not guess and marry one color. Tie on a natural you trust and keep an attractor ready, then let the fish decide. Follows but no eats, add a hot spot. Nothing looking, go bright and get noticed. The color answer is in the water, and the fish will give it to you if you offer both.</em></th></tr></thead>
+<tbody>
+</tbody></table>
+<h2 id="s5">Quick reference</h2>
+<p>Start here, then adjust to the water in front of you.</p>
+<table>
+<thead><tr><th><strong>Bait</strong></th><th><strong>Natural color to start</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Sand eel</strong></td><td>Olive, Amber, Silver</td></tr>
+<tr><td><strong>Squid</strong></td><td>Amber, Bone, Pink</td></tr>
+<tr><td><strong>Herring · pogy · bunker</strong></td><td>Olive, Bone, Silver</td></tr>
+<tr><td><strong>Mackerel</strong></td><td>Bone, Silver, Green</td></tr>
+<tr><td><strong>Halfbeak</strong></td><td>Silver, Amber</td></tr>
+<tr><td><strong>Butterfish</strong></td><td>Olive, Bone, Silver</td></tr>
+<tr><td><strong>Silverside · anchovy · peanut bunker</strong></td><td>Silver (silverside), Amber and Shrimp (anchovy), Olive and Bone (peanut)</td></tr>
+</tbody></table>
+<table>
+<thead><tr><th><strong>Condition</strong></th><th><strong>Lean toward</strong></th></tr></thead>
+<tbody>
+<tr><td><strong>Clear + bright sun</strong></td><td>Natural match (Silver, Olive, Bone)</td></tr>
+<tr><td><strong>Stained or churned</strong></td><td>Attractor (Pink, Albie Crack)</td></tr>
+<tr><td><strong>Low light · dawn · dusk · night</strong></td><td>Dark silhouette or glow</td></tr>
+<tr><td><strong>Deep water</strong></td><td>Glow, dark, high-contrast</td></tr>
+<tr><td><strong>Aggressive · fired-up · competitive</strong></td><td>Off colors (loud reaction: Black)</td></tr>
+<tr><td><strong>Bait unknown</strong></td><td>Natural to start, attractor ready</td></tr>
+</tbody></table>
+<p><strong>The Hogy palette:</strong> Natural: Olive · Bone · Silver · Amber · Shrimp · Green · Blue. Attractors: Pink · Albie Crack. Night and off color: Black.</p>
+</body>
+</html>

@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Open Water</title>
+<meta name="sc-id" content="S200 - Open Water">
+<meta name="sc-version" content="v3">
+<meta name="sc-source" content="4_SYSTEM_SaltyCape_InshoreBoat_Part4_Structure_Approach_v1_12.docx">
+<style data-sc="page-css">
+/* Salty Cape page CSS (v1): styles the content-only page itself, for previewing the import file.
+   Element and data-kind selectors only; the page body carries no classes or inline styles. */
+:root{--text-body:#333;--text-header:#535c71;--green:#0a7c5f;--red:#cc4444;--navy:#0e2a3b;--rule:#eceeed;--bg:#f9f9f9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:72rem;padding:2rem 1.25rem 4rem;background:var(--bg);color:var(--text-body);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+@media (min-width:640px){body{padding:2.5rem 2.5rem 4rem}}
+h2,h3,h4{font-family:Inconsolata,ui-monospace,monospace;color:var(--text-header);line-height:1.15;scroll-margin-top:1rem}
+h2{font-size:1.65rem;font-weight:700;margin:2.75rem 0 1rem;padding-top:1.5rem;border-top:2px solid var(--rule)}
+body>h2:first-child,body>figure:first-child+h2,body>iframe:first-child+h2{margin-top:0;border-top:0;padding-top:0}
+h3{font-size:1.2rem;font-weight:700;margin:2.25rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+h2+h3{border-top:0;padding-top:0;margin-top:1.25rem}
+h4{font-size:1.02rem;font-weight:700;margin:1.6rem 0 .5rem;padding-left:.7rem;border-left:3px solid rgb(10 124 95/.55);line-height:1.3}
+p{margin:0 0 1rem;max-width:70ch}
+p[data-kind="code-line"]{font-family:Inconsolata,ui-monospace,monospace;font-weight:600;color:var(--green);background:rgb(10 124 95/.06);display:inline-block;padding:.15rem .55rem;border-radius:3px;max-width:none}
+strong{font-weight:600;color:#222}
+em{font-style:italic}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:0 0 1.1rem;max-width:70ch}
+ul{padding:0}ul>li{list-style:none;position:relative;padding-left:1.15rem;margin:.4rem 0}
+ul>li::before{content:"";position:absolute;left:.1rem;top:.68em;width:6px;height:6px;border-radius:1px;background:var(--green);opacity:.75}
+ol{padding-left:1.4rem}ol>li{margin:.4rem 0;padding-left:.2rem}ol>li::marker{font-family:Inconsolata,ui-monospace,monospace;font-weight:700;color:var(--green)}
+blockquote{margin:0 0 1.25rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid rgb(10 124 95/.35);color:#3a3f4b}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:.25rem 0 1.4rem;background:#fff;border:1px solid var(--rule)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+thead th{font-family:Inconsolata,ui-monospace,monospace;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text-header);background:#f3f6f5;border-bottom:2px solid rgb(10 124 95/.22)}
+tbody tr:nth-child(even) td{background:#fbfcfb}
+td:first-child{font-weight:600;color:#2b2f36}
+/* figures */
+figure{margin:12px 0 22px;max-width:920px;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:Inconsolata,ui-monospace,monospace;font-size:12px;font-weight:600;color:var(--text-header);padding:.55rem .7rem;border-top:1px solid var(--rule);background:#fafbfa;line-height:1.35}
+figure[data-kind="hero-lure"]{display:flex;flex-direction:column;align-items:center;padding-top:28px}
+figure[data-kind="hero-lure"] img{width:auto;max-width:88%;max-height:300px;object-fit:contain;margin:0 auto 18px}
+figure[data-kind="hero-lure"] figcaption{align-self:stretch}
+figure[data-kind="fish"],figure[data-kind="hero"],figure[data-kind="action"]{background:#f3f5f4}
+figure[data-kind="fish"] img,figure[data-kind="hero"] img,figure[data-kind="action"] img{max-height:540px;object-fit:contain}
+figure[data-kind="bait"]{max-width:520px}figure[data-kind="bait"] img{max-height:320px;object-fit:contain}
+figure[data-kind="chart"],figure[data-kind="noaa-chart"]{max-width:560px;border-color:#d6dcdf}
+figure[data-kind="product"]{display:inline-block;width:170px;margin:0 .6rem .8rem 0;vertical-align:top}
+figure[data-kind="product"] img{height:150px;object-fit:contain;padding:10px}
+figure[data-kind="crate"]{max-width:520px}
+/* video and map embeds */
+iframe{display:block;width:100%;max-width:920px;aspect-ratio:16/9;height:auto;border:0;border-radius:6px;margin:12px 0 22px;background:#0f2a33}
+iframe[src*="maps.google.com"]{max-width:720px;aspect-ratio:4/3}
+/* callouts */
+aside{border-left:3px solid var(--green);background:rgb(10 124 95/.06);padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:0 6px 6px 0;max-width:72ch}
+aside p{margin:0}aside p+p{margin-top:.5rem}
+aside[data-kind="safety"]{border-color:var(--red);background:rgb(204 68 68/.06)}
+aside[data-kind="output"]{border-color:#2b6cb0;background:rgb(43 108 176/.06)}
+aside[data-kind="takeaway"]{border-color:#b7791f;background:#fdf8ee}
+aside[data-kind="capt-mike"]{border-color:var(--navy);background:#eef3f6}
+aside[data-kind="capt-mike"] p{font-style:italic}
+aside>figure{max-width:240px;margin:0 0 .6rem;border:0;background:transparent;border-radius:0}aside>figure img{width:auto;max-width:100%;max-height:96px}
+</style>
+</head>
+<body><figure data-kind="hero"><img src="https://ik.imagekit.io/hogylures/Boat/S200.S.Open.Water.Birds.Eye.View.jpg" alt="Illustration: Open Water. Structure diagram, bird&#x27;s-eye view. Labeled: large feeds; perimeter sweep; small cluster feeds; down-current slick; random boils; broken pods."></figure>
+<h2 id="overview">Overview</h2>
+<p>Open water can feel like fishing in a blank canvas with no visible structure, no defined edges, no obvious starting point. But when fish are feeding on bait in open water (big or small) the bait itself becomes the structure.This is a game of tracking signals: bird activity, subtle surface flickers, sonar streaks, tide lines, and even water color. When stripers, blues, albies, and bonito are keyed in on tiny forage, sand eels, anchovies, silversides, or rain bait, everything becomes scaled down: your lures, your approach, your margin for error. A keen understanding of how bait moves in relation to tide, wind, and light is essential, because those movements redraw the strike zone from moment to moment.</p><figure data-kind="action"><img src="https://ik.imagekit.io/hogylures/albie.Casting.x.ib.x.x.x.x.albiesbone-041_oe_T1_BJQ.jpg" alt="False Albacore, casting, boat"></figure>
+<table>
+<thead><tr><th>S200 │ Small Bait Feeds. Open Water</th><th>Boats</th></tr></thead>
+<tbody>
+<tr><td>Structure Type</td><td>Open Water (primary): feeding activity on scattered small bait. No fixed structure.</td></tr>
+<tr><td>Forms As</td><td>Breaking fish on silversides/sand eels/anchovies • Scattered surface feeds • Subsurface bait clouds • Carry lanes</td></tr>
+<tr><td>Compound Features</td><td>Flow (feeds often follow current seams or rip edges) • Contour (feeds track depth breaks) • Hard (feeds near structure hold longer)</td></tr>
+<tr><td>Current Engine</td><td>Wind + tide. Small bait drifts with current. Feeds reappear along directional lanes. Wind creates compression against structure or shoreline.</td></tr>
+<tr><td>Target Species</td><td>False albacore, bonito, striped bass, bluefish, species mix depends on bait type and region</td></tr>
+<tr><td>Casting</td><td>B500 Breaking Fish (Classic/Walk-and-Gun/Run-and-Gun) • B1000 Side Scan • B1001 Down Scan • B2401/B2402 Tactical Drifting</td></tr>
+<tr><td>Trolling</td><td>B501 Trolling Breaking Fish • B2600 Trolling Recon Pattern</td></tr>
+</tbody></table>
+<h3 id="overview-1">Why This Structure Works</h3>
+<p>In open water, small bait is influenced by wind and currents and will often follow a predictable pattern over periods of time, some longer than others. These schools can take on multiple shapes, from long, dense bait lines to smaller gatherings in tight “bait balls,” and they drift with both tide and wind. This gives target species like bass, blues, and albies a predictable feeding pattern to stay with, which in turn helps you follow them.</p>
+<h2 id="seasonal">Seasonal Patterns in Small Bait Feeds (Open Water – New England)</h2>
+<p>Open-water small bait patterns shift with species arrival, light conditions, and target species migration from late spring through fall. Success depends on matching lure size and action to the forage while staying mobile enough to track fast-moving pods.</p>
+<h3 id="seasonal-1">Early Spring (March–April)</h3>
+<p><strong><em>Forage:</em></strong> Small bait presence is minimal, with only scattered sand eels or juvenile herring in the warmest southern bays and nearshore waters. Bait tends to hold deep and in loose formations.</p>
+<p><strong><em>Target Species:</em></strong> Only early-arriving striped bass and the occasional bluefish may be found shadowing these small forage groups. Feeding is sporadic and tied to incoming tide windows when bait is pushed higher in the column. Match-the-hatch soft plastics or slender metals fished midwater are most effective.</p>
+<p><strong><em>Groundfish:</em></strong> Sea bass and cod may intercept sand eels over deep humps and channel edges, particularly in southern waters.</p>
+<p><strong><em>Regional Notes:</em></strong> Connecticut and Rhode Island see the first sand eel concentrations; Massachusetts waters stay slow until late April.</p>
+<h3 id="seasonal-2">Spring (May–June)</h3>
+<p><strong><em>Forage:</em></strong> Sand eels dominate the water column, forming long ribbons in tide seams or staging over subtle contour changes. Schools may hold just above the bottom on slack and rise mid-column as current builds.</p>
+<p><strong><em>Target Species:</em></strong> Striped bass feed by tracking these ribbons and striking upward through the bait, often holding beneath the school for long stretches. Bluefish may join the pattern in late May in southern waters. Slow retrieves with slender metals, epoxy jigs, or small paddletails match the profile and trigger strikes.</p>
+<p><strong><em>Groundfish:</em></strong> Black sea bass become common under sand eel schools, taking advantage of scraps and small fish forced down.</p>
+<p><strong><em>Regional Notes:</em></strong> Buzzards Bay and Vineyard Sound lead the action by mid-May, with Cape Cod Bay and Cape Ann following by early June.</p>
+<h3 id="seasonal-3">Summer (July–August)</h3>
+<p><strong><em>Forage:</em></strong> Sand eels remain, but silversides and the first waves of bay anchovies begin to appear inshore and along open-water tide lines. Schools may be scattered in bright conditions and tighter under cloud cover or low sun.</p>
+<p><strong><em>Target Species:</em></strong> Albies and bonito join the mix in southern waters by late July, targeting small bait aggressively in short surface feeds. Schoolie stripers and bluefish patrol along current edges and open drifts. Mobility is essential: pods may move miles between feeds.</p>
+<p><strong><em>Groundfish:</em></strong> Still minimal interaction, though sea bass will hold below anchovy and silverside schools near structure.</p>
+<p><strong><em>Regional Notes:</em></strong> Albies appear earliest around Vineyard and Nantucket Sounds, then spread east and north through August.</p>
+<h3 id="seasonal-4">Early Fall (September)</h3>
+<p><strong><em>Forage:</em></strong> Silversides, anchovies, and rain bait move inshore in large numbers, gathering along tide lines and bait-rich pockets. Schools can shift rapidly with wind and tide.</p>
+<p><strong><em>Target Species:</em></strong> Blitzes erupt at dawn and dusk, often fading within minutes. Albies key heavily on bay anchovies, while stripers and bluefish may push silversides into shallow corners or pinch points. Stealth and quick positioning are critical. Match bait size precisely: oversized offerings get ignored.</p>
+<p><strong><em>Groundfish:</em></strong> Minimal presence, with most activity focused on pelagic and inshore target species.</p>
+<p><strong><em>Regional Notes:</em></strong> Southern New England sees the peak of mixed feeds in early September; Maine’s run lags by several weeks.</p>
+<h3 id="seasonal-5">Late Fall (October–November)</h3>
+<p><strong><em>Forage:</em></strong> Mixed bait schools dominate, with remaining sand eels holding offshore and silversides still hugging shorelines in warmer pockets.</p>
+<p><strong><em>Target Species:</em></strong> Fall-run chaos can bring mixed feeds, stripers and blues may pin silversides in skinny water, while albies target bay anchovies in deeper channels. Expect short, intense feeding windows. Slender metals, epoxy jigs, and small soft plastics match the forage best.</p>
+<p><strong><em>Groundfish:</em></strong> Offshore sand eel concentrations can hold cod and pollock around deeper structure.</p>
+<p><strong><em>Regional Notes:</em></strong> Maine and New Hampshire activity fades by mid-October, while southern New England can see small-bait feeds into November during mild years.</p>
+<h2 id="zones">Tactical Fishing Zones in Small-Bait Open Water Feeds</h2>
+<p>When small bait defines the structure, productive strike zones shift with the movements of the forage. Reading surface signs, sonar returns, and bird behavior allows you to anticipate target species lanes and position accordingly. Mobility and precision are key as these windows are often short and unforgiving.</p>
+<p><strong>Large Feeds</strong>: When the surface is lit up over a broad area with dozens of target species pushing small bait, the strike zone is wide and constantly moving. These feeds often erupt at first light or during tide changes. Approach from the side rather than running through, and target the edges where stragglers try to escape. Slender metals, epoxy jigs, and small stickbaits cast just outside the chaos often get picked off by fish circling the perimeter.</p>
+<p><strong><em>Casting Tip:</em></strong> Lead the edge of the feed by several yards so your lure lands ahead of moving fish, then work it back into their path. Avoid casting directly into the thickest part of the blitz to reduce fouling hooks on bait.</p>
+<p><strong>Small Cluster Feeds</strong>: Tight, focused surface activity often means a single bait ball is under siege. These pods may stay in one area longer, especially if pinned by current or wind. Keep presentations short and accurate: micro-spooks, small soft plastics, or compact poppers dropped on the edge of the melee mimic injured bait without spooking the cluster.</p>
+<p><strong><em>Casting Tip:</em></strong> Approach quietly on the upwind or up-current side and make quartering casts across the feed so the lure swings naturally past the edge of the bait.</p>
+<p><strong>Under the Bait Cloud</strong>: Target Species often hold beneath the school, especially during bright sun or heavy boat pressure. Sonar will show a narrow bait band high in the column with arcs staged just below. Drop small epoxy jigs, slender metals, or weighted soft plastics to match the bait size, then retrieve at a pace that keeps the lure just under the pod.</p>
+<p><strong><em>Casting Tip:</em></strong> Cast beyond the bait cloud, let the lure sink to target depth, and then retrieve upward through the strike zone. Avoid dropping directly on top of the bait to prevent spooking.</p>
+<p><strong>Perimeter Sweep</strong> The outer contour of the bait school is where target species slash through without entering the dense mass. Cast just outside the edge and work small stickbaits, micro-spooks, or epoxy jigs with erratic twitches to mimic injured baitfish. Adjust retrieve speed based on how actively target species are feeding.</p>
+<p><strong><em>Casting Tip:</em></strong> Position the boat parallel to the school’s drift and make casts along the edge so the lure stays in the strike lane longer.</p>
+<p><strong>Random Boils</strong>: Single or paired target species slashing at bait in scattered pockets indicate a loose, mobile feed. These can be the most frustrating without a plan. Watch for patterns in where boils reappear, often along a tide seam or near a slick. Long casts with fast-moving epoxy jigs or small metals give you a chance to reach them before they sound.</p>
+<p><strong><em>Casting Tip:</em></strong> Keep a rod rigged with a long-casting lure ready to fire instantly when boils appear. Aim for the outer ring of disturbance rather than the center for the highest hookup rate.</p>
+<p><strong>Down-Current Slick</strong>: As bait is hit, scales and injured forage drift down-current, creating a visible slick or shimmer in the water. This area often holds fish that are feeding less aggressively but still opportunistic. Present a small soft plastic, fly, or lightly weighted epoxy jig so it drifts naturally in the slick.</p>
+<p><strong><em>Casting Tip:</em></strong> Cast well up-current of the slick and let the lure drift naturally into it before imparting action.</p>
+<p><strong>Broken Pods</strong>: When target species pressure splits the main school into smaller groups, the strike zone widens. Smaller pods are easier for target species to control, often resulting in repeated surface charges. Keep a topwater or fast-retrieve jig ready to throw into breaking fish the moment they surface.</p>
+<p><strong><em>Casting Tip:</em></strong> Position to intercept the pod’s drift path and cast ahead of where the fish are corralling bait, not directly into the commotion.</p>
+<p><strong>Roaming Cutters</strong>: Individual target species sometimes chase bait well away from the main pod. These “cutters” are highly aggressive and respond well to fast-moving presentations. Long casts with micro metals, small stickbaits, or fast-retrieved epoxy jigs can connect before they sound.</p>
+<p><strong><em>Casting Tip:</em></strong> Cast beyond the fish’s last surface mark, retrieve quickly, and maintain speed through the strike, cutters often hit at full chase.</p>
+<p><strong>Under the Birds, Not in Them:</strong> When birds are hovering, but no fish are breaking, stripers and blues may be cruising 5–15 feet below. Watch sonar closely and fish subsurface baits with a countdown.</p>
+<h2 id="tide">Tide Dynamics in Small-Bait Open Water Feeds</h2>
+<p><strong>Peak Current:</strong> When current is strongest, small bait often forms elongated ribbons along tide seams or compresses into tight bait balls at converging flows. Target Species patrol both above and below the bait, using the flow to ambush as forage is funneled into predictable lanes. Position your boat on the up-current side of the bait’s drift path, making casts across the seam so your lure swings naturally into the strike zone.</p>
+<p><strong>Mid Current:</strong> As current eases, bait schools loosen and begin drifting with less defined shape. Target Species spread slightly, circling the perimeter or holding just down-current where injured bait collects. This is an ideal time to target the edges with small stickbaits or epoxy jigs, keeping presentations tight and controlled to mimic wounded forage.</p>
+<p><strong>Slack Current:</strong> With minimal flow, small bait may scatter over a wide area or rise higher in the water column. Target Species switch from ambush to roaming behavior, creating random boils and chasing small clusters. Keep a rod ready for long casts to surface activity, and scan for subtle bird movement or surface flickers to track shifting strike zones.</p>
+<table>
+<thead><tr><th>Tide Phase</th><th>Bait Behavior</th><th>Target Species Behavior</th><th>Best Approach</th><th>Presentation</th></tr></thead>
+<tbody>
+<tr><td>Moving Tide</td><td>Small bait organized into directional lanes. Feeds reappear along a track.</td><td>Fish intercept bait in lanes. Feeds repeat with direction and spacing.</td><td>B500a Classic Approach: intercept ahead of direction</td><td>Set up ahead of the lane. Cast across the direction of travel. Match the hatch.</td></tr>
+<tr><td>Peak Current</td><td>Bait compressed. Feeds intense but shorter duration. Fast cycling.</td><td>Aggressive ram feeding. Short windows. First cast matters most.</td><td>B500b Walk-and-Gun or B2401 Tactical Drift</td><td>Position ahead. One good cast per cycle. Do not chase the splash.</td></tr>
+<tr><td>Slack</td><td>Bait disperses. Feeds scattered or subsurface. No directional repeat.</td><td>Fish spread. Pick-off feeding. Less predictable.</td><td>B1001 Down Scan Drop + B2600 Trolling Recon</td><td>Go subsurface. Count down. Troll to find the next concentration.</td></tr>
+</tbody></table>
+<h2 id="wind">Wind Dynamics in Small-Bait Open Water Feeds</h2>
+<p><strong>Wind with Current:</strong> When wind runs in the same direction as the tide, bait drifts faster and can stretch into longer, looser lines. Target Species often work the down-current end where stragglers fall behind. Adjust boat position to parallel the bait’s drift and cast ahead of moving fish so the lure enters their path naturally.</p>
+<p><strong>Wind Against Current:</strong> Opposing forces compress bait into tighter clusters and can hold them in a defined zone longer. This creates concentrated strike areas where target species make repeated passes. Approach quietly from the upwind side and drop small lures along the compressed edge of the bait.</p>
+<p><strong>Crosswind:</strong> A crosswind pushes surface bait sideways across tide lines, creating diagonal seams and uneven bait distribution. Target Species adapt by working the downwind side where the drift slows. Cast quartering into the wind so your presentation tracks along the bait’s new drift path.</p>
+<h3 id="wind-1">Wind × Tide Interaction: Fast-Decision Matrix</h3>
+<table>
+<thead><tr><th>Wind Tide →</th><th>Moving Tide</th><th>Peak Current</th><th>Slack</th></tr></thead>
+<tbody>
+<tr><td>Light Wind</td><td><strong>Ideal.</strong> Feeds visible, lanes readable. Classic approach (B500a).</td><td><strong>Prime.</strong> Maximum feed intensity. Set up ahead and wait.</td><td><strong>Sight-cast.</strong> Spot individual feeds. Precision casting.</td></tr>
+<tr><td>Moderate Wind</td><td><strong>Feeds harder to spot.</strong> Watch birds for direction. Walk-and-gun (B500b).</td><td><strong>Wind compresses bait.</strong> Fish the windward edge of the zone.</td><td><strong>Subsurface.</strong> Down scan (B1001). Troll to locate (B2600).</td></tr>
+<tr><td>Heavy Wind</td><td><strong>Feeds invisible.</strong> Trolling recon (B2600) only way to find fish.</td><td><strong>Bait compressed hard.</strong> If you find it, fish it heavy. Short windows.</td><td><strong>Move to structure.</strong> Open water unproductive. Pivot to S100/S300.</td></tr>
+</tbody></table>
+<h2 id="base">Observation Factors – Tells to Expect (B.A.S.E.)</h2>
+<h3 id="base-1">B: Birds</h3>
+<p>Terns and gulls are the primary indicators for small bait in open water. Terns working low and dipping often track sand eels, anchovies, or silversides near the surface, while gulls diving hard and squabbling usually mean target species have driven bait up. Cormorants working steadily through an area often indicate bait is holding deeper. Loose, high-flying birds can signal the direction of moving pods before surface signs appear.</p>
+<h3 id="base-2">A: Activity</h3>
+<p>Feeds on small bait can appear and vanish quickly, often lasting only minutes. Watch for periodic boils, tight splashes, or subtle surface dimpling that repeats in a line or defined area. Target Species strikes may come in bursts followed by quiet periods as the bait regroups. Boater behavior matters: aggressive approaches and running through a feed can scatter bait and push target species down, making them wary and difficult to track. The most productive anglers read the movement of the feed, anticipate its drift, and stay just ahead or to the side without cutting across it.</p>
+<h3 id="base-3">S: Structure</h3>
+<p>In open water small-bait scenarios, the forage itself is the structure. Productive zones form along the bait’s perimeter, beneath the densest part of the school, or in down-current slicks where injured fish and scales drift. Strike zones shift with wind, tide, and target species pressure, but patterns often repeat within a tide cycle.</p>
+<h3 id="base-4">E: Echoes</h3>
+<p>On sonar, small bait appears as thin horizontal bands or diffuse clouds, sometimes layered at multiple depths. Target Species show as arcs just below or flanking the bait mass. In larger feeds, you may see several target species layers, a mid-column group pushing up and a deeper group holding beneath. Scattered marks trailing the school can indicate roaming cutters chasing stragglers.</p>
+<h3 id="base-5">B.A.S.E. Triggers: Small Bait Feeds</h3>
+<table>
+<thead><tr><th>B.A.S.E.</th><th>What You See</th><th>What It Means</th><th>Route To</th></tr></thead>
+<tbody>
+<tr><td><strong>B │ Birds</strong></td><td>Terns darting directionally over open water</td><td>Small bait lane active. Feeds will repeat along that line.</td><td>Set up 40–100 yds ahead of direction. B500a Classic Approach.</td></tr>
+<tr><td><strong>B │ Birds</strong></td><td>Single tern hovering, no commitment</td><td>Bait present but fish not pushing to surface yet</td><td>Wait. Watch for the pattern to develop. B1001 Down Scan if impatient.</td></tr>
+<tr><td><strong>A │ Activity</strong></td><td>Explosive short feeds reappearing in a line</td><td>Active directional carry lane. Fish intercepting bait in current.</td><td>Read direction. Two cycles minimum. Set up ahead. B500a or B500b.</td></tr>
+<tr><td><strong>A │ Activity</strong></td><td>Feeds shortening and direction breaking</td><td>System dissolving. Wind shifted, current fading, or boat pressure.</td><td>Reassess. Check E factors: what changed? Reference backup zone.</td></tr>
+<tr><td><strong>A │ Activity</strong></td><td>Lots of activity but no eats</td><td>Misreading the feeding mode. Wrong presentation.</td><td>Re-identify the mode. Stretching = ram ahead. Stacking = fish the edge.</td></tr>
+<tr><td><strong>S │ Structure</strong></td><td>Feeds happening near a rip or point</td><td>Compound event. Bait compressed by both current and structure.</td><td>Treat as compound. Cast the feed AND work the structure below.</td></tr>
+<tr><td><strong>E │ Echoes</strong></td><td>Bait cloud mid-column, no surface expression</td><td>Ghost cycling. Fish dropped mid-column but haven’t left.</td><td>Do not relocate. B1001 count down 3–8 ft. Fish subsurface.</td></tr>
+<tr><td><strong>E │ Echoes</strong></td><td>Scattered marks, no bait concentration</td><td>Fish and bait dispersed. Low-percentage open water.</td><td>B2600 trolling recon. Cover water until marks concentrate.</td></tr>
+</tbody></table>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R111, R200, R230, R400, R401, R420, R500, R800, R900, R1400, R1500, R1600, R1602, R1603, R1606, R6200, R2502, R2900, R2901</p>
+<h2 id="approaches">Approaches</h2>
+<h3 id="b500-open-water-breaking-fish-classic-intercept">B500 - Open Water Breaking Fish: Classic Intercept</h3>
+<p><strong>How to Fish a Open Water: Classic Intercept</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/S200.A.Cast.B500.Classic.Breaker.Cast.jpg" alt="Illustration: Open Water Breaking Fish, Classic Intercept on Open Water. Casting approach, top view."><figcaption>B500 - Open Water Breaking Fish: Classic Intercept</figcaption></figure>
+<p>Any time you see fish actively breaking on the surface, stripers, blues, or albies, you’re witnessing one of the highest-percentage opportunities in all of fishing. But it only pays off if you approach it correctly. Chaos on the surface doesn’t mean you should add more. Rushing in blows up feeds; a smart, tactical approach keeps the school active; and you in the game longer.</p>
+<p>On top, match the chug to the bait: the Micro Chug Popper on small bait, the Macro Chug Popper on adult bunker and herring. Pop it on the edge of the school and let it sit between pops.</p>
+<h4 id="b500a">B500a - Open Water Breaking Fish: Classic Approach</h4>
+<p><strong>Method:</strong> Casting</p>
+<p><strong>Structure:</strong> Open Water Breaking Fish</p>
+<p><strong>Skill Level:</strong> Intermediate</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/S200.A.Cast.B500a.Classic.Approach.v2.jpg" alt="Illustration: Open Water Breaking Fish, Classic Approach on Open Water. Casting approach, top view."><figcaption>B500a - Open Water Breaking Fish: Classic Approach</figcaption></figure>
+<p><strong>When to Use:</strong></p>
+<ul><li>Fish are visibly breaking on the surface and easily approached</li>
+<li>The school is large enough to stay up for a minute or more</li>
+<li>Ideal for calm to moderate conditions with good visibility and minimal boat pressure</li>
+<li><strong>Best when fish are easily accessed without much fanfare.</strong> This is the default play when things are working</li></ul>
+<p><strong>Execution:</strong></p>
+<ol><li><strong>Stay calm:</strong> Fight the instinct to charge in. Let the situation come to you.</li>
+<li><strong>Approach upwind or up-current</strong> to drift quietly into range.</li>
+<li><strong>Ease off the throttle early. Go to idle or neutral 200–300 feet out.</strong></li>
+<li><strong>Drift, don’t chase:</strong> A gliding approach keeps bait and fish from scattering.</li></ol>
+<p><strong>Casting Strategy:</strong></p>
+<p>Cast to the leading edge or flanks of the school, never the center.</p>
+<p>Match retrieve to the bite:</p>
+<p>Blitzing = fast, erratic</p>
+<p>Swirling = slow, twitchy</p>
+<p>Popping = the Micro Chug Popper on small bait, the Macro Chug Popper on bunker and herring: chug, then pause</p>
+<p><strong>Think long game:</strong> each clean approach extends the life of the feed.</p>
+<p><strong>Troubleshooting: What to Do When the Classic Approach Fails:</strong></p>
+<p>Some days, fish won’t stay up long enough, or pressure, boat traffic, or scattered bait makes the classic approach ineffective. When feeds collapse quickly or never fully form, try one of these adjusted strategies</p>
+<h4 id="b500b">B500b - Open Water Breaking Fish: Walk and Gun</h4>
+<p><strong>Method:</strong> Casting</p>
+<p><strong>Structure:</strong> Open Water Breaking Fish</p>
+<p><strong>Skill Level:</strong> Intermediate</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/S200.A.Cast.B500b.Walk.and.Gun.jpeg" alt="Illustration: Open Water Breaking Fish, Walk and Gun on Open Water. Casting approach, top view."><figcaption>B500b - Open Water Breaking Fish: Walk and Gun</figcaption></figure>
+<p><strong>When to Use:</strong></p>
+<ul><li>Schools are up intermittently</li>
+<li>Conditions are calm, with skittish fish or scattered feeds</li>
+<li>You need to cover water without blowing out bait</li></ul>
+<p><strong>Execution:</strong></p>
+<ol><li>Cruise steadily at <strong>idle or slow planing speed</strong> (~10 knots or less)</li>
+<li><strong>Stay alert</strong>: watch birds, flashes, swirls</li>
+<li>If fish pop:</li></ol>
+<p><strong>Close in without changing throttle</strong></p>
+<ol><li><strong>Use subtle steering changes</strong> to intercept without sudden noise</li>
+<li>Cast when in range; drift if possible</li>
+<li>Blind casting can be productive, especially in quiet, scattered feeds</li></ol>
+<p><strong>Why It Works:</strong></p>
+<ul><li>Fish and bait are less disturbed by a slow, constant-speed boat</li>
+<li>You’re already moving when opportunity arises, no scrambling</li>
+<li>Keeps pressure low, especially important in albie or bluefish feeds</li></ul>
+<h4 id="b500c">B500c - Open Water Breaking Fish: Run and Gun</h4>
+<p><strong>Method:</strong> Casting</p>
+<p><strong>Structure:</strong> Open Water Breaking Fish</p>
+<p><strong>Skill Level:</strong> Advanced</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/S200.A.Cast.B500c.Run.and.Gun.v2.jpg" alt="Illustration: Open Water Breaking Fish, Run and Gun on Open Water. Casting approach, top view."><figcaption>B500c - Open Water Breaking Fish: Run and Gun</figcaption></figure>
+<p><strong>When to Use:</strong></p>
+<ul><li>Schools are short-lived and disappear in under 45 seconds</li>
+<li>Fish are scattered across a large area</li>
+<li>You’re in open, structureless water without holding patterns</li></ul>
+<p><strong>Execution:</strong></p>
+<ol><li>Only engage when the feed is visible and <strong>lasting long enough</strong> to reach</li>
+<li><strong>Power upwind of the school, never directly at it</strong></li>
+<li><strong>Throttle down 100 yards out</strong> and coast quietly</li>
+<li>Cast to the <strong>leading edge</strong>, not into the pack</li></ol>
+<p><strong>Why It Works:</strong></p>
+<ul><li>Lets you reach fish that no other method can</li>
+<li>Good for fast, unpredictable feeds in tough conditions</li></ul>
+<p><strong>Cautions:</strong></p>
+<p>Can easily <strong>spook fish or scatter bait</strong></p>
+<p><strong>Hull slap, RPM changes, and prop wash</strong> kill momentum fast</p>
+<p>Overuse ruins the bite for everyone, including you</p>
+<p><strong>Golden Rule Tip:</strong></p>
+<p>Keep it classy. Respect other boats, feeds, and the fish. Subtlety catches more fish and keeps the action going for the fleet.</p>
+<h4 id="b500-4">Capt. Mike’s Cheat Sheet</h4>
+<p data-kind="code-line">B500 and B1036 · Open Water Breaking Fish and Small Bait School · Casting · Boat</p>
+<p>When I’m chasing albies, bonito, or schoolies around bait schools, I want lures that cast far, get bit fast, and cover different behaviors. Multiple rods are ready-rigged, and each one has a purpose.</p>
+<p><strong>Primary Lure Setup #1 – Hogy Heavy Minnow Jig</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/HM1OL.jpg?v=1742418035" alt="Hogy Heavy Minnow, Olive"><figcaption>Hogy Heavy Minnow, Olive (color not named in the doc)</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Heavy Minnow Jig, 1.25–2 oz, various baitfish colors</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 15–20 lb fluorocarbon leader; 20–30 lb braid mainline</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Burns high in the column or countdown to desired depth</td></tr>
+<tr><td><strong>Presentation</strong></td><td>Straight retrieve, fast burn, or countdown and rip</td></tr>
+</tbody></table>
+<p><strong>When:</strong> Fish breaking far, moving fast, or feeds in windy conditions</p>
+<p><strong>Where:</strong> Open water feeds, scattered schools</p>
+<p><strong>Why:</strong> Casts long, cuts wind, and reaches moving targets before they vanish</p>
+<table>
+<tbody>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 15–20 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>The Hogy Heavy Minnow is my distance cannon. When fish are breaking far and moving fast, this thing punches through the wind and lands on target. Straight retrieve, fast burn, or countdown and rip, does it all. Great for windy days or spooky feeds.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #2 – Hogy Peanut Jig</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/2024PeanutBunker1oz.jpg?v=1724426376" alt="Hogy Peanut Jig, P-Bunker"><figcaption>Hogy Peanut Jig, P-Bunker</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Peanut Jig, 3/4–1 oz, natural bunker or sand eel tones</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 15–20 lb fluorocarbon leader; 20–30 lb braid mainline</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Sinks slowly with wide wobble</td></tr>
+<tr><td><strong>Presentation</strong></td><td>Drop-fall-pulse retrieve to mimic stunned bait falling out of the school</td></tr>
+</tbody></table>
+<p><strong>When:</strong> Fish swirling but not committing, or midday deeper water bites</p>
+<p><strong>Where:</strong> Edges of bait pods, mid-column suspensions</p>
+<p><strong>Why:</strong> That slow, wounded fall is irresistible to neutral fish</p>
+<table>
+<tbody>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 15–20 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>Peanut Jigs are my sleeper hitters. The slow, wobbling fall mimics stunned peanut bunker or weak bait fluttering out of the school. If fish are swirling but not committing, I’ll switch to this and fish it on a drop-fall-pulse retrieve. Also killer for midday, deeper water fish.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #3 – Hogy Epoxy Jig Lure ®</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/products/epo115OL_d014eb1e-903e-4dd8-8955-53e5eae05bd6.jpg?v=1772202500" alt="Hogy Epoxy Jig, Olive"><figcaption>Hogy Epoxy Jig, Olive (color not named in the doc)</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Epoxy Jig Lure ®, 1–1.5 oz, matching local forage</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 15–20 lb fluorocarbon leader; 20–30 lb braid mainline</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Can fish surface to mid-column</td></tr>
+<tr><td><strong>Presentation</strong></td><td>Burn, twitch, or slow swing depending on fish mood</td></tr>
+</tbody></table>
+<p><strong>When:</strong> Tiny bait, fussy fish, or when you need a soft entry</p>
+<p><strong>Where:</strong> Calm feeds, pressured fish, mixed-size schools</p>
+<p><strong>Why:</strong> Versatility, The EPO can match multiple bait types and presentations in one lure</p>
+<table>
+<tbody>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 15–20 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>The Hogy Epoxy Jig Lure ® is most versatile albie lure. My starting rotation. Also my finesse option and most versatile albie tool. Subtle flash, multi-retrieve action: burn it, twitch it, swing it. I fish this when the bait is tiny, the fish are fussy, or I want a soft landing. You’ll find one tied on every trip, no matter what.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #4 – Hogy Surface Eraser Jig</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/CGSPLOL-4.jpg?v=1686143313" alt="Hogy Charter Grade Surface Eraser, Olive"><figcaption>Hogy Charter Grade Surface Eraser, Olive (size shown may differ; color not named in the doc)</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>4” Hogy Surface Eraser Jig</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 15–20 lb fluorocarbon leader; 20–30 lb braid mainline</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Stays on the surface at fast speeds, sub surface at slower speeds.</td></tr>
+<tr><td><strong>Presentation</strong></td><td>Skip rapidly across the surface to mimic fleeing bait</td></tr>
+</tbody></table>
+<p><strong>When:</strong> Early light, scattered surface feeds, or fish spraying bait without feeding hard</p>
+<p><strong>Where:</strong> Open water with bait near the top</p>
+<p><strong>Why:</strong> Matches panic-mode bait perfectly</p>
+<table>
+<tbody>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 15–20 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>When fish are spraying bait but not feeding hard on top, the Surface Eraser always gets the bite. I’ll skip it across the surface like a flying baitfish trying to escape. It’s my go-to for early light or scattered topwater feeds. Surface erasers serve all kinds of purposes in open water. 1. A surface eraser has unbeatable casting range so you don’t have to get close up on a school without spooking it 2. Surface erasers are are great for trouble shooting what is going on. You can fish them fast and on top, sub-srface medium fast with twitches and pauses and like a needle fish, slow wobble. You can imitate with olive and amber or attract with pink. 3. There aren’t a lot of great long casting topwater bonito albie options. Topwater isn’t all that common for bonito and albies!</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #5 – Hogy Protail Paddle</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/PT5P-OL.jpg?v=1712349881" alt="Hogy Protail Paddle, Olive"><figcaption>Hogy Protail Paddle, Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Protail Paddle, 3.5–5”, Olive, White, or translucent baitfish patterns</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Light jig head or unweighted hook depending on current; 15–20 lb fluorocarbon leader; 20–30 lb braid mainline</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Adjust retrieve speed to swim just under the surface or mid-column</td></tr>
+<tr><td><strong>Presentation</strong></td><td>Gentle swim on the edge of slicks or trailing pods</td></tr>
+</tbody></table>
+<p><strong>When:</strong> Fish following but not striking hard baits</p>
+<p><strong>Where:</strong> Slick lines, bait pod edges, and cleanup lanes</p>
+<p><strong>Why:</strong> Natural, non-threatening swim gets bites when fish are shy</p>
+<table>
+<tbody>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 15–20 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>I fish Hogy Protail paddles with a gentle swim on the edge of slicks or trailing bait pods. Perfect when fish are following but not striking the hard stuff. Pairs great with a light jig head or unweighted hook depending on current.</em></td></tr>
+</tbody></table>
+<p><strong>Pro Tip:</strong> Cast just outside the school and retrieve through the chaos, not into it. Most hits come as your lure exits the pod like an easy target falling behind. Keep a clean spread, avoid crossing lines, and never run into the birds. Let the bait come to you.</p>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R111, R200, R230, R400, R401, R420, R500, R600, R620, R800, R900, R1000, R1400, R1500, R1600, R1601, R1602, R1603, R1606, R1607, R6200, R2501, R2502, R2704, R2900, R2901</p>
+<iframe src="https://www.youtube.com/embed/Y31hcPKSMPA" title="Casting Slow Tails for Spring Schoolies at the West End of the Canal"></iframe><h3 id="b1000-open-water-side-scan-search-and-cast">B1000 - Open Water: Side Scan Search and Cast</h3>
+<p><strong>How to Fish a Open Water: Side Scan Search and Cast</strong></p>
+<p><strong>Method:</strong> Casting</p>
+<p><strong>Structure:</strong> Open Water Breaking Fish</p>
+<p><strong>Skill Level:</strong> Advanced</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/S200.A.Cast.B1000.Side.Scan.Cast.jpeg" alt="Illustration: Open Water, Side Scan Search and Cast on Open Water. Casting approach, top view."><figcaption>B1000 - Open Water: Side Scan Search and Cast</figcaption></figure>
+<p>Capt. Mike’s Take: This is the most tech-driven, tactical casting method for targeting open-water target species like striped bass and bluefish. Unlike blind casting, you’re using side-scan sonar to find real-time marks: bait clouds, spread-out arcs, or soft shadows and reacting immediately with a well-placed cast.</p>
+<p>As opposed to waiting for breaking fish, in this case, you’re taking on a more active roll by side-scanning outward while cruising at a steady speed, working in sync as an onboard team with captain watching the screen and angler scanning the surface, rod ready.</p>
+<h4 id="b1000-1">When to Use</h4>
+<ul><li>Fish are holding subsurface, off structure, near bait, or between surface feeds.</li>
+<li>Best in clear water, scattered activity, or transitional tide stages.</li>
+<li>When fish are reluctant to break or have gone boat-shy.</li>
+<li>When locating bait clouds is the key to finding the target species, which is critical for albies.</li></ul>
+<h4 id="b1000-2">Where</h4>
+<ul><li>Open water zones adjacent to structure such as ledges, rips, or contour edges where bait may stage.</li>
+<li>Mid-bay basins, tide rips, and current seams that naturally concentrate bait.</li>
+<li>Areas where birds are sitting or loosely working but no active surface feeds are visible.</li></ul>
+<h4 id="b1000-3">Why It Works</h4>
+<ul><li>Side-scan allows you to cover massive swaths of water without blind casting.</li>
+<li>Targets fish that would otherwise go unseen, especially suspended target species or bait-holding zones.</li>
+<li>Lets you engage fish on your terms without crashing through a feed or spooking a pod.</li>
+<li>For albies, finding bait clouds before surface activity can put you on fish before the crowd arrives.</li></ul>
+<h4 id="b1000-4">Capt. Mike’s Cheat Sheet</h4>
+<p data-kind="code-line">B1000 · Open Water Approach – Side-Scan Search and Cast · Casting · Scanning · Boat</p>
+<p><strong>Casting Jigs</strong></p>
+<p><strong>Primary Lure Setup #1 – Hogy Heavy Minnow Jig 1.25 oz, Olive</strong></p>
+<p><strong>Lure:</strong> Hogy Heavy Minnow Jig 1.25 oz, Olive</p>
+<p><strong>Best Use:</strong> Windy days or fast-moving marks.</p>
+<table>
+<tbody>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 15–20 lb fluorocarbon leader with loop knot for maximum action.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Count down to desired depth based on sonar marks; use braid for sensitivity and minimal scope.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>High-speed burn retrieve for active fish; slow lift-drop for suspended arcs; sweep-and-coast when fish are spread under bait clouds.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Bright light or mid-day when fish push deeper; windy days where distance casting is critical; ideal with scattered sand eels or micro bait.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 15–20 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>Heavy Minnows punch into the wind and drop quickly to mid-depth marks spotted away from structure. Ideal for quickly getting on fish when the side-scan shows them 10–30 feet down.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #2 – Hogy Sand Eel Jig 1.25 oz, Olive</strong></p>
+<p><strong>Lure:</strong> Hogy Sand Eel Jig 1.25 oz, Olive</p>
+<p><strong>Best Use:</strong> Deep marks or when bait is sand eel dominant.</p>
+<table>
+<tbody>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 15–20 lb fluorocarbon leader with loop knot; assist hook rigged inline.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Count down for mid-column marks; let free-fall to bottom when targeting sand eel feeders.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Lift-drop-lift with slow roll between sweeps; twitch-and-drop for suspended fish reacting to long, slender bait.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Clear water with sand eel presence; midday or slack tide when fish slide deeper.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 15–20 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>The Hogy Sand Eel jig as an example of the ideal long-range sand eel imitation that matches bait size perfectly when scanning reveals scattered arcs off the main pod. I feel like the sand eel jig is underutilized based on sales data. It’s a great lure for when blues are around. It’s long skinny body profile serves as a leader and a lure, all in one.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #3 – Hogy 4” Surface Eraser Jig, Olive</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/CGSPLOL-4.jpg?v=1686143313" alt="Hogy Charter Grade Surface Eraser, Olive"><figcaption>Hogy Charter Grade Surface Eraser, Olive (size shown may differ)</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy 4” Surface Eraser Jig, Olive</td></tr>
+<tr><td><strong>Best Use</strong></td><td>Calling in fish from outside the bait ball.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 15–20 lb fluorocarbon leader; loop knot to maximize skipping action.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Fished only on the surface, no countdown.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Skip hard across the surface for 10–15 feet, then pause; repeat to create commotion and trigger reaction strikes.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Early morning, calm water, or when fish are tracking bait high but not busting.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 15–20 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>A Surface Eraser creates commotion to call fish in from distance. Skip it, slash it, or burn it across the surface to imitate fleeing rain bait or peanut bunker. Works well when marks are scattered or fish are tracking high but not committing.</em></td></tr>
+</tbody></table>
+<p>Softbaits:</p>
+<p><strong>Primary Lure Setup #4 – Hogy Protail Paddle 4”, 1 oz, Olive</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/PT4-OL.jpg?v=1712670923" alt="Hogy Protail Paddle, Olive"><figcaption>Hogy Protail Paddle, Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Protail Paddle 4”, 1 oz, Olive</td></tr>
+<tr><td><strong>Best Use</strong></td><td>Mid-to-low column marks under bait.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Internal jig head with heavy-duty hook; 15–20 lb fluorocarbon leader, loop knot to maximize tail kick.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Count down to target zone based on sonar; adjust retrieve speed to hold in column.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Slow roll or sweep-pause to thump through bait clouds; twitch to imitate wounded prey when fish trail but don’t commit.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Low light, overcast, or post-feed cleanup when fish slide off the pod; prime in small peanut bunker or juvenile herring scenarios.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 15–20 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>Deadly when scanning reveals fish staged just under bait, can be dropped right into arcs and kept swimming naturally through the mark.</em></td></tr>
+</tbody></table>
+<p><strong>Plugs</strong></p>
+<p><strong>Primary Lure Setup #5 – Hogy Charter Grade OG Swimmer 5.5”, 1.5 oz Fatty, Olive</strong></p>
+<p><strong>Lure: Hogy Charter Grade OG Swimmer 5.5”, 1.5 oz Fatty, Olive</strong></p>
+<table>
+<tbody>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 15–20 lb fluorocarbon leader with loop knot; no swivel to preserve clean glide.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Count down for subsurface work or start retrieve immediately for shallow swing.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Sweep-pause-sweep to mimic peanut bunker breaking from the school; twitch for erratic action when fish are slashing through scattered bait.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Calm to moderate seas with fish feeding in upper to mid column; ideal in September–October peanut bunker hatches.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 15–20 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>The Hogy OG Swimmer is my stand-in: it swims in the same zone of the water column. Perfect for side-scan hits on loosely packed bait balls, lets you draw fish out without pushing through the school.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #6 – Hogy 3.5” Micro Chug, Olive</strong></p>
+<p><strong>Lure:</strong> Hogy 3.5” Micro Chug, Olive</p>
+<p><strong>Best Use:</strong> Finicky surface feeders on micro bait.</p>
+<table>
+<tbody>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 15–20 lb fluorocarbon leader.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Surface only.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Short, sharp chugs with intermittent pauses to imitate small bait showering; keep cadence irregular to appear vulnerable.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Tiny bait hatches (bay anchovy, small peanut bunker), clear water, finicky fish.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 15–20 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>Perfect finesse topwater choice for side-scan marks near micro bait schools where larger lures blow the feed.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #7 – Pop-N-Fly with Epoxy Jig Dropper</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/products/PTFLYSmallOlive.jpg?v=1753802943" alt="Hogy Protail Fly, Olive"><figcaption>Hogy Protail Fly, Olive (color not named in the doc)</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Pop-N-Fly with Epoxy Jig Dropper</td></tr>
+<tr><td><strong>Best Use</strong></td><td>Adjacent to or outside dense bait schools.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>A popper with the hooks removed, or a casting cork, with a 24–30” leader to the 3/8 oz Epoxy Jig, Olive or Pink; direct tie to mainline with loop knot to jig.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Adjust leader length to hold jig at exact feeding depth.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Pop once or twice to draw attention, then let jig swing and flutter under the float; repeat to mimic bait trailing a disturbance.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Slick water or down-current of bait balls where target species are picking off scraps.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 15–20 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>Allows you to fish adjacent to bait without disturbing the pod, ideal for picking off followers or cleanup feeders behind the school.</em></td></tr>
+</tbody></table>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R200, R400, R401, R420, R500, R600, R800, R900, R1000, R1400, R1500, R1600, R1601, R1602, R1603, R1606, R1607, R2501, R2502, R2900, R2901</p>
+<iframe src="https://www.youtube.com/embed/Dlnggo84Zl4" title="Protail Paddles for Holdover Stripers in Martha&#x27;s Vineyard&#x27;s Great Pond"></iframe><h3 id="b1001-open-water-down-scan-search-and-drop">B1001 - Open Water: Down Scan Search and Drop</h3>
+<p><strong>How to Fish a Open Water: Down Scan Search and Drop</strong></p>
+<p><strong>Method:</strong> Jigging</p>
+<p><strong>Structure:</strong> Open Water Breaking Fish</p>
+<p><strong>Skill Level:</strong> Advanced</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/S200.A.Jig.B1001.Down.Scan.Drop.jpg" alt="Illustration: Open Water, Down Scan Search and Drop on Open Water. Jigging approach, top view."><figcaption>B1001 - Open Water: Down Scan Search and Drop</figcaption></figure>
+<p>This is the surgical strike approach for jigging in open water. Rather than drifting blindly or casting in hopes, you’re using down-scan or live sonar to lock onto tight marks (target species arcs stacked around bait) and dropping jigs directly to them.</p>
+<p>This method thrives when fish are holding deep, reluctant to feed on top, or moving in small pockets. It’s your best option during high sun, slack tide, or post-feed lulls.</p>
+<h4 id="b1001-1">When to Use</h4>
+<ul><li>Fish are holding mid-column or deep and not feeding actively</li>
+<li>During slack tide, high sun, or just after surface action dies</li>
+<li>When sonar shows bait balls with tight arcs or hugging bottom structure</li></ul>
+<h4 id="b1001-2">Execution</h4>
+<ol><li>Cruise slowly (≤ 6 knots)</li>
+<li>Scan vertically with down-scan or live sonar</li>
+<li>Confirm visual marks with surface clues (birds, bait flicks, pushed water)</li>
+<li>Call the drop immediately when a strong mark appears</li>
+<li>Free-spool a jig to the depth of the mark, keeping contact</li>
+<li>Avoid overshooting or drifting too far by controlling the drop</li></ol>
+<h4 id="b1001-3">Why It Works</h4>
+<ul><li>Every drop is deliberate and reactive to a real-time target</li>
+<li>Reduces wasted casts and empty drifts</li>
+<li>Highly effective in brief feeding windows or pressured conditions</li>
+<li>Pinpoints fish in tough scenarios where other tactics fail</li></ul>
+<h4 id="b1001-4">Execution – Targeted Down Scan Drop Jigging</h4>
+<p>Cruise slow and quiet. Maintain 4–6 knots to allow your transducer to paint a clear picture without spooking fish. Keep motor noise minimal; fish holding deep can still respond to prop wash if you pass directly overhead.</p>
+<p>Use down-scan or live sonar deliberately. Focus on a narrow, vertical cone to pinpoint tight bait balls, spread arcs, or fish hugging the bottom. Adjust gain and range to keep marks crisp.</p>
+<p>Pair electronics with surface reads. Always cross-check sonar with visual cues such as slicks, pushed water, or small bird flocks hovering low. If the screen and the surface agree, that’s your green light.</p>
+<p>Position for the drop. Slow into neutral or idle as you approach the mark, keeping the boat slightly uptide so your jig drops vertically through the target zone.</p>
+<p>Controlled free-spool. Drop the jig at a moderated speed so you feel bottom contact or hits on the fall. Avoid dumping line too fast; many strikes come mid-drop, and a tight connection hooks more fish.</p>
+<p>Work the strike zone first. Once at depth, give four to five deliberate lifts before dropping again. Stay within the bait cloud or just above target species arcs; don’t stray too far up or down.</p>
+<p>Adjust and re-engage quickly. If you miss or fish move, get right back on the throttle and reposition. Small pods won’t hold in one place for long, so efficiency is everything.</p>
+<h4 id="b1001-5">Capt. Mike’s Cheat Sheet</h4>
+<p data-kind="code-line">B1001 · Open Water Approach – Down Scan Search and Drop · Jigging · Scanning · Boat</p>
+<p>This is how I hunt when the surface goes quiet and the real action is happening 20 to 60 feet down. I’m not guessing. I’m scanning. If I see tight arcs on bait, we stop and drop. I keep a ring of lures rigged for surgical jig drops, changing with bait size and target size. Often I will repurpose casting lures like small jigs.</p>
+<p><strong>Primary Lure Setup #1 – Hogy Epoxy Jig® (1.25–2 oz, Olive or Bone)</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/products/epo115OL_d014eb1e-903e-4dd8-8955-53e5eae05bd6.jpg?v=1772202500" alt="Hogy Epoxy Jig, Olive"><figcaption>Hogy Epoxy Jig, Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Epoxy Jig® (1.25–2 oz, Olive or Bone)</td></tr>
+<tr><td><strong>Best Use</strong></td><td>Shallow water or small bait scenarios, especially when it’s already tied on from casting. Great crossover for bass and blues holding below a surface feed.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 15–20 lb fluorocarbon leader.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Countdown method to reach target depth; ideal for 10–30 ft drops.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Moderate-speed retrieve with twitch-pause cadence or short lifts; let it fall naturally when marking fish mid-column.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Clear water, smaller bait profiles like bay anchovy or juvenile herring, light to moderate current.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 15–20 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>The Epoxy Jig is often already in the game before the fish even sound, no wasted time re-rigging. The subtle flash and small profile close the deal when fish are dialed in on tiny bait.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #2 – Hogy Surface Eraser (4”, Olive or Bone Glow)</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/CGSPLOL-4.jpg?v=1686143313" alt="Hogy Charter Grade Surface Eraser, Olive"><figcaption>Hogy Charter Grade Surface Eraser, Olive (size shown may differ)</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Surface Eraser (4”, Olive or Bone Glow)</td></tr>
+<tr><td><strong>Best Use</strong></td><td>Shallow water jigging for bass and blues on small bait; a sleeper vertical presentation. Also a great crossover for bass and blues holding below a surface feed.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 15–20 lb fluorocarbon leader.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Let it sink naturally on a controlled drop to target depth.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Short, vertical pops with pauses to let it flutter; keep rod movements compact to mimic an injured baitfish.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Small bait over sand or mixed bottom, early light, light current.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 15–20 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>Slow jig the Surface Eraser, its belly and tail weight orientation result in an incredible jigging action.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #3 – Hogy Slappy Swim Eel on a Thumper Head (8”–13”, 2–5 oz, Black or Olive)</strong></p>
+<table>
+<tbody>
+<tr><td><strong>Best Use</strong></td><td>Mid to lower water column marks where target species are hugging the bottom.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Hogy Thumper head + Hogy Slappy Swim Eel.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Controlled drop to mark depth; count down or watch line angle on sonar.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Slow lifts or subtle pulses to swim the bait in place; let it sink naturally to draw strikes on the fall.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Clean water, over sand or gravel, mid-day or slack tide, when fish are tracking the fall more than the retrieve.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ MH Inshore Spinning, 5000-size reel, 20–30 lb braid, 30–40 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>This eel profile is pure confidence bait when fish are mid-depth and not willing to rise. The slow, undulating fall is often the trigger.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #4 – Hogy Protail Paddle (2–6 oz, Olive or Bunker)</strong></p>
+<table>
+<tbody>
+<tr><td><strong>Best Use</strong></td><td>Bottom arcs or fish sitting just beneath schools of pogy or herring.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Internal jig head with heavy-duty hook, 30–40 lb fluorocarbon leader.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Match weight to depth and current; heavier for 40–60 ft zones or strong tide.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Drop to mark depth, sweep upward with the rod to trigger chase, then let it fall back into the strike zone. Slow jig.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Moving current, bass in upper-to-mid columns at 30–50 ft, especially near bait edges.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ MH Inshore Spinning, 5000-size reel, 20–30 lb braid, 30–40 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>This bait gets down fast and fishes clean across bottom arcs or just beneath schools of pogy or herring. I’ll drop it right on the mark and sweep it upward with the rod to trigger a chase.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #5 – Hogy Sand Eel Jig (3.5–6.5 oz, Olive or Silver)</strong></p>
+<table>
+<tbody>
+<tr><td><strong>Best Use</strong></td><td>Low, tight-feeding fish on dense bait balls over structure or during slack tide.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie with loop knot to 30–40 lb fluorocarbon leader.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Fast drop to bottom with immediate contact; streamlined profile holds depth in current.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Lift-drop or slow-roll depending on fish mood; stay tight to bottom edge of bait ball.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>High sun, midday slack, or when screen shows arcs hugging bottom in 40–60 ft.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ MH Jigging Rod, 5000-size reel, 20–30 lb braid, 30–40 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>This is the hammer when fish are feeding low and tight. I drop it straight to bottom and work it fast, slow, or twitchy. Ideal for dense bait balls on structure or the mid-day slack tide sleeper bite.</em></td></tr>
+</tbody></table>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R200, R400, R401, R420, R500, R600, R800, R900, R1000, R1400, R1500, R1600, R1601, R1602, R1606, R1607, R2501, R2502, R2704, R2900, R2901</p>
+<iframe src="https://www.youtube.com/embed/YzX8x5HPos0" title="Vertical-Jigging Surface Erasers for Weakfish in Buzzards Bay"></iframe><h3 id="b2401-open-water-tactical-drifting-active-schools-cast">B2401 - Open Water: Tactical Drifting Active Schools (Cast)</h3>
+<p><strong>How to Fish a Open Water: Tactical Drifting Active Schools (Cast)</strong></p>
+<p><strong>Method:</strong> Casting</p>
+<p><strong>Structure:</strong> Open Water Breaking Fish</p>
+<p><strong>Skill Level:</strong> Intermediate</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/S200.A.B2401.Drift.Cast.and.Jig.jpeg" alt="Illustration: Open Water, Tactical Drifting Active Schools (Cast) on Open Water. Casting approach, top view."><figcaption>B2401 - Open Water: Tactical Drifting Active Schools (Cast)</figcaption></figure>
+<p>When fish are breaking intermittently, too erratic to get on by direct approach, but are consistently holding to a specific stretch of water, the play is to make tactical drifts to stay in the zone. You can either blind cast through the drift or wait quietly, like a deer hunter in a tree stand, ready to strike the moment they pop up. In open water with no fixed structure to hold fish, success comes down to mobility, awareness, and pattern recognition. Tactical drifting lets you move quietly through productive lanes while staying rod-in-hand and reactive, keeping you in the strike zone without pressuring fish or overrunning the bait. While this works for bass and blues, I find this “pattern-centric” drifting approach plays out more often with bonito, albies, and offshore bluefin tuna.</p>
+<h4 id="b2401-1">When</h4>
+<ul><li>Fish are breaking intermittently and vanish quickly when approached.</li>
+<li>Feeds are up and down but consistently tied to a specific lane or stretch of water.</li>
+<li>Target Species are holding mid-column or just subsurface, often revealed by sonar or surface tells (slicks, nervous bait, subtle swirls).</li>
+<li>During periods of light boat traffic when a quiet approach is possible.</li>
+<li>Ideal in late summer through fall when bonito, albies, or tuna are tracking moving bait schools.</li></ul>
+<h4 id="b2401-2">Where</h4>
+<ul><li>Open water zones with consistent bait lanes and target species activity.</li>
+<li>Current seams or tide edges where bait naturally funnels.</li>
+<li>Down-current slick lines created by prior feeding passes.</li>
+<li>Areas between structure points, rips, or contour changes where bait temporarily holds.</li></ul>
+<h4 id="b2401-3">Why It Works</h4>
+<ul><li>Keeps your presentation in the strike zone without over-pressuring fish or splitting bait schools.</li>
+<li>Lets you capitalize on fish that appear briefly and unpredictably.</li>
+<li>Works for both blind casting and sightcasting, giving flexibility in unpredictable feeds.</li>
+<li>Repeated drifts map productive lanes, allowing you to anticipate where the next surface break will happen.</li></ul>
+<h4 id="b2401-4">Execution</h4>
+<ol><li><strong>Study the Patterns:</strong> Before your first drift, observe the zone. Note where fish have been breaking, how long they stay up, and whether they reappear in the same lanes. Track changes over the tide cycle, wind shifts, and bait movement to predict where the next activity will happen.</li>
+<li><strong>Set the Approach:</strong> Position the boat uptide or upwind of the most active stretch of water, factoring in wind/tide interplay so your drift naturally intersects the bait lane without throttle adjustments.</li>
+<li><strong>Drift Into Range:</strong> Engage in a slow, controlled drift, keeping the bow oriented for optimal casting angles. Let the boat carry you toward the suspected strike zone rather than chasing fish with the motor.</li>
+<li><strong>Casting Sequence:</strong> Start with short, close-range casts along your drift path to pick off fish holding tight. Then progressively lengthen casts to cover water laterally and ahead of the drift.</li>
+<li><strong>Lure Rotation:</strong> Match lures to bait behavior, topwater plugs for active, near-surface feeding; gliders and OG Swimmers for subsurface cruisers; soft plastics or paddletails for subtle, deeper activity. Change lure type if sonar shows fish ignoring your current presentation.</li>
+<li><strong>Reading the Water:</strong> Watch for surface tells: nervous bait, micro boils, sudden directional changes in birds. Be ready to switch from blind casting to sightcasting instantly if a feed pops within range.</li>
+<li><strong>Cadence Control:</strong> Adjust retrieve speed and rod action to match fish mood. Erratic and fast for aggressive feeders; slow and twitchy for scattered, finicky fish.</li>
+<li><strong>Minimize Disturbance:</strong> Keep noise and wake to a minimum. Avoid sudden helm movements or running through productive lanes. Maintain stealth so you can repeat the drift multiple times.</li>
+<li><strong>Resetting:</strong> Once past the productive stretch, circle wide around the zone to set up another drift from a slightly different angle. This covers multiple intercept points without over-pressuring one lane.</li></ol>
+<p>Boat Handling – Open Water Drifting</p>
+<ol><li><strong>General Positioning:</strong> In open water with no fixed structure, your “structure” is the bait lane or activity zone you’ve patterned. Set up well upwind or uptide of that lane so your drift intersects it naturally without engine use. Keep the bow oriented for optimal casting angles to either side, adjusting your heading as you drift to stay aligned with the productive water.</li>
+<li><strong>Tide-Based Setup:</strong> Treat tide as a directional influence, not a stage. Your goal is to match your drift path to the way bait and target species are moving, whether that’s with the tide, against it, or crosswise. Position so you enter the lane at a natural angle for your casts and presentations. In strong tide, start farther away to allow time for set-up casts before hitting the heart of the activity. In light tide, shorten the drift entry so you stay in the strike zone longer before losing speed.</li>
+<li><strong>Holding Position:</strong> Avoid prolonged stemming unless intercepting a stationary feed. Use short throttle bumps or controlled trolling motor adjustments to fine-tune your drift path without running through the zone. If fish pop up nearby, reposition quietly rather than chasing at speed.</li>
+<li><strong>Wind Integration:</strong> Wind-with-tide extends drifts and helps you fish both sides without throttle corrections. In crosswind, angle the bow slightly into the wind so casts land upwind of the lane and presentations track cleanly. With wind-against-tide, set up closer to the strike zone to avoid being blown off-line before you reach it.</li>
+<li><strong>Reset &amp; Repeat:</strong> Once you’ve drifted past the lane, circle wide, well clear of the bait and activity, before setting up again from the same or a slightly offset angle. Repeating drifts from different approaches helps you map multiple intercept points without over-pressuring the school.</li>
+<li><strong>Stealth Priority:</strong> Stay off-plane in the productive area, keep RPMs low, and limit wake. Avoid crossing directly over bait or bird activity. Maintain a quiet deck, no banging hatches or dropped gear, so you can repeat drifts without spooking fish.</li></ol>
+<h4 id="b2401-5">Capt. Mike’s Cheat Sheet</h4>
+<p data-kind="code-line">B2401 · Open Water Approach – Tactical Drifting Active Schools · Casting · Drifting · Boat</p>
+<p>This is my go-to when fish are moving too fast to stay on or too scattered to chase. Drifting lets me stay off-plane, keep quiet, and fish efficiently without blowing up the school. I’ll position the boat up-current or up-wind of the action, drift through the zone, and work the edges while watching how the school behaves. The cast angle changes constantly, so I want baits that are versatile, accurate, and can swim or sink on command.</p>
+<p><strong>Primary Lure Setup #1 – Hogy Heavy Minnow Jig (1.25–2 oz, Olive or Anchovy)</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/HM1OL.jpg?v=1742418035" alt="Hogy Heavy Minnow, Olive"><figcaption>Hogy Heavy Minnow, Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Heavy Minnow Jig, 1.25oz</td></tr>
+<tr><td><strong>Best Use</strong></td><td>Long-range search bait for reaching fast-moving fish or intercepting the far side of a school during a drift.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 15–20 lb fluorocarbon leader.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Countdown method to match the depth of marked fish; burns clean through wind and holds depth in current.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Burn retrieve, rip-pause, or countdown-and-sweep to trigger reaction strikes.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Moderate to strong wind, scattered fish, or when fish are moving ahead of your drift line.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 15–20 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>In open water drifts, the Hogy Heavy Minnow Jig is my precision strike tool for covering active schools that are just outside the easy range. Its casting distance lets me reach the far edge of a moving pod without pushing the boat closer and risking a spook. I’ll send it ahead of the drift to cut off a school, burn it through the surface zone for reaction strikes, or countdown into mid-column when marks are holding deeper. This makes it one of my best “close the gap” lures when working scattered or fast-moving open water feeds.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #2 – Hogy Peanut Jig (3/8oz–1 oz, Peanut Bunker, Chovey, Silver Side,)</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/2024PeanutBunker1oz.jpg?v=1724426376" alt="Hogy Peanut Jig, P-Bunker"><figcaption>Hogy Peanut Jig, P-Bunker</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Peanut Jig, 3/8oz–1 oz, Peanut Bunker, Chovey, Silver Side</td></tr>
+<tr><td><strong>Best Use</strong></td><td>Slow-fall flutter for fish tracking bait without committing to the surface.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 15–20 lb fluorocarbon leader.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Controlled free-fall into slicks or behind bait pods; ideal for mid-column work.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Lift-drop pulse or slow swim to mimic wounded or stunned bait.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Slicks, down-tide edges, or when fish are swirling instead of blitzing.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 15–20 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>In open water drifts, the Hogy Peanut Jig’s slower fall is deadly when fish are tracking bait just under the surface but won’t break into a blitz. I’ll drop it into the soft water of a slick or on the down-tide side of a pod, letting it flutter naturally before working a slow lift-drop pulse. This keeps the lure in the mid-column strike zone longer, matching the look of a wounded baitfish drifting out of the pack.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #3 – Hogy Epoxy Jig® (1.25 oz, Olive, Bone, Albie Crack)</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/products/epo115OL_d014eb1e-903e-4dd8-8955-53e5eae05bd6.jpg?v=1772202500" alt="Hogy Epoxy Jig, Olive"><figcaption>Hogy Epoxy Jig, Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Epoxy Jig®, 1.25 oz, Olive, Bone, or Albie Crack</td></tr>
+<tr><td><strong>Best Use</strong></td><td>Finesse presentation for selective mid-feed fish, especially when bait is small or unclear.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 15–20 lb fluorocarbon leader.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Works throughout the column with countdown or retrieve adjustments.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Twitch-pause for micro-bait imitation or steady swim through loose bait.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Selective albies, bonito, or schoolies; clear water; calm to moderate seas.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 15–20 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>In open water drifts, the Hogy Epoxy Jig® is my finesse finisher when fish are mid-feed and picky. If albies, bonito, or schoolies are slashing but ignoring other offerings, I’ll twitch-pause it to mimic tiny bait drifting out of the school or swim it steady through scattered marks. Its subtle flash and lifelike profile work when the bait is micro-sized or when I can’t pin down exactly what they’re eating.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #4 – Hogy Surface Eraser (4”, Olive, Amber or Bone)</strong></p>
+<table>
+<tbody>
+<tr><td><strong>Best Use</strong></td><td>Topwater slider for fish slashing or spraying bait without committing to full surface feeds.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 15–20 lb fluorocarbon leader.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Surface-only presentation.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Skip wide of the boat, then cut into the drift lane; splash-to-skip rhythm imitates fleeing baitfish.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Early light, scattered topwater flashes, or reforming schools.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 15–20 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>The Hogy Surface Eraser is my go-to tactical drift lure when I need range, accuracy, and versatility. Its casting distance makes “close but not quite” schools a viable target, and it fishes equally well fast across the surface, medium-to-fast just subsurface, or slow and steady for a subtle approach. I can match the hatch with natural tones or switch to bright hi-vis colors to pull fish from a distance. This is the perfect lure to work into a drift. I’ll cast wide, cut it into the seam, and let its action do the talking.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #5 – Hogy Protail Paddle (3.5–5”, Olive or Bunker)</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/PT5P-OL.jpg?v=1712349881" alt="Hogy Protail Paddle, Olive"><figcaption>Hogy Protail Paddle, Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Protail Paddle, 3.5–5”, Olive or Bunker</td></tr>
+<tr><td><strong>Best Use</strong></td><td>Subtle, deeper activity along the drift: fish following but not striking the hard baits.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Light jig head or unweighted hook depending on current; 15–20 lb fluorocarbon leader; 20–30 lb braid mainline.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Adjust retrieve speed to swim just under the surface or mid-column.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Gentle swim on the edge of slicks or trailing pods.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Fish following but not striking hard baits; slick lines, bait pod edges and cleanup lanes.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 15–20 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>I fish Hogy Protail paddles with a gentle swim on the edge of slicks or trailing bait pods. Perfect when fish are following but not striking the hard stuff.</em></td></tr>
+</tbody></table>
+<p><strong>Pro Tip:</strong> Don’t cast straight into the school unless they’re locked in. I target the front edge, back seam, or side lane, places where a real baitfish would fall behind. Watch the direction of the feed, match your drift to it, and stay in stealth mode. Most of the time, it’s about letting the fish come to you.</p>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R110, R111, R200, R230, R400, R401, R500, R1400, R1603, R2502, R2900</p>
+<iframe src="https://www.youtube.com/embed/NRDhiRPblY0" title="Casting and Jigging Protail Paddles for Stripers at Monomoy"></iframe><h3 id="b2402-open-water-tactical-drifting-active-schools-jig">B2402 - Open Water: Tactical Drifting Active Schools (Jig)</h3>
+<p><strong>How to Fish a Open Water: Tactical Drifting Active Schools (Jig)</strong></p>
+<p><strong>Method:</strong> Jigging</p>
+<p><strong>Structure:</strong> Open Water Breaking Fish</p>
+<p><strong>Skill Level:</strong> Intermediate</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/S200.A.Jig.B2402.Tactical.Drifting.Active.Schools.jpeg" alt="Illustration: Open Water, Tactical Drifting Active Schools (Jig) on Open Water. Jigging approach, top view."><figcaption>B2402 - Open Water: Tactical Drifting Active Schools (Jig)</figcaption></figure>
+<p>When bait is mid-column or pinned deep, especially sand eels or squid, and fish aren’t pushing to the surface, a jigging drift is one of the most productive open water methods. Rather than anchoring or trolling, you’re letting wind and tide carry you slowly across sonar marks, keeping your presentation vertical and controlled.</p>
+<h4 id="b2402-1">When to Drift (Jigging)</h4>
+<ul><li>Sonar shows arcs or bait balls in 25–80 feet of water.</li>
+<li>Surface tells exist but aren’t developing into surface feeds.</li>
+<li>Stripers, blues, or sea bass are stacked deep or trailing bait pods.</li>
+<li>You want to fish vertically, precisely, and with minimal boat disturbance.</li></ul>
+<h4 id="b2402-2">Why It Works</h4>
+<ul><li>Controlled drifts let you target fish without running over them.</li>
+<li>Jigging keeps your bait in the strike zone longer and deeper.</li>
+<li>Matching drift line to bait lanes increases odds of intercepting feeding fish naturally.</li></ul>
+<h4 id="b2402-3">Execution (Jigging)</h4>
+<ol><li>Begin 100–200 feet uptide of the mark.</li>
+<li>Drop jigs to the bottom or target depth and work the column methodically.</li>
+<li>Use subtle lifts, drops, pauses, and re-drops as needed.</li>
+<li>Mark productive drifts to reset and repeat as fish shift or respond.</li></ol>
+<h4 id="b2402-4">Capt. Mike’s Cheat Sheet</h4>
+<p data-kind="code-line">B2402 · Open Water Approach – Tactical Drifting Active Schools · Jigging · Drifting · Boat</p>
+<p>When bass blues or albies are feeding mid-column or deep, a jigging drift is one of the most efficient ways to stay on them. The goal is simple: let wind and tide move you naturally across the bait lane while keeping the lure vertical and in the strike zone for as long as possible. This applies whether you’re over inshore sand eels and squid with bass, blues, or albies, or offshore on tuna holding under scattered bait. No running through the zone, no unnecessary repositioning: just controlled drifts, precise drops, and deliberate lure work that intercepts fish where they’re actually feeding.</p>
+<p><strong>Primary Lure Setup #1 – Hogy Protail Paddle (2–4 oz, Olive or Bunker)</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/PT6P-OL_f2822bf6-45dd-4a64-9dd0-40beb2f7579a.jpg?v=1712349635" alt="Hogy Protail Paddle, Olive"><figcaption>Hogy Protail Paddle, Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Protail Paddle, 3.5”–6.5”, 3/4 oz–5 oz, Olive or Bunker</td></tr>
+<tr><td><strong>Best Use</strong></td><td>Drift lanes with arcs mid-column or near bottom in 25–60 ft.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Internal jig head with heavy-duty hook; 30–40 lb fluorocarbon leader.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Match weight to drift speed and depth so the lure tracks vertically; drop early to reach depth before entering the mark zone.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Sweep upward with the rod to trigger a chase, then let it drop back with boat drift assisting the fall.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Moving current, bass or blues holding just off the bottom or mid-depth along bait lanes.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ MH Inshore Spinning, 5000-size reel, 20–30 lb braid, 30–40 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>In open water drifts, the Hogy Protail Paddle is my go-to for working marks that are sitting mid-column or tight to the bottom. I drop early so I’m in the strike zone right as the boat reaches the mark, letting the drift speed power the swim on the drop-back. Even without rod movement, the paddle tail has a natural kick, making it deadly in moving current when target species are tracking bait below the main surface activity. The paddle can also be run in audible crashing to cast when fish surface, letting you pivot instantly from deep marks to topwater opportunities without changing lures</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #2 – Hogy Slappy Swim Eel on a Thumper Head (8”–10”, 2–4 oz, Black or Olive)</strong></p>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Slappy Swim Eel, 8”–10”, on a 2–4 oz Thumper head, Black or Olive</td></tr>
+<tr><td><strong>Best Use</strong></td><td>Deep lanes or when fish are hugging the bottom and following the drift.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Hogy Thumper head with the Hogy Slappy Swim Eel; 30–40 lb fluorocarbon leader.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Controlled drop with thumb on spool; keep line angle near vertical.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Slow lift and settle with pauses; the boat’s drift carries the lure just enough to swim naturally.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Clean water over sand or mixed bottom, midday or slack tide when fish are tracking slow-moving prey.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ MH Inshore Spinning, 5000-size reel, 20–30 lb braid, 30–40 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>In open water drifts, the Hogy Slappy Swim Eel is my confidence bait when fish are glued to the bottom. It has a slow, natural kick that stays in the zone without much rod work, letting the drift do the presentation for you. On mixed or sandy bottom, I’ll run it almost straight up-and-down, pausing often to let it settle. This subtle approach consistently gets bites when the target species are tracking low and slow.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #3 – Hogy Epoxy Jig® (1.25–2 oz, Olive, Bone, Silver side, albie crack)</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/products/epo115OL_d014eb1e-903e-4dd8-8955-53e5eae05bd6.jpg?v=1772202500" alt="Hogy Epoxy Jig, Olive"><figcaption>Hogy Epoxy Jig, Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Epoxy Jig®, 1.25–2 oz, Olive, Bone, Silverside, or Albie Crack</td></tr>
+<tr><td><strong>Best Use</strong></td><td>Albies, bonito, or bass holding mid-column along the drift line.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 15–20 lb fluorocarbon leader.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Countdown to target depth, then use a twitch-pause retrieve as the boat moves.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Short twitches on slack line for flash and flutter; boat drift keeps it moving through the strike zone.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Clear water and light drift where fish are selective and bait is small.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 15–20 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>In open water drifts, the Hogy Epoxy Jig® is my finesse choice when fish are mid-column and keyed in on small bait. Even when I’m set up for deeper jigging, I’ll swap to this if the drift brings me through breaking fish or sonar marks near the upper half of the water column. The subtle flash and flutter trigger strikes without blowing up selective fish.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #4 – Hogy Sand Eel Jig (3.5–6.5 oz, Olive or Silver)</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/products/SE6OL-TAS.jpg?v=1625843810" alt="Hogy Sand Eel Jig, Olive"><figcaption>Hogy Sand Eel Jig, Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Sand Eel Jig, 3.5–6.5 oz, Olive or Albie Crack</td></tr>
+<tr><td><strong>Best Use</strong></td><td>Fast-drift scenarios over fish holding near bottom.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie with loop knot to 30–40 lb fluorocarbon leader.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Drop well ahead of the mark to account for drift; heavy profile keeps it pinned to depth in strong tide.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Lift-drop cadence timed with boat movement to keep lure in the zone without swinging wide.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Strong current, bass or tuna over sand or gravel bottom in 40–60 ft.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ MH Jigging Rod, 5000-size reel, 20–30 lb braid, 30–40 lb fluoro leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>In open water drifts with heavy current, the Hogy Sand Eel Jig is my insurance bait. It gets down fast and stays put, even when wind and tide are working against me. I’ll drop well up-drift to hit the strike zone right on time, using a lift-drop cadence to keep the lure in play without it swinging out of lane.</em></td></tr>
+</tbody></table>
+<h3 id="b501-trolling-open-water-breaking-fish">B501 - Trolling Open Water Breaking Fish</h3>
+<p><strong>How to Fish a Open Water: Trolling Open Water Breaking Fish</strong></p>
+<p><strong>Method:</strong> Trolling</p>
+<p><strong>Structure:</strong> Open Water Breaking Fish</p>
+<p><strong>Skill Level:</strong> Intermediate</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/S200.A.Troll.B501.Trolling.Open.Water.Breaking.Fish.Approach.jpeg" alt="Illustration: Trolling Open Water Breaking Fish on Open Water. Trolling approach, top view."><figcaption>B501 - Trolling Open Water Breaking Fish</figcaption></figure>
+<p>While casting is often the default for breaking fish, there are times when trolling becomes the smarter, more efficient play, especially in offshore or lightly pressured open water. When schools are fast-moving, dispersed, or consistently popping up just out of casting range, controlled trolling passes let you stay in the action without blowing up the bite. This is about restraint, timing, and reading the school like a living structure.</p>
+<h4 id="b501-1">When to Use</h4>
+<ul><li>Casting is not practical due to crew, gear constraints or weather</li>
+<li>Fish are breaking sporadically or holding just subsurface</li>
+<li>School is moving quickly or not staying up long enough to approach by casting</li>
+<li>Ideal in offshore zones or when casting is ineffective due to wind or boat drift</li>
+<li>Works best when you can anticipate the school’s path and intercept, not chase</li></ul>
+<h4 id="b501-2">Why It Works</h4>
+<ul><li>Mimics a natural school trailing behind the feed, keeping you in the strike path without over pressuring fish.</li>
+<li>Maintains constant lure presence where target species are already hunting.</li>
+<li>Extends bite windows by making repeated, low impact passes instead of burning through the school.</li>
+<li>Positions you for intercept rather than pursuit, allowing stealth and precision.</li></ul>
+<h4 id="b501-3">Execution – Tactical Trolling to Intercept Breaks</h4>
+<ol><li><strong>Identify the Drift Path:</strong> Watch bird movement, surface slicks, sonar marks, and visible bait to determine the school’s travel direction.</li>
+<li><strong>Lead the School:</strong> Position up current or up wind of the projected path so your lures move naturally with the drift. Never cut across or against the school’s travel line.</li>
+<li><strong>Control Speed:</strong> Run between 2.5 and 4.5 knots depending on target species and lure type. Use faster speeds for albies and blues and slower speeds for bass or tuna on larger baits.</li>
+<li><strong>Make Wide Arcs:</strong> Begin with crescent passes outside the visible feed, tightening each pass only if no hookups occur. This prevents running directly over the fish.</li>
+<li><strong>Avoid Tight Circles:</strong> Keep trolling lines straight and never loop repeatedly through the same patch of fish.</li>
+<li><strong>Never Troll Through the School:</strong> Passing directly over breaking fish drives them down and disrupts the feed for everyone. Always skirt the edges or lead the path.</li></ol>
+<h4 id="b501-4">Boat Handling – Open Water Trolling for Breaking Fish</h4>
+<p><strong>General Positioning:</strong></p>
+<p>Treat the moving school like a piece of structure in motion. Position the boat to run parallel to or slightly ahead of the school’s path, keeping your spread in the strike lane without intruding on the core feed zone.</p>
+<p><strong>Tide Based Setup:</strong></p>
+<p>Tide plays a directional role. Align your trolling pass so it complements the movement of bait and fish. If wind and tide align you can extend your pass. If they oppose each other adjust starting distance to maintain speed and lure action through the strike zone.</p>
+<p><strong>Holding Position:</strong></p>
+<p>If the school slows or pauses keep your trolling path steady and offset. Avoid stopping directly alongside or ahead. Let the fish dictate the pace.</p>
+<p><strong>Wind Integration:</strong></p>
+<p>Use wind to help maintain a clean lure track. With wind with tide your lures will swim naturally at consistent speed. In crosswind angle your boat to prevent lure blowout. Wind against tide may require more throttle to maintain action.</p>
+<p><strong>Reset and Repeat:</strong></p>
+<p>After a pass swing wide around the activity before setting up again from the same or an adjusted angle. Avoid cutting through the school’s path to reset.</p>
+<p><strong>Stealth Priority:</strong></p>
+<p>Keep RPMs steady, avoid sudden turns in the zone, and reduce wake. Your goal is to make the boat and spread blend into the background while the lures do the work.</p>
+<h4 id="b501-5">Capt. Mike’s Cheat Sheet</h4>
+<p data-kind="code-line">B501 · Trolling Open Water Breaking Fish Approach · Trolling · Boat</p>
+<p>Trolling to breaking fish in open water is not the default, but sometimes it is the smartest play. When schools are skittish, scattered, or moving too fast to chase with a cast, a tactical troll keeps you in the game without blowing up the feed. Especially offshore, or when you are already rigged up with lines out, this approach turns passive observation into bent rods.</p>
+<p><strong>Primary Lure Setup #1 – Hogy OG Swimming Plug</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/OGSOL-5.5_b49e2d10-903c-4d59-824f-c3e842423ed6.jpg?v=1762190682" alt="Hogy OG Swimmer, Olive"><figcaption>Hogy OG Swimmer, Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy OG Swimming Plug, Olive or Translucent White</td></tr>
+<tr><td><strong>Best Use</strong></td><td>Breaking fish in 15–40 feet of water. Tracks true with just the right amount of kick to stay enticing without pulling out of the zone. Ideal for pulling across the up-current face or down the backside slope of a rip when fish are holding mid-column or just under the feed. Light enough to troll with spinning gear.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 30–40 lb fluorocarbon leader.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Consistent mid-column track, holds depth without excessive speed.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Steady troll across the fish’s travel lane, offset from the core feed zone.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Offshore or inshore rips, moderate current, scattered mid-column feeds.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ MH Inshore Spinning or Conventional, 5000–8000-size reel, 30–40 lb braid, 30–40 lb fluorocarbon leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>In trolling passes around breaking fish, the Hogy OG Swimming Plug is my clean-water search plug for targeting fish just below the surface. I’ll run it on the up-current side to sweep the feeding lane without crowding the school, keeping the presentation natural while still intercepting the active fish.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #2 – Hogy Deep Diving Swimming Plug (5”)</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/CGSSOL5.jpg?v=1783349505" alt="Hogy Charter Grade Swim Plug, Olive"><figcaption>Hogy Charter Grade Swim Plug, Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Deep Diving Swimming Plug, 5”, Olive or Bone Glow; single belly treble with a flag</td></tr>
+<tr><td><strong>Best Use</strong></td><td>20–50 feet of water. Designed for deeper schools hanging under or behind a blitz. Troll on long lines when fish are sounding or holding tight to deeper bait balls. Runs deep, holds track, and gives reach without disrupting the feed.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 40 lb fluorocarbon leader.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Achieves deeper running depth without excessive speed, ideal for mid to lower column trolling.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Long-line troll past the projected travel path, keeping the lure in front of the fish without crossing the feed core.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Offshore tuna or bass holding under bait, light to moderate chop, steady wind.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ MH Inshore Conventional, 5000–8000-size reel, 30–50 lb braid, 40 lb fluorocarbon leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>Small to mid-size swimmers like the Hogy Deep Diving Swimming Plug are a great light-tackle trolling option with spinning gear. This plug has put some of my biggest fish in the boat with the least amount of effort, especially when fish are scattered and it’s easier to just troll through the zone. I trust it to dig in and track straight, even when the water is rough, making it a dependable choice for covering ground.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #3 – Hogy Sand Eel Jig (1.25 oz, Single Inline Hook)</strong></p>
+<figure><img src="https://ik.imagekit.io/hogylures/SE4BG.png.png" alt="Hogy Sand Eel Jig, Pink"><figcaption>Hogy Sand Eel Jig, Pink (size shown may differ)</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Sand Eel Jig, 1.25 oz, Single Inline Hook: Silver, Anchovy, or Pink</td></tr>
+<tr><td><strong>Best Use</strong></td><td>Open water blitzes on microbait, especially for albies, bonito, and schoolie blues. Works when fish are tracking small bait high in the water column.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 20–30 lb fluorocarbon leader.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Runs just below the surface when trolled at moderate speeds; can be dropped deeper if needed.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Troll through the edges of the feed, letting the lure flutter naturally without overpowering the presentation.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Clear water, light to moderate seas, visible surface activity with microbait present.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000–5000-size reel, 20–30 lb braid, 20–30 lb fluorocarbon leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>The Hogy Sand Eel Jig is my sleeper trolling bait for bonito and albies. I’ll run a pair way back on light spinning outfits, either leaving them in the holder for a steady troll or working them with a “jig-and-troll” approach if I’ve got the crew to help. This lure has a natural flutter that fools even selective fish. One of my favorite memories with it was filming a Salty TV episode with Capt. Shaun Ruge, trolling sand eel jigs at The Hooter and watching albies crush them.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #4 – Hogy Surface Eraser larger 5” and 6” versions (Trolled)</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/CGSPLBNE-4.jpg?v=1686143313" alt="Hogy Charter Grade Surface Eraser, Bone"><figcaption>Hogy Charter Grade Surface Eraser, Bone (size shown may differ)</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Surface Eraser, 5” or 6”, Bone Glow, Olive, or Silver</td></tr>
+<tr><td><strong>Best Use</strong></td><td>When fish are chasing bait high in the column or scattered in the top ten feet.</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 20–30 lb fluorocarbon leader.</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Surface presentation only, runs clean without diving.</td></tr>
+<tr><td><strong>Presentation Style</strong></td><td>Slow troll in the feeding lane or along the outside edges of breaking fish. Keep lure tracking true without excessive splash.</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Calm to moderate seas, scattered topwater feeds, early light.</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000-size reel, 20–30 lb braid, 20–30 lb fluorocarbon leader.</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>The larger Hogy Surface Erasers troll exactly like a squid plug we used to make years ago, which I once showcased in a video jig-and-trolling through the rips at Middle Ground. While that original model is on pause for now, this lure fishes the same way and shines when casting isn’t an option, whether due to heavy seas, new anglers aboard, or simply because I feel like trolling. It’s a steady producer in the top few feet when fish are scattered and feeding up high.</em></td></tr>
+</tbody></table>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R500, R800, R900, R1602, R6200, R1802</p>
+<h3 id="b2600-open-water-trolling-recon-pattern">B2600 - Open Water: Trolling Recon Pattern</h3>
+<p><strong>How to Fish a Open Water: Trolling Recon Pattern</strong></p>
+<p><strong>Method:</strong> Trolling</p>
+<p><strong>Structure:</strong> Open Water Breaking Fish</p>
+<p><strong>Skill Level:</strong> Intermediate</p>
+<figure><img src="https://ik.imagekit.io/hogylures/Structure-approach/S200.A.Troll.B2600.Open.Water.Trolling.Recon.jpeg" alt="Illustration: Open Water, Trolling Recon Pattern on Open Water. Trolling approach, top view."><figcaption>B2600 - Open Water: Trolling Recon Pattern</figcaption></figure>
+<h4 id="b2600-1">Capt. Mike’s Take</h4>
+<p>When the fish are not giving you an easy read, whether it is scattered marks on sonar, no birds working, or a tide stage that has them sulking, I do not just sit and wait. I put the boat in gear and go into recon mode. Light-tackle trolling lets me cover water, read the signs, and piece together a pattern when other approaches stall out. I am not out here dragging gear just to drag it. Every pass is a test, every strike is a clue, and the fun is in cracking the code.</p>
+<h4 id="b2600-2">When</h4>
+<ul><li>Fish are scattered or suspended mid- to deep-water.</li>
+<li>Slack tide or light current phases when casting/jigging efficiency drops.</li>
+<li>Surface activity is inconsistent or absent.</li>
+<li>Exploratory missions in unfamiliar water.</li>
+<li>Late spring through fall when sand eels, silversides, or bunker are present but not tightly schooled.</li>
+<li>Overcast or low-light periods for improved target species confidence.</li></ul>
+<h4 id="b2600-3">Where</h4>
+<ul><li>Open water adjacent to ledges, channel edges, or drop-offs.</li>
+<li>Perimeter of bait schools rather than directly through the middle.</li>
+<li>Outer contours, sonar-marked life, or suspended marks over open flats.</li>
+<li>Zig-zag or crescent trolling patterns across seams or transition lines where bait shifts depth or current zone.</li></ul>
+<h4 id="b2600-4">Why It Works</h4>
+<ul><li>Covers water efficiently while still remaining targeted</li>
+<li>Helps build a pattern when other methods produce limited feedback</li>
+<li>Keeps anglers engaged and rods active during slower periods</li>
+<li>Can transition seamlessly into casting or jigging if active marks are found</li></ul>
+<h4 id="b2600-5">Execution</h4>
+<p data-kind="code-line">B2600 · Open Water Approach – Trolling Recon Pattern · Trolling · Recon · Boat</p>
+<p><strong>Follow the Signs:</strong> Use sonar to track suspended bait, life signals, or scattered arcs. Watch for flickers, oil slicks, or subtle surface activity. Loop back over promising marks to refine your understanding of where fish are holding before committing to a long pass.</p>
+<p><strong>Vary Direction and Speed:</strong> Make small directional shifts to trigger strikes on otherwise dead passes. Factor in wind and tide, relative direction often matters more than throttle speed. Incorporate pause-and-resume techniques to simulate wounded bait, waking up neutral fish.</p>
+<p><strong>Work the Edges:</strong> Troll the perimeter of bait schools instead of cutting directly through them. Target Species hold just off the edge, waiting for stragglers. Use zig-zag patterns to increase coverage and cross through more potential strike zones.</p>
+<p><strong>Depth Matching:</strong> Use sonar to identify the exact depth of active fish. Adjust plug depth by line length, more line means deeper, less line means shallower. Match lure running depth to the holding level of the fish, especially when they are locked on a specific layer of the column.</p>
+<p><strong>Color Rotation:</strong> Begin with one natural and one attractor color to cover both ends of the spectrum. Pay attention to which passes get interest or hits, color can be the trigger. Once a productive color is identified, double down to keep rods bent, but always change speed, angle, and presentation before swapping lures.</p>
+<p>Boat Handling</p>
+<ol><li><strong>General Positioning:</strong> In open water trolling recon, position the boat to work the outer edges of bait schools, sonar-marked life, or structural transitions like channel shoulders and drop-offs. The goal is to skirt the perimeter rather than cut directly through the center, keeping target species in a feeding mode without scattering the bait. Maintain a steady trolling lane that allows repeated passes over high-potential areas.</li>
+<li><strong>Tide-Based Setup:</strong> Fish this pattern whenever water is moving, direction is less important than steady current. Moving water helps keep bait and target species oriented, allowing lures to present naturally. When current is minimal, expand your search lanes and use trolling patterns such as crescents or zig-zags to cover more ground and probe different depths.</li>
+<li><strong>Holding Position:</strong> If marks are concentrated, shift from a roaming troll to a controlled loop over the same area. Use idle speed to circle promising sonar returns without overdriving the school. Keep your trolling spread tight enough to maneuver easily, and avoid sharp course corrections that drag lures unnaturally.</li>
+<li><strong>Wind Integration:</strong> Wind-with-current produces cleaner lanes and predictable lure action, making it easier to maintain trolling depth. Wind-against-current creates surface chop that can break up light and trigger strikes but requires tighter throttle control to keep lures running properly. In crosswinds, angle your trolling path so that lures are presented slightly across the flow rather than being pushed broadside, adjusting speed to maintain depth.</li>
+<li><strong>Reset &amp; Repeat:</strong> Once you pass through a productive area, motor up well outside the strike zone to reset your trolling lane. Avoid running back over the bait at speed, loop wide and re-enter from a clean angle so fish are not disturbed.</li>
+<li><strong>Stealth Priority:</strong> Even in open water, quiet approach matters when working edges of schools or targeting suspended fish. Keep throttle changes gradual, avoid cutting through surface feeds, and minimize prop wash over active marks. Treat each pass as a controlled test, collecting information on depth, lure color, and trolling direction while building toward a refined strike pattern.</li></ol>
+<h4 id="b2600-6">Capt. Mike’s Cheat Sheet</h4>
+<p data-kind="code-line">B2600 · Open Water Approach – Trolling Recon Pattern · Trolling · Recon · Boat</p>
+<p><strong>Primary Lure Setup #1</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/CGSWOL7-IL.jpg?v=1720460581" alt="Hogy Charter Grade Swim Plug, Olive"><figcaption>Hogy Charter Grade Swim Plug, Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Deep Diving Swimming Plug, 7”, Olive or Bone Glow</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Direct tie to 40–50 lb fluorocarbon leader, loop knot for maximum action</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Adjust depth by line length, more line for deeper running, less line for shallow. Typically 100–150 feet for 15–20 feet depth, extend to 175+ feet for 25–40 feet depth</td></tr>
+<tr><td><strong>Trolling Pattern</strong></td><td>Steady pull with S-turns to sweep across edges and seams. Use “surge-and-drop” on bait marks to trigger strikes</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Overcast or low light, open water edges near ledges or bait pods, steady drift speed between 2.5–3.5 knots</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 5’6” Hybrid Rod, round reel, 60–80 lb braid, 40–60 lb fluorocarbon leader</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>The Hogy Deep Diving Swimming Plug is my go-to recon lure when I need to probe mid-column and deeper edges. It tracks perfectly even in chop, holds its lane during throttle bumps, and reacts instantly to S-turns or surge-and-drop maneuvers. This plug solves the problem of covering unmarked or “quiet” water. It lets me scout ledges, channel edges, and bait pod perimeters without having to see surface life. Olive blends naturally with sand eel schools, while Bone Glow stands out when I want extra visibility. When the rod tip starts pumping mid-turn, I know I’ve just crossed the right lane.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #2</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/files/TUB12-BG.jpg?v=1744336734" alt="Hogy Perfect Tube, Pink"><figcaption>Hogy Perfect Tube, Pink (size shown may differ)</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Perfect Tube and Worm with In-Line Trolling Weight, 19” Tube, Pink or Wine</td></tr>
+<tr><td><strong>Rigging</strong></td><td>Tube rigged with 7/0 Siwash hook tipped with sandworm. In-line trolling weight (2–4 oz) clipped 3–4 feet ahead of the tube</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Troll in the lower third of the column. Adjust weight and line length (30–40 feet back) to keep above bottom without dragging</td></tr>
+<tr><td><strong>Trolling Pattern</strong></td><td>Slow and steady with occasional “rod dips” every 20–30 seconds to mimic a diving eel or worm</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>Moderate current over hard-bottom edges or where sonar marks tight bait schools on bottom. Early morning and late afternoon peak</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 5’6” Hybrid Rod, round reel, 60–80 lb braid, 40–60 lb fluorocarbon leader</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>The Hogy Perfect Tube and Worm is my cleanup hitter for bottom-hugging stripers that ignore higher-column offerings. Its slow, steady track and eel-like profile solve the problem of reaching stubborn marks tight to the bottom without snagging. The in-line weight keeps it in the strike zone over contours and hard edges even in current. This lure has put some of my heaviest fish in the boat.</em></td></tr>
+</tbody></table>
+<p><strong>Primary Lure Setup #3</strong></p>
+<figure><img src="https://cdn.shopify.com/s/files/1/2394/3027/products/epo115OL_d014eb1e-903e-4dd8-8955-53e5eae05bd6.jpg?v=1772202500" alt="Hogy Epoxy Jig, Olive"><figcaption>Hogy Epoxy Jig, Olive</figcaption></figure>
+<table>
+<tbody>
+<tr><td><strong>Lure</strong></td><td>Hogy Epoxy Jig, 1.25 oz, Olive or Anchovy</td></tr>
+<tr><td><strong>Rigging</strong></td><td>40 lb fluorocarbon leader, loop knot to allow full flutter</td></tr>
+<tr><td><strong>Depth Control</strong></td><td>Count down on drop (1 second ≈ 1 foot) to reach bait depth before engaging reel</td></tr>
+<tr><td><strong>Trolling Pattern</strong></td><td>Light-tackle troll at 2–3 knots with subtle surges every 50 yards. Works best when run on the outside rod in a spread</td></tr>
+<tr><td><strong>Best Conditions</strong></td><td>When small bait like sand eels or juvenile anchovies are scattered near the surface or mid-column. Clear to lightly stained water</td></tr>
+<tr><td><strong>Structure Tie-In</strong></td><td>Effective for targeting scattered, smaller bait schools along open water seams or near channel shoulders</td></tr>
+<tr><td><strong>Outfit</strong></td><td>Hogy 7’ M Inshore Spinning, 4000–5000-size reel, 20–30 lb braid, 15–20 lb fluorocarbon leader</td></tr>
+<tr><td><strong><em>Capt. Mike’s Notes</em></strong></td><td><em>The Hogy Epoxy Jig is my stealth trolling option when bait is small and skittish. I first used this tactic years ago while filming with Capt. Shaun Ruge for bonito and albies, and it still works just as well for stripers. When I see terns picking and nothing breaking the surface, this is the lure I clip on. It mimics small prey perfectly and stays in the strike zone without spooking the school.</em></td></tr>
+</tbody></table>
+<h4 id="b2600-7">Pro Tip</h4>
+<p>When marks are scattered and fish seem neutral, run one natural-color plug and one high-contrast “attractor” color, then vary boat speed every 50–75 yards. The combination of color contrast and sudden speed shifts often flips neutral fish into striking without changing the spread.</p>
+<h4 id="b2600-8">Avoid</h4>
+<p><strong>Trolling directly through dense bait schools</strong> – This can scatter the bait and push target species out of strike position. Work the perimeter instead.</p>
+<p><strong>Changing lure colors before adjusting boat handling</strong> – Speed, angle, and line length adjustments should come first, or you may never learn what actually triggered the strike.</p>
+<p><strong>Letting your spread run on autopilot</strong> – Constantly monitor sonar and surface signs. Small heading changes toward life signals can turn an unproductive pass into a hookup.</p>
+<p data-kind="code-line"><strong>Retrieves That Apply:</strong> R100, R110, R500, R800, R900, R1602, R6200</p>
+</body>
+</html>
