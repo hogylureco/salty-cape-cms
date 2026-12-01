@@ -198,8 +198,8 @@ const TAG_BLOCK_NAMES = [
   'relatedFXSpots',
   'season',
   'microSeason',
-  'environmentalFactors',
-  'observationalFactors',
+  'environmentalFactorCodes',
+  'observationalFactorCodes',
   'mode',
   'structure',
   'approach',
@@ -241,10 +241,12 @@ function tagBlockField(name: TagBlockName) {
       return refArrayField('season', 'Season', ['season'], g)
     case 'microSeason':
       return refArrayField('microSeason', 'Micro Season', ['microSeason'], g)
-    case 'environmentalFactors':
-      return factorField('environmentalFactors', 'Environmental Factors (E codes)')
-    case 'observationalFactors':
-      return factorField('observationalFactors', 'Observational Factors (O codes)')
+    // Suffixed `Codes` so the spot keeps `environmentalFactors` / `observationalFactors` as its
+    // Part 2 / Part 3 Portable Text, the names the front end and the body importers use.
+    case 'environmentalFactorCodes':
+      return factorField('environmentalFactorCodes', 'Environmental Factors (E codes)')
+    case 'observationalFactorCodes':
+      return factorField('observationalFactorCodes', 'Observational Factors (O codes)')
     case 'mode':
       return refArrayField('mode', 'Mode', ['mode'], g)
     case 'structure':

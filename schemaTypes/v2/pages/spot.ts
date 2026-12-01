@@ -84,12 +84,12 @@ export const spotType = defineType({
     text('structureNotes', 'Structure Notes'),
     text('approachNotes', 'Approach Notes'),
     defineField({
-      name: 'gearTechnique',
+      name: 'gearTechniqueText',
       title: 'Gear & Technique (sheet text)',
       type: 'text',
       rows: 4,
       group: m,
-      description: 'Plain text from the sheet (D5). The Part 5 rich text is `part5Body`.',
+      description: 'Plain text from the sheet (D5). The Part 5 rich text is `gearTechnique`.',
     }),
     text('lureCatalogField', 'Lure Catalog Field'),
     str('approachCodePrefix', 'Approach Code Prefix'),
@@ -121,12 +121,14 @@ export const spotType = defineType({
 
     // Body
     ptField('spotCard', 'Spot Card', {group: 'body'}),
+    // The seven narrative sections. Names match production and NARRATIVE_FIELDS in
+    // tools/docxImport/splitSections.ts, which the Word and HTML importers fill by H2 heading.
     ptField('captMikeNotes', "Capt. Mike's Notes", {group: 'body'}),
     ptField('historicalAnalysis', 'Part 1 - Historical Analysis', {group: 'body'}),
-    ptField('part2Body', 'Part 2 - Environmental Factors', {group: 'body'}),
-    ptField('part3Body', 'Part 3 - Observational Factors', {group: 'body'}),
+    ptField('environmentalFactors', 'Part 2 - Environmental Factors', {group: 'body'}),
+    ptField('observationalFactors', 'Part 3 - Observational Factors', {group: 'body'}),
     ptField('structureApproach', 'Part 4 - Structure & Approach', {group: 'body'}),
-    ptField('part5Body', 'Part 5 - Gear & Technique', {group: 'body'}),
+    ptField('gearTechnique', 'Part 5 - Gear & Technique', {group: 'body'}),
     ptField('QAcaptMike', 'Q&A with Capt. Mike', {group: 'body'}),
   ],
   preview: {...pagePreview, select: {...pagePreview.select, media: 'featuredImage'}},
